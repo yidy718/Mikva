@@ -94,7 +94,7 @@ CREATE EXTENSION IF NOT EXISTS postgis;
 
 3. Run the migration file located at `supabase/migrations/20240101000000_initial_schema.sql`
 
-4. Fix RLS policies (if needed) by running the SQL scripts in the `scripts/` directory
+4. Apply all migrations in `supabase/migrations/` in order (the RLS/role fixes are in `20261202000000_secure_user_roles.sql`; to make yourself admin run `scripts/make-admin.sql`)
 
 ### Mapbox Setup
 
