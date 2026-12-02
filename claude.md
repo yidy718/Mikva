@@ -33,7 +33,7 @@ NEXT_PUBLIC_APP_URL=http://localhost:3000
 1. Create Supabase project at [supabase.com](https://supabase.com)
 2. Enable PostGIS: `CREATE EXTENSION IF NOT EXISTS postgis;`
 3. Run migration: `supabase/migrations/20240101000000_initial_schema.sql`
-4. Fix RLS policies using scripts in `scripts/` directory
+4. Apply `supabase/migrations/` in order (RLS fixes are a migration now); `scripts/make-admin.sql` makes an admin
 
 ### 4. Mapbox Setup
 1. Create account at [mapbox.com](https://mapbox.com)
