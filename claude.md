@@ -132,6 +132,12 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   own MK Eats app data, mbd-eats.mbd-uk.workers.dev/data/places.js (linked from mbd.org.uk/mkeats, synced from the
   licensee page, lat/lng + categories). MBD states its restaurants/bakeries use Pas Yisroel + Yoshon bread, Glatt meat
   and Cholov Yisroel milk: tagged per place by cuisine (pizza/Italian/gelato = dairy + CY, grill/Chinese = meat + glatt).
+  `rcc` (RCC Los Angeles, rccvaad.org/kosher-directory: one page, <h5> section > <h2> kind > one block per place
+  with "Type: ...", teudah PDF and a maps link holding the address; community services and specialty foods
+  (producers) left out; an address must start with a street number). KSA's directory is manufacturers only and
+  Kehilla Kosher's domain is parked: LA = RCC.
+  Geocoding: US addresses go to the US Census geocoder first (exact house numbers), else Photon. Photon put
+  "8670 W. Pico Blvd." 10 km away; 102 Florida pins (orb/km) were moved to Census results on 2026-12-03.
   Montreal checked 2026-12-03: no other agency publishes a list. Adapters may set `food_types`, `kosher_tags` and
   `kosher_section` themselves (COR: chain supermarkets with a COR department = kosher section).
   Run monthly with `--refetch`; always `--dry-run` first after code changes. A new agency also needs its hechsher in
