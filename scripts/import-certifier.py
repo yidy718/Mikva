@@ -182,6 +182,112 @@ def fetch_cor(cache):
     return out
 
 
+# ---------- ORB (Orthodox Rabbinical Board, Broward / Palm Beach / Miami) ----------
+ORB_PAGE = "https://www.orbkosher.com/find-kosher/"
+ORB_KIND = {"restaurants": ["restaurant"], "caterers": ["caterer"], "bakery": ["bakery"], "fish": ["grocery"],
+            "sweets/chocolates/desserts": ["bakery"], "donut & coffee shops": ["cafe", "bakery"], "cart": ["takeout"],
+            "ice cream/gelato": ["cafe"], "market/butcher": ["butcher", "grocery"], "market": ["grocery"],
+            "seasonal/sports": ["takeout"]}  # other headings (factory, school, senior home, by request) are skipped
+
+
+def fetch_orb(cache):
+    """orbkosher.com/find-kosher: one big page, town > heading > listing; certificate PDF names carry the expiry date."""
+    page = http(ORB_PAGE).decode(errors="replace")
+    (cache / "list.html").write_text(page)
+    clean = lambda t: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t))).strip()
+    marks = sorted([(m.start(), "town", clean(m.group(1))) for m in re.finditer(r'class="title_part"[^>]*>(.*?)<a', page, re.S)] +
+                   [(m.start(), "heading", clean(m.group(1))) for m in re.finditer(r'class="headingbox">(.*?)</h3>', page, re.S)] +
+                   [(m.start(), "item", None) for m in re.finditer(r'<div class="business-listing">', page)])
+    by, town, heading = {}, "", ""
+    for pos, kind, val in marks:
+        if kind == "town": town = val; continue
+        if kind == "heading": heading = val; continue
+        block = page[pos:page.find("</li>", pos)]
+        pid = re.search(r"getClick\('(\d+)'\)", block)
+        name = re.search(r'class="logoTitle"[^>]*>(.*?)</span>', block, re.S)
+        if not pid or not name: continue
+        e = by.setdefault(pid.group(1), {"headings": [], "block": block, "town": town, "name": clean(name.group(1))})
+        e["headings"].append(heading)
+    out = []
+    for pid, e in by.items():
+        b = e["block"]
+        tel = re.search(r'class="phone"><a[^>]*>(.*?)</a>', b, re.S)
+        addr = re.search(r'class="viewmap"[^>]*>(.*?)</a>', b, re.S)
+        area = re.search(r"</a></span>\s*[^<]*?\(([^)]+)\)", b)
+        pdf = re.search(r'href="(/pdf/[^"]+\.pdf)"', b)
+        expires = re.search(r"([A-Z][a-z]+ \d{1,2}, \d{4})\.pdf", html.unescape(pdf.group(1))) if pdf else None
+        site = re.search(r'<a href="(https?://[^"]+)"', b)
+        heads = [h for h in dict.fromkeys(e["headings"])]
+        kinds = list(dict.fromkeys(k for h in heads for k in ORB_KIND.get(h.lower(), [])))
+        address = clean(addr.group(1)) if addr else ""
+        out.append({
+            "agency_id": pid, "url": ORB_PAGE, "name": e["name"], "address": address,
+            "phone": clean(tel.group(1)) if tel else "", "website": html.unescape(site.group(1)) if site else None,
+            "lat": None, "lon": None, "business_type": ", ".join(heads) if kinds else "Skipped heading: " + ", ".join(heads),
+            "kashrus_type": "", "food_types": kinds or None,
+            "certificate": "https://www.orbkosher.com" + urllib.parse.quote(html.unescape(pdf.group(1))) if pdf else None,
+            "details": {"town": e["town"], "certificate_expires": expires.group(1) if expires else None},
+        })
+    print(f"  orb: {len(out)} listed places", flush=True)
+    return out
+
+
+# ---------- Kosher Miami (Vaad HaKashrus of Miami-Dade; symbols KM and KDM) ----------
+KM_SITE = "https://koshermiami.org"
+
+
+def fetch_km(cache):
+    """koshermiami.org: admin-ajax getLocations gives every place with lat/lng; each place page has CY / PY / yoshon."""
+    locs = json.loads(http(f"{KM_SITE}/wp-admin/admin-ajax.php?action=getLocations", {"search": ""}))["locations"]
+    out = []
+    for i, x in enumerate(locs):
+        h = x["html"]
+        slug = re.search(r"href='/establishments/([^']+)'", h).group(1)
+        typ = (re.search(r"fa-cutlery'></i>([^<]*)", h) or [None, ""])[1]
+        street = (re.search(r"fa-map-marker'></i>([^<]*)", h) or [None, ""])[1]
+        area = (re.search(r"fa-street-view'></i>([^<]*)", h) or [None, ""])[1]
+        phone = (re.search(r"fa-phone'></i>([^<]*)", h) or [None, ""])[1]
+        f = cache / "pages" / f"{slug}.html"
+        if REFETCH or not f.exists():
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_bytes(http(f"{KM_SITE}/establishments/{slug}"))
+            time.sleep(0.7)
+        lines = text_of(f.read_text(errors="replace"))
+        def field(label):
+            for j, l in enumerate(lines):
+                if l == label and j + 1 < len(lines): return lines[j + 1]
+            return ""
+        full = field("Address")
+        city_line = lines[lines.index(full) + 1] if full in lines and lines.index(full) + 1 < len(lines) else ""
+        tokens = [t.strip() for t in typ.split(",") if t.strip()]
+        name = html.unescape(x["name"]).strip()
+        kinds = []
+        for t in tokens:
+            k = {"Bakery": "bakery", "Take Out": "takeout", "Catering": "caterer", "Butcher": "butcher", "Grocery": "grocery"}.get(t)
+            if k and k not in kinds: kinds.append(k)
+        if not kinds and {"Meat", "Dairy", "Pareve"} & set(tokens): kinds = ["restaurant"]
+        if not kinds:  # "Misc": guess from the name, else leave it out
+            kinds = [k for k in food_types("", name) if k != "restaurant"] if food_types("", name) != ["restaurant"] else []
+        skip = "Commercial" in tokens or "Wholesale Only" in tokens or not kinds or re.search(r"\bschool\b", name, re.I)
+        site = field("Website")
+        yes = lambda v: v.lower() in ("all items", "yes")
+        out.append({
+            "agency_id": slug, "url": f"{KM_SITE}/establishments/{slug}", "name": name,
+            "address": ", ".join(p for p in (full or street, city_line or area) if p), "phone": phone.strip(),
+            "website": ("https://" + site.removeprefix("https://").removeprefix("http://")) if site and "." in site else None,
+            "lat": float(x["latitude"]) if x.get("latitude") else None, "lon": float(x["longitude"]) if x.get("longitude") else None,
+            "business_type": ("Factory / wholesale / unclear: " if skip else "") + typ,
+            "kashrus_type": ", ".join(t for t in tokens if t in ("Meat", "Dairy", "Pareve")),
+            "food_types": kinds or None, "certificate": None,
+            "kosher_tags": [t for t, v in (("cholov_yisroel", field("Cholov Yisroel")), ("pas_yisroel", field("Pas Yisroel")),
+                                           ("yoshon", field("Yoshon"))) if yes(v)],
+            "details": {"symbol": x.get("certification"), "area": area},
+        })
+        if (i + 1) % 40 == 0: print(f"  km: {i + 1}/{len(locs)} place pages read", flush=True)
+    print(f"  km: {len(out)} listed places", flush=True)
+    return out
+
+
 AGENCIES = {
     # hechsher_name: name in the hechshers table. area: lat/lon box the agency covers (for "no longer listed").
     "mk": {"fetch": fetch_mk, "withdrawn": withdrawn_mk, "label": "MK (Montreal Kosher)", "hechsher_name": "Montreal Kosher (Va'ad Ha'ir)",
@@ -191,11 +297,16 @@ AGENCIES = {
             "area": (44.95, 46.10, -74.60, -71.40), "geocode_hint": "Quebec, Canada"},  # Montreal + Sherbrooke/Magog
     "cor": {"fetch": fetch_cor, "label": "COR (Kashruth Council of Canada)", "hechsher_name": "Kashruth Council of Canada",
             "area": (41.5, 62.0, -141.0, -52.0), "geocode_hint": "Toronto, Ontario, Canada"},  # all of Canada
+    "orb": {"fetch": fetch_orb, "label": "ORB (Orthodox Rabbinical Board)",
+            "hechsher_name": "Orthodox Rabbinical Board (Broward & Palm Beach)",
+            "area": (24.4, 31.1, -87.7, -79.8), "geocode_hint": "Florida, USA"},  # Florida
+    "km": {"fetch": fetch_km, "label": "Kosher Miami", "hechsher_name": "Kosher Miami (Vaad HaKashrus of Miami-Dade)",
+           "area": (24.4, 31.1, -87.7, -79.8), "geocode_hint": "Florida, USA"},
 }
 
 # ---------- mapping ----------
 # by business type: not a place a traveler walks into to eat or shop
-SKIP = re.compile(r"hospital|nursing|rehab|\bhomes?\b|shul|synagogue|party planner|reception hall|hotel|venue|school|camp|residence|manufacturer|passover|cafeteria", re.I)
+SKIP = re.compile(r"^skipped heading|^factory / wholesale|hospital|nursing|rehab|\bhomes?\b|shul|synagogue|party planner|reception hall|hotel|venue|school|camp|residence|manufacturer|passover|cafeteria", re.I)
 KINDS = [  # first hit wins for the main kind; all hits are kept
     (r"pizz", "pizza"), (r"restaurant|resto|bistro|grill|sushi bar|steakhouse|dining|cuisine", "restaurant"),
     (r"take ?-?out|takeaway|ready.?made|sushi|fast.?food|chicken|shawarma|burger|salad", "takeout"),
@@ -246,15 +357,31 @@ def meters(a, b, c, d):
     return 6371000 * 2 * math.asin(math.sqrt(h))
 
 
+GEOCACHE_FILE = Path.home() / ".cache" / "mikva-certifiers" / "geocode.json"
+GEOCACHE = json.loads(GEOCACHE_FILE.read_text()) if GEOCACHE_FILE.exists() else {}
+
+
 def geocode(address, hint):
-    """Photon (OSM) for the few places the agency gives no coordinates for."""
-    q = address if "quebec" in address.lower() or "qc" in address.lower() else f"{address}, {hint}"
-    try:
-        r = json.loads(http("https://photon.komoot.io/api/?" + urllib.parse.urlencode({"q": q, "limit": 1})))
-        lon, lat = r["features"][0]["geometry"]["coordinates"]
-        return lat, lon
-    except Exception:
-        return None, None
+    """Photon (OSM) for places the agency gives no coordinates for. Cached, so re-runs ask only for new addresses."""
+    words = set(re.findall(r"[a-z]+", address.lower()))
+    q = address if words & {"quebec", "qc", "fl", "florida", "on", "ontario"} else f"{address}, {hint}"
+    if q in GEOCACHE:
+        return tuple(GEOCACHE[q])
+    # then the same without suite / unit / building parts, and the first of two addresses
+    plain = re.sub(r",?\s*(suite|ste\.?|apt\.?|unit|bldg\.?|bay|#)\s*[\w&-]+", "", q.split(" / ")[0], flags=re.I)
+    plain = re.sub(r"\(.*?\)|\.\s*$", "", plain).strip(" ,.")
+    for attempt in dict.fromkeys((q, plain)):
+        try:
+            r = json.loads(http("https://photon.komoot.io/api/?" + urllib.parse.urlencode({"q": attempt, "limit": 1})))
+            lon, lat = r["features"][0]["geometry"]["coordinates"]
+        except Exception:
+            lat = lon = None
+        time.sleep(1)
+        if lat is not None:
+            GEOCACHE[q] = (lat, lon)
+            GEOCACHE_FILE.write_text(json.dumps(GEOCACHE))
+            return lat, lon
+    return None, None
 
 
 # ---------- database ----------
@@ -306,7 +433,7 @@ def main():
         if any(norm_name(w) and norm_name(w) in norm_name(x["name"]) for w in withdrawn):
             report["withdrawn"].append(x); continue
         if x["lat"] is None:
-            if x["address"]: x["lat"], x["lon"] = geocode(x["address"], A["geocode_hint"]); time.sleep(1)
+            if x["address"]: x["lat"], x["lon"] = geocode(x["address"], A["geocode_hint"])
         # match: same external id > same phone + similar name > within 150 m + similar name
         match, why = None, ""
         for p in ours:
@@ -368,7 +495,7 @@ def main():
             db("place_sources?on_conflict=place_id,source", "POST", [{
                 "place_id": place_id, "source": agency, "external_id": x["agency_id"], "url": x["url"],
                 "certificate_url": x["certificate"], "seen_at": NOW,
-                "details": {"business_type": x["business_type"], "kashrus_type": x["kashrus_type"]}}],
+                "details": {"business_type": x["business_type"], "kashrus_type": x["kashrus_type"], **x.get("details", {})}}],
                "resolution=merge-duplicates,return=minimal")
 
     for p in ours:

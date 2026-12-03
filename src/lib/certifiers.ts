@@ -9,6 +9,8 @@ export const CERTIFIERS: Record<string, Certifier> = {
   mk: { label: 'MK', site: 'mk.ca', pageUrl: id => `https://mk.ca/dining-kosher/${encodeURIComponent(id)}/` },
   ksr: { label: 'KSR', site: 'ksrkosher.com' },
   cor: { label: 'COR', site: 'cor.ca' },
+  orb: { label: 'ORB', site: 'orbkosher.com' },
+  km: { label: 'Kosher Miami', site: 'koshermiami.org', pageUrl: id => `https://koshermiami.org/establishments/${encodeURIComponent(id)}` },
 }
 
 export const isCertifier = (source: string | null | undefined): source is string => !!source && source in CERTIFIERS
