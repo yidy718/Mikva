@@ -16,8 +16,13 @@ import { createClient } from '@/lib/supabase/client'
 import { Mikvah } from '@/lib/supabase/database.types'
 
 const reportSchema = z.object({
-  report_type: z.enum(['closed_permanently', 'closed_temporarily', 'incorrect_hours', 'incorrect_location', 'other']),
-  description: z.string().min(10, 'Please provide at least 10 characters'),
+  report_type: z.enum(['closed_permanently', 'closed_temporarily', 'incorrect_hours', 'incorrect_location', 'other'], {
+    errorMap: () => ({ message: 'Please choose what is wrong' }),
+  }),
+  description: z.string().optional(),
+}).refine(d => d.report_type !== 'other' || (d.description?.trim().length ?? 0) >= 3, {
+  path: ['description'],
+  message: 'Please tell us what the issue is',
 })
 
 type ReportFormData = z.infer<typeof reportSchema>
@@ -42,8 +47,8 @@ export function ReportMikvahForm({ mikvah, isOpen, onClose }: ReportMikvahFormPr
     reset,
   } = useForm<ReportFormData>({
     resolver: zodResolver(reportSchema),
+    // No type preselected: the user picks what's wrong; description only needed for "Other"
     defaultValues: {
-      report_type: 'other',
       description: '',
     },
   })
@@ -72,7 +77,7 @@ export function ReportMikvahForm({ mikvah, isOpen, onClose }: ReportMikvahFormPr
         mikvah_id: mikvah.id,
         user_id: user.id,
         report_type: data.report_type,
-        description: data.description,
+        description: data.description?.trim() || null,
         status: 'pending',
       })
 
@@ -116,10 +121,10 @@ export function ReportMikvahForm({ mikvah, isOpen, onClose }: ReportMikvahFormPr
             <Label htmlFor="report_type">Issue Type *</Label>
             <Select
               value={reportType}
-              onValueChange={(value) => setValue('report_type', value as any)}
+              onValueChange={(value) => setValue('report_type', value as any, { shouldValidate: true })}
             >
               <SelectTrigger>
-                <SelectValue />
+                <SelectValue placeholder="Choose what is wrong" />
               </SelectTrigger>
               <SelectContent>
                 {reportTypes.map((type) => (
@@ -129,11 +134,19 @@ export function ReportMikvahForm({ mikvah, isOpen, onClose }: ReportMikvahFormPr
                 ))}
               </SelectContent>
             </Select>
+            {errors.report_type && (
+              <p className="text-sm text-destructive">{errors.report_type.message}</p>
+            )}
           </div>
 
           {/* Description */}
           <div className="space-y-2">
-            <Label htmlFor="description">Description *</Label>
+            <Label htmlFor="description">
+              Description{' '}
+              <span className="text-muted-foreground font-normal">
+                {reportType === 'other' ? '*' : `(${t('common.optional')})`}
+              </span>
+            </Label>
             <Textarea
               id="description"
               placeholder="Please provide details about the issue..."

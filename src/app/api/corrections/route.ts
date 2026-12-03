@@ -10,7 +10,7 @@ const correctionSchema = z.object({
   field: z.string().optional(),
   current_value: z.string().optional(),
   suggested_value: z.string().min(1),
-  description: z.string().min(10),
+  description: z.string().optional(),
   contact_email: z.string().email().optional().or(z.literal('')),
 })
 
@@ -30,7 +30,7 @@ export async function POST(request: NextRequest) {
         field: validatedData.field,
         current_value: validatedData.current_value,
         suggested_value: validatedData.suggested_value,
-        description: validatedData.description,
+        description: validatedData.description?.trim() || null,
         contact_email: validatedData.contact_email || null,
         status: 'pending',
       })

@@ -24,7 +24,7 @@ const correctionSchema = z.object({
   field: z.string().optional(),
   current_value: z.string().optional(),
   suggested_value: z.string().min(1, 'Please provide a suggested correction'),
-  description: z.string().min(10, 'Please provide a detailed description'),
+  description: z.string().optional(),
   contact_email: z.string().email().optional().or(z.literal('')),
 })
 
@@ -266,7 +266,7 @@ export function CorrectionForm({ mikvah, isOpen, onClose }: CorrectionFormProps)
 
             {/* Description */}
             <div className="space-y-2">
-              <Label htmlFor="description">{t('correction.description')} *</Label>
+              <Label htmlFor="description">{t('correction.description')} <span className="text-muted-foreground font-normal">({t('common.optional')})</span></Label>
               <Textarea
                 id="description"
                 {...register('description')}

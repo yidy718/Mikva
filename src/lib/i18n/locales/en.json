@@ -208,7 +208,8 @@
     "yes": "Yes",
     "no": "No",
     "language": "Language",
-    "submitting": "Submitting..."
+    "submitting": "Submitting...",
+    "optional": "optional"
   },
   "days": {
     "sunday": "Sunday",
