@@ -385,6 +385,10 @@
       "showAll": "Show all",
       "done": "Done",
       "yours": "One of your hechsherim"
+    },
+    "shabbatMeals": {
+      "label": "Shabbat meals",
+      "hint": "e.g. \"Prepaid, register by Thursday 6pm: https://...\" Leave empty if none."
     }
   },
   "minyan": {
@@ -473,5 +477,42 @@
     "agencyList_other": "{{agency}} list: {{count}} places checked",
     "researched_one": "Our research: 1 place checked",
     "researched_other": "Our research: {{count}} places checked"
+  },
+  "shabbat": {
+    "button": "Shabbat here",
+    "zoomIn": "Zoom in to where you will be for Shabbat first",
+    "title": "Shabbat in {{place}}",
+    "titleHere": "Shabbat around here",
+    "week": "This Shabbat",
+    "candles": "Candle lighting",
+    "havdalah": "Havdalah",
+    "localTime": "local time",
+    "timesNote": "Candle lighting 18 minutes before sunset (in Jerusalem many light 40). Havdalah when three stars are out. Follow your local custom.",
+    "timesFailed": "Could not load this week's times. Check a local calendar.",
+    "credit": "Times: Hebcal.com (CC BY 4.0)",
+    "shuls": "Shuls nearby",
+    "noShuls": "No shuls on our map within walking distance.",
+    "fridayNight": "Friday night",
+    "shabbatMorning": "Shabbat morning",
+    "noTimes": "No minyan times yet - tap the shul to add them",
+    "walk": "{{min}} min walk",
+    "far": "{{km}} km - too far to walk",
+    "meals": "Shabbat meals",
+    "mealsIntro": "Book ahead: most need registration by Thursday or Friday morning.",
+    "chabad": "Chabad house: most host Shabbat meals. Contact them before Friday.",
+    "noMeals": "We don't know of Shabbat meals near here yet.",
+    "shopping": "Friday shopping",
+    "friday": "Friday {{hours}}",
+    "closedFriday": "Closed Friday",
+    "hoursUnknown": "Friday hours not listed",
+    "yoursOnly": "Showing only your hechsherim.",
+    "noShopping": "No kosher bakeries, groceries or butchers on our map near here.",
+    "mikvahs": "Mikvahs nearby",
+    "noMikvahs": "No mikvahs on our map within 15 km.",
+    "missing": "Missing a place? Add it from the map.",
+    "showMap": "Back to the map",
+    "noPlace": "Open the map, go to where you will be for Shabbat, and tap Shabbat here.",
+    "showOthers_one": "Show 1 more nearby",
+    "showOthers_other": "Show {{count}} more nearby"
   }
 }

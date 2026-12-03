@@ -28,6 +28,14 @@ export default function MapPage() {
 
   // /map?place=<id> opens that place (e.g. from Recently checked)
   const [openPlaceId, setOpenPlaceId] = useState<string | null>(null)
+  // /map?lat=..&lng=..&z=.. starts the map there (e.g. back from the Shabbat page)
+  const [initialView] = useState(() => {
+    if (typeof window === 'undefined') return null
+    const q = new URLSearchParams(window.location.search)
+    const latitude = parseFloat(q.get('lat') || ''), longitude = parseFloat(q.get('lng') || '')
+    const zoom = parseFloat(q.get('z') || '') || 13
+    return Number.isFinite(latitude) && Number.isFinite(longitude) ? { latitude, longitude, zoom } : null
+  })
   useEffect(() => {
     const q = new URLSearchParams(window.location.search)
     const tab = q.get('tab')
@@ -74,6 +82,7 @@ export default function MapPage() {
         showSearch={true}
         isLoading={active.isLoading}
         openPlaceId={openPlaceId}
+        initialView={initialView}
       />
     </div>
   )

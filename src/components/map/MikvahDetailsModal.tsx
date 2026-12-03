@@ -45,6 +45,8 @@ import { useAuth } from '@/lib/hooks/useAuth'
 import { useSavePlace } from '@/lib/hooks/useSavePlace'
 import { AdminEditDialog } from '@/components/admin/AdminEditDialog'
 import { LastChecked } from '@/components/places/LastChecked'
+import { LinkifiedText } from '@/components/ui/linkified-text'
+import { UtensilsCrossed } from 'lucide-react'
 import { PlaceActions } from '@/components/places/PlaceActions'
 import { useMyHechshers } from '@/lib/hooks/useMyHechshers'
 
@@ -352,6 +354,16 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
                     </div>
                   )
                 })()}
+
+                {full?.shabbat_meals?.trim() && (
+                  <div className="flex items-start gap-3">
+                    <UtensilsCrossed className="h-5 w-5 text-muted-foreground mt-0.5" />
+                    <div className="min-w-0">
+                      <p className="font-medium">{t('places.shabbatMeals.label')}</p>
+                      <LinkifiedText text={full.shabbat_meals} className="text-sm whitespace-pre-line" />
+                    </div>
+                  </div>
+                )}
 
                 {full && <LastChecked place={full} />}
               </div>

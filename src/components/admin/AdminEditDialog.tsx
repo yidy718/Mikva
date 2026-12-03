@@ -168,6 +168,18 @@ export function AdminEditDialog({ mikvah, open, onOpenChange, onSave }: AdminEdi
                 onChange={(e) => setEditForm({ ...editForm, website: e.target.value.trim() || null })}
               />
             </div>
+            {(editForm.category === 'food' || editForm.category === 'shul') && (
+              <div>
+                <Label htmlFor="shabbat_meals">{t('places.shabbatMeals.label')}</Label>
+                <Textarea
+                  id="shabbat_meals"
+                  rows={2}
+                  placeholder={t('places.shabbatMeals.hint')}
+                  value={editForm.shabbat_meals || ''}
+                  onChange={(e) => setEditForm({ ...editForm, shabbat_meals: e.target.value || null })}
+                />
+              </div>
+            )}
             {(editForm.category || 'mikvah') === 'mikvah' && (
             <div>
               <Label htmlFor="type">Type *</Label>

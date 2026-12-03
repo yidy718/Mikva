@@ -70,7 +70,7 @@ export default function RecentPage() {
                       const Icon = CATEGORY_ICON[isCategory(p.category) ? p.category : 'mikvah']
                       return (
                         <li key={p.id}>
-                          <Link href={`/map?tab=${p.category}&place=${p.id}`} className="flex items-start gap-2 rounded-md -mx-1 px-1 py-1 hover:bg-muted">
+                          <Link href={`/map?tab=${p.category}&place=${p.id}`} className="flex w-full items-start gap-2 rounded-md -mx-1 px-1 py-1 hover:bg-muted">
                             <Icon className="h-4 w-4 mt-0.5 text-muted-foreground shrink-0" />
                             <span className="min-w-0">
                               <span dir="auto" className="font-medium block truncate">{p.name}</span>

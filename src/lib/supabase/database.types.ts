@@ -31,6 +31,7 @@ export interface Database {
           mikvah_type: MikvahType
           photos: string[]
           external_photo: { url: string; credit: string; link: string } | null
+          shabbat_meals: string | null // how its Shabbat meals work; null = not known
           directions_parking: string | null
           accessibility_info: string | null
           status: MikvahStatus
@@ -63,6 +64,7 @@ export interface Database {
           mikvah_type: MikvahType
           photos?: string[]
           external_photo?: { url: string; credit: string; link: string } | null
+          shabbat_meals?: string | null // how its Shabbat meals work; null = not known
           directions_parking?: string | null
           accessibility_info?: string | null
           status?: MikvahStatus
@@ -90,6 +92,7 @@ export interface Database {
           mikvah_type?: MikvahType
           photos?: string[]
           external_photo?: { url: string; credit: string; link: string } | null
+          shabbat_meals?: string | null // how its Shabbat meals work; null = not known
           directions_parking?: string | null
           accessibility_info?: string | null
           status?: MikvahStatus
@@ -261,6 +264,16 @@ export interface Database {
       }
     }
     Functions: {
+      nearby_places: {
+        Args: { p_lat: number; p_lng: number; p_radius_m?: number; p_category?: string }
+        Returns: {
+          id: string; category: string; name_en: string; name_he: string | null; address: string
+          latitude: number; longitude: number; phone: string | null; website: string | null
+          mikvah_type: string | null; food_types: string[] | null; meat_dairy: string | null
+          kosher_tags: string[] | null; hechsher_ids: string[] | null; nusach: string | null
+          hours_of_operation: Json; shabbat_meals: string | null; distance_m: number
+        }[]
+      }
       recent_checks: {
         Args: { max_groups?: number }
         Returns: {

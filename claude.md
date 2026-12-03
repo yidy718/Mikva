@@ -236,6 +236,13 @@ Supports Hebrew (RTL) and English with:
 - My hechsherim (Food tab): kept in localStorage, and in `user_preferences.accepted_hechshers` when logged in
   (`useMyHechshers`); filters places whose `hechsher_ids` include none of them
 
+- Shabbat page (`/shabbat?lat=..&lng=..`, from the map's "Shabbat here" button, zoom 9+): this week's candle lighting,
+  havdalah (tzeis 8.5) and parsha from the Hebcal API (called from the browser; credit line required, CC BY 4.0; we
+  don't use @hebcal/core because it's GPL), shuls within ~40 min walk (`nearby_places()`, PostGIS) with Friday-night /
+  Shabbat-morning minyanim, Shabbat meals (`places.shabbat_meals` text, set in the admin edit dialog; plus Chabad
+  houses), Friday shopping with Friday hours (`lib/shabbat.ts` reads OSM hour strings), nearest mikvahs
+- `/map?lat=..&lng=..&z=..` starts the map there
+
 ### Admin Features
 - Review pending submissions
 - Approve/reject mikvahs

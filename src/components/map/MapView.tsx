@@ -14,6 +14,9 @@ import { useMapClustering } from '@/lib/hooks/useMapClustering'
 import { useMapFiltering } from '@/lib/hooks/useMapFiltering'
 import { useMyHechshers } from '@/lib/hooks/useMyHechshers'
 import { MyHechshersButton } from '@/components/food/MyHechshersButton'
+import { useRouter } from 'next/navigation'
+import { toast } from 'sonner'
+import { Flame } from 'lucide-react'
 import { CATEGORY_LABEL_KEY, kindColor, kindLabelKey, kindsFor, placeKind } from '@/lib/place-categories'
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select'
 import type { Mikvah } from '@/lib/types'
@@ -36,6 +39,8 @@ interface MapViewProps {
   isLoading?: boolean
   /** open this place's window once it has loaded (links like /map?place=<id>) */
   openPlaceId?: string | null
+  /** start here instead of the world view (links like /map?lat=..&lng=..&z=..) */
+  initialView?: { longitude: number; latitude: number; zoom: number } | null
 }
 
 const emptyFilters: FilterOptions = { types: [], searchQuery: '', sortBy: 'nearest', meatDairy: null }
@@ -53,17 +58,20 @@ export function MapView({
   isLoading = false,
   embedded = false,
   openPlaceId = null,
+  initialView = null,
 }: MapViewProps) {
   const { t } = useTranslation()
+  const router = useRouter()
   const mapRef = useRef<MapRef>(null)
   // Start over Europe / Middle East (most listings); jump to the user if location is already allowed.
-  const [viewState, setViewState] = useState({
+  const [viewState, setViewState] = useState(initialView || {
     longitude: 15,
     latitude: 38,
     zoom: typeof window !== 'undefined' && window.innerWidth >= 768 ? 2.1 : 1.4,
   })
 
   useEffect(() => {
+    if (initialView) return // the link says where to look
     if (typeof navigator === 'undefined' || !navigator.permissions || !navigator.geolocation) return
     navigator.permissions.query({ name: 'geolocation' as PermissionName }).then(status => {
       if (status.state !== 'granted') return
@@ -274,6 +282,18 @@ export function MapView({
       {/* Kind legend / quick filter (map mode) */}
       {viewMode === 'map' && (
         <div className="absolute bottom-8 left-2 right-2 sm:left-4 sm:right-auto z-10 flex gap-1.5 overflow-x-auto pb-1" aria-label={t('map.legend')}>
+          <button
+            type="button"
+            onClick={() => {
+              if (viewState.zoom < 9) { toast(t('shabbat.zoomIn')); return }
+              const { latitude: lat, longitude: lng, zoom } = viewState
+              router.push(`/shabbat?lat=${lat.toFixed(5)}&lng=${lng.toFixed(5)}&z=${Math.round(zoom)}`)
+            }}
+            className="shrink-0 inline-flex items-center gap-1.5 rounded-full border bg-card/95 backdrop-blur px-3 py-1.5 text-xs font-medium shadow-sm"
+          >
+            <Flame className="h-3.5 w-3.5 text-amber-600" aria-hidden="true" />
+            {t('shabbat.button')}
+          </button>
           {category === 'food' && <MyHechshersButton />}
           {meatDairyOptions.length > 0 && (
             <Select
