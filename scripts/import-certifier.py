@@ -234,11 +234,12 @@ def fetch_orb(cache):
 
 # ---------- Kosher Miami (Vaad HaKashrus of Miami-Dade; symbols KM and KDM) ----------
 KM_SITE = "https://koshermiami.org"
+KM_UA = {"User-Agent": "Mozilla/5.0"}  # its firewall refuses the descriptive UA; a plain one is OK'd by Yidy 2026-12-03
 
 
 def fetch_km(cache):
     """koshermiami.org: admin-ajax getLocations gives every place with lat/lng; each place page has CY / PY / yoshon."""
-    locs = json.loads(http(f"{KM_SITE}/wp-admin/admin-ajax.php?action=getLocations", {"search": ""}))["locations"]
+    locs = json.loads(http(f"{KM_SITE}/wp-admin/admin-ajax.php?action=getLocations", {"search": ""}, KM_UA))["locations"]
     out = []
     for i, x in enumerate(locs):
         h = x["html"]
@@ -250,7 +251,7 @@ def fetch_km(cache):
         f = cache / "pages" / f"{slug}.html"
         if REFETCH or not f.exists():
             f.parent.mkdir(parents=True, exist_ok=True)
-            f.write_bytes(http(f"{KM_SITE}/establishments/{slug}"))
+            f.write_bytes(http(f"{KM_SITE}/establishments/{slug}", headers=KM_UA))
             time.sleep(0.7)
         lines = text_of(f.read_text(errors="replace"))
         def field(label):
@@ -265,9 +266,10 @@ def fetch_km(cache):
         for t in tokens:
             k = {"Bakery": "bakery", "Take Out": "takeout", "Catering": "caterer", "Butcher": "butcher", "Grocery": "grocery"}.get(t)
             if k and k not in kinds: kinds.append(k)
-        if not kinds and {"Meat", "Dairy", "Pareve"} & set(tokens): kinds = ["restaurant"]
+        guess = [k for k in food_types("", name) if k != "restaurant"]  # "3 Scoops" -> cafe, "Cupcakes" -> bakery
+        if not kinds and {"Meat", "Dairy", "Pareve"} & set(tokens): kinds = guess or ["restaurant"]
         if not kinds:  # "Misc": guess from the name, else leave it out
-            kinds = [k for k in food_types("", name) if k != "restaurant"] if food_types("", name) != ["restaurant"] else []
+            kinds = guess
         skip = "Commercial" in tokens or "Wholesale Only" in tokens or not kinds or re.search(r"\bschool\b", name, re.I)
         site = field("Website")
         yes = lambda v: v.lower() in ("all items", "yes")
@@ -278,7 +280,7 @@ def fetch_km(cache):
             "lat": float(x["latitude"]) if x.get("latitude") else None, "lon": float(x["longitude"]) if x.get("longitude") else None,
             "business_type": ("Factory / wholesale / unclear: " if skip else "") + typ,
             "kashrus_type": ", ".join(t for t in tokens if t in ("Meat", "Dairy", "Pareve")),
-            "food_types": kinds or None, "certificate": None,
+            "food_types": kinds or None, "certificate": None, "kosher_section": False,  # KM certifies whole places
             "kosher_tags": [t for t, v in (("cholov_yisroel", field("Cholov Yisroel")), ("pas_yisroel", field("Pas Yisroel")),
                                            ("yoshon", field("Yoshon"))) if yes(v)],
             "details": {"symbol": x.get("certification"), "area": area},
@@ -310,7 +312,7 @@ SKIP = re.compile(r"^skipped heading|^factory / wholesale|hospital|nursing|rehab
 KINDS = [  # first hit wins for the main kind; all hits are kept
     (r"pizz", "pizza"), (r"restaurant|resto|bistro|grill|sushi bar|steakhouse|dining|cuisine", "restaurant"),
     (r"take ?-?out|takeaway|ready.?made|sushi|fast.?food|chicken|shawarma|burger|salad", "takeout"),
-    (r"cafe|café|coffee|ice cream|gelato|frozen yogurt", "cafe"), (r"\bdeli\b", "deli"),
+    (r"cafe|café|coffee|espresso|ice cream|gelato|yogurt|scoops?\b|\bpops\b|juice|smoothie|acai|açaí", "cafe"), (r"\bdeli\b", "deli"),
     (r"bak|boulang|p[aâ]tiss|cake|chocolat|cand|sweets|confectio|gift|bagel", "bakery"),
     (r"butcher|boucher|meat market", "butcher"),
     (r"cater|traiteur|reception|hall|banquet|event", "caterer"),
