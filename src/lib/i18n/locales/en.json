@@ -1,7 +1,7 @@
 {
   "nav": {
     "map": "Map",
-    "submit": "Submit Mikvah",
+    "submit": "Add a place",
     "admin": "Admin",
     "login": "Login",
     "register": "Register",
@@ -116,7 +116,7 @@
     "next": "Next",
     "submitting": "Submitting...",
     "success": "Mikvah submitted successfully!",
-    "error": "Error submitting mikvah",
+    "error": "Could not send it",
     "basicInfo": "Basic Info",
     "basicInfoDesc": "Name and contact",
     "description": "Submit a new mikvah location",
@@ -125,7 +125,19 @@
     "location": "Location",
     "locationDesc": "Pin on map",
     "photos": "Photos",
-    "photosDesc": "Add images"
+    "photosDesc": "Add images",
+    "titlePlace": "Add a place",
+    "descriptionPlace": "A mikvah, kosher food or a shul. We check it before it shows on the map.",
+    "whatAdding": "What are you adding?",
+    "website": "Website",
+    "foodType": "Kind of place",
+    "notSure": "Not sure",
+    "addressPlaceholder": "Search the address...",
+    "hechsherHint": "Check every hechsher on the certificate. Not in the list? Type it below.",
+    "kosherDetails": "Kosher details",
+    "minyanHint": "Optional - you can add times later too.",
+    "sent": "Thank you! Sent for review",
+    "sentDesc": "It shows on the map once it is approved."
   },
   "admin": {
     "title": "Admin Dashboard",
@@ -192,7 +204,8 @@
       "hours": "Hours",
       "descriptionEn": "Description (English)",
       "descriptionHe": "Description (Hebrew)",
-      "other": "Other"
+      "other": "Other",
+      "closed": "It closed"
     }
   },
   "common": {
@@ -326,6 +339,58 @@
     },
     "meatDairyLabel": "Meat / dairy",
     "kosherSectionOnly": "Regular store with a kosher section",
-    "hechsherOther": "Other hechsher (not in the list)"
+    "hechsherOther": "Other hechsher (not in the list)",
+    "findHechsher": "Find a hechsher...",
+    "editHint": "Change the details and press Save."
+  },
+  "minyan": {
+    "tefillah": "Tefillah",
+    "fixed": "Time",
+    "zman": "Zman",
+    "minutes": "Minutes",
+    "min": "min",
+    "before": "before",
+    "after": "after",
+    "copy": "Copy this row",
+    "remove": "Remove",
+    "add": "Add a minyan",
+    "notes": "Note (optional), e.g. upstairs, summer only",
+    "presets": {
+      "sunThu": "Sun-Thu",
+      "sunFri": "Sun-Fri",
+      "fri": "Friday",
+      "shabbos": "Shabbos"
+    },
+    "problem": {
+      "days": "Pick at least one day",
+      "time": "Enter a time",
+      "zman": "Pick a zman"
+    },
+    "zmanNote": "Times tied to a zman are worked out for the shul's location and are approximate - check the local luach.",
+    "fixRows": "Some minyan rows are not complete",
+    "saveFailed": "Could not save the minyan times",
+    "title": "Minyan times",
+    "adminDesc": "You are an admin: this saves right away.",
+    "userDesc": "Add or fix the times. We check them before they show.",
+    "loginFirst": "Log in to add minyan times.",
+    "notePlaceholder": "How do you know? (optional, e.g. I daven there, sign at the door)",
+    "save": "Save",
+    "send": "Send for review",
+    "saved": "Minyan times saved",
+    "sent": "Thank you! Sent for review",
+    "sentDesc": "The times show once they are approved.",
+    "today": "today {{time}}",
+    "todayWord": "today",
+    "tomorrow": "tomorrow",
+    "next": "Next minyan",
+    "localTime": "local time there",
+    "editTimes": "Edit minyan times",
+    "addTimes": "Add minyan times",
+    "noSuggestions": "No minyan times waiting for review",
+    "now": "Now",
+    "suggested": "Suggested",
+    "apply": "Apply",
+    "dismiss": "Dismiss",
+    "updates": "Minyan times"
   }
 }

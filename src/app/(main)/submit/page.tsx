@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import { useRouter } from 'next/navigation'
 import dynamic from 'next/dynamic'
 import { useTranslation } from 'react-i18next'
@@ -21,6 +21,13 @@ import { type GeocodingResult } from '@/lib/geocoding'
 import { Spinner } from '@/components/ui/spinner'
 import { MIKVAH_TYPES, MIKVAH_TYPE_LABEL_KEY } from '@/lib/mikvah-types'
 import { ProgressSteps } from '@/components/ui/progress-steps'
+import { CATEGORIES, CATEGORY_ICON, CATEGORY_LABEL_KEY, FOOD_KINDS, NUSACHS, isCategory } from '@/lib/place-categories'
+import { HechsherPicker } from '@/components/food/HechsherPicker'
+import { MinyanEditor, toSchedule, draftsValid, type MinyanDraft } from '@/components/minyanim/MinyanEditor'
+import { resizeImage } from '@/lib/images'
+import type { PlaceCategory } from '@/lib/supabase/database.types'
+
+const KOSHER_TAGS = ['cholov_yisroel', 'pas_yisroel', 'glatt', 'yoshon', 'bishul_yisroel'] as const
 
 const MapView = dynamic(
   () => import('@/components/map/MapView').then((mod) => mod.MapView),
@@ -35,6 +42,7 @@ export default function SubmitPage() {
   const [isLoading, setIsLoading] = useState(false)
   const [photos, setPhotos] = useState<File[]>([])
   const [address, setAddress] = useState('')
+  const [minyanim, setMinyanim] = useState<MinyanDraft[]>([])
   const supabase = createClient()
 
   const {
@@ -46,11 +54,27 @@ export default function SubmitPage() {
   } = useForm<MikvahSubmissionData>({
     resolver: zodResolver(mikvahSubmissionSchema),
     defaultValues: {
+      category: 'mikvah',
       mikvah_type: 'separate_hours',
+      food_types: ['restaurant'],
+      kosher_tags: [],
+      hechsher_ids: [],
+      hechsher_other: null,
+      meat_dairy: null,
+      nusach: null,
     },
   })
 
   const mikvahType = watch('mikvah_type')
+  const category = watch('category') as PlaceCategory
+  const setCategory = (c: PlaceCategory) => setValue('category', c, { shouldValidate: true })
+  // /submit?type=food opens on that type (the map links here from its tab)
+  useEffect(() => {
+    const type = new URLSearchParams(window.location.search).get('type')
+    if (isCategory(type)) setValue('category', type)
+  }, [setValue])
+  const kosherTags = watch('kosher_tags') || []
+  const hechsherIds = watch('hechsher_ids') || []
   const watchedAddress = watch('address')
 
   // Sync address state with form
@@ -97,8 +121,8 @@ export default function SubmitPage() {
         // Step 2 requires location selection
         return !!selectedLocation
       case 3:
-        // Step 3 has no required fields
-        return true
+        // shul: minyan rows must be complete (none is fine)
+        return category !== 'shul' || draftsValid(minyanim)
       case 4:
         // Step 4 has no required fields
         return true
@@ -110,11 +134,12 @@ export default function SubmitPage() {
   const uploadPhotos = async (userId: string): Promise<string[]> => {
     const uploadedUrls: string[] = []
 
-    for (const photo of photos) {
-      const fileName = `${userId}/${Date.now()}-${photo.name}`
+    for (const original of photos) {
+      const photo = await resizeImage(original)
+      const fileName = `${userId}/${Date.now()}-${Math.random().toString(36).slice(2, 8)}.jpg`
       const { data, error } = await supabase.storage
         .from('mikvah-photos')
-        .upload(fileName, photo)
+        .upload(fileName, photo, { contentType: photo.type || 'image/jpeg' })
 
       if (!error) {
         const { data: { publicUrl } } = supabase.storage
@@ -127,7 +152,10 @@ export default function SubmitPage() {
     return uploadedUrls
   }
 
+  const sendingRef = useRef(false)
   const onSubmit = async (data: MikvahSubmissionData) => {
+    if (sendingRef.current) return // one send per click
+    sendingRef.current = true
     setIsLoading(true)
 
     try {
@@ -137,26 +165,41 @@ export default function SubmitPage() {
       // Upload photos
       const photoUrls = await uploadPhotos(user.id)
 
-      // Submit mikvah
-      const { error } = await supabase.from('places').insert({
-        ...data,
+      // only the fields of the chosen type
+      const { category: cat, mikvah_type, food_types, meat_dairy, kosher_tags, hechsher_ids, hechsher_other, nusach,
+        price_info, directions_parking, accessibility_info, ...common } = data
+      const typeFields = cat === 'mikvah'
+        ? { mikvah_type, price_info, directions_parking, accessibility_info }
+        : cat === 'food'
+          ? { mikvah_type: null, food_types, meat_dairy: meat_dairy || null, kosher_tags, hechsher_ids, hechsher_other: hechsher_other?.trim() || null }
+          : { mikvah_type: null, nusach: nusach || null }
+      const { data: created, error } = await supabase.from('places').insert({
+        ...common,
+        ...typeFields,
+        category: cat,
         photos: photoUrls,
         submitted_by: user.id,
         status: 'pending',
-      })
+      }).select('id').single()
 
       if (error) throw error
 
-      toast.success('Mikvah submitted successfully!', {
-        description: 'Your submission is pending admin approval.',
+      if (cat === 'shul' && minyanim.length > 0 && created) {
+        const { error: mErr } = await supabase.rpc('replace_minyanim', { p_place: created.id, p_schedule: toSchedule(minyanim) })
+        if (mErr) console.error('Minyan times not saved:', mErr)
+      }
+
+      toast.success(t('submit.sent'), {
+        description: t('submit.sentDesc'),
       })
-      router.push('/map')
+      router.push(cat === 'mikvah' ? '/map' : `/map?tab=${cat}`)
     } catch (error) {
-      console.error('Error submitting mikvah:', error)
-      toast.error('Failed to submit mikvah', {
+      console.error('Error submitting place:', error)
+      toast.error(t('submit.error'), {
         description: 'Please try again or contact support.',
       })
     } finally {
+      sendingRef.current = false
       setIsLoading(false)
     }
   }
@@ -188,10 +231,24 @@ export default function SubmitPage() {
     <div className="container max-w-4xl py-8">
       <Card>
         <CardHeader>
-          <CardTitle>{t('submit.title')}</CardTitle>
-          <CardDescription>
-            {t('submit.description') || 'Submit a new mikvah location'}
-          </CardDescription>
+          <CardTitle>{t('submit.titlePlace')}</CardTitle>
+          <CardDescription>{t('submit.descriptionPlace')}</CardDescription>
+          <div className="mt-4">
+            <p className="text-sm font-medium mb-2">{t('submit.whatAdding')}</p>
+            <div className="grid grid-cols-3 gap-2" role="radiogroup">
+              {CATEGORIES.map(c => {
+                const Icon = CATEGORY_ICON[c]
+                const on = c === category
+                return (
+                  <button key={c} type="button" role="radio" aria-checked={on} onClick={() => setCategory(c)}
+                    className={`rounded-xl border-2 p-3 flex flex-col items-center gap-1 text-sm font-medium transition ${on ? 'border-primary bg-primary/10 text-primary' : 'hover:bg-muted'}`}>
+                    <Icon className="h-5 w-5" />
+                    {t(CATEGORY_LABEL_KEY[c])}
+                  </button>
+                )
+              })}
+            </div>
+          </div>
           <div className="mt-6">
             <ProgressSteps steps={steps} currentStep={step} />
           </div>
@@ -223,7 +280,7 @@ export default function SubmitPage() {
                     }}
                     onLocationSelect={handleLocationSelect}
                     label={t('submit.address')}
-                    placeholder="Enter mikvah address worldwide..."
+                    placeholder={t('submit.addressPlaceholder')}
                     error={errors.address?.message}
                   />
                 </div>
@@ -233,6 +290,54 @@ export default function SubmitPage() {
                   <Input id="phone" type="tel" {...register('phone')} />
                 </div>
 
+                <div className="space-y-2">
+                  <Label htmlFor="website">{t('submit.website')}</Label>
+                  <Input id="website" type="url" placeholder="https://" {...register('website')} />
+                </div>
+
+                {category === 'food' && (
+                  <div className="grid sm:grid-cols-2 gap-4">
+                    <div className="space-y-2">
+                      <Label>{t('submit.foodType')}</Label>
+                      <Select value={watch('food_types')?.[0] || 'restaurant'} onValueChange={v => setValue('food_types', [v])}>
+                        <SelectTrigger><SelectValue /></SelectTrigger>
+                        <SelectContent>
+                          {FOOD_KINDS.filter(k => k !== 'kosher_section').map(k => (
+                            <SelectItem key={k} value={k}>{t(`places.food.${k}`)}</SelectItem>
+                          ))}
+                        </SelectContent>
+                      </Select>
+                    </div>
+                    <div className="space-y-2">
+                      <Label>{t('places.meatDairyLabel')}</Label>
+                      <Select value={watch('meat_dairy') || 'none'} onValueChange={v => setValue('meat_dairy', v === 'none' ? null : v as any)}>
+                        <SelectTrigger><SelectValue /></SelectTrigger>
+                        <SelectContent>
+                          <SelectItem value="none">{t('submit.notSure')}</SelectItem>
+                          {(['meat', 'dairy', 'pareve', 'fish', 'mixed'] as const).map(v => (
+                            <SelectItem key={v} value={v}>{t(`places.meatDairy.${v}`)}</SelectItem>
+                          ))}
+                        </SelectContent>
+                      </Select>
+                    </div>
+                  </div>
+                )}
+
+                {category === 'shul' && (
+                  <div className="space-y-2">
+                    <Label>{t('places.nusachLabel')}</Label>
+                    <Select value={watch('nusach') || 'unknown'} onValueChange={v => setValue('nusach', v === 'unknown' ? null : v)}>
+                      <SelectTrigger><SelectValue /></SelectTrigger>
+                      <SelectContent>
+                        {[...NUSACHS, 'unknown'].map(v => (
+                          <SelectItem key={v} value={v}>{t(`places.nusach.${v}`)}</SelectItem>
+                        ))}
+                      </SelectContent>
+                    </Select>
+                  </div>
+                )}
+
+                {category === 'mikvah' && (
                 <div className="space-y-2">
                   <Label>{t('submit.type')}</Label>
                   <Select
@@ -249,6 +354,7 @@ export default function SubmitPage() {
                     </SelectContent>
                   </Select>
                 </div>
+                )}
               </div>
             )}
 
@@ -289,8 +395,50 @@ export default function SubmitPage() {
               </div>
             )}
 
-            {/* Step 3: Details */}
-            {step === 3 && (
+            {/* Step 3: Details - kosher food */}
+            {step === 3 && category === 'food' && (
+              <div className="space-y-4 animate-in fade-in slide-in-from-right-4 duration-300">
+                <div className="space-y-2">
+                  <Label>{t('places.hechsher')}</Label>
+                  <p className="text-xs text-muted-foreground">{t('submit.hechsherHint')}</p>
+                  <HechsherPicker
+                    value={hechsherIds}
+                    onChange={ids => setValue('hechsher_ids', ids)}
+                    other={watch('hechsher_other') || null}
+                    onOtherChange={v => setValue('hechsher_other', v)}
+                  />
+                </div>
+                <div className="space-y-2">
+                  <Label>{t('submit.kosherDetails')}</Label>
+                  <div className="flex flex-wrap gap-x-4 gap-y-2">
+                    {KOSHER_TAGS.map(tag => (
+                      <label key={tag} className="flex items-center gap-2 text-sm">
+                        <input type="checkbox" checked={kosherTags.includes(tag)}
+                          onChange={e => setValue('kosher_tags', e.target.checked ? [...kosherTags, tag] : kosherTags.filter(x => x !== tag))} />
+                        {t(`places.tags.${tag}`)}
+                      </label>
+                    ))}
+                  </div>
+                  <label className="flex items-center gap-2 text-sm pt-1">
+                    <input type="checkbox" checked={kosherTags.includes('kosher_section')}
+                      onChange={e => setValue('kosher_tags', e.target.checked ? [...kosherTags, 'kosher_section'] : kosherTags.filter(x => x !== 'kosher_section'))} />
+                    {t('places.kosherSectionOnly')}
+                  </label>
+                </div>
+              </div>
+            )}
+
+            {/* Step 3: Details - shul */}
+            {step === 3 && category === 'shul' && (
+              <div className="space-y-2 animate-in fade-in slide-in-from-right-4 duration-300">
+                <Label>{t('places.minyanim')}</Label>
+                <p className="text-xs text-muted-foreground">{t('submit.minyanHint')}</p>
+                <MinyanEditor value={minyanim} onChange={setMinyanim} />
+              </div>
+            )}
+
+            {/* Step 3: Details - mikvah */}
+            {step === 3 && category === 'mikvah' && (
               <div className="space-y-4 animate-in fade-in slide-in-from-right-4 duration-300">
                 <div className="space-y-2">
                   <Label htmlFor="price_info">{t('submit.price')}</Label>
@@ -361,15 +509,16 @@ export default function SubmitPage() {
               )}
               {step < 4 ? (
                 <Button
+                  key="next"
                   type="button"
-                  onClick={() => setStep(step + 1)}
+                  onClick={(e) => { e.preventDefault(); setStep(step + 1) }}
                   className="ml-auto"
                   disabled={!isStepValid(step)}
                 >
                   {t('submit.next')}
                 </Button>
               ) : (
-                <Button type="submit" disabled={isLoading} className="ml-auto">
+                <Button key="submit" type="submit" disabled={isLoading} className="ml-auto">
                   {isLoading && <Spinner size="sm" className="mr-2" />}
                   {isLoading ? t('submit.submitting') : t('submit.submit')}
                 </Button>

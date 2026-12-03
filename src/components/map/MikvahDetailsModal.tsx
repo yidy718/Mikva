@@ -37,6 +37,8 @@ import { CATEGORY_ICON, kindLabelKey } from '@/lib/place-categories'
 import { groupMinyanim } from '@/lib/minyanim'
 import { AlertTriangle, BadgeCheck } from 'lucide-react'
 import type { Minyan } from '@/lib/supabase/database.types'
+import { MinyanSuggestDialog } from '@/components/minyanim/MinyanSuggestDialog'
+import { Pencil, CalendarClock } from 'lucide-react'
 
 // Extended type for mikvahs with distance
 type MikvahWithDistance = Mikvah & { distance?: number }
@@ -56,6 +58,9 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
   const category = mikvah?.category || 'mikvah'
   const { data: hechshers = [] } = useHechshers(true)
   const supabaseForMinyanim = createClient()
+  const [showMinyanEdit, setShowMinyanEdit] = useState(false)
+  // zmanim + time zones load only when a shul with times is open (keeps the map page light)
+  const [zm, setZm] = useState<typeof import('@/lib/zmanim') | null>(null)
   const { data: minyanim = [] } = useQuery({
     queryKey: ['minyanim', mikvah?.id],
     enabled: isOpen && category === 'shul' && !!mikvah?.id,
@@ -96,6 +101,10 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
       loadRatings()
     }
   }, [mikvah?.id, loadRatings])
+
+  useEffect(() => {
+    if (category === 'shul' && minyanim.length > 0 && !zm) import('@/lib/zmanim').then(setZm)
+  }, [category, minyanim.length, zm])
 
   if (!mikvah) return null
 
@@ -276,15 +285,39 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
                 {/* Shul: nusach + minyanim */}
                 {category === 'shul' && (() => {
                   const ShulIcon = CATEGORY_ICON.shul
-                  const groups = groupMinyanim(minyanim, t, i18n.language === 'he' ? 'he-IL' : 'en-US')
+                  const locale = i18n.language === 'he' ? 'he-IL' : 'en-US'
+                  const lat = Number(mikvah.latitude), lng = Number(mikvah.longitude)
+                  const tz = zm ? zm.placeTimeZone(lat, lng) : null
+                  // zman-based rows: today's clock time at the shul
+                  const groups = groupMinyanim(minyanim, t, locale, m => {
+                    if (!zm || !tz || m.time_type !== 'zman') return null
+                    const min = zm.minyanMinutes(m, lat, lng, tz)
+                    return min === null ? null : t('minyan.today', { time: zm.formatMinutes(min, locale) })
+                  })
+                  const next = zm && tz ? zm.nextMinyan(minyanim, lat, lng, tz) : null
+                  const viewerTz = typeof Intl !== 'undefined' ? Intl.DateTimeFormat().resolvedOptions().timeZone : tz
+                  const nextDay = next ? (next.dayOffset === 0 ? t('minyan.todayWord') : next.dayOffset === 1 ? t('minyan.tomorrow')
+                    : t(`places.days.${(zm!.tzParts(new Date(), tz!).weekday + next.dayOffset) % 7}`)) : ''
                   return (
                     <div className="flex items-start gap-3">
                       <ShulIcon className="h-5 w-5 text-muted-foreground mt-0.5" />
                       <div className="space-y-2 min-w-0">
-                        <p className="text-sm">
-                          <span className="font-medium">{t('places.nusachLabel')}:</span>{' '}
-                          {t(kindLabelKey('shul', mikvah.nusach || 'unknown'))}
-                        </p>
+                        {mikvah.nusach && (
+                          <p className="text-sm">
+                            <span className="font-medium">{t('places.nusachLabel')}:</span>{' '}
+                            {t(kindLabelKey('shul', mikvah.nusach))}
+                          </p>
+                        )}
+                        {next && (
+                          <p className="text-sm rounded-md bg-primary/10 text-primary px-2 py-1 flex items-center gap-1.5">
+                            <CalendarClock className="h-4 w-4 shrink-0" />
+                            <span>
+                              {t('minyan.next')}: <b>{t(`places.prayer.${next.row.prayer}`)}</b>, {nextDay}{' '}
+                              {zm!.formatMinutes(next.minutes, locale)}
+                              {tz !== viewerTz && <span className="text-muted-foreground"> ({t('minyan.localTime')})</span>}
+                            </span>
+                          </p>
+                        )}
                         <div>
                           <p className="font-medium">{t('places.minyanim')}</p>
                           {groups.length === 0 ? (
@@ -299,6 +332,10 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
                               ))}
                             </dl>
                           )}
+                          <Button variant="link" size="sm" className="px-0 h-auto mt-1" onClick={() => setShowMinyanEdit(true)}>
+                            <Pencil className="h-3.5 w-3.5 me-1" />
+                            {minyanim.length ? t('minyan.editTimes') : t('minyan.addTimes')}
+                          </Button>
                         </div>
                       </div>
                     </div>
@@ -429,6 +466,10 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
             loadRatings()
           }}
         />
+
+        {category === 'shul' && (
+          <MinyanSuggestDialog place={mikvah} current={minyanim} open={showMinyanEdit} onClose={() => setShowMinyanEdit(false)} />
+        )}
 
         {/* Report Form Modal */}
         {mikvah && (

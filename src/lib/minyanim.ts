@@ -29,14 +29,16 @@ export function formatMinyanTime(m: Minyan, t: TFunction, locale: string): strin
 }
 
 /** -> [{ prayer, lines: ["Sun-Thu 6:30 AM, 7:15 AM", "Shabbos 8:45 AM"] }] */
-export function groupMinyanim(rows: Minyan[], t: TFunction, locale: string) {
+export function groupMinyanim(rows: Minyan[], t: TFunction, locale: string, extra?: (m: Minyan) => string | null) {
   return PRAYERS.map(prayer => {
     const mine = rows.filter(r => r.prayer === prayer).sort((a, b) => a.sort - b.sort ||
       (a.fixed_time || '').localeCompare(b.fixed_time || ''))
     const byDays = new Map<string, string[]>()
     for (const r of mine) {
       const key = formatDays(r.days, t)
-      byDays.set(key, [...(byDays.get(key) || []), formatMinyanTime(r, t, locale) + (r.notes ? ` (${r.notes})` : '')])
+      const more = extra?.(r)
+      byDays.set(key, [...(byDays.get(key) || []),
+        formatMinyanTime(r, t, locale) + (more ? ` (${more})` : '') + (r.notes ? ` - ${r.notes}` : '')])
     }
     return { prayer, lines: [...byDays].map(([days, times]) => `${days}: ${times.join(', ')}`) }
   }).filter(g => g.lines.length > 0)

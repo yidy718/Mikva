@@ -103,11 +103,22 @@ export function CorrectionForm({ mikvah, isOpen, onClose }: CorrectionFormProps)
     { value: 'other', label: t('correction.types.other') },
   ]
 
+  const category = mikvah.category || 'mikvah'
   const fields = [
     { value: 'name_en', label: t('correction.fields.nameEn') },
     { value: 'name_he', label: t('correction.fields.nameHe') },
     { value: 'address', label: t('correction.fields.address') },
     { value: 'phone', label: t('correction.fields.phone') },
+    ...(category === 'food' ? [
+      { value: 'hechsher', label: t('places.hechsher') },
+      { value: 'meat_dairy', label: t('places.meatDairyLabel') },
+      { value: 'food_type', label: t('submit.foodType') },
+      { value: 'closed', label: t('correction.fields.closed') },
+    ] : []),
+    ...(category === 'shul' ? [
+      { value: 'nusach', label: t('places.nusachLabel') },
+      { value: 'closed', label: t('correction.fields.closed') },
+    ] : []),
     { value: 'hours', label: t('correction.fields.hours') },
     { value: 'description_en', label: t('correction.fields.descriptionEn') },
     { value: 'description_he', label: t('correction.fields.descriptionHe') },

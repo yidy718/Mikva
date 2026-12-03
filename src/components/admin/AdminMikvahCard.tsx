@@ -5,7 +5,7 @@ import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip
 import { Check, X, Edit, Trash2 } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import type { Mikvah } from '@/lib/types'
-import { kindLabelKey, placeKind } from '@/lib/place-categories'
+import { CATEGORY_LABEL_KEY, kindLabelKey, placeKind } from '@/lib/place-categories'
 
 interface AdminMikvahCardProps {
   mikvah: Mikvah
@@ -39,6 +39,12 @@ export function AdminMikvahCard({
           <div className="flex gap-2">
             {showActions === 'pending' && (
               <>
+                {onEdit && (
+                  <Button size="sm" variant="outline" onClick={() => onEdit(mikvah)} aria-label={`Edit ${mikvah.name_en}`}>
+                    <Edit className="h-4 w-4 mr-1" aria-hidden="true" />
+                    {t('common.edit')}
+                  </Button>
+                )}
                 <Tooltip>
                   <TooltipTrigger asChild>
                     <Button
@@ -126,7 +132,8 @@ export function AdminMikvahCard({
           )}
           <div>
             <p className="font-medium">{t('mikvah.type')}</p>
-            <p className="text-muted-foreground capitalize">
+            <p className="text-muted-foreground">
+              {mikvah.category && mikvah.category !== 'mikvah' && `${t(CATEGORY_LABEL_KEY[mikvah.category])} - `}
               {t(kindLabelKey(mikvah.category || 'mikvah', placeKind(mikvah)))}
             </p>
           </div>

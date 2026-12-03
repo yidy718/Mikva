@@ -24,6 +24,18 @@ Mikva grows from a mikvah map into a kosher traveler map: mikvahs, kosher food a
    Left out: restaurants only "with kosher options", Reform/Conservative/Messianic/"Temple", historic/museum
    buildings, and OSM elements already imported as mikvahs. Hechsher only on 7 (raw text kept in hechsher_other
    for ~125). Addresses: OSM tags, else nearest town (GeoNames; OSM place names inside Israel/Judea-Samaria).
-4. Add/edit forms per type, Admin approval per type.
-5. Minyan schedule editor, "next minyan near me", zmanim-relative times computed per location.
+4. DONE 2026-12-02: Add/edit forms per type, Admin approval per type.
+   - /submit = "Add a place": pick Mikvah / Kosher food / Shul (?type=food|shul opens on it). Food: kind, meat/dairy,
+     hechshers from the admin list (HechsherPicker) + other, kosher tags, kosher-section flag. Shul: nusach + minyanim.
+   - Everything lands as pending; Admin > Pending shows the type and has Edit (check minyanim before Approve).
+   - Suggest Edit offers hechsher / meat-dairy / nusach / "it closed" per type.
+   - Fixed an old double-submit (Next turned into Submit under the click).
+5. DONE 2026-12-02: Minyan schedule editor, next minyan, zmanim-relative times per location.
+   - MinyanEditor: tefillah, days (+ Sun-Thu / Sun-Fri), fixed time or N min before/after a zman, note, copy/remove.
+   - DB: replace_minyanim(place, jsonb) (runs as caller, RLS decides: admin, or submitter while pending);
+     minyan_suggestions table + apply_minyan_suggestion(id) (admin only). Admin tab "Minyan times": now vs suggested, Apply/Dismiss.
+   - Shul window: "Next minyan" + zman rows show today's clock time, in the shul's own time zone
+     (src/lib/zmanim.ts: suncalc, alos 16.1 deg, tzeis 8.5 deg, GRA hours; tz-lookup). Loaded only when a shul with times opens.
+   - "Add/Edit minyan times" in the shul window: admin saves directly, others send for review.
+   - Not done: "next minyan near me" across many shuls (needs times data first).
 6. Name, domain, Hebrew text, polish.

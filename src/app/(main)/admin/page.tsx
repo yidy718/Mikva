@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react'
 import { useQueryClient } from '@tanstack/react-query'
 import { useTranslation } from 'react-i18next'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
-import { MessageSquare, Users, BadgeCheck } from 'lucide-react'
+import { MessageSquare, Users, BadgeCheck, Clock } from 'lucide-react'
 import { LoadingScreen } from '@/components/ui/spinner'
 import { createClient } from '@/lib/supabase/client'
 import { toast } from 'sonner'
@@ -13,6 +13,8 @@ import { AdminReviewList } from '@/components/admin/AdminReviewList'
 import { AdminUserManagement } from '@/components/admin/AdminUserManagement'
 import { AdminEditDialog } from '@/components/admin/AdminEditDialog'
 import { AdminHechsherList } from '@/components/admin/AdminHechsherList'
+import { AdminMinyanSuggestions } from '@/components/admin/AdminMinyanSuggestions'
+import { usePendingMinyanSuggestions } from '@/lib/hooks/useMinyanSuggestions'
 import { ConfirmDialog } from '@/components/ui/confirm-dialog'
 import { useAdminApproved, ADMIN_PAGE } from '@/lib/hooks/useAdmin'
 import { Input } from '@/components/ui/input'
@@ -43,6 +45,7 @@ export default function AdminPage() {
   const deleteReview = useDeleteReview()
 
   const pendingMikvahs = mikvahs
+  const { data: minyanSuggestions } = usePendingMinyanSuggestions()
   // Approved: one tab at a time, searched on the server
   const [approvedCategory, setApprovedCategory] = useState<PlaceCategory>('mikvah')
   const [approvedSearch, setApprovedSearch] = useState('')
@@ -106,6 +109,10 @@ export default function AdminPage() {
             <MessageSquare className="h-4 w-4 mr-2" />
             Reviews ({reviews.length})
           </TabsTrigger>
+          <TabsTrigger value="minyanim">
+            <Clock className="h-4 w-4 mr-2" />
+            {t('minyan.updates')} ({minyanSuggestions?.rows.length ?? 0})
+          </TabsTrigger>
           <TabsTrigger value="hechshers">
             <BadgeCheck className="h-4 w-4 mr-2" />
             Hechshers
@@ -120,6 +127,7 @@ export default function AdminPage() {
           <AdminMikvahList
             mikvahs={pendingMikvahs}
             showActions="pending"
+            onEdit={handleEditMikvah}
             emptyMessage={t('admin.noSubmissions')}
             onApprove={(id) => approveMikvah.mutate(id)}
             onReject={(id) => rejectMikvah.mutate(id)}
@@ -166,6 +174,10 @@ export default function AdminPage() {
             onApprove={(id) => approveReview.mutate(id)}
             onDelete={(id) => setDeleteConfirm({ type: 'review', id })}
           />
+        </TabsContent>
+
+        <TabsContent value="minyanim">
+          <AdminMinyanSuggestions />
         </TabsContent>
 
         <TabsContent value="hechshers">

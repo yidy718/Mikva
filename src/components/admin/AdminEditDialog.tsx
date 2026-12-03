@@ -10,7 +10,12 @@ import { useTranslation } from 'react-i18next'
 import { MIKVAH_TYPES, MIKVAH_TYPE_LABEL_KEY } from '@/lib/mikvah-types'
 import { AdminPhotoEditor } from './AdminPhotoEditor'
 import { FOOD_KINDS, NUSACHS } from '@/lib/place-categories'
-import { useHechshers } from '@/lib/hooks/useHechshers'
+import { HechsherPicker } from '@/components/food/HechsherPicker'
+import { MinyanEditor, toDrafts, toSchedule, draftsValid, type MinyanDraft } from '@/components/minyanim/MinyanEditor'
+import { createClient } from '@/lib/supabase/client'
+import { useQueryClient } from '@tanstack/react-query'
+import { toast } from 'sonner'
+import type { Minyan } from '@/lib/supabase/database.types'
 import type { MeatDairy } from '@/lib/supabase/database.types'
 
 interface AdminEditDialogProps {
@@ -22,21 +27,41 @@ interface AdminEditDialogProps {
 
 export function AdminEditDialog({ mikvah, open, onOpenChange, onSave }: AdminEditDialogProps) {
   const { t } = useTranslation()
-  const { data: hechshers = [] } = useHechshers(true)
   const [editForm, setEditForm] = useState<Partial<Mikvah>>({})
   const [isLoading, setIsLoading] = useState(false)
+
+  const queryClient = useQueryClient()
+  // shul: the minyan schedule, loaded when the window opens, saved with the rest
+  const [minyanim, setMinyanim] = useState<MinyanDraft[] | null>(null)
 
   useEffect(() => {
     if (mikvah) {
       setEditForm(mikvah)
     }
+    setMinyanim(null)
+    if (mikvah?.category === 'shul') {
+      createClient().from('minyanim').select('*').eq('place_id', mikvah.id).order('sort')
+        .then(({ data }) => setMinyanim(toDrafts((data || []) as Minyan[])))
+    }
   }, [mikvah])
 
   const handleSave = async () => {
     if (!mikvah) return
+    if (minyanim && !draftsValid(minyanim)) {
+      toast.error(t('minyan.fixRows'))
+      return
+    }
 
     setIsLoading(true)
     try {
+      if (mikvah.category === 'shul' && minyanim) {
+        const { error } = await createClient().rpc('replace_minyanim', { p_place: mikvah.id, p_schedule: toSchedule(minyanim) })
+        if (error) {
+          toast.error(`${t('minyan.saveFailed')}: ${error.message}`)
+          return
+        }
+        queryClient.invalidateQueries({ queryKey: ['minyanim', mikvah.id] })
+      }
       await onSave(mikvah.id, editForm)
       onOpenChange(false)
     } catch (error) {
@@ -57,7 +82,7 @@ export function AdminEditDialog({ mikvah, open, onOpenChange, onSave }: AdminEdi
         <DialogHeader>
           <DialogTitle>Edit {mikvah?.name_en || "place"}</DialogTitle>
           <DialogDescription>
-            Make changes to the mikvah information
+            {t('places.editHint')}
           </DialogDescription>
         </DialogHeader>
         <div className="space-y-4">
@@ -228,33 +253,27 @@ export function AdminEditDialog({ mikvah, open, onOpenChange, onSave }: AdminEdi
               </div>
               <div>
                 <Label>{t('places.hechsher')}</Label>
-                <div className="mt-1 grid grid-cols-1 sm:grid-cols-2 gap-1 max-h-48 overflow-y-auto rounded border p-2">
-                  {hechshers.map(h => (
-                    <label key={h.id} className={`flex items-center gap-2 text-sm ${h.active ? '' : 'opacity-60'}`}>
-                      <input
-                        type="checkbox"
-                        checked={!!editForm.hechsher_ids?.includes(h.id)}
-                        onChange={e => setEditForm({
-                          ...editForm,
-                          hechsher_ids: e.target.checked
-                            ? [...(editForm.hechsher_ids || []), h.id]
-                            : (editForm.hechsher_ids || []).filter(x => x !== h.id),
-                        })}
-                      />
-                      {h.short_name ? `${h.short_name} - ${h.name}` : h.name}
-                    </label>
-                  ))}
+                <div className="mt-1">
+                  <HechsherPicker
+                    includeHidden
+                    value={editForm.hechsher_ids || []}
+                    onChange={ids => setEditForm({ ...editForm, hechsher_ids: ids })}
+                    other={editForm.hechsher_other || null}
+                    onOtherChange={v => setEditForm({ ...editForm, hechsher_other: v })}
+                  />
                 </div>
-                <Input
-                  className="mt-2"
-                  placeholder={t('places.hechsherOther')}
-                  value={editForm.hechsher_other || ''}
-                  onChange={e => setEditForm({ ...editForm, hechsher_other: e.target.value || null })}
-                />
               </div>
             </div>
           )}
 
+          {editForm.category === 'shul' && (
+            <div className="space-y-2">
+              <Label>{t('places.minyanim')}</Label>
+              {minyanim ? <MinyanEditor value={minyanim} onChange={setMinyanim} /> : <p className="text-sm text-muted-foreground">{t('common.loading')}</p>}
+            </div>
+          )}
+
+          {(editForm.category || 'mikvah') === 'mikvah' && (
           <div>
             <Label htmlFor="price">Price Info</Label>
             <Input
@@ -263,6 +282,7 @@ export function AdminEditDialog({ mikvah, open, onOpenChange, onSave }: AdminEdi
               onChange={(e) => setEditForm({ ...editForm, price_info: e.target.value })}
             />
           </div>
+          )}
 
           <div>
             <Label htmlFor="directions">Directions & Parking</Label>
