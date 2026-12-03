@@ -289,7 +289,11 @@
       "checked": "ברשימה של {{site}} נכון ל-{{date}}",
       "stale": "נבדק לפני יותר מחודשיים - בדקו לפני שאוכלים",
       "certificate": "תעודת כשרות (PDF)",
-      "page": "הדף ב-{{agency}}"
+      "page": "הדף ב-{{agency}}",
+      "source": "מקור",
+      "researched": "אומת ב-{{site}} - נבדק {{date}}",
+      "likelyTitle": "בהשגחת {{agency}} (לא אומת לאחרונה)",
+      "likelyChecked": "מקור אחרון: {{site}} - נבדק {{date}}. בדקו לפני שאוכלים."
     },
     "anyMeatDairy": "בשרי או חלבי",
     "noHechsher": "ההכשר לא ידוע - בדקו לפני שאוכלים",

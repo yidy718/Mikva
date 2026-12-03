@@ -10,6 +10,8 @@ export const CERTIFIERS: Record<string, Certifier> = {
   ksr: { label: 'KSR', site: 'ksrkosher.com' },
   cor: { label: 'COR', site: 'cor.ca' },
   orb: { label: 'ORB', site: 'orbkosher.com' },
+  // researched lists: the hechsher name and site come from place_sources.details / url (CertifiedBy)
+  curated: { label: '', site: '' },
   km: { label: 'Kosher Miami', site: 'koshermiami.org', pageUrl: id => `https://koshermiami.org/establishments/${encodeURIComponent(id)}` },
 }
 

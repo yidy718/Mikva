@@ -300,7 +300,11 @@
       "checked": "On the {{site}} list as of {{date}}",
       "stale": "Last checked over 2 months ago - check before you eat",
       "certificate": "Certificate (PDF)",
-      "page": "{{agency}} page"
+      "page": "{{agency}} page",
+      "source": "Source",
+      "researched": "Confirmed on {{site}} - checked {{date}}",
+      "likelyTitle": "Kosher under {{agency}} (not confirmed recently)",
+      "likelyChecked": "Last source: {{site}} - checked {{date}}. Check before you eat."
     },
     "anyMeatDairy": "Meat or dairy",
     "noHechsher": "Hechsher not listed - check before you eat",

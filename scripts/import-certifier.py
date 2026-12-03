@@ -290,6 +290,34 @@ def fetch_km(cache):
     return out
 
 
+# ---------- researched lists (cities without an agency list: Budapest, Vienna, Krakow, ...) ----------
+CURATED_DIR = Path(__file__).resolve().parent.parent / "data" / "curated"
+
+
+def fetch_curated(city):
+    """data/curated/<city>.json: places checked by hand / by a research agent, each with evidence URLs and a confidence."""
+    d = json.loads((CURATED_DIR / f"{city}.json").read_text())
+    short = {h["name"]: h.get("short_name") or h["name"] for h in d.get("hechshers", [])}
+    out = []
+    for x in d["places"]:
+        ev = x.get("evidence") or []
+        best = next((e for e in ev if e.get("kind") in ("agency", "certificate", "own_site")), ev[0] if ev else {})
+        cert = next((e["url"] for e in ev if e.get("kind") == "certificate"), None)
+        out.append({
+            "agency_id": f"{city}:{norm_name(x['name'])[:40]}", "url": best.get("url"), "name": x["name"],
+            "address": x.get("address") or "", "phone": x.get("phone") or "", "website": x.get("website"),
+            "lat": x.get("lat"), "lon": x.get("lon"),
+            "business_type": ", ".join(x.get("food_types") or []), "kashrus_type": "",
+            "meat_dairy": x.get("meat_dairy"), "food_types": x.get("food_types") or None,
+            "kosher_tags": x.get("kosher_tags") or [], "kosher_section": "kosher_section" in (x.get("kosher_tags") or []),
+            "certificate": cert, "hechsher_name": x.get("hechsher"), "confidence": x.get("confidence", "unclear"),
+            "details": {"hechsher": x.get("hechsher"), "hechsher_short": short.get(x.get("hechsher")),
+                        "confidence": x.get("confidence"), "mehadrin": x.get("mehadrin"), "notes": x.get("notes"),
+                        "checked": d.get("checked"), "evidence": ev},
+        })
+    return out, d
+
+
 AGENCIES = {
     # hechsher_name: name in the hechshers table. area: lat/lon box the agency covers (for "no longer listed").
     "mk": {"fetch": fetch_mk, "withdrawn": withdrawn_mk, "label": "MK (Montreal Kosher)", "hechsher_name": "Montreal Kosher (Va'ad Ha'ir)",
@@ -308,7 +336,7 @@ AGENCIES = {
 
 # ---------- mapping ----------
 # by business type: not a place a traveler walks into to eat or shop
-SKIP = re.compile(r"^skipped heading|^factory / wholesale|hospital|nursing|rehab|\bhomes?\b|shul|synagogue|party planner|reception hall|hotel|venue|school|camp|residence|manufacturer|passover|cafeteria", re.I)
+SKIP = re.compile(r"^unclear evidence|^skipped heading|^factory / wholesale|hospital|nursing|rehab|\bhomes?\b|shul|synagogue|party planner|reception hall|hotel|venue|school|camp|residence|manufacturer|passover|cafeteria", re.I)
 KINDS = [  # first hit wins for the main kind; all hits are kept
     (r"pizz", "pizza"), (r"restaurant|resto|bistro|grill|sushi bar|steakhouse|dining|cuisine", "restaurant"),
     (r"take ?-?out|takeaway|ready.?made|sushi|fast.?food|chicken|shawarma|burger|salad", "takeout"),
@@ -405,19 +433,39 @@ def has_place_sources():
 
 
 def main():
-    agency = next((a for a in ARGS if not a.startswith("--")), None)
-    if agency not in AGENCIES:
-        sys.exit(f"usage: import-certifier.py {{{'|'.join(AGENCIES)}}} [--dry-run] [--refetch]")
-    A = AGENCIES[agency]
-    cache = Path.home() / ".cache" / "mikva-certifiers" / agency
+    arg = next((a for a in ARGS if not a.startswith("--")), None)
+    curated = arg.split(":", 1)[1] if arg and arg.startswith("curated:") else None
+    if not curated and arg not in AGENCIES:
+        sys.exit(f"usage: import-certifier.py {{{'|'.join(AGENCIES)}|curated:<city>}} [--dry-run] [--refetch]")
+    agency = "curated" if curated else arg          # places.source / place_sources.source
+    cache = Path.home() / ".cache" / "mikva-certifiers" / (f"curated-{curated}" if curated else agency)
     cache.mkdir(parents=True, exist_ok=True)
-    listed = A["fetch"](cache)
-    withdrawn = A["withdrawn"]() if A.get("withdrawn") else []
+    hechsher_ids = {}                                 # name -> id, created when a researched list names a new one
+    if curated:
+        listed, d = fetch_curated(curated)
+        for h in d.get("hechshers", []):
+            row = db(f"hechshers?select=id&name=eq.{urllib.parse.quote(h['name'])}")
+            if not row and not DRY:
+                row = db("hechshers", "POST", [{"name": h["name"], "short_name": h.get("short_name"),
+                                                "region": d["city"], "sort": 70}], "return=representation")
+            hechsher_ids[h["name"]] = row[0]["id"] if row else None
+        lat, lon = geocode(f"{d['city']}, {d['country']}", "")
+        A = {"label": f"Researched list: {d['city']}", "area": (lat - 0.35, lat + 0.35, lon - 0.5, lon + 0.5),
+             "geocode_hint": f"{d['city']}, {d['country']}"}
+        hid, withdrawn = None, []
+        for x in listed:
+            if x["confidence"] == "unclear":
+                x["business_type"] = "unclear evidence: " + x["business_type"]
+        report_extra = d.get("not_kosher_or_closed", [])
+    else:
+        A = AGENCIES[agency]
+        listed = A["fetch"](cache)
+        withdrawn = A["withdrawn"]() if A.get("withdrawn") else []
+        hid = db(f"hechshers?select=id&name=eq.{urllib.parse.quote(A['hechsher_name'])}")
+        if not hid: sys.exit(f"hechsher {A['hechsher_name']!r} not in the hechshers table")
+        hid = hid[0]["id"]
+        report_extra = []
     (cache / "listed.json").write_text(json.dumps(listed, ensure_ascii=False, indent=1))
-
-    hid = db(f"hechshers?select=id&name=eq.{urllib.parse.quote(A['hechsher_name'])}")
-    if not hid: sys.exit(f"hechsher {A['hechsher_name']!r} not in the hechshers table")
-    hid = hid[0]["id"]
     s, n, w, e = A["area"]
     ours = db(f"places?select=id,name_en,address,phone,latitude,longitude,source,external_id,food_types,meat_dairy,"
               f"hechsher_ids,kosher_tags,website&category=eq.food&latitude=gte.{s}&latitude=lte.{n}"
@@ -463,11 +511,14 @@ def main():
         ft = x.get("food_types") or food_types(x["business_type"], x["name"])
         section = x.get("kosher_section", "@" in x["name"] or "counter" in x["business_type"].lower())
         tags = x.get("kosher_tags") or []
-        md = meat_dairy(x["kashrus_type"]) or meat_dairy(" , ".join(re.findall(r"\b(meat|dairy|parve|pareve|fish)\b", (x["business_type"] + " " + x["name"]).lower())))
+        place_hid = hechsher_ids.get(x.get("hechsher_name")) if curated else hid
+        verified = x.get("confidence", "confirmed") == "confirmed"   # researched "likely" places: listed, not verified
+        md = x.get("meat_dairy") or meat_dairy(x["kashrus_type"]) or meat_dairy(" , ".join(re.findall(r"\b(meat|dairy|parve|pareve|fish)\b", (x["business_type"] + " " + x["name"]).lower())))
         if match:
             seen_ids.add(match["id"])
-            patch = {"hechsher_ids": sorted(set(match["hechsher_ids"] or []) | {hid}), "last_verified_at": NOW,
+            patch = {"hechsher_ids": sorted(set(match["hechsher_ids"] or []) | ({place_hid} if place_hid else set())),
                      "status": "approved", "is_operational": True}
+            if verified: patch["last_verified_at"] = NOW
             if md and not match["meat_dairy"]: patch["meat_dairy"] = md
             if not match["phone"] and x["phone"]: patch["phone"] = x["phone"]
             have = match["kosher_tags"] or []
@@ -485,8 +536,8 @@ def main():
                    "name_en": x["name"], "address": x["address"], "phone": x["phone"] or None, "website": x["website"],
                    "latitude": round(x["lat"], 7), "longitude": round(x["lon"], 7),
                    "food_types": ft, "meat_dairy": md, "kosher_tags": tags + (["kosher_section"] if section else []),
-                   "hechsher_ids": [hid],
-                   "last_verified_at": NOW, "is_operational": True}
+                   "hechsher_ids": [place_hid] if place_hid else [],
+                   "last_verified_at": NOW if verified else None, "is_operational": True}
             place_id = None
             if not DRY:
                 r = db("places?on_conflict=source,external_id", "POST", [row],
@@ -500,12 +551,21 @@ def main():
                 "details": {"business_type": x["business_type"], "kashrus_type": x["kashrus_type"], **x.get("details", {})}}],
                "resolution=merge-duplicates,return=minimal")
 
+    added_ids = {a["row"]["external_id"] for a in report["added"]}
     for p in ours:
-        if hid in (p["hechsher_ids"] or []) and p["id"] not in seen_ids and not (p["source"] == agency and any(
-                a["row"]["external_id"] == p["external_id"] for a in report["added"])):
+        mine = (p["source"] == "curated" and (p["external_id"] or "").startswith(f"{curated}:")) if curated \
+            else hid in (p["hechsher_ids"] or [])
+        if mine and p["id"] not in seen_ids and not (p["source"] == agency and p["external_id"] in added_ids):
             report["gone"].append(p)
+    # research says "not kosher / closed": do we show any of them? (reported only, never changed here)
+    report["contradicted"] = []
+    for c in report_extra:
+        for p in ours:
+            if SequenceMatcher(None, norm_name(p["name_en"]), norm_name(c["name"])).ratio() >= 0.75:
+                report["contradicted"].append({"ours": p, "research": c})
+    report["not_kosher"] = report_extra
 
-    write_report(agency, A, listed, report, sources_ok)
+    write_report(cache.name, A, listed, report, sources_ok)
 
 
 def write_report(agency, A, listed, r, sources_ok):
@@ -516,6 +576,12 @@ def write_report(agency, A, listed, r, sources_ok):
          f"Shown with this hechsher but no longer listed: {len(r['gone'])}.", ""]
     if not sources_ok:
         L += ["**place_sources table missing**: the agency link and certificate were not saved. Apply the migration and run again.", ""]
+    if r.get("not_kosher"):
+        L += ["## We show these, but the research says not kosher / closed / no evidence (NOT changed: check)"] + [
+            f"- {c['ours']['name_en']} - {c['ours']['address']} ({c['ours']['id']}): {c['research']['reason']} {c['research'].get('url') or ''}"
+            for c in r["contradicted"]] + [""]
+        L += ["## Research: not kosher or closed (for information)"] + [
+            f"- {c['name']}: {c['reason']}" for c in r["not_kosher"]] + [""]
     L += ["## Still on the list but the agency announced a withdrawal (left out)"] + [f"- {x['name']} - {x['address']}" for x in r["withdrawn"]] + [""]
     L += ["## No longer listed (we did not change these)"] + [f"- {p['name_en']} - {p['address']} ({p['id']})" for p in r["gone"]] + [""]
     L += ["## Possibly the same place (we added the agency's one; merge by hand if it is a duplicate)"] + [
@@ -524,6 +590,7 @@ def write_report(agency, A, listed, r, sources_ok):
     L += ["## Updated"] + [f"- {u['ours']['name_en']} <- {u['listed']['name']} ({u['why']}): {', '.join(u['patch'])}" for u in r["updated"]] + [""]
     L += ["## Added"] + [f"- {a['listed']['name']} - {a['listed']['business_type']} / {a['listed']['kashrus_type']} -> "
                          f"{','.join(a['row']['food_types'])} {a['row']['meat_dairy'] or ''} {' '.join(a['row']['kosher_tags'])}"
+                         f"{'' if a['row']['last_verified_at'] else ' (listed, NOT verified: ' + str(a['listed'].get('confidence')) + ')'}"
                          for a in r["added"]] + [""]
     L += ["## Skipped"] + [f"- {x['name']} - {x['business_type']}{' - ' + x['why'] if x.get('why') else ''}" for x in r["skipped"]]
     f = Path.home() / ".cache" / "mikva-certifiers" / agency / f"report-{day}.md"
