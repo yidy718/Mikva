@@ -119,7 +119,8 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   - New agency: write `fetch_<agency>(cache)` returning the same dict shape as `fetch_mk`, add it to `AGENCIES` with the
     hechsher's exact name in the `hechshers` table and a lat/lon box of its area. MK's list comes from the WordPress
     admin-ajax actions behind its "Load More" button; each place page has `lat = ...` / `lon = ...` and the certificate.
-- Migrations are applied by pasting the file into the Supabase SQL editor (no CLI link / access token on this machine).
+- `apply-migration.py supabase/migrations/<file>.sql`: runs a migration on the project through the Supabase Management
+  API (`SUPABASE_ACCESS_TOKEN` in `.env.local`, git-ignored). No Supabase CLI link here. Applied so far: all in `supabase/migrations/`.
 
 ## 🌐 Internationalization
 
