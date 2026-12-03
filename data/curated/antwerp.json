@@ -306,33 +306,6 @@
    "notes": "Left out: sources give two addresses (Lange Kievitstraat 40 / Isabellalei 7). ADDRESS CONFLICT: Shomre Hadas page says Lange Kievitstraat 40; Kosher Delight says shop at Isabellalei 7 (+32 3 239 41 89). Verify before use. kosher-meat.eu did not load."
   },
   {
-   "name": "Glatt Cut",
-   "address": "Isabellalei 47 (Hershkatz) and Jacob Jordaensstraat 64 (Grosz Center), 2018 Antwerpen",
-   "phone": "+32 496 28 88 31",
-   "website": null,
-   "lat": null,
-   "lon": null,
-   "food_types": [
-    "butcher"
-   ],
-   "meat_dairy": "meat",
-   "kosher_tags": [
-    "glatt"
-   ],
-   "hechsher": "Shomre Hadas Antwerp",
-   "mehadrin": null,
-   "confidence": "unclear",
-   "evidence": [
-    {
-     "url": "https://web.archive.org/web/2025/https://shomre-hadas.be/?p=30",
-     "kind": "agency",
-     "says": "Archived Shomre Hadas kashrut page (copyright 2023, section Restaurants & Catering / Meat Store); the live site now only says to call the office (03 232 01 87); Glatt Cut: Grosz Center - Jacob Jordaensstraat 64, Hershkatz - Isabellalei 47",
-     "date": null
-    }
-   ],
-   "notes": "Sells in two shops; name implies glatt but not stated by a source beyond the name. Verify."
-  },
-  {
    "name": "Blue Lagoon (Chinese)",
    "address": "Lange Herentalsestraat 70, 2018 Antwerpen",
    "phone": "+32 3 226 01 14",
@@ -515,6 +488,64 @@
     }
    ],
    "notes": "Chocolate/gift shop (not a food-service place); older secondary evidence only."
+  },
+  {
+   "name": "HershKatz (Hershkovitz-Katz)",
+   "address": "Isabellalei 47, 2018 Antwerpen",
+   "phone": "+32 3 218 79 62",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery",
+    "butcher"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Shomre Hadas Antwerp",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20260112235046/https://shomre-hadas.be/en/kashrut/",
+     "kind": "agency",
+     "says": "Shomre Hadas kashrut page, MEAT STORE: 'Glatt Cut - Grosz Center - Jacob Jordaensstraat 64 / Hershkatz - Isabellalei 47' (archived Jan 2026, page says (c) 2023; no longer on the live site)",
+     "date": "archived 2026-01-12"
+    },
+    {
+     "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE62376-shop_hershkovitz_katz-Reviews-antwerp_belgium.html",
+     "kind": "secondary",
+     "says": "Shop Hershkovitz-Katz, Isabellalei 47, under Shomrei Hadass supervision",
+     "date": null
+    }
+   ],
+   "notes": "Kosher grocery with the Shomre Hadas 'Glatt Cut' meat counter. Was on the map as a supermarket kosher section (OSM)."
+  },
+  {
+   "name": "Grosz Center",
+   "address": "Jacob Jordaensstraat 64, 2018 Antwerpen",
+   "phone": "+32 3 218 66 31",
+   "website": "http://www.groszcenter.eu",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery",
+    "butcher"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Shomre Hadas Antwerp",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20260112235046/https://shomre-hadas.be/en/kashrut/",
+     "kind": "agency",
+     "says": "Shomre Hadas kashrut page, MEAT STORE: 'Glatt Cut - Grosz Center - Jacob Jordaensstraat 64 / Hershkatz - Isabellalei 47' (archived Jan 2026, page says (c) 2023; no longer on the live site)",
+     "date": "archived 2026-01-12"
+    }
+   ],
+   "notes": "Kosher grocery with the Shomre Hadas 'Glatt Cut' meat counter. Was on the map as a supermarket kosher section (OSM)."
   }
  ],
  "not_kosher_or_closed": [

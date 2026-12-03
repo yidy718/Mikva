@@ -39,6 +39,7 @@ ORTHODOX_HINT = re.compile(r"orthodox|chabad|lubavitch|hasid|chasid|young israel
 FORMER = re.compile(r"former|ehemalig|alte synagoge|museum|memorial|gedenk|ruin|bývalá|dawna", re.I)
 OLD_KEYS = ("historic", "disused", "ruins", "abandoned", "was:", "tourism", "razed")
 GROCERY = {"supermarket", "convenience", "greengrocer"}
+KOSHER_NAME = re.compile(r"kosher|koscher|kosjer|koosjer|casher|cacher|kasher|glatt|כשר", re.I)
 FOOD_TYPE = {  # OSM amenity/shop -> our food_types
     "restaurant": "restaurant", "fast_food": "takeout", "food_court": "takeout", "cafe": "cafe",
     "ice_cream": "cafe", "supermarket": "grocery", "convenience": "grocery", "greengrocer": "grocery",
@@ -251,7 +252,10 @@ def build(e, match):
         ft = FOOD_TYPE.get(kind, "restaurant")
         if "pizza" in t.get("cuisine", ""): ft = "pizza"
         row["food_types"] = [ft]
-        if t.get("diet:kosher") != "only": row["kosher_tags"] = ["kosher_section"]
+        # diet:kosher=yes on a shop means "sells kosher food"; mappers also use it for kosher shops, so a name that
+        # says kosher (Seasons Kosher, Super Cacher...) wins
+        if t.get("diet:kosher") != "only" and not KOSHER_NAME.search(t.get("name", "")):
+            row["kosher_tags"] = ["kosher_section"]
         for md in ("meat", "dairy", "pareve"):
             if t.get(f"diet:kosher:{md}") in ("yes", "only"):
                 row["meat_dairy"] = md if row["meat_dairy"] in (None, md) else "mixed"
@@ -265,19 +269,40 @@ def build(e, match):
 _rejected = None
 
 
+def all_rows(query):
+    """Every row of a PostgREST query, a page at a time (the API returns at most 1000 per request)."""
+    out, off = [], 0
+    while True:
+        req = urllib.request.Request(f"{SB}/rest/v1/{query}&limit=1000&offset={off}", headers={**UA, **HDR})
+        page = json.load(urllib.request.urlopen(req, timeout=120))
+        out += page
+        if len(page) < 1000: return out
+        off += 1000
+
+
 def rejected_ids():
     """OSM places we hid on purpose (status=rejected, e.g. Vienna supermarkets with no supervised kosher section):
     a re-import must not bring them back as approved."""
     global _rejected
     if _rejected is None:
-        req = urllib.request.Request(f"{SB}/rest/v1/places?select=external_id&source=eq.osm&status=eq.rejected",
-                                     headers={**UA, **HDR})
-        _rejected = {r["external_id"] for r in json.load(urllib.request.urlopen(req, timeout=120))}
+        _rejected = {r["external_id"] for r in all_rows("places?select=external_id&source=eq.osm&status=eq.rejected")}
     return _rejected
 
 
+_kept = None
+def kept_ids():
+    """OSM places that a kashrus agency or a researched list has matched (a place_sources row other than osm), or
+    that users have checked: their hechsher, kind and tags come from there, so a re-import leaves them alone."""
+    global _kept
+    if _kept is None:
+        rows = all_rows("places?select=external_id,verification_count,place_sources(source)&source=eq.osm")
+        _kept = {r["external_id"] for r in rows
+                 if (r.get("verification_count") or 0) > 0 or any(s["source"] != "osm" for s in r["place_sources"])}
+    return _kept
+
+
 def upsert(rows):
-    rows = [r for r in rows if r["external_id"] not in rejected_ids()]
+    rows = [r for r in rows if r["external_id"] not in rejected_ids() | kept_ids()]
     if not rows: return
     req = urllib.request.Request(f"{SB}/rest/v1/places?on_conflict=source,external_id", data=json.dumps(rows).encode(),
         headers={**UA, **HDR, "Prefer": "resolution=merge-duplicates,return=minimal"}, method="POST")
