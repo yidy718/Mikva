@@ -113,7 +113,7 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   button, JSON with lat/long and Glatt / Cholov Yisroel / Pas Yisroel / Yoshon, which go into `kosher_tags`).
   `orb` (ORB, Florida; one page town > heading > listing, certificate PDFs with expiry date, geocoded) and `km`
   (Kosher Miami; admin-ajax getLocations JSON + one page per place for CY/PY/yoshon. Its firewall answers 403 to the
-  importer's User-Agent: not run yet, Yidy decides). Florida K (flkosher.com) is down and RCF Orlando (vaadrcf.com)
+  importer's User-Agent, so `km` alone sends a plain `Mozilla/5.0` - OK'd by Yidy 2026-12-03). Florida K (flkosher.com) is down and RCF Orlando (vaadrcf.com)
   refuses automated requests: not imported.
   Montreal checked 2026-12-03: no other agency publishes a list. Adapters may set `food_types`, `kosher_tags` and
   `kosher_section` themselves (COR: chain supermarkets with a COR department = kosher section).
