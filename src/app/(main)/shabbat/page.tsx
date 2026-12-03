@@ -16,6 +16,7 @@ import { Card, CardContent } from '@/components/ui/card'
 import { LoadingScreen } from '@/components/ui/spinner'
 import { LinkifiedText } from '@/components/ui/linkified-text'
 import { CommunityLinks } from '@/components/places/CommunityLinks'
+import { WalkFromPicker } from '@/components/shabbat/WalkFromPicker'
 import type { Database, Minyan } from '@/lib/supabase/database.types'
 
 type Near = Database['public']['Functions']['nearby_places']['Returns'][number]
@@ -37,6 +38,12 @@ export default function ShabbatPage() {
     const z = parseFloat(q.get('z') || '') || 14
     setPt(Number.isFinite(lat) && Number.isFinite(lng) && Math.abs(lat) <= 90 && Math.abs(lng) <= 180 ? { lat, lng, z } : null)
   }, [])
+  // walking times are measured from this point: move it and the page follows (and the link keeps it)
+  const movePoint = (p: { lat: number; lng: number }) => {
+    setPt(cur => ({ lat: p.lat, lng: p.lng, z: Math.max(cur?.z || 15, 15) }))
+    setAllShops(false)
+    window.history.replaceState(null, '', `/shabbat?lat=${p.lat}&lng=${p.lng}&z=${Math.max(pt?.z || 15, 15)}`)
+  }
   const tz = pt ? placeTimeZone(pt.lat, pt.lng) : null
   const viewerTz = typeof Intl !== 'undefined' ? Intl.DateTimeFormat().resolvedOptions().timeZone : tz
   const { ids: myHechshers } = useMyHechshers()
@@ -203,6 +210,12 @@ export default function ShabbatPage() {
           )}
         </CardContent>
       </Card>
+
+      <WalkFromPicker
+        pt={pt}
+        onChange={movePoint}
+        shuls={lists.shuls.map(s => ({ id: s.id, lat: Number(s.latitude), lng: Number(s.longitude) }))}
+      />
 
       <CommunityLinks lat={pt.lat} lng={pt.lng} />
 

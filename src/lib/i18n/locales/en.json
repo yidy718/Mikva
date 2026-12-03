@@ -535,7 +535,15 @@
     "showMap": "Back to the map",
     "noPlace": "Open the map, go to where you will be for Shabbat, and tap Shabbat here.",
     "showOthers_one": "Show 1 more nearby",
-    "showOthers_other": "Show {{count}} more nearby"
+    "showOthers_other": "Show {{count}} more nearby",
+    "from": {
+      "label": "Walking times from",
+      "mapHint": "Tap the map or drag the pin to where you are staying. Blue dots are shuls.",
+      "searchHint": "Where are you staying? Hotel or address",
+      "search": "Search",
+      "myLocation": "Use my location",
+      "noLocation": "Could not get your location"
+    }
   },
   "claims": {
     "iRun": "I run this place",

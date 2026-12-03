@@ -248,6 +248,8 @@ Supports Hebrew (RTL) and English with:
   don't use @hebcal/core because it's GPL), shuls within ~40 min walk (`nearby_places()`, PostGIS) with Friday-night /
   Shabbat-morning minyanim, Shabbat meals (`places.shabbat_meals` text, set in the admin edit dialog; plus Chabad
   houses), Friday shopping with Friday hours (`lib/shabbat.ts` reads OSM hour strings), nearest mikvahs
+  Walking times are measured from one point, shown as a street address + pin (`components/shabbat/WalkFromPicker`);
+  the visitor moves it with My location, a typed hotel/address, a tap on the map or by dragging the pin (URL follows)
 - `/map?lat=..&lng=..&z=..` starts the map there
 - Place window "Within walking distance" (`components/places/WalkingNearby.tsx`): nearest shul, kosher food (one of
   My hechsherim if any is near) and mikvah from `nearby_places()`, walking minutes, link to the Shabbat page there.
