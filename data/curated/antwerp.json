@@ -1,0 +1,532 @@
+{
+ "city": "Antwerp",
+ "country": "Belgium",
+ "checked": "2026-12-03",
+ "hechshers": [
+  {
+   "name": "Machzikei Hadas Antwerp",
+   "short_name": "MH Antwerp",
+   "website": "https://machsike-hadass.be"
+  },
+  {
+   "name": "Shomre Hadas Antwerp",
+   "short_name": "Shomre Hadas",
+   "website": "https://shomre-hadas.be/kashrut/"
+  }
+ ],
+ "places": [
+  {
+   "name": "Rivis",
+   "address": "Isabellalei 51, 2018 Antwerpen",
+   "phone": "+32 3 808 60 00",
+   "website": "https://rivisrestaurant.be",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "takeout",
+    "caterer"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Machzikei Hadas Antwerp",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://rivisrestaurant.be",
+     "kind": "own_site",
+     "says": "Rivis is a kosher restaurant and takeaway under the supervision of Machsike Hadass Antwerp. Hours listed; closed Fri/Sat.",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://www.gokosher.com/en/f98689",
+     "kind": "secondary",
+     "says": "Under supervision of Machsike Hadass Antwerp",
+     "date": null
+    }
+   ],
+   "notes": "Meat/dairy status not stated on the site; check the menu. Closed Friday and Shabbat; online ordering and delivery."
+  },
+  {
+   "name": "Eighteen",
+   "address": "Appelmansstraat 21, 2018 Antwerpen",
+   "phone": "+32 3 235 80 52",
+   "website": "https://eighteen.be",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "caterer"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Shomre Hadas Antwerp",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://eighteen.be",
+     "kind": "own_site",
+     "says": "All our food and drinks are kosher certified by rabbinate Shomre Hadas, under constant supervision by a mashgiach. We serve meat dishes.",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://web.archive.org/web/2025/https://shomre-hadas.be/?p=30",
+     "kind": "agency",
+     "says": "Archived Shomre Hadas kashrut page (copyright 2023, section Restaurants & Catering / Meat Store); the live site now only says to call the office (03 232 01 87)",
+     "date": null
+    }
+   ],
+   "notes": "Fine dining, French/Middle Eastern/Asian fusion, sushi (order a day ahead); private events up to 50. 4.7 on 121 Google reviews per own site."
+  },
+  {
+   "name": "Hoffy's Restaurant & Take Away",
+   "address": "Lange Kievitstraat 52, 2018 Antwerpen",
+   "phone": "+32 3 234 35 35",
+   "website": "https://hoffys.be",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "takeout",
+    "deli",
+    "caterer"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Machzikei Hadas Antwerp",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://hoffys.be",
+     "kind": "own_site",
+     "says": "Own site: kosher Yiddish restaurant, current hours, Google reviews 2-3 months old. Does NOT name a supervisor on the pages checked.",
+     "date": "fetched 2026-12-03"
+    },
+    {
+     "url": "https://www.gokosher.com/en/f99331",
+     "kind": "secondary",
+     "says": "Under Machzike Hadas / Machsike Hadass Antwerp supervision",
+     "date": null
+    },
+    {
+     "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE15800-hoffys_restaurant_take_away-Reviews-antwerp_belgium.html",
+     "kind": "secondary",
+     "says": "Machsike Hadass",
+     "date": null
+    }
+   ],
+   "notes": "Certainly operating; hechsher from secondary sources only (not stated on own site). Ask to see the certificate. Closed Shabbat; Friday short hours."
+  },
+  {
+   "name": "Kleinblatt (Brood en Banketbakkerij Kleinblatt)",
+   "address": "Provinciestraat 206, 2018 Antwerpen",
+   "phone": "+32 3 233 75 13",
+   "website": "https://www.kleinblatt.be",
+   "lat": 51.2113574,
+   "lon": 4.4260977,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": "mixed",
+   "kosher_tags": [],
+   "hechsher": "Machzikei Hadas Antwerp",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://www.kleinblatt.be/kosher/",
+     "kind": "own_site",
+     "says": "Kosher under rabbinical supervision; all products kosher; Rabbi-appointed supervisor; separate dairy and parve lines. Site has a Kosher Calendar 2026. Supervisor not named.",
+     "date": "fetched 2026-12-03"
+    },
+    {
+     "url": "https://www.kosherdelight.com/BelgiumKosherFoodAntwerp.shtml",
+     "kind": "secondary",
+     "says": "Under the supervision of the Machsika Hadass Antwerp. Cholov Yisroel.",
+     "date": "Nov 5 2010 (by owner)"
+    }
+   ],
+   "notes": "Bakery sells dairy and parve (no meat). Closed Sat and Sun; Mon-Thu 7-18:30, Fri 7-15. Sister patisserie site partycakes.be."
+  },
+  {
+   "name": "Metsuyan",
+   "address": "Lamorinièrestraat 111, 2018 Antwerpen",
+   "phone": "+32 3 326 98 86",
+   "website": "https://metsuyan.be",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "takeout",
+    "cafe"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Shomre Hadas Antwerp",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/2025/https://shomre-hadas.be/?p=30",
+     "kind": "agency",
+     "says": "Archived Shomre Hadas kashrut page (copyright 2023, section Restaurants & Catering / Meat Store); the live site now only says to call the office (03 232 01 87); lists Metsuyan, Lamorinierestraat 111, info@metsuyan.be",
+     "date": null
+    },
+    {
+     "url": "https://metsuyan.be",
+     "kind": "own_site",
+     "says": "Sandwiches and sushi; open Sun-Thu, closed Fri/Sat; page does not mention kosher or a supervisor",
+     "date": "fetched 2026-12-03"
+    }
+   ],
+   "notes": "Own site does not state hechsher; rely on Shomre Hadas listing and confirm. Sandwiches and sushi, early-morning and evening hours."
+  },
+  {
+   "name": "Taim Taim",
+   "address": "Appelmansstraat 25, 2018 Antwerpen",
+   "phone": "+32 485 16 85 85",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "takeout"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Shomre Hadas Antwerp",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/2025/https://shomre-hadas.be/?p=30",
+     "kind": "agency",
+     "says": "Archived Shomre Hadas kashrut page (copyright 2023, section Restaurants & Catering / Meat Store); the live site now only says to call the office (03 232 01 87); lists Taim Taim, Appelmansstraat 25",
+     "date": null
+    },
+    {
+     "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE64252-taim_taim_taim-Reviews-antwerp_belgium.html",
+     "kind": "secondary",
+     "says": "Israeli kosher restaurant (falafel, shawarma)",
+     "date": null
+    }
+   ],
+   "notes": "No own page found; a Foursquare list shows a different restaurant (Al Wali) at the same address - verify it is still operating."
+  },
+  {
+   "name": "Traiteur Sam",
+   "address": "Pelikaanstraat 28, 2018 Antwerpen",
+   "phone": "+32 3 233 92 89",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "caterer",
+    "takeout"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Shomre Hadas Antwerp",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/2025/https://shomre-hadas.be/?p=30",
+     "kind": "agency",
+     "says": "Archived Shomre Hadas kashrut page (copyright 2023, section Restaurants & Catering / Meat Store); the live site now only says to call the office (03 232 01 87); lists Traiteur Sam, Pelikaanstr. 28",
+     "date": null
+    }
+   ],
+   "notes": "Only the archived agency list; no own site or recent evidence found."
+  },
+  {
+   "name": "Bassar - Meat Palace",
+   "address": "Belgiëlei 143, 2018 Antwerpen",
+   "phone": "+32 472 22 31 22",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "butcher",
+    "grocery"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Shomre Hadas Antwerp",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/2025/https://shomre-hadas.be/?p=30",
+     "kind": "agency",
+     "says": "Archived Shomre Hadas kashrut page (copyright 2023, section Restaurants & Catering / Meat Store); the live site now only says to call the office (03 232 01 87); lists Bassar - Meat palace, Belgielei 143",
+     "date": null
+    },
+    {
+     "url": "https://www.kosherdelight.com/BelgiumKosherFoodAntwerp.shtml",
+     "kind": "secondary",
+     "says": "Bassar BV kosher grocery; Kehilat Shomre Hadas, Antwerpen",
+     "date": "list updated 2020-12-07"
+    }
+   ],
+   "notes": "Meat store/grocery; own business.site page is dead. Confirm opening."
+  },
+  {
+   "name": "Kosher King (Kosher-Meat.eu)",
+   "address": "Lange Kievitstraat 40, 2018 Antwerpen",
+   "phone": "+32 3 233 67 49",
+   "website": "https://www.kosher-meat.eu",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "butcher",
+    "grocery"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Shomre Hadas Antwerp",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/2025/https://shomre-hadas.be/?p=30",
+     "kind": "agency",
+     "says": "Archived Shomre Hadas kashrut page (copyright 2023, section Restaurants & Catering / Meat Store); the live site now only says to call the office (03 232 01 87); lists Kosher King, Lange Kievitstraat 40, and Kosher-meat.eu (+32 3 239 41 89)",
+     "date": null
+    },
+    {
+     "url": "https://www.kosherdelight.com/BelgiumKosherFoodAntwerp.shtml",
+     "kind": "secondary",
+     "says": "Kosher King - Kosher Meat EU, in-store at Isabellalei 7; Supervision: Kehilat Shomre Hadas, KSH",
+     "date": "2020-12-07"
+    }
+   ],
+   "notes": "Left out: sources give two addresses (Lange Kievitstraat 40 / Isabellalei 7). ADDRESS CONFLICT: Shomre Hadas page says Lange Kievitstraat 40; Kosher Delight says shop at Isabellalei 7 (+32 3 239 41 89). Verify before use. kosher-meat.eu did not load."
+  },
+  {
+   "name": "Glatt Cut",
+   "address": "Isabellalei 47 (Hershkatz) and Jacob Jordaensstraat 64 (Grosz Center), 2018 Antwerpen",
+   "phone": "+32 496 28 88 31",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "butcher"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt"
+   ],
+   "hechsher": "Shomre Hadas Antwerp",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/2025/https://shomre-hadas.be/?p=30",
+     "kind": "agency",
+     "says": "Archived Shomre Hadas kashrut page (copyright 2023, section Restaurants & Catering / Meat Store); the live site now only says to call the office (03 232 01 87); Glatt Cut: Grosz Center - Jacob Jordaensstraat 64, Hershkatz - Isabellalei 47",
+     "date": null
+    }
+   ],
+   "notes": "Sells in two shops; name implies glatt but not stated by a source beyond the name. Verify."
+  },
+  {
+   "name": "Blue Lagoon (Chinese)",
+   "address": "Lange Herentalsestraat 70, 2018 Antwerpen",
+   "phone": "+32 3 226 01 14",
+   "website": "http://www.bluelagoonkosher.be",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Machzikei Hadas Antwerp",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://www.kosherdelight.com/BelgiumKosherFoodAntwerp.shtml",
+     "kind": "secondary",
+     "says": "Blue Lagoon Chinese Restaurant, Lange Herentalsestraat 70; Badatz Machsike HaDat Antwerpen",
+     "date": "2020-12-07"
+    },
+    {
+     "url": "https://www.gokosher.com/en/f90266",
+     "kind": "secondary",
+     "says": "Kosher meat restaurant, Hadas Antwerp supervision (undated)",
+     "date": null
+    }
+   ],
+   "notes": "Own site did not load; one listing gives number 56. No recent confirmation of operation or hechsher."
+  },
+  {
+   "name": "Confetti's Kosher Italian Restaurant",
+   "address": "Lange Herentalsestraat 12, 2018 Antwerpen",
+   "phone": "+32 485 72 06 13",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "pizza"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Machzikei Hadas Antwerp",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE63353-confettis_kosher_restaurant-Reviews-antwerp_belgium.html",
+     "kind": "secondary",
+     "says": "Machsike Hadass, Italian dairy",
+     "date": null
+    },
+    {
+     "url": "https://koshertraveling.co/food/antwerp/confettis/",
+     "kind": "secondary",
+     "says": "Listed on Kosher Traveling",
+     "date": null
+    }
+   ],
+   "notes": "Secondary sources only; verify."
+  },
+  {
+   "name": "Mama Mia Pizza",
+   "address": "Plantin en Moretuslei 10, 2018 Antwerpen",
+   "phone": "+32 3 230 68 64",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "pizza",
+    "restaurant"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Machzikei Hadas Antwerp",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://www.gokosher.com/en/f98696",
+     "kind": "secondary",
+     "says": "Dairy restaurant with pizza, Machzike Hadass Antwerp (undated)",
+     "date": null
+    },
+    {
+     "url": "https://www.kosherdelight.com/BelgiumKosherFoodAntwerp.shtml",
+     "kind": "secondary",
+     "says": "Mama Mia Pizza, supervision '?'",
+     "date": "2020-12-07"
+    }
+   ],
+   "notes": "Secondary sources only; verify."
+  },
+  {
+   "name": "Antwerp Bagel",
+   "address": "Charlottalei 9, 2018 Antwerpen",
+   "phone": "+32 3 208 22 45",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery",
+    "cafe"
+   ],
+   "meat_dairy": "pareve",
+   "kosher_tags": [],
+   "hechsher": "Machzikei Hadas Antwerp",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://www.gokosher.com/en/f90265",
+     "kind": "secondary",
+     "says": "Pareve bakery and coffee shop under Hadas Antwerp supervision (undated)",
+     "date": null
+    },
+    {
+     "url": "https://kosherplanit.com/europe/antwerp/kosher-food/antwerp-bagel/",
+     "kind": "secondary",
+     "says": "Listed as Machsike Hadass; also described as dairy",
+     "date": null
+    }
+   ],
+   "notes": "Sources disagree on pareve vs dairy and on which Hadas body; verify."
+  },
+  {
+   "name": "Beni Falafel",
+   "address": "Lange Leemstraat 188, 2018 Antwerpen",
+   "phone": "+32 3 218 82 11",
+   "website": "https://benifalafel.be",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "takeout"
+   ],
+   "meat_dairy": "pareve",
+   "kosher_tags": [],
+   "hechsher": "Shomre Hadas Antwerp",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://benifalafel.be",
+     "kind": "own_site",
+     "says": "Own site calls itself a vegetarian restaurant since 1968; no kosher/hechsher statement on the home page",
+     "date": "fetched 2026-12-03"
+    },
+    {
+     "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE18718-beni_falafel-Reviews-antwerp_belgium.html",
+     "kind": "secondary",
+     "says": "Shomrei Hadass",
+     "date": null
+    }
+   ],
+   "notes": "Second branch Beni Falafel Diamond, Lange Herentalsestraat 60 (+32 3 501 26 07). Own site does not claim kosher; do not rely without checking."
+  },
+  {
+   "name": "Momentum Chocolates & Gift Shop",
+   "address": "Sterstraat 25A, 2018 Antwerpen",
+   "phone": "+32 3 231 62 40",
+   "website": "https://momentumchocolates.com",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": "pareve",
+   "kosher_tags": [],
+   "hechsher": "Machzikei Hadas Antwerp",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://www.kosherdelight.com/BelgiumKosherFoodAntwerp.shtml",
+     "kind": "secondary",
+     "says": "Kosher Supervision: Machzikei Hadas of Antwerp",
+     "date": "2020-12-07"
+    }
+   ],
+   "notes": "Chocolate/gift shop (not a food-service place); older secondary evidence only."
+  }
+ ],
+ "not_kosher_or_closed": [
+  {
+   "name": "Boker Tov (Antwerp branch)",
+   "reason": "Israeli chain closed its last Belgian branch after harassment; not confirmed to have been certified kosher, listed for completeness",
+   "url": "https://www.jns.org/world/israeli-restaurant-chain-shuts-last-belgium-branch-after-harassment"
+  },
+  {
+   "name": "Lamalo",
+   "reason": "lamalo.be shows only a 'Launching Soon' placeholder; no current evidence of operation or hechsher (2008 JC review only)",
+   "url": "https://lamalo.be"
+  }
+ ]
+}

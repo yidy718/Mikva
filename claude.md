@@ -165,6 +165,8 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   left out. `not_kosher_or_closed` is only reported (places we show that it contradicts). `source='curated'`,
   `external_id='<city>:<name>'`. Names are compared without generic words (kosher, restaurant, market...).
   Re-running adds hechshers but never removes one: fix a changed hechsher by hand.
+  Antwerp (2026-12-03): Machsike Hadass and Shomre Hadas publish no establishment list (product lists only; Shomre
+  says call the office), so places are confirmed from their own sites (Rivis, Eighteen); the rest is 'likely'.
   Sources used 2026-12-03: Budapest = Chabad Hungary directory (chabadhungary.com/en/food/<id>/, names the supervisor);
   Vienna = IKG Wien Drink & Dine map (place list with lat/lng in the page's `:initial-places`, no supervisor per
   place: hechsher "IKG Wien list") + kosherwien.com (Komitee Kosher Wien); Krakow = kosherkrakow.com only
