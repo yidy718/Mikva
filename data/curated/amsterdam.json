@@ -1,0 +1,241 @@
+{
+ "city": "Amsterdam",
+ "country": "Netherlands",
+ "checked": "2026-12-03",
+ "hechshers": [
+  {
+   "name": "Amsterdam Rabbinate (joint Ashkenazi & Sephardi, NIK)",
+   "short_name": "Amsterdam Rabbinate",
+   "website": "https://www.nik.nl/tourists"
+  }
+ ],
+ "places": [
+  {
+   "name": "Machane Yehuda",
+   "address": "Albert Cuypstraat 165, Amsterdam",
+   "phone": "+31 20 421 2770",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt"
+   ],
+   "hechsher": "Amsterdam Rabbinate (joint Ashkenazi & Sephardi, NIK)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.nik.nl/tourists",
+     "kind": "agency",
+     "says": "NIK tourist page lists it under joint Amsterdam Ashkenazi & Sephardi rabbinical supervision: Israeli, meat",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Meat Me Kosher",
+   "address": "Kastelenstraat 65, 1083 CC Amsterdam",
+   "phone": "+31 20 354 17 44",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt"
+   ],
+   "hechsher": "Amsterdam Rabbinate (joint Ashkenazi & Sephardi, NIK)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.nik.nl/tourists",
+     "kind": "agency",
+     "says": "NIK tourist page lists it under joint Amsterdam Ashkenazi & Sephardi rabbinical supervision: grill",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Pizza & Co",
+   "address": "Kastelenstraat 105a, 1082 EB Amsterdam",
+   "phone": "+31 20 404 44 53",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "pizza",
+    "takeout"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Amsterdam Rabbinate (joint Ashkenazi & Sephardi, NIK)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.nik.nl/tourists",
+     "kind": "agency",
+     "says": "NIK tourist page lists it under joint Amsterdam Ashkenazi & Sephardi rabbinical supervision: pizzas, rogalach, borekasim; mostly take-away",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "La Biss",
+   "address": "Albert Cuypstraat 278, 1073 BR Amsterdam",
+   "phone": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "takeout"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Amsterdam Rabbinate (joint Ashkenazi & Sephardi, NIK)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.nik.nl/tourists",
+     "kind": "agency",
+     "says": "NIK tourist page lists it under joint Amsterdam Ashkenazi & Sephardi rabbinical supervision: Israeli street food",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Davids Corner & Bakery / Rimon Deli",
+   "address": "Kastelenstraat 111-A, Amsterdam",
+   "phone": "+31 20 671 98 81",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery",
+    "deli",
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Amsterdam Rabbinate (joint Ashkenazi & Sephardi, NIK)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.nik.nl/tourists",
+     "kind": "agency",
+     "says": "NIK tourist page lists it under joint Amsterdam Ashkenazi & Sephardi rabbinical supervision: kosher shop",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Kosher Point",
+   "address": "Albert Cuypstraat 276, 1073 BR Amsterdam",
+   "phone": "+31 20 786 5435",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Amsterdam Rabbinate (joint Ashkenazi & Sephardi, NIK)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.nik.nl/tourists",
+     "kind": "agency",
+     "says": "NIK tourist page lists it under joint Amsterdam Ashkenazi & Sephardi rabbinical supervision: kosher shop",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Mouwes",
+   "address": "Kastelenstraat 261, Amsterdam",
+   "phone": "+31 20 661 01 80",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "deli",
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Amsterdam Rabbinate (joint Ashkenazi & Sephardi, NIK)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.nik.nl/tourists",
+     "kind": "agency",
+     "says": "NIK tourist page lists it under joint Amsterdam Ashkenazi & Sephardi rabbinical supervision: kosher shop; also sells Jacobs Koshere Catering take-away",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": null
+  }
+ ],
+ "not_kosher_or_closed": [
+  {
+   "name": "Albert Heijn XL Gelderlandplein",
+   "address": "Gelderlandplein 46, 1082 KZ Amsterdam",
+   "reason": "Regular supermarket with a kosher section (NIK list); left out as in Vienna, Amsterdam has kosher shops",
+   "url": "https://www.nik.nl/tourists"
+  },
+  {
+   "name": "Jumbo Amstelveen Veenbrink",
+   "address": "Rembrandtweg 617-635, 1181 GV Amstelveen",
+   "reason": "Regular supermarket with a kosher section (NIK list); left out as in Vienna, Amsterdam has kosher shops",
+   "url": "https://www.nik.nl/tourists"
+  },
+  {
+   "name": "Jumbo Buitenveldertselaan",
+   "address": "Buitenveldertselaan 184, 1081 AC Amsterdam",
+   "reason": "Regular supermarket with a kosher section (NIK list); left out as in Vienna, Amsterdam has kosher shops",
+   "url": "https://www.nik.nl/tourists"
+  },
+  {
+   "name": "Jumbo Stadhouderskade",
+   "address": "Stadhouderskade 93, 1073 AV Amsterdam",
+   "reason": "Regular supermarket with a kosher section (NIK list); left out as in Vienna, Amsterdam has kosher shops",
+   "url": "https://www.nik.nl/tourists"
+  },
+  {
+   "name": "Jumbo Velu",
+   "address": "Kastelenstraat 70, 1083 CD Amsterdam",
+   "reason": "Regular supermarket with a kosher section (NIK list); left out as in Vienna, Amsterdam has kosher shops",
+   "url": "https://www.nik.nl/tourists"
+  },
+  {
+   "name": "Jacobs Koshere Catering",
+   "address": "",
+   "reason": "On the NIK list (meals for tourists, delivered to hotels) but no public address; call +31 20 644 78 00",
+   "url": "https://www.nik.nl/tourists"
+  },
+  {
+   "name": "Delft Students Mensa",
+   "address": "Koornmarkt 9, Delft",
+   "reason": "Student dining table, supervised by an observant student, reservation only; left out",
+   "url": "https://www.nik.nl/tourists"
+  }
+ ]
+}

@@ -167,6 +167,13 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   Re-running adds hechshers but never removes one: fix a changed hechsher by hand.
   Antwerp (2026-12-03): Machsike Hadass and Shomre Hadas publish no establishment list (product lists only; Shomre
   says call the office), so places are confirmed from their own sites (Rivis, Eighteen); the rest is 'likely'.
+  Amsterdam (2026-12-03): nik.nl/tourists is the agency list (joint Amsterdam Ashkenazi & Sephardi rabbinate) -> confirmed.
+  Switzerland (data/curated/zurich.json, "area" = all of CH): koscher.ch serves its data as JSON
+  (koscher.ch/assets/data-18-6/{restaurants,stores}.json, names the kashrut per restaurant) but it is a guide, so 'likely';
+  confirmed only from own site / certificate (Florentin, Kol Tuv, Ma'adan's 2026 IRG certificate).
+  Supermarket kosher sections are left out wherever the city has real kosher shops (Yidy, for Vienna).
+  A curated file may set "area": [s, n, w, e] when it covers more than one city.
+  kashrut.com/travel/Europe is a link list (mostly dead links); useful only as leads.
   Sources used 2026-12-03: Budapest = Chabad Hungary directory (chabadhungary.com/en/food/<id>/, names the supervisor);
   Vienna = IKG Wien Drink & Dine map (place list with lat/lng in the page's `:initial-places`, no supervisor per
   place: hechsher "IKG Wien list") + kosherwien.com (Komitee Kosher Wien); Krakow = kosherkrakow.com only

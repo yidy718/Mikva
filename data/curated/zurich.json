@@ -1,0 +1,388 @@
+{
+ "city": "Zürich",
+ "country": "Switzerland",
+ "checked": "2026-12-03",
+ "area": [
+  45.8,
+  47.85,
+  5.9,
+  10.5
+ ],
+ "hechshers": [
+  {
+   "name": "Israelitische Religionsgesellschaft Zürich",
+   "short_name": "IRG Zürich",
+   "website": "https://www.irgz.ch/"
+  },
+  {
+   "name": "Agudas Achim Zürich",
+   "short_name": "Agudas Achim",
+   "website": null
+  },
+  {
+   "name": "Rabbinat de Lausanne (CILV)",
+   "short_name": "Lausanne Rabbinate",
+   "website": "https://www.cilv.ch/"
+  },
+  {
+   "name": "Rabbi Mendel Naparstek (Lausanne)",
+   "short_name": "R' Naparstek",
+   "website": null
+  },
+  {
+   "name": "Chabad Geneva",
+   "short_name": "Chabad Geneva",
+   "website": null
+  }
+ ],
+ "places": [
+  {
+   "name": "Florentin",
+   "address": "Lavaterstrasse 33, 8002 Zürich",
+   "phone": "+41 44 280 50 05",
+   "website": "https://florentin.rest/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt"
+   ],
+   "hechsher": "Agudas Achim Zürich",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://florentin.rest/",
+     "kind": "own_site",
+     "says": "Glatt koscher unter der Aufsicht von Agudas Achim",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://koscher.ch/restaurants",
+     "kind": "secondary",
+     "says": "koscher.ch (Swiss kosher guide) lists it, kashrut: Agudas Achim Zürich",
+     "date": null
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Ma'adan Bakery",
+   "address": "Schimmelstrasse 1, 8003 Zürich",
+   "phone": "+41 44 762 40 60",
+   "website": "http://www.maadan.ch/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Israelitische Religionsgesellschaft Zürich",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.maadan.ch/temp/compressed_Koscherzertifikat-Maadan-Baeckerei-2026_page-0001.jpg",
+     "kind": "certificate",
+     "says": "Koscherzertifikat, Rabbinat der Israelit. Religionsgesellschaft Zürich (Rabbiner Chaim Moische Levy), valid to 31 Dec 2026",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://koscher.ch/stores",
+     "kind": "secondary",
+     "says": "koscher.ch (Swiss kosher guide) lists it, no supervisor given",
+     "date": null
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Kol Tuv",
+   "address": "Aemtlerstrasse 8, 8003 Zürich",
+   "phone": "+41 44 454 10 00",
+   "website": "https://www.koltuv.ch/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "butcher"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt"
+   ],
+   "hechsher": "Israelitische Religionsgesellschaft Zürich",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.koltuv.ch/",
+     "kind": "own_site",
+     "says": "Ausschliesslich glatt koscheres Fleisch unter der Aufsicht der Rabbinate Agudas Achim und der Israelitischen Religionsgesellschaft",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://koscher.ch/stores",
+     "kind": "secondary",
+     "says": "koscher.ch (Swiss kosher guide) lists it, no supervisor given",
+     "date": null
+    }
+   ],
+   "notes": "Under both Agudas Achim and IRG Zürich"
+  },
+  {
+   "name": "The Grill Cave",
+   "address": "Brandschenkesteig 12, 8002 Zürich",
+   "phone": null,
+   "website": "https://www.thegrillcave.co/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Israelitische Religionsgesellschaft Zürich",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://koscher.ch/restaurants",
+     "kind": "secondary",
+     "says": "koscher.ch (Swiss kosher guide) lists it, kashrut: IRG Zürich",
+     "date": null
+    }
+   ],
+   "notes": "Own site did not load on 2026-12-03"
+  },
+  {
+   "name": "Babi's Bagel",
+   "address": "Bederstrasse 102, 8002 Zürich",
+   "phone": "+41 43 222 46 59",
+   "website": "https://www.babisbagel.com/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe",
+    "bakery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://koscher.ch/restaurants",
+     "kind": "secondary",
+     "says": "koscher.ch (Swiss kosher guide) lists it, no supervisor given",
+     "date": null
+    },
+    {
+     "url": "https://www.babisbagel.com/",
+     "kind": "own_site",
+     "says": "Company name Koscher Bagel GmbH; no supervisor named",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Bistro Sikna",
+   "address": "Sallenbachstrasse 40, 8055 Zürich",
+   "phone": "+41 44 455 75 17",
+   "website": "https://www.sikna.ch/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://koscher.ch/restaurants",
+     "kind": "secondary",
+     "says": "koscher.ch (Swiss kosher guide) lists it, no supervisor given",
+     "date": null
+    },
+    {
+     "url": "https://www.sikna.ch/",
+     "kind": "own_site",
+     "says": "Cooks according to kosher rules; guests welcome; no supervisor named",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": "Bistro of the Sikna Jewish care centre, open to guests"
+  },
+  {
+   "name": "Koscher City",
+   "address": "Weststrasse 115, 8003 Zürich",
+   "phone": "+41 44 463 04 40",
+   "website": "http://www.koscher-city.ch/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://koscher.ch/stores",
+     "kind": "secondary",
+     "says": "koscher.ch (Swiss kosher guide) lists it, no supervisor given",
+     "date": null
+    },
+    {
+     "url": "http://www.koscher-city.ch/en/",
+     "kind": "own_site",
+     "says": "The largest kosher food supermarket of Switzerland; no supervisor named",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Le Shuk",
+   "address": "Waffenplatzstrasse 53, 8002 Zürich",
+   "phone": "+41 44 201 11 22",
+   "website": "https://leshuk.ch",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://koscher.ch/stores",
+     "kind": "secondary",
+     "says": "koscher.ch (Swiss kosher guide) lists it, no supervisor given",
+     "date": null
+    }
+   ],
+   "notes": "Own site did not load on 2026-12-03"
+  },
+  {
+   "name": "CILV restaurant",
+   "address": "Avenue Georgette 3, 1003 Lausanne",
+   "phone": "+41 21 341 72 42",
+   "website": "https://www.cilv.ch/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Rabbinat de Lausanne (CILV)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://koscher.ch/restaurants",
+     "kind": "secondary",
+     "says": "koscher.ch (Swiss kosher guide) lists it, kashrut: Lausanne Rabbinate",
+     "date": null
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Happy Chicken",
+   "address": "Rue du Petit-Chêne 28, 1003 Lausanne",
+   "phone": "+41 21 312 52 18",
+   "website": "https://happy-chicken.ch/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Rabbi Mendel Naparstek (Lausanne)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://koscher.ch/restaurants",
+     "kind": "secondary",
+     "says": "koscher.ch (Swiss kosher guide) lists it, kashrut: R' Mendel Naparstek",
+     "date": null
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Moishi Falafel",
+   "address": "Route de Malagnou 27, 1208 Genève",
+   "phone": "+41 77 985 56 69",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Chabad Geneva",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://koscher.ch/restaurants",
+     "kind": "secondary",
+     "says": "koscher.ch (Swiss kosher guide) lists it, kashrut: Chabad Geneva",
+     "date": null
+    }
+   ],
+   "notes": null
+  }
+ ],
+ "not_kosher_or_closed": [
+  {
+   "name": "Coop Sihlcity",
+   "address": "Kalanderplatz 1, 8045 Zürich",
+   "reason": "Regular supermarket, some branches have a kosher section (koscher.ch); left out as in Vienna",
+   "url": "https://koscher.ch/stores"
+  },
+  {
+   "name": "Coop Manessehof",
+   "address": "Üetlibergstrasse 20, 8045 Zürich",
+   "reason": "Regular supermarket, some branches have a kosher section (koscher.ch); left out as in Vienna",
+   "url": "https://koscher.ch/stores"
+  },
+  {
+   "name": "Coop St. Annahof",
+   "address": "Bahnhofstrasse 57, 8001 Zürich",
+   "reason": "Regular supermarket, some branches have a kosher section (koscher.ch); left out as in Vienna",
+   "url": "https://koscher.ch/stores"
+  },
+  {
+   "name": "Oineg Shabbes",
+   "address": "",
+   "reason": "Delivery service and seasonal pop-ups, no fixed shop",
+   "url": "https://koscher.ch/stores"
+  },
+  {
+   "name": "Cholowiss AG",
+   "address": "Brandschenkestrasse 105, 8002 Zürich",
+   "reason": "No website; looks like a distributor, not a shop; left out",
+   "url": "https://koscher.ch/stores"
+  }
+ ]
+}

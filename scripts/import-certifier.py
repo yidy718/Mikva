@@ -748,7 +748,8 @@ def main():
                                                 "region": d["city"], "sort": 70}], "return=representation")
             hechsher_ids[h["name"]] = row[0]["id"] if row else None
         lat, lon = geocode(f"{d['city']}, {d['country']}", "")
-        A = {"label": f"Researched list: {d['city']}", "area": (lat - 0.35, lat + 0.35, lon - 0.5, lon + 0.5),
+        A = {"label": f"Researched list: {d['city']}",   # "area": [s, n, w, e] in the file for a list wider than one city
+             "area": tuple(d["area"]) if d.get("area") else (lat - 0.35, lat + 0.35, lon - 0.5, lon + 0.5),
              "geocode_hint": f"{d['city']}, {d['country']}"}
         hid, withdrawn = None, []
         for x in listed:
