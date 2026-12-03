@@ -31,6 +31,8 @@ import { VerifyButton } from '@/components/community/VerifyButton'
 import { QASection } from '@/components/community/QASection'
 import { useQuery, useQueryClient } from '@tanstack/react-query'
 import { useMikvah } from '@/lib/hooks/useMikvahs'
+import { MensMikvahSection } from '@/components/mikvah/MensMikvahSection'
+import { MikvahForPicker } from '@/components/mikvah/MikvahForPicker'
 import { useHechshers } from '@/lib/hooks/useHechshers'
 import { CertifiedBy } from '@/components/food/CertifiedBy'
 import { CATEGORY_ICON, kindLabelKey } from '@/lib/place-categories'
@@ -195,6 +197,8 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
           {full ? <BuildingPhoto key={full.id} place={full} onAddPhoto={() => setShowAddPhoto(true)} />
             : <div className="h-44 sm:h-52 rounded-xl bg-muted animate-pulse" />}
           <PlaceActions place={mikvah} />
+          {/* a men's mikvah is part of the shul: shown and filled in here */}
+          {category === 'shul' && full && <MensMikvahSection key={`mens-mikvah-${full.id}`} place={full} />}
           {/* Basic Information */}
           <Card>
             <CardContent className="pt-6">
@@ -251,6 +255,7 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
                     <Badge variant="outline">
                       {getMikvahTypeLabel(mikvah.mikvah_type || 'unknown')}
                     </Badge>
+                    {(mikvah.mikvah_type || 'unknown') === 'unknown' && <MikvahForPicker placeId={mikvah.id} />}
                   </div>
                 </div>
                 )}

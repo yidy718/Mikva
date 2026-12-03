@@ -29,10 +29,19 @@ export const FOOD_KINDS = ['restaurant', 'takeout', 'pizza', 'cafe', 'deli', 'ba
 const FOOD_SHOPS = new Set(['bakery', 'butcher', 'grocery'])
 export const NUSACHS = ['ashkenaz', 'sefard', 'edot_hamizrach', 'chabad', 'other'] as const
 
-type Kindable = { category?: PlaceCategory | null; mikvah_type?: string | null; food_types?: string[] | null; kosher_tags?: string[] | null; nusach?: string | null }
+type Kindable = { category?: PlaceCategory | null; as_mikvah?: boolean; mikvah_type?: string | null; food_types?: string[] | null; kosher_tags?: string[] | null; nusach?: string | null }
+
+/**
+ * The tab a place shows in. A shul with a men's mikvah also shows in the mikvah tab,
+ * as a men's mikvah (the map page marks those copies with as_mikvah).
+ */
+export function mapCategory(p: Kindable): PlaceCategory {
+  return p.as_mikvah ? 'mikvah' : p.category || 'mikvah'
+}
 
 /** One kind per place: mikvah type / first food type / nusach. */
 export function placeKind(p: Kindable): string {
+  if (p.as_mikvah) return 'men_only'
   const cat = p.category || 'mikvah'
   if (cat === 'food') return p.kosher_tags?.includes('kosher_section') ? 'kosher_section' : p.food_types?.[0] || 'restaurant'
   if (cat === 'shul') return p.nusach || 'unknown'
@@ -56,4 +65,14 @@ export function kindColor(cat: PlaceCategory, kind: string): [string, string] {
   if (cat === 'food') return kind === 'kosher_section' ? ['#94a3b8', '#64748b'] : FOOD_SHOPS.has(kind) ? ['#22c55e', '#15803d'] : ['#fb923c', '#ea580c']
   if (cat === 'shul') return kind === 'unknown' ? ['#a5b4fc', '#6366f1'] : ['#6366f1', '#4338ca']
   return MIKVAH_TYPE_COLOR[isMikvahType(kind) ? kind : 'unknown']
+}
+
+// Mikvah tab: Women / Men switch. Ones that serve both show in both. Not yet classified ones show under
+// Women (most are women's mikvahs) but never under Men (Yidy 2026-12-03).
+export const MIKVAH_FOR = ['all', 'women', 'men'] as const
+export type MikvahFor = (typeof MIKVAH_FOR)[number]
+export function servesFor(kind: string, f: MikvahFor): boolean {
+  if (f === 'all' || kind === 'separate_hours' || kind === 'family') return true
+  if (f === 'women') return kind === 'women_only' || kind === 'unknown'
+  return kind === 'men_only'
 }

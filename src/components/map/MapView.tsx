@@ -18,7 +18,7 @@ import { useRouter } from 'next/navigation'
 import { toast } from 'sonner'
 import { Flame, MapPin, SearchX } from 'lucide-react'
 import { calculateDistance } from '@/lib/utils'
-import { CATEGORY_LABEL_KEY, kindColor, kindLabelKey, kindsFor, placeKind } from '@/lib/place-categories'
+import { CATEGORY_LABEL_KEY, MIKVAH_FOR, kindColor, kindLabelKey, kindsFor, placeKind, servesFor, type MikvahFor } from '@/lib/place-categories'
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select'
 import type { Mikvah } from '@/lib/types'
 import type { PlaceCategory } from '@/lib/supabase/database.types'
@@ -101,7 +101,23 @@ export function MapView({
     () => ({ ...filters, acceptedHechshers: category === 'food' ? myHechshers : [] }),
     [filters, category, myHechshers]
   )
-  const { filteredMikvahs } = useMapFiltering({ mikvahs, filters: activeFilters })
+  // Mikvah tab: Women / Men / All, remembered on this device
+  const [mikvahFor, setMikvahForState] = useState<MikvahFor>('all')
+  useEffect(() => {
+    try {
+      const v = localStorage.getItem('mk-mikvah-for')
+      if (v && (MIKVAH_FOR as readonly string[]).includes(v)) setMikvahForState(v as MikvahFor)
+    } catch { /* private mode */ }
+  }, [])
+  const setMikvahFor = (f: MikvahFor) => {
+    setMikvahForState(f)
+    try { localStorage.setItem('mk-mikvah-for', f) } catch { /* private mode */ }
+  }
+  const tabPlaces = useMemo(
+    () => (category === 'mikvah' && mikvahFor !== 'all' ? mikvahs.filter(m => servesFor(placeKind(m), mikvahFor)) : mikvahs),
+    [category, mikvahFor, mikvahs]
+  )
+  const { filteredMikvahs } = useMapFiltering({ mikvahs: tabPlaces, filters: activeFilters })
   const { clusters, handleClusterClick, refreshClusters } = useMapClustering({
     mikvahs: filteredMikvahs,
     viewState,
@@ -393,7 +409,32 @@ export function MapView({
               </SelectContent>
             </Select>
           )}
-          {kindsFor(category).filter(kind => kindCounts[kind] > 0).map(kind => {
+          {category === 'mikvah' && (
+            <div role="radiogroup" aria-label={t('mikvahFor.label')} className="order-first shrink-0 inline-flex rounded-full border bg-card/95 backdrop-blur p-0.5 shadow-sm">
+              {MIKVAH_FOR.map(f => (
+                <button
+                  key={f}
+                  type="button"
+                  role="radio"
+                  aria-checked={mikvahFor === f}
+                  onClick={() => setMikvahFor(f)}
+                  className={`rounded-full px-3 min-h-[40px] text-xs font-semibold inline-flex items-center gap-1.5 transition ${
+                    mikvahFor === f ? 'bg-primary text-primary-foreground shadow' : 'text-foreground'
+                  }`}
+                >
+                  {f !== 'all' && (
+                    <span
+                      className="h-2.5 w-2.5 rounded-full border border-white/70"
+                      style={{ background: kindColor('mikvah', f === 'women' ? 'women_only' : 'men_only')[1] }}
+                      aria-hidden="true"
+                    />
+                  )}
+                  {t(`mikvahFor.${f}`)}
+                </button>
+              ))}
+            </div>
+          )}
+          {category !== 'mikvah' && kindsFor(category).filter(kind => kindCounts[kind] > 0).map(kind => {
             const active = filters.types.length === 0 || filters.types.includes(kind)
             return (
               <button

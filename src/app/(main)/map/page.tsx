@@ -56,6 +56,14 @@ export default function MapPage() {
   const shul = usePlaces('shul')
   const byTab = { mikvah, food, shul }
   const active = byTab[category]
+  // the mikvah tab also shows shuls that have a men's mikvah (it is part of the shul, not its own place)
+  const mikvahTab = useMemo(
+    () => [
+      ...(mikvah.data || []),
+      ...(shul.data || []).filter(s => s.mens_mikvah).map(s => ({ ...s, as_mikvah: true })),
+    ],
+    [mikvah.data, shul.data]
+  )
   const all = useMemo(
     () => [...(mikvah.data || []), ...(food.data || []), ...(shul.data || [])],
     [mikvah.data, food.data, shul.data]
@@ -75,7 +83,7 @@ export default function MapPage() {
   return (
     <div className="h-[calc(100dvh-4rem-1px)] w-full overflow-hidden">
       <MapView
-        mikvahs={active.data || []}
+        mikvahs={category === 'mikvah' ? mikvahTab : active.data || []}
         category={category}
         onCategoryChange={changeCategory}
         searchPlaces={all}

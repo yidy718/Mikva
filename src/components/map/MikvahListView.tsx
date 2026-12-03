@@ -1,12 +1,12 @@
 'use client'
 
-import { CATEGORY_ICON, kindLabelKey, placeKind } from '@/lib/place-categories'
+import { CATEGORY_ICON, kindLabelKey, mapCategory, placeKind } from '@/lib/place-categories'
 import React, { useEffect, useState, useCallback } from 'react'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { MapPin, Phone, Clock, Users } from 'lucide-react'
-import { Mikvah } from '@/lib/supabase/database.types'
+import type { Mikvah } from '@/lib/types'
 import { useTranslation } from 'react-i18next'
 import { createClient } from '@/lib/supabase/client'
 import { StarRating } from '@/components/ui/star-rating'
@@ -146,8 +146,8 @@ export function MikvahListView({ mikvahs, onMikvahSelect, selectedMikvahId, isLo
               {/* Type and Distance */}
               <div className="flex items-center justify-between pt-1">
                 <Badge variant="outline" className="text-xs">
-                  {(() => { const Icon = mikvah.category && mikvah.category !== 'mikvah' ? CATEGORY_ICON[mikvah.category] : Users; return <Icon className="h-3 w-3 me-1" /> })()}
-                  {t(kindLabelKey(mikvah.category || 'mikvah', placeKind(mikvah)))}
+                  {(() => { const c = mapCategory(mikvah); const Icon = c !== 'mikvah' ? CATEGORY_ICON[c] : Users; return <Icon className="h-3 w-3 me-1" /> })()}
+                  {mikvah.as_mikvah ? t('mensMikvah.atShul') : t(kindLabelKey(mapCategory(mikvah), placeKind(mikvah)))}
                 </Badge>
 
                 {mikvah.distance && (

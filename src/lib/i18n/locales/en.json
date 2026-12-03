@@ -642,5 +642,39 @@
     "iosHow": "In Safari, tap Share, then “Add to Home Screen”.",
     "install": "Install",
     "notNow": "Not now"
+  },
+  "mensMikvah": {
+    "title": "Men's mikvah",
+    "atShul": "Men's mikvah (at a shul)",
+    "has": "This shul has a men's mikvah.",
+    "hasNot": "No men's mikvah here.",
+    "ask": "Does this shul have a men's mikvah?",
+    "yes": "Yes",
+    "no": "No",
+    "edit": "Edit",
+    "save": "Save",
+    "remove": "No mikvah here",
+    "when": "When is it open?",
+    "notes": "Notes",
+    "notesPlaceholder": "Hours, price, how to get in",
+    "whenOpts": {
+      "weekday_mornings": "Weekday mornings",
+      "shabbat_morning": "Shabbat morning",
+      "erev_shabbat": "Erev Shabbat",
+      "erev_yom_tov": "Erev Yom Tov",
+      "by_arrangement": "By arrangement"
+    },
+    "saved": "Saved. Thank you!",
+    "loginToEdit": "Log in to add this",
+    "failed": "Could not save. Try again.",
+    "tooMany": "That's a lot of changes for today. Try again tomorrow."
+  },
+  "mikvahFor": {
+    "label": "Who it's for",
+    "all": "All",
+    "women": "Women",
+    "men": "Men",
+    "both": "Both (separate hours)",
+    "ask": "Who is this mikvah for? Tell us:"
   }
 }

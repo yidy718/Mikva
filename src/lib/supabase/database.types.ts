@@ -45,6 +45,9 @@ export interface Database {
           hechsher_ids: string[]
           hechsher_other: string | null
           nusach: string | null
+          mens_mikvah: boolean | null // a shul with a men's mikvah (null = nobody said)
+          mens_mikvah_when: string[] // weekday_mornings, shabbat_morning, erev_shabbat, erev_yom_tov, by_arrangement
+          mens_mikvah_notes: string | null
           source: string // 'user', 'osm', or a kashrus agency key such as 'mk' (src/lib/certifiers.ts)
           external_id: string | null
           website: string | null
@@ -78,6 +81,9 @@ export interface Database {
           hechsher_ids?: string[]
           hechsher_other?: string | null
           nusach?: string | null
+          mens_mikvah?: boolean | null // a shul with a men's mikvah (null = nobody said)
+          mens_mikvah_when?: string[] // weekday_mornings, shabbat_morning, erev_shabbat, erev_yom_tov, by_arrangement
+          mens_mikvah_notes?: string | null
         }
         Update: {
           id?: string
@@ -106,6 +112,9 @@ export interface Database {
           hechsher_ids?: string[]
           hechsher_other?: string | null
           nusach?: string | null
+          mens_mikvah?: boolean | null // a shul with a men's mikvah (null = nobody said)
+          mens_mikvah_when?: string[] // weekday_mornings, shabbat_morning, erev_shabbat, erev_yom_tov, by_arrangement
+          mens_mikvah_notes?: string | null
         }
       }
       hechshers: {
@@ -351,6 +360,14 @@ export interface Database {
       }
     }
     Functions: {
+      set_mens_mikvah: {
+        Args: { p_place: string; p_has: boolean; p_when?: string[]; p_notes?: string | null }
+        Returns: undefined
+      }
+      set_mikvah_for: {
+        Args: { p_place: string; p_type: 'women_only' | 'men_only' | 'separate_hours' }
+        Returns: undefined
+      }
       links_near: {
         Args: { p_lat: number; p_lng: number }
         Returns: Database['public']['Tables']['community_links']['Row'][]

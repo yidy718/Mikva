@@ -1,7 +1,8 @@
 import { Database } from '@/lib/supabase/database.types'
 
 // Database table types
-export type Mikvah = Database['public']['Tables']['places']['Row']
+// as_mikvah: set only on the map, on a shul copied into the mikvah tab because it has a men's mikvah
+export type Mikvah = Database['public']['Tables']['places']['Row'] & { as_mikvah?: boolean }
 export type MikvahInsert = Database['public']['Tables']['places']['Insert']
 export type MikvahUpdate = Database['public']['Tables']['places']['Update']
 

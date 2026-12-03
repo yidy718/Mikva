@@ -4,7 +4,7 @@ import { Marker, Popup } from 'react-map-gl'
 import { MikvahMarker, ClusterMarker } from './MikvahMarker'
 import type { Mikvah } from '@/lib/types'
 import type { PlaceCategory } from '@/lib/supabase/database.types'
-import { placeKind } from '@/lib/place-categories'
+import { mapCategory, placeKind } from '@/lib/place-categories'
 
 interface MapMarkersProps {
   category?: PlaceCategory
@@ -77,7 +77,7 @@ export function MapMarkers({
             >
               <MikvahMarker
                 type={placeKind(mikvah)}
-                category={mikvah.category || category}
+                category={mapCategory(mikvah) || category}
                 isSelected={isSelected}
                 isHovered={isHovered}
               />
