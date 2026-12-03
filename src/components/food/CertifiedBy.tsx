@@ -45,7 +45,10 @@ export function CertifiedBy({ place }: { place: Mikvah }) {
       {shown.map(s => {
         const cur = s.source === 'curated' ? ((s.details || {}) as CuratedDetails) : null
         const host = s.url ? new URL(s.url).hostname.replace(/^www\./, '') : ''
-        const c = cur ? { label: cur.hechsher_short || cur.hechsher || '?', site: host } : CERTIFIERS[s.source]
+        // an agency's list can name another hechsher for some places (Consistoire: regional rabbinates)
+        const short = ((s.details || {}) as CuratedDetails).hechsher_short
+        const c = cur ? { label: cur.hechsher_short || cur.hechsher || '?', site: host }
+          : { ...CERTIFIERS[s.source], label: short || CERTIFIERS[s.source].label }
         const unconfirmed = cur?.confidence === 'likely'
         const seen = new Date(s.seen_at)
         const stale = Date.now() - seen.getTime() > STALE_DAYS * 86400000

@@ -138,6 +138,12 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   Kehilla Kosher's domain is parked: LA = RCC.
   Geocoding: US addresses go to the US Census geocoder first (exact house numbers), else Photon. Photon put
   "8670 W. Pico Blvd." 10 km away; 102 Florida pins (orb/km) were moved to Census results on 2026-12-03.
+  `bdp` (Consistoire / Beth Din de Paris: consistoire.org/commerces loads /getJson?f=_commerce - all of France with
+  lat/long and halavi/bassari/parve, take-away, Shabbat-formula and Pesach flags. id_region 1 (Région Parisienne) =
+  Beth Din de Paris; other regions get the hechsher "Consistoire - rabbinat régional" (an agency entry may list extra
+  `hechshers` and an adapter may set `hechsher_name` per place; `details.hechsher_short` is what the Certified-by box
+  shows). Nursing homes, hotels and DOM-TOM left out. Paris's other certifiers (Beth Din Loubavitch, Rav Rottenberg)
+  have no reachable list.
   Montreal checked 2026-12-03: no other agency publishes a list. Adapters may set `food_types`, `kosher_tags` and
   `kosher_section` themselves (COR: chain supermarkets with a COR department = kosher section).
   Run monthly with `--refetch`; always `--dry-run` first after code changes. A new agency also needs its hechsher in

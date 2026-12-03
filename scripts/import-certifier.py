@@ -492,6 +492,50 @@ def fetch_rcc(cache):
     return out
 
 
+# ---------- Consistoire (Beth Din de Paris + regional rabbinates of the French Consistoire) ----------
+BDP_PAGE = "https://www.consistoire.org/commerces/"
+BDP_KIND = {"restaurant": ["restaurant"], "boucherie": ["butcher"], "traiteur": ["caterer"], "patisserie": ["bakery"],
+            "boutique": ["deli", "takeout"]}
+BDP_REGIONAL = "Consistoire - rabbinat régional"
+
+
+def fetch_bdp(cache):
+    """consistoire.org/commerces: the page's Vue app loads /getJson?f=_commerce, every business in France with
+    lat/long and flags (halavi / bassari / parve, vente_emporter, formule_chabbat, ouvert_pessah, salon_de_the).
+    Région Parisienne (id_region 1) = Beth Din de Paris; other regions = that region's Consistoire rabbinate."""
+    rows = json.loads(http("https://www.consistoire.org/getJson?f=_commerce"))
+    (cache / "commerce.json").write_text(json.dumps(rows, ensure_ascii=False))
+    out = []
+    on = lambda r, k: str(r.get(k) or "0") == "1"
+    for r in rows:
+        name = re.sub(r"\s+", " ", (r.get("nom") or "").strip())
+        if name.isupper(): name = name.title()
+        kind = r.get("type") or ""
+        ft = list(BDP_KIND.get(kind, ["restaurant"]))
+        if kind == "restaurant":
+            ft = [k for k in food_types(name) if any(re.search(rx, name, re.I) for rx, _ in KINDS)] or ft
+            if on(r, "vente_emporter") and "takeout" not in ft: ft.append("takeout")
+        if kind == "patisserie" and on(r, "salon_de_the"): ft.append("cafe")
+        kt = ", ".join(w for k, w in (("bassari", "meat"), ("halavi", "dairy"), ("parve", "pareve")) if on(r, k))
+        if kind == "boucherie" and not kt: kt = "meat"
+        paris = r.get("id_region") == "1"
+        addr = ", ".join(x for x in ((r.get("adresse") or "").strip(), f"{r.get('code_postal', '')} {(r.get('ville') or '').title()}".strip()) if x)
+        site = (r.get("detail") or "").strip()
+        out.append({
+            "agency_id": f"{norm_name(name)[:30]}-{r.get('code_postal', '')}-{norm_name(r.get('adresse'))[:20]}", "url": BDP_PAGE,
+            "name": name, "address": addr, "phone": (r.get("tel") or "").strip(),
+            "website": (site if site.startswith("http") else "https://" + site) if re.match(r"(https?://|www\.)", site) else None,
+            "lat": float(r["latitude"]) if r.get("latitude") else None, "lon": float(r["longitude"]) if r.get("longitude") else None,
+            "business_type": {"maison": "nursing home", "hotel": "hotel", "vaisselle": "skipped heading: dish rental"}.get(kind, r.get("lbl_type") or kind),
+            "kashrus_type": kt, "certificate": None, "food_types": ft, "kosher_section": False,
+            "hechsher_name": None if paris else BDP_REGIONAL,
+            "details": {k: True for k in ("formule_chabbat", "ouvert_pessah", "livraison") if on(r, k)} |
+                       ({} if paris else {"hechsher_short": "Consistoire (rabbinat régional)"}),
+        })
+    print(f"  bdp: {len(out)} listed businesses", flush=True)
+    return out
+
+
 # ---------- researched lists (cities without an agency list: Budapest, Vienna, Krakow, ...) ----------
 CURATED_DIR = Path(__file__).resolve().parent.parent / "data" / "curated"
 
@@ -530,6 +574,9 @@ AGENCIES = {
             "area": (49.8, 58.8, -8.2, 1.8), "geocode_hint": "Manchester, United Kingdom"},
     "rcc": {"fetch": fetch_rcc, "label": "RCC (Rabbinical Council of California)", "hechsher_name": "Rabbinical Council of California",
             "area": (32.4, 36.5, -121.0, -114.0), "geocode_hint": "California, USA"},   # Southern California
+    "bdp": {"fetch": fetch_bdp, "label": "Beth Din de Paris (Consistoire)", "hechsher_name": "Beth Din de Paris",
+            "hechshers": {BDP_REGIONAL: "Consistoire"}, "region": "France",
+            "area": (41.0, 51.5, -5.5, 10.0), "geocode_hint": "France"},   # mainland France (DOM-TOM left out)
     "klbd": {"fetch": fetch_klbd, "label": "KLBD (London Beth Din)", "hechsher_name": "London Beth Din",
              "area": (49.8, 58.8, -8.2, 1.8), "geocode_hint": "United Kingdom"},
     "ksr": {"fetch": fetch_ksr, "label": "KSR (Grand Rabbinat du Québec)",
@@ -715,6 +762,12 @@ def main():
         hid = db(f"hechshers?select=id&name=eq.{urllib.parse.quote(A['hechsher_name'])}")
         if not hid: sys.exit(f"hechsher {A['hechsher_name']!r} not in the hechshers table")
         hid = hid[0]["id"]
+        for name, short in A.get("hechshers", {}).items():
+            row = db(f"hechshers?select=id&name=eq.{urllib.parse.quote(name)}")
+            if not row and not DRY:
+                row = db("hechshers", "POST", [{"name": name, "short_name": short, "region": A.get("region"), "sort": 70}],
+                         "return=representation")
+            hechsher_ids[name] = row[0]["id"] if row else None
         report_extra = []
     (cache / "listed.json").write_text(json.dumps(listed, ensure_ascii=False, indent=1))
     s, n, w, e = A["area"]
@@ -765,7 +818,7 @@ def main():
         ft = x.get("food_types") or food_types(x["business_type"], x["name"])
         section = x.get("kosher_section", "@" in x["name"] or "counter" in x["business_type"].lower())
         tags = x.get("kosher_tags") or []
-        place_hid = hechsher_ids.get(x.get("hechsher_name")) if curated else hid
+        place_hid = hechsher_ids.get(x.get("hechsher_name")) or (None if curated else hid)
         verified = x.get("confidence", "confirmed") == "confirmed"   # researched "likely" places: listed, not verified
         md = x.get("meat_dairy") or meat_dairy(x["kashrus_type"]) or meat_dairy(" , ".join(re.findall(r"\b(meat|dairy|parve|pareve|fish)\b", (x["business_type"] + " " + x["name"]).lower())))
         if match:
