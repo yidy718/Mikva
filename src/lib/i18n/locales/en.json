@@ -543,7 +543,9 @@
       "search": "Search",
       "myLocation": "Use my location",
       "noLocation": "Could not get your location"
-    }
+    },
+    "pickHint": "Shabbat from the pin. Move the map until the pin is where you are staying.",
+    "go": "Show Shabbat"
   },
   "claims": {
     "iRun": "I run this place",

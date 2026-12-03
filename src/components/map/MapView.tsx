@@ -16,7 +16,7 @@ import { useMyHechshers } from '@/lib/hooks/useMyHechshers'
 import { MyHechshersButton } from '@/components/food/MyHechshersButton'
 import { useRouter } from 'next/navigation'
 import { toast } from 'sonner'
-import { Flame } from 'lucide-react'
+import { Flame, MapPin } from 'lucide-react'
 import { CATEGORY_LABEL_KEY, kindColor, kindLabelKey, kindsFor, placeKind } from '@/lib/place-categories'
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select'
 import type { Mikvah } from '@/lib/types'
@@ -183,6 +183,7 @@ export function MapView({
 
   // a link to one place: go to it and open its window (once, when the places have loaded)
   const openedRef = useRef<string | null>(null)
+  const [shabbatPick, setShabbatPick] = useState(false) // choosing the point for "Shabbat here"
   useEffect(() => {
     if (!openPlaceId || openedRef.current === openPlaceId) return
     const m = (searchPlaces || mikvahs).find(x => x.id === openPlaceId)
@@ -286,8 +287,7 @@ export function MapView({
             type="button"
             onClick={() => {
               if (viewState.zoom < 9) { toast(t('shabbat.zoomIn')); return }
-              const { latitude: lat, longitude: lng, zoom } = viewState
-              router.push(`/shabbat?lat=${lat.toFixed(5)}&lng=${lng.toFixed(5)}&z=${Math.round(zoom)}`)
+              setShabbatPick(true)
             }}
             className="shrink-0 inline-flex items-center gap-1.5 rounded-full border bg-card/95 backdrop-blur px-3 py-1.5 text-xs font-medium shadow-sm"
           >
@@ -370,6 +370,37 @@ export function MapView({
             onPopupClose={() => setSelectedMikvah(null)}
           />
         </Map>
+
+        {/* "Shabbat here": a pin fixed at the map's center marks the point the Shabbat page measures walking from */}
+        {shabbatPick && (
+          <>
+            <div className="absolute left-1/2 top-1/2 z-10 -translate-x-1/2 -translate-y-full pointer-events-none" aria-hidden="true">
+              <MapPin className="h-10 w-10 text-red-600 fill-red-200 drop-shadow-lg" />
+            </div>
+            <div className="absolute left-2 right-2 bottom-20 sm:left-1/2 sm:right-auto sm:-translate-x-1/2 sm:w-96 z-20 rounded-xl border bg-card/95 backdrop-blur shadow-lg p-3 space-y-2">
+              <p className="text-sm flex items-start gap-1.5">
+                <Flame className="h-4 w-4 mt-0.5 text-amber-600 shrink-0" aria-hidden="true" />
+                {t('shabbat.pickHint')}
+              </p>
+              <div className="flex gap-2">
+                <button
+                  type="button"
+                  onClick={() => {
+                    if (viewState.zoom < 9) { toast(t('shabbat.zoomIn')); return }
+                    const { latitude: lat, longitude: lng, zoom } = viewState
+                    router.push(`/shabbat?lat=${lat.toFixed(5)}&lng=${lng.toFixed(5)}&z=${Math.round(zoom)}`)
+                  }}
+                  className="flex-1 rounded-lg bg-primary text-primary-foreground px-3 py-2 text-sm font-medium"
+                >
+                  {t('shabbat.go')}
+                </button>
+                <button type="button" onClick={() => setShabbatPick(false)} className="rounded-lg border px-3 py-2 text-sm">
+                  {t('common.cancel')}
+                </button>
+              </div>
+            </div>
+          </>
+        )}
 
         {/* Loading Overlay */}
         {isLoading && (
