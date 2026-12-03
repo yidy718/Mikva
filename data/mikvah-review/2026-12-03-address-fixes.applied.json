@@ -1,0 +1,220 @@
+[
+ {
+  "id": "c8ce5076-1914-445d-ac4f-3994f03447f4",
+  "why": "26 Lampard Grove is the Stamford Hill Beth Hamedrash (a shul); mikvah directories give 25 Margaret Road, N16 6UX",
+  "before": {
+   "address": "26 Lampard Grove, Hackney, London, N16 6XB, United Kingdom",
+   "latitude": 51.5670557,
+   "longitude": -0.0708001
+  },
+  "after": {
+   "address": "25 Margaret Road, London N16 6UX, United Kingdom",
+   "latitude": 51.5667727,
+   "longitude": -0.0713872
+  }
+ },
+ {
+  "id": "6d705873-9eff-4fd4-bef0-9dc1d113f070",
+  "why": "name_en 'Hayim Weizmann' was a street label; it is Mikveh Dolev, Nahal Dolev 30",
+  "before": {
+   "name_en": "Mikvah, Hayim Weizmann"
+  },
+  "after": {
+   "name_en": "Mikvah Dolev, Beit Shemesh"
+  }
+ },
+ {
+  "id": "7e73d197-c598-4be1-876d-66a09438546e",
+  "why": "OSM gave 'Katlav, Palestine' and a neighbourhood label as the name; it is the Beit Aryeh mikvah (ministry: Beit Aryeh, by appointment 2 days ahead)",
+  "before": {
+   "name_en": "Mikvah, שלב א",
+   "address": "Katlav, Palestine"
+  },
+  "after": {
+   "name_en": "Mikvah, Beit Aryeh",
+   "address": "Beit Aryeh-Ofarim"
+  }
+ },
+ {
+  "id": "320a902e-593c-402e-a264-29424452791f",
+  "why": "address said Palestine",
+  "before": {
+   "address": "HaRimon, Palestine"
+  },
+  "after": {
+   "address": "HaRimon, Ofarim, Beit Aryeh-Ofarim"
+  }
+ },
+ {
+  "id": "17d887dc-2094-4b8d-8de5-e0a4bb0e77b6",
+  "why": "address said Palestine; the ministry calls it the Talmon mikvah on Birkat HaBanim",
+  "before": {
+   "address": "Birkat Habanim, Palestine"
+  },
+  "after": {
+   "address": "Birkat HaBanim, Horesh Yaron, Talmon"
+  }
+ },
+ {
+  "id": "18e7d6ac-5c13-46c1-85f4-26313c482445",
+  "why": "address said Palestine",
+  "before": {
+   "address": "Derech Amichay, Palestine"
+  },
+  "after": {
+   "address": "Derech Amichay, Givat Harel"
+  }
+ },
+ {
+  "id": "25e0d833-4fba-417d-a098-0c51421619e8",
+  "why": "address '60, Palestine'; the point is in Oz Tsion",
+  "before": {
+   "name_en": "Ritual Bath",
+   "address": "60, Palestine"
+  },
+  "after": {
+   "name_en": "Mikvah, Oz Tsion",
+   "address": "Oz Tsion, Mateh Binyamin"
+  }
+ },
+ {
+  "id": "ed6bee41-c193-4b33-8acc-de7a49c118e5",
+  "why": "ministry (Maayan Tamar): Balfour 4, Barnea",
+  "before": {
+   "address": "2 אברהם בלסבלג, אשקלון",
+   "latitude": 31.6879188,
+   "longitude": 34.5761978
+  },
+  "after": {
+   "address": "בלפור 4, ברנע, אשקלון",
+   "latitude": 31.6872223,
+   "longitude": 34.5759207
+  }
+ },
+ {
+  "id": "39f7d6e3-a781-495a-82e2-4c1b48800668",
+  "why": "ministry and listings: HaRakefet 42, not HaNurit 55",
+  "before": {
+   "address": "HaNurit 55, Beit Shemesh, Israel"
+  },
+  "after": {
+   "address": "HaRakefet 42, Beit Shemesh, Israel"
+  }
+ },
+ {
+  "id": "801d8883-98be-4de0-9ff2-3efbbe3cb900",
+  "why": "ministry: Holtzberg 5",
+  "before": {
+   "address": "4 שמחה הולצברג, גבעת שמואל"
+  },
+  "after": {
+   "address": "5 שמחה הולצברג, גבעת שמואל"
+  }
+ },
+ {
+  "id": "a3133357-355d-4fd2-938d-94d61c0129f1",
+  "why": "ministry: HaHagana 21",
+  "before": {
+   "address": "HaHagana 22, Ma'alot-Tarshiha, Israel"
+  },
+  "after": {
+   "address": "HaHagana 21, Ma'alot-Tarshiha, Israel"
+  }
+ },
+ {
+  "id": "028e3b5d-f88b-48d6-aa89-53b38fda2316",
+  "why": "ministry: Avnei HaHoshen 1 (the pin is ~120 m from it, same corner)",
+  "before": {
+   "address": "Leshem 4, Kokhav Ya'ir-Tzur Yig'al, Israel"
+  },
+  "after": {
+   "address": "Avnei HaHoshen 1, Tzur Yigal, Israel"
+  }
+ },
+ {
+  "id": "dddd511f-9cfe-4422-a9ef-706b0da4e69e",
+  "why": "ministry (Shechuna Bet): Ma'aglei HaRe'iah 1; pin not confirmed, left",
+  "before": {
+   "address": "Sulam Yaakov, Beit El"
+  },
+  "after": {
+   "address": "Ma'aglei HaRe'iah 1, Beit El"
+  }
+ },
+ {
+  "id": "510d21d8-ac2c-4a8c-81da-189126c86545",
+  "why": "ministry: Vilna 10",
+  "before": {
+   "address": "Vilna 8, Ramla, Israel"
+  },
+  "after": {
+   "address": "Vilna 10, Ramla, Israel"
+  }
+ },
+ {
+  "id": "a81d2061-3d3f-40c8-9643-e752972a1e09",
+  "why": "ministry: Yarden 98",
+  "before": {
+   "address": "Yarden 87, Yokneam Illit, Israel"
+  },
+  "after": {
+   "address": "Yarden 98, Yokneam Illit, Israel"
+  }
+ },
+ {
+  "id": "c3761c38-9376-402b-94fa-3520146b767c",
+  "why": "ministry: Taharat Malka (Shikun), Yosef HaNassi 5",
+  "before": {
+   "name_en": "Mikvah, Rishon LeZion",
+   "address": "Yosef HaNassi 3, Rishon LeZion, Israel"
+  },
+  "after": {
+   "name_en": "Mikvah Taharat Malka, Rishon LeZion",
+   "address": "Yosef HaNassi 5, Rishon LeZion, Israel"
+  }
+ },
+ {
+  "id": "50680b7f-7831-48c3-ba55-7d37531a19d7",
+  "why": "ministry: Herzl South, Herzl 3",
+  "before": {
+   "name_en": "Mikvah, Safed",
+   "address": "Herzl 10, Safed, Israel"
+  },
+  "after": {
+   "name_en": "Mikvah Herzl South, Safed",
+   "address": "Herzl 3, Safed, Israel"
+  }
+ },
+ {
+  "id": "d901b952-9ff6-4a67-952e-251fc62eaf72",
+  "why": "ministry: Har Nof B, Shaulzon 82",
+  "before": {
+   "name_en": "Mikvah, Har Nof",
+   "address": "HaRav Shaulzon, Jerusalem, Israel"
+  },
+  "after": {
+   "name_en": "Mikvah Har Nof B, Jerusalem",
+   "address": "HaRav Shaulzon 82, Jerusalem, Israel"
+  }
+ },
+ {
+  "id": "87649069-42b6-47e7-a980-cd6179395658",
+  "why": "Kipa: Nissim Gaon 39 (~60 m from the pin)",
+  "before": {
+   "address": "45 רב ניסים גאון, אלעד"
+  },
+  "after": {
+   "address": "39 רב ניסים גאון, אלעד"
+  }
+ },
+ {
+  "id": "b08dd119-1cbd-41f7-b1ae-3ef5a4f7aed1",
+  "why": "listing: HaMeyasdim 87",
+  "before": {
+   "address": "HaMeyasdim 89, Zichron Yaakov, Israel"
+  },
+  "after": {
+   "address": "HaMeyasdim 87, Zichron Yaakov, Israel"
+  }
+ }
+]
