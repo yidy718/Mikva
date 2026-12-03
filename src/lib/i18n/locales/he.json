@@ -6,7 +6,10 @@
     "login": "כניסה",
     "register": "הרשמה",
     "logout": "יציאה",
-    "profile": "פרופיל"
+    "profile": "פרופיל",
+    "favorites": "מועדפים",
+    "home": "דף הבית - איתור מקוואות",
+    "menu": "תפריט"
   },
   "map": {
     "title": "מאתר מקוואות",
@@ -15,7 +18,14 @@
     "myLocation": "המיקום שלי",
     "results": "נמצא מקווה {{count}}",
     "results_plural": "נמצאו {{count}} מקוואות",
-    "noResults": "לא נמצאו מקוואות"
+    "noResults": "לא נמצאו מקוואות",
+    "away": "ממך",
+    "legend": "סוג",
+    "results_one": "נמצא מקווה {{count}}",
+    "results_other": "נמצאו {{count}} מקוואות",
+    "searchWorldwide": "חיפוש בכל העולם...",
+    "mapView": "תצוגת מפה",
+    "listView": "תצוגת רשימה"
   },
   "filters": {
     "type": "סוג מקווה",
@@ -25,7 +35,16 @@
     "distance": "מרחק",
     "openNow": "פתוח כעת",
     "accessible": "נגיש",
-    "price": "טווח מחירים"
+    "price": "טווח מחירים",
+    "womenOnly": "נשים בלבד",
+    "unknown": "לא צוין",
+    "maxDistance": "מרחק מקסימלי (ק\"מ)",
+    "name": "שם",
+    "nearest": "הקרוב ביותר",
+    "newest": "החדש ביותר",
+    "search": "חיפוש",
+    "sortBy": "מיון לפי",
+    "title": "סינון"
   },
   "mikvah": {
     "details": "פרטי מקווה",
@@ -41,7 +60,17 @@
     "getDirections": "קבל הוראות הגעה",
     "reportIssue": "דווח על בעיה",
     "suggestEdit": "הצע עריכה",
-    "share": "שתף"
+    "share": "שתף",
+    "types": {
+      "menOnly": "גברים בלבד",
+      "womenOnly": "נשים בלבד",
+      "separateHours": "שעות נפרדות",
+      "family": "משפחתי",
+      "unknown": "לא צוין"
+    },
+    "call": "התקשרות",
+    "navigate": "ניווט",
+    "closed": "סגור"
   },
   "submit": {
     "title": "הוסף מקווה",
@@ -66,7 +95,16 @@
     "next": "הבא",
     "submitting": "שולח...",
     "success": "המקווה נשלח בהצלחה!",
-    "error": "שגיאה בשליחת המקווה"
+    "error": "שגיאה בשליחת המקווה",
+    "basicInfo": "פרטים בסיסיים",
+    "basicInfoDesc": "שם ופרטי קשר",
+    "description": "הוספת מקווה חדש",
+    "details": "פרטים",
+    "detailsDesc": "מידע נוסף",
+    "location": "מיקום",
+    "locationDesc": "סמנו על המפה",
+    "photos": "תמונות",
+    "photosDesc": "הוספת תמונות"
   },
   "admin": {
     "title": "לוח בקרה",
@@ -111,7 +149,8 @@
     "confirm": "אשר",
     "yes": "כן",
     "no": "לא",
-    "language": "שפה"
+    "language": "שפה",
+    "submitting": "שולח..."
   },
   "days": {
     "sunday": "ראשון",
@@ -121,5 +160,60 @@
     "thursday": "חמישי",
     "friday": "שישי",
     "saturday": "שבת"
+  },
+  "favorites": {
+    "title": "המועדפים שלי",
+    "description": "המקוואות ששמרת לגישה מהירה",
+    "empty": {
+      "title": "אין מועדפים עדיין",
+      "description": "התחילו לחפש ושמרו את המקוואות האהובים עליכם"
+    }
+  },
+  "correction": {
+    "contactEmail": "אימייל ליצירת קשר (לא חובה)",
+    "contactEmailHelp": "ניצור קשר אם נצטרך מידע נוסף",
+    "contactEmailPlaceholder": "your@email.com",
+    "currentValue": "ערך נוכחי",
+    "currentValuePlaceholder": "מה מוצג כעת",
+    "description": "תיאור",
+    "descriptionPlaceholder": "אנא הסבירו את התיקון הנדרש",
+    "field": "שדה",
+    "fields": {
+      "address": "כתובת",
+      "descriptionEn": "תיאור (אנגלית)",
+      "descriptionHe": "תיאור (עברית)",
+      "hours": "שעות",
+      "nameEn": "שם (אנגלית)",
+      "nameHe": "שם (עברית)",
+      "other": "אחר",
+      "phone": "טלפון"
+    },
+    "forMikvah": "עבור המקווה",
+    "photos": "הוספת תמונות",
+    "photosHelp": "ניתן להעלות עד 5 תמונות",
+    "reportCorrection": "דיווח על תיקון",
+    "selectField": "בחרו שדה לתיקון",
+    "submissionError": "שגיאה בשליחת התיקון. נסו שוב.",
+    "submit": "שליחת תיקון",
+    "submittedSuccessfully": "התיקון נשלח בהצלחה!",
+    "suggestedValue": "ערך מוצע",
+    "suggestedValuePlaceholder": "מה צריך להיות",
+    "type": "סוג התיקון",
+    "types": {
+      "incorrectInfo": "מידע שגוי",
+      "missingInfo": "מידע חסר",
+      "other": "אחר",
+      "outdatedInfo": "מידע לא עדכני"
+    }
+  },
+  "reviews": {
+    "comment": "תגובה",
+    "helpful": "מועיל?",
+    "noReviews": "אין ביקורות עדיין. היו הראשונים לכתוב!",
+    "rating": "דירוג",
+    "reviewDescription": "שתפו את החוויה שלכם כדי לעזור לאחרים",
+    "submitReview": "שליחת ביקורת",
+    "title": "ביקורות",
+    "writeReview": "כתיבת ביקורת"
   }
 }

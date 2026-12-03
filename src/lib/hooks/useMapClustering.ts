@@ -16,6 +16,8 @@ interface UseMapClusteringProps {
 
 export function useMapClustering({ mikvahs, viewState, mapRef }: UseMapClusteringProps) {
   const [clusters, setClusters] = useState<any[]>([])
+  // bumps when points are (re)loaded so clusters are recomputed without waiting for a map move
+  const [pointsVersion, setPointsVersion] = useState(0)
   
   // Create supercluster index (memoized to prevent recreation on every render)
   const supercluster = useRef(
@@ -37,23 +39,22 @@ export function useMapClustering({ mikvahs, viewState, mapRef }: UseMapClusterin
     }))
 
     supercluster.current.load(points)
+    setPointsVersion(v => v + 1)
   }, [mikvahs])
 
   const updateClusters = useCallback(() => {
     if (!mapRef.current) return
 
     const map = mapRef.current.getMap()
-    const bounds = map.getBounds()
-    if (!bounds) return
-
     const zoom = Math.floor(viewState.zoom)
+    // Globe view at low zoom: screen bounds are unreliable (and wrap), so use the whole world.
+    let bbox: [number, number, number, number] = [-180, -85, 180, 85]
+    const bounds = map.getBounds()
+    if (bounds && zoom >= 4) {
+      bbox = [bounds.getWest(), bounds.getSouth(), bounds.getEast(), bounds.getNorth()]
+    }
 
-    const clusters = supercluster.current.getClusters(
-      [bounds.getWest(), bounds.getSouth(), bounds.getEast(), bounds.getNorth()],
-      zoom
-    )
-
-    setClusters(clusters)
+    setClusters(supercluster.current.getClusters(bbox, zoom))
   }, [viewState.zoom, mapRef])
 
   useEffect(() => {
@@ -61,7 +62,7 @@ export function useMapClustering({ mikvahs, viewState, mapRef }: UseMapClusterin
       updateClusters()
     }, 100)
     return () => clearTimeout(timer)
-  }, [viewState.longitude, viewState.latitude, viewState.zoom, updateClusters])
+  }, [viewState.longitude, viewState.latitude, viewState.zoom, updateClusters, pointsVersion])
 
   const handleClusterClick = useCallback((clusterId: number, longitude: number, latitude: number) => {
     const expansionZoom = Math.min(
@@ -78,6 +79,7 @@ export function useMapClustering({ mikvahs, viewState, mapRef }: UseMapClusterin
 
   return {
     clusters,
+    refreshClusters: updateClusters,
     updateClusters,
     handleClusterClick,
   }

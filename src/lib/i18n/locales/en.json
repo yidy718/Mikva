@@ -6,7 +6,10 @@
     "login": "Login",
     "register": "Register",
     "logout": "Logout",
-    "profile": "Profile"
+    "profile": "Profile",
+    "favorites": "Favorites",
+    "home": "Home - Mikvah Locator",
+    "menu": "Menu"
   },
   "map": {
     "title": "Mikvah Locator",
@@ -17,7 +20,13 @@
     "results_plural": "{{count}} mikvahs found",
     "noResults": "No mikvahs found",
     "nearbyMikvahs": "Nearby Mikvahs",
-    "away": "away"
+    "away": "away",
+    "legend": "Type",
+    "results_one": "{{count}} mikvah found",
+    "results_other": "{{count}} mikvahs found",
+    "searchWorldwide": "Search worldwide...",
+    "mapView": "Map view",
+    "listView": "List view"
   },
   "filters": {
     "title": "Filters",
@@ -35,7 +44,10 @@
     "name": "Name",
     "newest": "Newest",
     "clearFilters": "Clear Filters",
-    "activeFilters": "Active Filters"
+    "activeFilters": "Active Filters",
+    "womenOnly": "Women Only",
+    "unknown": "Not specified",
+    "maxDistance": "Max distance (km)"
   },
   "reviews": {
     "title": "Reviews",
@@ -65,9 +77,11 @@
     "suggestEdit": "Suggest Edit",
     "share": "Share",
     "types": {
+      "menOnly": "Men Only",
+      "womenOnly": "Women Only",
       "separateHours": "Separate Hours",
-      "mixedHours": "Mixed Hours",
-      "womenOnly": "Women Only"
+      "family": "Family",
+      "unknown": "Not specified"
     },
     "womenOnly": "Women Only",
     "separateHours": "Separate Hours",
@@ -76,7 +90,8 @@
     "notes": "Notes",
     "navigate": "Navigate",
     "call": "Call",
-    "reportCorrection": "Report Correction"
+    "reportCorrection": "Report Correction",
+    "closed": "Closed"
   },
   "submit": {
     "title": "Submit a Mikvah",
@@ -101,7 +116,16 @@
     "next": "Next",
     "submitting": "Submitting...",
     "success": "Mikvah submitted successfully!",
-    "error": "Error submitting mikvah"
+    "error": "Error submitting mikvah",
+    "basicInfo": "Basic Info",
+    "basicInfoDesc": "Name and contact",
+    "description": "Submit a new mikvah location",
+    "details": "Details",
+    "detailsDesc": "Additional info",
+    "location": "Location",
+    "locationDesc": "Pin on map",
+    "photos": "Photos",
+    "photosDesc": "Add images"
   },
   "admin": {
     "title": "Admin Dashboard",
@@ -194,5 +218,13 @@
     "thursday": "Thursday",
     "friday": "Friday",
     "saturday": "Saturday"
+  },
+  "favorites": {
+    "title": "My Favorites",
+    "description": "Your saved mikvahs for quick access",
+    "empty": {
+      "title": "No favorites yet",
+      "description": "Start exploring and save your favorite mikvahs for easy access"
+    }
   }
 }

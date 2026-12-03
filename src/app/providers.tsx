@@ -8,7 +8,7 @@ import { Toaster } from 'sonner'
 import { TooltipProvider } from '@/components/ui/tooltip'
 import { InstallPrompt } from '@/components/ui/install-prompt'
 import { ThemeProvider } from '@/components/ThemeProvider'
-import i18n from '@/lib/i18n/config'
+import i18n, { savedLanguage } from '@/lib/i18n/config'
 
 // Create a client-side QueryClient instance
 const queryClient = new QueryClient({
@@ -42,6 +42,11 @@ export function Providers({ children }: { children: React.ReactNode }) {
 
     updateDirection()
     i18n.on('languageChanged', updateDirection)
+
+    // Restore the saved language (or the browser's) after hydration.
+    const saved = savedLanguage || window.navigator.language || 'en'
+    const wanted = saved.toLowerCase().startsWith('he') ? 'he' : 'en'
+    if (wanted !== i18n.language) i18n.changeLanguage(wanted)
 
     return () => {
       i18n.off('languageChanged', updateDirection)

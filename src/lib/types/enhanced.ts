@@ -1,3 +1,4 @@
+import type { MikvahTypeValue } from '@/lib/mikvah-types'
 // Enhanced TypeScript types for better type safety and developer experience
 
 // Base types
@@ -209,7 +210,7 @@ export interface Mikvah {
   review_count?: number
 }
 
-export type MikvahType = 'separate_hours' | 'mixed_hours' | 'women_only' | 'men_only'
+export type MikvahType = MikvahTypeValue
 
 export interface MikvahHours {
   [key: string]: {

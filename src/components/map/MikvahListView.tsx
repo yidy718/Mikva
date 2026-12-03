@@ -1,5 +1,6 @@
 'use client'
 
+import { mikvahTypeLabelKey } from '@/lib/mikvah-types'
 import React, { useEffect, useState, useCallback } from 'react'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
@@ -71,18 +72,7 @@ export function MikvahListView({ mikvahs, onMikvahSelect, selectedMikvahId, isLo
     loadRatings()
   }, [loadRatings])
 
-  const getMikvahTypeLabel = (type: string) => {
-    switch (type) {
-      case 'separate_hours':
-        return t('mikvah.types.separateHours')
-      case 'mixed_hours':
-        return t('mikvah.types.mixedHours')
-      case 'women_only':
-        return t('mikvah.types.womenOnly')
-      default:
-        return type
-    }
-  }
+  const getMikvahTypeLabel = (type: string) => t(mikvahTypeLabelKey(type))
 
   const formatDistance = (distance?: number) => {
     if (!distance) return ''
@@ -117,9 +107,14 @@ export function MikvahListView({ mikvahs, onMikvahSelect, selectedMikvahId, isLo
           >
             <CardHeader className="pb-3">
               <div className="flex items-start justify-between gap-2">
-                <CardTitle className="text-sm font-semibold line-clamp-2">
-                  {mikvah.name_en || mikvah.name_he}
-                </CardTitle>
+                <div className="min-w-0">
+                  <CardTitle dir="auto" className="text-sm font-semibold line-clamp-2">
+                    {mikvah.name_en || mikvah.name_he}
+                  </CardTitle>
+                  {mikvah.name_he && mikvah.name_en && (
+                    <p className="text-xs text-muted-foreground mt-0.5">{mikvah.name_he}</p>
+                  )}
+                </div>
                 {mikvah.averageRating !== undefined && mikvah.reviewCount && mikvah.reviewCount > 0 && (
                   <div className="flex-shrink-0">
                     <StarRating
@@ -136,7 +131,7 @@ export function MikvahListView({ mikvahs, onMikvahSelect, selectedMikvahId, isLo
               {/* Address */}
               <div className="flex items-start gap-2 text-xs text-muted-foreground">
                 <MapPin className="h-3 w-3 mt-0.5 flex-shrink-0" />
-                <span className="line-clamp-1">{mikvah.address}</span>
+                <span dir="auto" className="line-clamp-1">{mikvah.address}</span>
               </div>
 
               {/* Phone */}
@@ -150,13 +145,13 @@ export function MikvahListView({ mikvahs, onMikvahSelect, selectedMikvahId, isLo
               {/* Type and Distance */}
               <div className="flex items-center justify-between pt-1">
                 <Badge variant="outline" className="text-xs">
-                  <Users className="h-3 w-3 mr-1" />
+                  <Users className="h-3 w-3 me-1" />
                   {getMikvahTypeLabel(mikvah.mikvah_type)}
                 </Badge>
 
                 {mikvah.distance && (
                   <span className="text-xs font-medium text-muted-foreground">
-                    {formatDistance(mikvah.distance)} away
+                    {formatDistance(mikvah.distance)} {t('map.away')}
                   </span>
                 )}
               </div>

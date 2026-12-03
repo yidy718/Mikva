@@ -1,6 +1,8 @@
 'use client'
 
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
+import { useTranslation } from 'react-i18next'
+import { MIKVAH_TYPES, MIKVAH_TYPE_COLOR, MIKVAH_TYPE_LABEL_KEY, type MikvahTypeValue } from '@/lib/mikvah-types'
 import Map, { NavigationControl, GeolocateControl } from 'react-map-gl'
 import type { MapRef } from 'react-map-gl'
 import { geocodingService, type GeocodingResult } from '@/lib/geocoding'
@@ -32,12 +34,24 @@ export function MapView({
   onLocationSelect,
   isLoading = false,
 }: MapViewProps) {
+  const { t } = useTranslation()
   const mapRef = useRef<MapRef>(null)
+  // Start over Europe / Middle East (most listings); jump to the user if location is already allowed.
   const [viewState, setViewState] = useState({
-    longitude: 0, // World center
-    latitude: 20,
-    zoom: 2,
+    longitude: 15,
+    latitude: 38,
+    zoom: typeof window !== 'undefined' && window.innerWidth >= 768 ? 2.1 : 1.4,
   })
+
+  useEffect(() => {
+    if (typeof navigator === 'undefined' || !navigator.permissions || !navigator.geolocation) return
+    navigator.permissions.query({ name: 'geolocation' as PermissionName }).then(status => {
+      if (status.state !== 'granted') return
+      navigator.geolocation.getCurrentPosition(pos => {
+        setViewState({ longitude: pos.coords.longitude, latitude: pos.coords.latitude, zoom: 10 })
+      })
+    }).catch(() => {})
+  }, [])
   const [selectedMikvah, setSelectedMikvah] = useState<Mikvah | null>(null)
   const [searchQuery, setSearchQuery] = useState('')
   const [isSearching, setIsSearching] = useState(false)
@@ -54,7 +68,7 @@ export function MapView({
 
   // Use custom hooks for filtering and clustering
   const { filteredMikvahs } = useMapFiltering({ mikvahs, filters })
-  const { clusters, handleClusterClick } = useMapClustering({ 
+  const { clusters, handleClusterClick, refreshClusters } = useMapClustering({ 
     mikvahs: filteredMikvahs, 
     viewState, 
     mapRef 
@@ -123,6 +137,17 @@ export function MapView({
     window.open(url, '_blank')
   }
 
+  const toggleType = (type: MikvahTypeValue) => {
+    setFilters(prev => ({
+      ...prev,
+      types: prev.types.includes(type) ? prev.types.filter(x => x !== type) : [...prev.types, type],
+    }))
+  }
+  const typeCounts = MIKVAH_TYPES.reduce((acc, type) => {
+    acc[type] = mikvahs.filter(m => m.mikvah_type === type).length
+    return acc
+  }, {} as Record<MikvahTypeValue, number>)
+
   const handleClusterClickWithViewState = (clusterId: number, longitude: number, latitude: number) => {
     const newViewState = handleClusterClick(clusterId, longitude, latitude)
     setViewState(prev => ({ ...prev, ...newViewState }))
@@ -144,10 +169,10 @@ export function MapView({
 
       {/* List View */}
       {viewMode === 'list' && (
-        <div className="absolute top-16 left-2 right-2 bottom-2 sm:left-4 sm:right-4 sm:bottom-4 bg-background rounded-lg shadow-lg border z-20 md:right-auto md:w-96 animate-slide-up">
+        <div className="absolute top-[132px] left-2 right-2 bottom-2 sm:top-[84px] sm:left-4 sm:right-4 sm:bottom-4 bg-background rounded-lg shadow-lg border z-20 md:right-auto md:w-96 animate-slide-up">
           <div className="h-full flex flex-col">
             <div className="p-3 sm:p-4 border-b">
-              <h2 className="text-lg sm:text-xl font-semibold">Mikvahs ({filteredMikvahs.length})</h2>
+              <h2 className="text-lg sm:text-xl font-semibold">{t('map.results', { count: filteredMikvahs.length })}</h2>
             </div>
             <div className="p-3 sm:p-4 border-b">
               <FilterPanel filters={filters} onFiltersChange={setFilters} />
@@ -164,13 +189,35 @@ export function MapView({
         </div>
       )}
 
-      {/* Map View */}
+      {/* Type legend / quick filter (map mode) */}
       {viewMode === 'map' && (
+        <div className="absolute bottom-8 left-2 right-2 sm:left-4 sm:right-auto z-10 flex gap-1.5 overflow-x-auto pb-1" aria-label={t('map.legend')}>
+          {MIKVAH_TYPES.filter(type => typeCounts[type] > 0).map(type => {
+            const active = filters.types.length === 0 || filters.types.includes(type)
+            return (
+              <button
+                key={type}
+                onClick={() => toggleType(type)}
+                aria-pressed={filters.types.includes(type)}
+                className={`shrink-0 flex items-center gap-1.5 rounded-full border bg-card/95 backdrop-blur px-3 py-1.5 text-xs font-medium shadow-sm transition ${active ? '' : 'opacity-50'}`}
+              >
+                <span className="h-2.5 w-2.5 rounded-full" style={{ background: MIKVAH_TYPE_COLOR[type][1] }} />
+                {t(MIKVAH_TYPE_LABEL_KEY[type])}
+                <span className="text-muted-foreground">{typeCounts[type]}</span>
+              </button>
+            )
+          })}
+        </div>
+      )}
+
+      {/* Map (always rendered; the list overlays it) */}
+      {(
         <div className="relative w-full h-full">
           <Map
             ref={mapRef}
             {...viewState}
             onMove={(evt) => setViewState(evt.viewState)}
+            onLoad={refreshClusters}
             onClick={(e) => {
               if (onMapClick) {
                 onMapClick(e.lngLat.lng, e.lngLat.lat)

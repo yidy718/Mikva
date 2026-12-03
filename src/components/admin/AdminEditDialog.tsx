@@ -6,6 +6,8 @@ import { Label } from '@/components/ui/label'
 import { Textarea } from '@/components/ui/textarea'
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select'
 import type { Mikvah } from '@/lib/types'
+import { useTranslation } from 'react-i18next'
+import { MIKVAH_TYPES, MIKVAH_TYPE_LABEL_KEY } from '@/lib/mikvah-types'
 
 interface AdminEditDialogProps {
   mikvah: Mikvah | null
@@ -15,6 +17,7 @@ interface AdminEditDialogProps {
 }
 
 export function AdminEditDialog({ mikvah, open, onOpenChange, onSave }: AdminEditDialogProps) {
+  const { t } = useTranslation()
   const [editForm, setEditForm] = useState<Partial<Mikvah>>({})
   const [isLoading, setIsLoading] = useState(false)
 
@@ -127,9 +130,9 @@ export function AdminEditDialog({ mikvah, open, onOpenChange, onSave }: AdminEdi
                   <SelectValue placeholder="Select type" />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="men_only">Men Only</SelectItem>
-                  <SelectItem value="separate_hours">Separate Hours</SelectItem>
-                  <SelectItem value="family">Family</SelectItem>
+                  {MIKVAH_TYPES.map(v => (
+                    <SelectItem key={v} value={v}>{t(MIKVAH_TYPE_LABEL_KEY[v])}</SelectItem>
+                  ))}
                 </SelectContent>
               </Select>
             </div>

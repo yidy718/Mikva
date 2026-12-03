@@ -1,6 +1,7 @@
 'use client'
 
 import { MapIcon, List } from 'lucide-react'
+import { useTranslation } from 'react-i18next'
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip'
 import { AddressInput } from '@/components/ui/address-input'
 import { geocodingService, type GeocodingResult } from '@/lib/geocoding'
@@ -26,6 +27,7 @@ export function MapControls({
   proximity,
   isSearching = false,
 }: MapControlsProps) {
+  const { t } = useTranslation()
   const handleSearch = async (query: string) => {
     if (!query.trim()) return
 
@@ -45,9 +47,9 @@ export function MapControls({
   }
 
   return (
-    <>
+    <div className="absolute top-3 left-3 right-14 sm:top-4 sm:left-4 sm:right-auto z-10 flex flex-col sm:flex-row sm:items-start gap-2 animate-slide-down">
       {/* View Mode Toggle */}
-      <div className="absolute top-3 left-3 sm:top-4 sm:left-4 z-10 animate-slide-down">
+      <div className="self-start rtl:self-end">
         <div className="bg-card/95 backdrop-blur-xl border border-border/60 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 p-1">
           <div className="flex gap-1">
             <Tooltip>
@@ -59,13 +61,13 @@ export function MapControls({
                       ? 'bg-gradient-to-br from-primary to-primary/90 text-primary-foreground shadow-lg shadow-primary/25 scale-[1.02]'
                       : 'hover:bg-primary/10 hover:text-primary'
                   }`}
-                  aria-label="Map View"
+                  aria-label={t('map.mapView')}
                 >
                   <MapIcon className={`h-4 w-4 transition-transform duration-300 ${viewMode === 'map' ? 'scale-110' : 'group-hover:scale-110'}`} />
                 </button>
               </TooltipTrigger>
               <TooltipContent side="bottom" className="animate-scale-in">
-                <p>Map View</p>
+                <p>{t('map.mapView')}</p>
               </TooltipContent>
             </Tooltip>
             <Tooltip>
@@ -77,13 +79,13 @@ export function MapControls({
                       ? 'bg-gradient-to-br from-primary to-primary/90 text-primary-foreground shadow-lg shadow-primary/25 scale-[1.02]'
                       : 'hover:bg-primary/10 hover:text-primary'
                   }`}
-                  aria-label="List View"
+                  aria-label={t('map.listView')}
                 >
                   <List className={`h-4 w-4 transition-transform duration-300 ${viewMode === 'list' ? 'scale-110' : 'group-hover:scale-110'}`} />
                 </button>
               </TooltipTrigger>
               <TooltipContent side="bottom" className="animate-scale-in">
-                <p>List View</p>
+                <p>{t('map.listView')}</p>
               </TooltipContent>
             </Tooltip>
           </div>
@@ -92,7 +94,7 @@ export function MapControls({
 
       {/* Search Bar */}
       {showSearch && (
-        <div className="absolute top-[68px] left-3 right-16 sm:top-4 sm:left-28 sm:right-auto sm:max-w-md z-10 animate-slide-down">
+        <div className="w-full sm:w-[22rem]">
           <div className="bg-card/95 backdrop-blur-xl border border-border/60 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 px-2 py-1.5 sm:px-2.5 sm:py-2">
             <AddressInput
               value={searchQuery}
@@ -103,13 +105,13 @@ export function MapControls({
                 }
               }}
               onLocationSelect={onLocationSelect}
-              placeholder="Search worldwide..."
+              placeholder={t('map.searchWorldwide')}
               proximity={proximity}
               searchTypes={['place', 'locality', 'region', 'country']}
             />
           </div>
         </div>
       )}
-    </>
+    </div>
   )
 }

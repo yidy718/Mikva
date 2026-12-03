@@ -1,3 +1,4 @@
+import { MIKVAH_TYPE_COLOR, isMikvahType } from '@/lib/mikvah-types'
 interface MikvahMarkerProps {
   type?: string
   isSelected?: boolean
@@ -7,20 +8,8 @@ interface MikvahMarkerProps {
 
 export function MikvahMarker({ type = 'separate_hours', isSelected, isHovered, className }: MikvahMarkerProps) {
   // Color based on mikvah type
-  const getColor = () => {
-    switch (type) {
-      case 'men_only':
-        return isSelected ? '#3b82f6' : '#60a5fa' // blue
-      case 'separate_hours':
-        return isSelected ? '#8b5cf6' : '#a78bfa' // purple
-      case 'family':
-        return isSelected ? '#10b981' : '#34d399' // green
-      default:
-        return isSelected ? '#6366f1' : '#818cf8' // indigo
-    }
-  }
-
-  const color = getColor()
+  const [normal, selected] = MIKVAH_TYPE_COLOR[isMikvahType(type) ? type : 'unknown']
+  const color = isSelected ? selected : normal
   const scale = isHovered ? 1.1 : isSelected ? 1.15 : 1
 
   return (

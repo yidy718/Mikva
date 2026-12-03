@@ -11,12 +11,19 @@ export const resources = {
   he: { translation: he },
 } as const
 
+// Read the saved choice BEFORE init: init with lng:'en' re-caches 'en' and would overwrite it.
+export const savedLanguage: string | null =
+  typeof window !== 'undefined' ? window.localStorage.getItem('i18nextLng') : null
+
 i18n
   .use(LanguageDetector)
   .use(initReactI18next)
   .init({
     resources,
     defaultNS,
+    // Always render 'en' first so server HTML and the first client render match (no hydration error);
+    // Providers switches to the saved/browser language right after mount. The detector still caches choices.
+    lng: 'en',
     fallbackLng: 'en',
     supportedLngs: ['en', 'he'],
     interpolation: {

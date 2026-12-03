@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react'
+import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Filter, X, ChevronDown, ChevronUp } from 'lucide-react'
 import { Button } from '@/components/ui/button'
@@ -7,6 +7,7 @@ import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select'
 import { cn } from '@/lib/utils'
+import { MIKVAH_TYPES, MIKVAH_TYPE_LABEL_KEY } from '@/lib/mikvah-types'
 
 export interface FilterOptions {
   types: string[]
@@ -23,25 +24,10 @@ interface FilterPanelProps {
 
 export function FilterPanel({ filters, onFiltersChange, className }: FilterPanelProps) {
   const { t } = useTranslation()
-  // Default to collapsed on mobile, expanded on desktop
+  // Collapsed by default so the results list is visible first
   const [isExpanded, setIsExpanded] = useState(false)
 
-  useEffect(() => {
-    // Check if desktop on mount
-    const checkIfDesktop = () => {
-      setIsExpanded(window.innerWidth >= 768)
-    }
-    checkIfDesktop()
-
-    window.addEventListener('resize', checkIfDesktop)
-    return () => window.removeEventListener('resize', checkIfDesktop)
-  }, [])
-
-  const mikvahTypes = [
-    { value: 'men_only', label: t('filters.menOnly') || 'Men Only' },
-    { value: 'separate_hours', label: t('filters.separateHours') || 'Separate Hours' },
-    { value: 'family', label: t('filters.family') || 'Family' },
-  ]
+  const mikvahTypes = MIKVAH_TYPES.map(value => ({ value, label: t(MIKVAH_TYPE_LABEL_KEY[value]) }))
 
   const sortOptions = [
     { value: 'nearest', label: t('filters.nearest') || 'Nearest' },

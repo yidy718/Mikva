@@ -1,3 +1,4 @@
+import { MIKVAH_TYPES } from '@/lib/mikvah-types'
 import * as z from 'zod'
 
 export const mikvahSubmissionSchema = z.object({
@@ -15,7 +16,7 @@ export const mikvahSubmissionSchema = z.object({
     })
   ).optional(),
   price_info: z.string().optional(),
-  mikvah_type: z.enum(['men_only', 'separate_hours', 'family']),
+  mikvah_type: z.enum(MIKVAH_TYPES),
   directions_parking: z.string().optional(),
   accessibility_info: z.string().optional(),
   photos: z.array(z.string()).max(5, 'Maximum 5 photos allowed').optional(),

@@ -6,7 +6,7 @@ export type Json =
   | { [key: string]: Json | undefined }
   | Json[]
 
-export type MikvahType = 'men_only' | 'separate_hours' | 'family'
+export type MikvahType = 'men_only' | 'women_only' | 'separate_hours' | 'family' | 'unknown'
 export type MikvahStatus = 'pending' | 'approved' | 'rejected'
 export type UserRole = 'user' | 'admin'
 

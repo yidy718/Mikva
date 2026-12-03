@@ -1,5 +1,7 @@
 'use client'
 
+import { mikvahTypeLabelKey } from '@/lib/mikvah-types'
+import { formatHours } from '@/lib/hours'
 import React, { useState, useEffect, useCallback } from 'react'
 import Image from 'next/image'
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from '@/components/ui/dialog'
@@ -77,18 +79,8 @@ export function MikvahDetailsModal({ mikvah, isOpen, onClose, onNavigate }: Mikv
 
   const mikvahWithDistance = mikvah as MikvahWithDistance
 
-  const getMikvahTypeLabel = (type: string) => {
-    switch (type) {
-      case 'separate_hours':
-        return t('mikvah.types.separateHours')
-      case 'mixed_hours':
-        return t('mikvah.types.mixedHours')
-      case 'women_only':
-        return t('mikvah.types.womenOnly')
-      default:
-        return type
-    }
-  }
+  const getMikvahTypeLabel = (type: string) => t(mikvahTypeLabelKey(type))
+  const hours = formatHours(mikvah.hours_of_operation, t)
 
   const formatDistance = (distance?: number) => {
     if (!distance) return ''
@@ -109,11 +101,14 @@ export function MikvahDetailsModal({ mikvah, isOpen, onClose, onNavigate }: Mikv
     <Dialog open={isOpen} onOpenChange={onClose}>
       <DialogContent className="max-w-2xl max-h-[90vh] overflow-y-auto">
         <DialogHeader>
-          <div className="flex items-start justify-between">
-            <div className="flex-1">
-              <DialogTitle>
+          <div className="flex items-start justify-between gap-2 pr-8">
+            <div className="flex-1 min-w-0">
+              <DialogTitle dir="auto">
                 {mikvah.name_en || mikvah.name_he}
               </DialogTitle>
+              {mikvah.name_he && mikvah.name_en && (
+                <p className="mt-1 text-sm text-muted-foreground">{mikvah.name_he}</p>
+              )}
               {averageRating !== null && (
                 <div className="mt-2">
                   <StarRating
@@ -129,7 +124,7 @@ export function MikvahDetailsModal({ mikvah, isOpen, onClose, onNavigate }: Mikv
               mikvahId={mikvah.id}
               size="sm"
               variant="ghost"
-              className="ml-2"
+              className="shrink-0 -mt-1"
             />
           </div>
         </DialogHeader>
@@ -152,7 +147,7 @@ export function MikvahDetailsModal({ mikvah, isOpen, onClose, onNavigate }: Mikv
                 <div className="flex items-start gap-3">
                   <MapPin className="h-5 w-5 text-muted-foreground mt-0.5" />
                   <div>
-                    <p className="font-medium">{mikvah.address}</p>
+                    <p dir="auto" className="font-medium">{mikvah.address}</p>
                     {mikvahWithDistance.distance && (
                       <p className="text-sm text-muted-foreground">
                         {formatDistance(mikvahWithDistance.distance)} {t('map.away')}
@@ -178,16 +173,23 @@ export function MikvahDetailsModal({ mikvah, isOpen, onClose, onNavigate }: Mikv
                 )}
 
                 {/* Hours */}
-                {mikvah.hours_of_operation && (
+                {hours && (
                   <div className="flex items-start gap-3">
                     <Clock className="h-5 w-5 text-muted-foreground mt-0.5" />
                     <div>
                       <p className="font-medium">{t('mikvah.hours')}</p>
-                      <p className="text-sm text-muted-foreground">
-                        {typeof mikvah.hours_of_operation === 'string'
-                          ? mikvah.hours_of_operation
-                          : JSON.stringify(mikvah.hours_of_operation)}
-                      </p>
+                      {typeof hours === 'string' ? (
+                        <p className="text-sm text-muted-foreground whitespace-pre-line">{hours}</p>
+                      ) : (
+                        <dl className="text-sm text-muted-foreground grid grid-cols-[auto_1fr] gap-x-4 gap-y-0.5">
+                          {hours.map(r => (
+                            <div key={r.day} className="contents">
+                              <dt>{r.day}</dt>
+                              <dd>{r.text}</dd>
+                            </div>
+                          ))}
+                        </dl>
+                      )}
                     </div>
                   </div>
                 )}

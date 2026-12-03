@@ -13,5 +13,5 @@ export type UserRoleUpdate = Database['public']['Tables']['user_roles']['Update'
 
 // Status types
 export type MikvahStatus = 'pending' | 'approved' | 'rejected'
-export type MikvahType = 'men_only' | 'separate_hours' | 'family'
+export type MikvahType = 'men_only' | 'women_only' | 'separate_hours' | 'family' | 'unknown'
 export type AdminAction = 'pending' | 'approved'

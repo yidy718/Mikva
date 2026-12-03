@@ -19,6 +19,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { AddressInput } from '@/components/ui/address-input'
 import { type GeocodingResult } from '@/lib/geocoding'
 import { Spinner } from '@/components/ui/spinner'
+import { MIKVAH_TYPES, MIKVAH_TYPE_LABEL_KEY } from '@/lib/mikvah-types'
 import { ProgressSteps } from '@/components/ui/progress-steps'
 
 const MapView = dynamic(
@@ -242,9 +243,9 @@ export default function SubmitPage() {
                       <SelectValue />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="men_only">{t('filters.menOnly')}</SelectItem>
-                      <SelectItem value="separate_hours">{t('filters.separateHours')}</SelectItem>
-                      <SelectItem value="family">{t('filters.family')}</SelectItem>
+                      {MIKVAH_TYPES.map(v => (
+                        <SelectItem key={v} value={v}>{t(MIKVAH_TYPE_LABEL_KEY[v])}</SelectItem>
+                      ))}
                     </SelectContent>
                   </Select>
                 </div>
