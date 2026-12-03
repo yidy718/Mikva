@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react'
 import { useQueryClient } from '@tanstack/react-query'
 import { useTranslation } from 'react-i18next'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
-import { MessageSquare, Users, BadgeCheck, Clock } from 'lucide-react'
+import { MessageSquare, Users, BadgeCheck, Clock, Inbox } from 'lucide-react'
 import { LoadingScreen } from '@/components/ui/spinner'
 import { createClient } from '@/lib/supabase/client'
 import { toast } from 'sonner'
@@ -14,6 +14,8 @@ import { AdminUserManagement } from '@/components/admin/AdminUserManagement'
 import { AdminEditDialog } from '@/components/admin/AdminEditDialog'
 import { AdminHechsherList } from '@/components/admin/AdminHechsherList'
 import { AdminMinyanSuggestions } from '@/components/admin/AdminMinyanSuggestions'
+import { AdminSuggestions } from '@/components/admin/AdminSuggestions'
+import { usePendingSuggestions } from '@/lib/hooks/useSuggestions'
 import { usePendingMinyanSuggestions } from '@/lib/hooks/useMinyanSuggestions'
 import { ConfirmDialog } from '@/components/ui/confirm-dialog'
 import { useAdminApproved, ADMIN_PAGE } from '@/lib/hooks/useAdmin'
@@ -46,6 +48,7 @@ export default function AdminPage() {
 
   const pendingMikvahs = mikvahs
   const { data: minyanSuggestions } = usePendingMinyanSuggestions()
+  const { data: suggestions } = usePendingSuggestions()
   // Approved: one tab at a time, searched on the server
   const [approvedCategory, setApprovedCategory] = useState<PlaceCategory>('mikvah')
   const [approvedSearch, setApprovedSearch] = useState('')
@@ -108,6 +111,10 @@ export default function AdminPage() {
           <TabsTrigger value="reviews">
             <MessageSquare className="h-4 w-4 mr-2" />
             Reviews ({reviews.length})
+          </TabsTrigger>
+          <TabsTrigger value="suggestions">
+            <Inbox className="h-4 w-4 mr-2" />
+            {t('suggestions.tab')} ({(suggestions?.corrections.length ?? 0) + (suggestions?.reports.length ?? 0)})
           </TabsTrigger>
           <TabsTrigger value="minyanim">
             <Clock className="h-4 w-4 mr-2" />
@@ -174,6 +181,10 @@ export default function AdminPage() {
             onApprove={(id) => approveReview.mutate(id)}
             onDelete={(id) => setDeleteConfirm({ type: 'review', id })}
           />
+        </TabsContent>
+
+        <TabsContent value="suggestions">
+          <AdminSuggestions />
         </TabsContent>
 
         <TabsContent value="minyanim">

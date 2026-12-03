@@ -432,6 +432,66 @@ def fetch_mbd(cache):
     return out
 
 
+# ---------- RCC (Rabbinical Council of California, Los Angeles) ----------
+RCC_PAGE = "https://rccvaad.org/kosher-directory/"
+RCC_KIND = {"Bakeries": "bakery", "Caterers": "caterer", "Ice Cream & Party Carts": "cafe", "Nuts & Candy": "bakery",
+            "Restaurants": "restaurant", "Specialty Foods": "grocery"}
+RCC_TAGS = [(r"(?<!non )(?<!non-)(?<!not )pas yisr", "pas_yisroel"),
+            (r"(?<!non )(?<!non-)(?<!not )(?:cholov|chalav) yisr", "cholov_yisroel"),
+            (r"(?<!non )(?<!non-)(?<!not )yoshon", "yoshon"), (r"\bglatt\b", "glatt"), (r"bishul yisr", "bishul_yisroel")]
+
+
+def fetch_rcc(cache):
+    """rccvaad.org/kosher-directory: one page; <h5> toggle = section (Bakeries, Restaurants, ...), <h2> = kind
+    (Meat / Dairy, Cholov Yisrael / Pareve ...), one "metabox" block per place: name, "Type: ...", address lines,
+    phone, teudah (certificate PDF), "Map it" link with the address."""
+    page = http(RCC_PAGE).decode(errors="replace")
+    (cache / "list.html").write_text(page)
+    out = []
+    clean = lambda t: html.unescape(re.sub(r"<[^>]+>", " ", t or "")).replace("\xa0", " ").strip()
+    for sec in re.split(r'<h5 class="et_pb_toggle_title">', page)[1:]:
+        section = clean(sec.split("</h5>")[0])
+        sub = ""
+        for part in re.split(r"(<h2>.*?</h2>|<!-+metabox tags-+>)", sec.split("et_pb_toggle_title")[0], flags=re.S):
+            if part.startswith("<h2>"): sub = clean(part); continue
+            name = re.search(r'font-size: 1.5em; font-weight: bold;">(.*?)</div>', part, re.S)
+            if not name: continue
+            name = re.sub(r"\s+", " ", clean(name.group(1)))
+            typ = clean((re.search(r'<div style="color: #0E457E[^"]*">(.*?)</div>', part, re.S) or [None, ""])[1])
+            typ = re.sub(r"^Type:\s*", "", typ)
+            q = re.search(r'maps\.google\.com/maps\?q=([^"]*)"', part)
+            teudah = re.search(r'href="([^"]+)"[^>]*>View Teudah', part)
+            site = next((u for u in re.findall(r'href="(https?://[^"]+)"', part) if "maps.google" not in u), None)
+            text = f"{sub}, {typ}".lower()
+            if section == "Butchers and Markets":
+                ft = ["butcher"] if re.search(r"(?i)meat|butcher|glatt", name + typ) else ["grocery"]
+                if re.search(r"(?i)fish", name): ft = ["grocery"]
+            elif section == "Restaurants":
+                ft = [k for k in food_types(name) if any(re.search(rx, name, re.I) for rx, _ in KINDS)] or ["restaurant"]
+            else:
+                ft = [RCC_KIND.get(section, "restaurant")]
+            kt = ", ".join(w for w in ("meat", "dairy", "pareve", "fish") if re.search(w if w != "pareve" else r"par[e]?ve", text))
+            if not kt and re.search(r"(?i)fish", name): kt = "fish"
+            # community services = hospitals / senior homes; specialty foods = producers (Huy Fong, bakeries' wholesale)
+            btype = section if section not in ("Community Services", "Specialty Foods") else f"skipped heading: {section.lower()}"
+            if re.search(r"(?i)wholesale|distribut", name): btype = "factory / wholesale"
+            out.append({
+                "agency_id": (teudah.group(1).rsplit("/", 1)[-1] if teudah else norm_name(name)), "url": RCC_PAGE,
+                # a caterer with only "Los Angeles, CA" (or a phone number) has no address: no pin in the city center
+                "name": name, "address": addr if re.match(r"\d", addr := re.sub(r"\bLos ,", "Los Angeles,", re.sub(
+                    r"\s+", " ", html.unescape(q.group(1))).strip(" ,")) if q else "") else "",
+                "phone": clean((re.search(r'href="tel:[^"]*">(.*?)</a>', part) or [None, ""])[1]),
+                "website": html.unescape(site) if site else None, "lat": None, "lon": None,
+                "business_type": f"{btype} / {sub}" if sub else btype, "kashrus_type": kt,
+                "certificate": urllib.parse.urljoin(RCC_PAGE, urllib.parse.quote(teudah.group(1), safe="/:")) if teudah else None,
+                "food_types": ft, "kosher_tags": [t for rx, t in RCC_TAGS if re.search(rx, text)],
+                "kosher_section": bool(US_CHAIN.search(name) or re.search(r"(?i)ralphs|vons|gelson|pavilions|albertsons", name)),
+                "details": {"type": typ} if typ else {},
+            })
+    print(f"  rcc: {len(out)} listed businesses", flush=True)
+    return out
+
+
 # ---------- researched lists (cities without an agency list: Budapest, Vienna, Krakow, ...) ----------
 CURATED_DIR = Path(__file__).resolve().parent.parent / "data" / "curated"
 
@@ -468,6 +528,8 @@ AGENCIES = {
             "area": (36.0, 49.5, -97.0, -80.0), "geocode_hint": "Illinois, USA"},  # Chicago + the Midwest
     "mbd": {"fetch": fetch_mbd, "label": "MBD (Manchester Beth Din)", "hechsher_name": "Manchester Beth Din",
             "area": (49.8, 58.8, -8.2, 1.8), "geocode_hint": "Manchester, United Kingdom"},
+    "rcc": {"fetch": fetch_rcc, "label": "RCC (Rabbinical Council of California)", "hechsher_name": "Rabbinical Council of California",
+            "area": (32.4, 36.5, -121.0, -114.0), "geocode_hint": "California, USA"},   # Southern California
     "klbd": {"fetch": fetch_klbd, "label": "KLBD (London Beth Din)", "hechsher_name": "London Beth Din",
              "area": (49.8, 58.8, -8.2, 1.8), "geocode_hint": "United Kingdom"},
     "ksr": {"fetch": fetch_ksr, "label": "KSR (Grand Rabbinat du Québec)",
@@ -556,8 +618,32 @@ GEOCACHE_FILE = Path.home() / ".cache" / "mikva-certifiers" / "geocode.json"
 GEOCACHE = json.loads(GEOCACHE_FILE.read_text()) if GEOCACHE_FILE.exists() else {}
 
 
+def census(address):
+    """US Census Bureau geocoder (free, no key): exact house numbers, where Photon often gives only the street
+    ("8670 W. Pico Blvd." -> a point 10 km away). US addresses only."""
+    key = "census:" + address
+    if key in GEOCACHE: return tuple(GEOCACHE[key]) if GEOCACHE[key] else (None, None)
+    try:
+        r = json.loads(http("https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?" + urllib.parse.urlencode(
+            {"address": address, "benchmark": "Public_AR_Current", "format": "json"})))["result"]["addressMatches"]
+        ll = (r[0]["coordinates"]["y"], r[0]["coordinates"]["x"]) if r else None
+    except Exception:
+        return None, None                       # not cached: try again next run
+    GEOCACHE[key] = ll; GEOCACHE_FILE.write_text(json.dumps(GEOCACHE))
+    time.sleep(0.5)
+    return ll or (None, None)
+
+
+US_ADDR = re.compile(r",\s*(A[LKZR]|C[AOT]|D[EC]|FL|GA|HI|I[DLNA]|K[SY]|LA|M[EDAINSOT]|N[EVHJMYCD]|O[HKR]|PA|RI|S[CD]|"
+                     r"T[NX]|UT|V[TA]|W[AVIY]|Florida|California|Illinois|New York|New Jersey)\b\.?(\s+\d{5})?", re.I)
+
+
 def geocode(address, hint):
-    """Photon (OSM) for places the agency gives no coordinates for. Cached, so re-runs ask only for new addresses."""
+    """Census for US addresses, else (or if it finds nothing) Photon (OSM). Cached, so re-runs ask only for new addresses."""
+    if US_ADDR.search(address) or "USA" in hint:
+        one = re.sub(r",?\s*(suite|ste\.?|apt\.?|unit|bldg\.?|#)\s*[\w&-]+", "", address.split(" / ")[0], flags=re.I)
+        lat, lon = census(one if US_ADDR.search(one) else f"{one}, {hint.replace(', USA', '')}")
+        if lat is not None: return lat, lon
     words = set(re.findall(r"[a-z]+", address.lower()))
     q = address if words & {"quebec", "qc", "fl", "florida", "on", "ontario"} else f"{address}, {hint}"
     if q in GEOCACHE:

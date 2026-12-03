@@ -9,6 +9,7 @@ export const CERTIFIERS: Record<string, Certifier> = {
   mk: { label: 'MK', site: 'mk.ca', pageUrl: id => `https://mk.ca/dining-kosher/${encodeURIComponent(id)}/` },
   ksr: { label: 'KSR', site: 'ksrkosher.com' },
   klbd: { label: 'KLBD', site: 'kosher.org.uk' },
+  rcc: { label: 'RCC', site: 'rccvaad.org' },
   mbd: { label: 'MK (Manchester)', site: 'mbd.org.uk' },
   crc: { label: 'cRc', site: 'crckosher.org' },
   cor: { label: 'COR', site: 'cor.ca' },

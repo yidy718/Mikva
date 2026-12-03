@@ -39,6 +39,8 @@ import { groupMinyanim } from '@/lib/minyanim'
 import { AlertTriangle, BadgeCheck } from 'lucide-react'
 import type { Minyan } from '@/lib/supabase/database.types'
 import { MinyanSuggestDialog } from '@/components/minyanim/MinyanSuggestDialog'
+import { BuildingPhoto } from '@/components/photos/BuildingPhoto'
+import { AddPhotoDialog } from '@/components/photos/AddPhotoDialog'
 import { Pencil, CalendarClock } from 'lucide-react'
 
 // Extended type for mikvahs with distance
@@ -60,6 +62,7 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
   const { data: hechshers = [] } = useHechshers(true)
   const supabaseForMinyanim = createClient()
   const [showMinyanEdit, setShowMinyanEdit] = useState(false)
+  const [showAddPhoto, setShowAddPhoto] = useState(false)
   // zmanim + time zones load only when a shul with times is open (keeps the map page light)
   const [zm, setZm] = useState<typeof import('@/lib/zmanim') | null>(null)
   const { data: minyanim = [], isSuccess: minyanimLoaded } = useQuery({
@@ -171,6 +174,8 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
           </TabsList>
 
           <TabsContent value="details" className="space-y-6 mt-4">
+          {full ? <BuildingPhoto place={full} onAddPhoto={() => setShowAddPhoto(true)} />
+            : <div className="h-44 sm:h-52 rounded-xl bg-muted animate-pulse" />}
           {/* Basic Information */}
           <Card>
             <CardContent className="pt-6">
@@ -369,7 +374,7 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
           )}
 
           {/* Photos */}
-          {mikvah.photos && mikvah.photos.length > 0 && (
+          {mikvah.photos && mikvah.photos.length > 1 && (
             <Card>
               <CardContent className="pt-6">
                 <h4 className="font-medium mb-3">{t('mikvah.photos')}</h4>
@@ -472,6 +477,8 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
         {category === 'shul' && (
           <MinyanSuggestDialog place={mikvah} current={minyanim} open={showMinyanEdit} onClose={() => setShowMinyanEdit(false)} />
         )}
+
+        <AddPhotoDialog place={mikvah} open={showAddPhoto} onClose={() => setShowAddPhoto(false)} />
 
         {/* Report Form Modal */}
         {mikvah && (

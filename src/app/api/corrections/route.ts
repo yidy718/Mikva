@@ -12,6 +12,11 @@ const correctionSchema = z.object({
   suggested_value: z.string().min(1),
   description: z.string().optional(),
   contact_email: z.string().email().optional().or(z.literal('')),
+  // photos the visitor uploaded to our public bucket (Suggest Edit / Add a photo)
+  photo_urls: z.array(z.string().url().refine(
+    u => u.startsWith(`${process.env.NEXT_PUBLIC_SUPABASE_URL}/storage/v1/object/public/mikvah-photos/`),
+    'Photos must be uploaded here',
+  )).max(5).optional(),
 })
 
 export async function POST(request: NextRequest) {
@@ -22,7 +27,7 @@ export async function POST(request: NextRequest) {
     const supabase = await createClient()
 
     // Insert the correction
-    const { data, error } = await supabase
+    const { error } = await supabase
       .from('corrections')
       .insert({
         mikvah_id: validatedData.mikvah_id,
@@ -32,10 +37,9 @@ export async function POST(request: NextRequest) {
         suggested_value: validatedData.suggested_value,
         description: validatedData.description?.trim() || null,
         contact_email: validatedData.contact_email || null,
+        photo_urls: validatedData.photo_urls?.length ? validatedData.photo_urls : null,
         status: 'pending',
       })
-      .select()
-      .single()
 
     if (error) {
       console.error('Error creating correction:', error)
@@ -48,7 +52,6 @@ export async function POST(request: NextRequest) {
     return NextResponse.json(
       { 
         message: 'Correction submitted successfully',
-        id: data.id 
       },
       { status: 201 }
     )

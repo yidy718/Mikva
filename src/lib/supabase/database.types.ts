@@ -30,6 +30,7 @@ export interface Database {
           price_info: string | null
           mikvah_type: MikvahType
           photos: string[]
+          external_photo: { url: string; credit: string; link: string } | null
           directions_parking: string | null
           accessibility_info: string | null
           status: MikvahStatus
@@ -61,6 +62,7 @@ export interface Database {
           price_info?: string | null
           mikvah_type: MikvahType
           photos?: string[]
+          external_photo?: { url: string; credit: string; link: string } | null
           directions_parking?: string | null
           accessibility_info?: string | null
           status?: MikvahStatus
@@ -87,6 +89,7 @@ export interface Database {
           price_info?: string | null
           mikvah_type?: MikvahType
           photos?: string[]
+          external_photo?: { url: string; credit: string; link: string } | null
           directions_parking?: string | null
           accessibility_info?: string | null
           status?: MikvahStatus

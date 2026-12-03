@@ -410,5 +410,30 @@
     "dismiss": "Dismiss",
     "updates": "Minyan times",
     "loadFailed": "Could not load the minyan times. Close and open again; saving now keeps the times as they are."
+  },
+  "photos": {
+    "credit": "Photo: {{credit}}",
+    "aerial": "Aerial view",
+    "aerialAlt": "Aerial view of {{name}}",
+    "add": "Add a photo",
+    "title": "Add a photo",
+    "desc": "A photo of the building or the entrance helps people find it. We check it before it shows.",
+    "loginFirst": "Log in to add a photo.",
+    "send": "Send for review",
+    "sent": "Thank you! Sent for review",
+    "sentDesc": "The photo shows once it is approved.",
+    "failed": "Could not send the photo. Please try again."
+  },
+  "suggestions": {
+    "tab": "Suggestions",
+    "none": "Nothing waiting: no photos, edits or reports.",
+    "report": "Report",
+    "photo": "Photo",
+    "edit": "Suggested edit",
+    "field": "Field",
+    "now": "Now",
+    "suggested": "Suggested",
+    "addPhotos": "Add photos to the place",
+    "done": "Done"
   }
 }
