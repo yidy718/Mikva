@@ -262,7 +262,23 @@ def build(e, match):
     return row
 
 
+_rejected = None
+
+
+def rejected_ids():
+    """OSM places we hid on purpose (status=rejected, e.g. Vienna supermarkets with no supervised kosher section):
+    a re-import must not bring them back as approved."""
+    global _rejected
+    if _rejected is None:
+        req = urllib.request.Request(f"{SB}/rest/v1/places?select=external_id&source=eq.osm&status=eq.rejected",
+                                     headers={**UA, **HDR})
+        _rejected = {r["external_id"] for r in json.load(urllib.request.urlopen(req, timeout=120))}
+    return _rejected
+
+
 def upsert(rows):
+    rows = [r for r in rows if r["external_id"] not in rejected_ids()]
+    if not rows: return
     req = urllib.request.Request(f"{SB}/rest/v1/places?on_conflict=source,external_id", data=json.dumps(rows).encode(),
         headers={**UA, **HDR, "Prefer": "resolution=merge-duplicates,return=minimal"}, method="POST")
     try:

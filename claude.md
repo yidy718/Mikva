@@ -107,6 +107,8 @@ npm run db:seed         # Seed database (if configured)
 All read `.env.local` (service role key) and are safe to re-run (upsert on `source, external_id`).
 
 - `import-osm-mikvahs.py`, `import-osm-places.py`: OpenStreetMap mikvahs / kosher food / shuls (`source='osm'`).
+  To hide an OSM place for good set `status='rejected'`: `import-osm-places.py` skips rejected ids on re-import
+  (8 Vienna supermarket "kosher sections" hidden 2026-12-03: no supervised section; Vienna has real kosher supermarkets).
 - `import-certifier.py <agency> [--dry-run] [--refetch]`: a kashrus agency's own list, one agency (= one city) at a time.
   Agencies: `mk` (MK, Montreal; mk.ca, with certificates) and `ksr` (KSR, Sephardic, Grand Rabbinat du Québec; ksrkosher.com,
   one page, geocoded with Photon) and `cor` (COR, Toronto + rest of Canada; cor.ca admin-ajax `cor_establishment_search` per
