@@ -9,7 +9,7 @@ import { MikvahListView } from './MikvahListView'
 import { MikvahDetailsModal } from './MikvahDetailsModal'
 import { MapControls } from './MapControls'
 import { MapMarkers } from './MapMarkers'
-import { FilterPanel, type FilterOptions } from './FilterPanel'
+import { FilterPanel, MEAT_DAIRY_FILTERS, type FilterOptions, type MeatDairyFilter } from './FilterPanel'
 import { useMapClustering } from '@/lib/hooks/useMapClustering'
 import { useMapFiltering } from '@/lib/hooks/useMapFiltering'
 import { useHechshers } from '@/lib/hooks/useHechshers'
@@ -35,7 +35,7 @@ interface MapViewProps {
   isLoading?: boolean
 }
 
-const emptyFilters: FilterOptions = { types: [], searchQuery: '', sortBy: 'nearest', hechsherId: null }
+const emptyFilters: FilterOptions = { types: [], searchQuery: '', sortBy: 'nearest', hechsherId: null, meatDairy: null }
 
 export function MapView({
   mikvahs,
@@ -200,6 +200,13 @@ export function MapView({
     return hechshers.filter(h => used.has(h.id))
   }, [category, mikvahs, hechshers])
 
+  // meat / dairy choices that at least one place in this tab has
+  const meatDairyOptions = useMemo(() => {
+    if (category !== 'food') return []
+    const used = new Set(mikvahs.map(m => m.meat_dairy).filter(Boolean))
+    return MEAT_DAIRY_FILTERS.filter(md => used.has(md) || (used.has('mixed') && (md === 'meat' || md === 'dairy')))
+  }, [category, mikvahs])
+
   const handleClusterClickWithViewState = (clusterId: number, longitude: number, latitude: number) => {
     const newViewState = handleClusterClick(clusterId, longitude, latitude)
     setViewState(prev => ({ ...prev, ...newViewState }))
@@ -266,6 +273,25 @@ export function MapView({
                 <SelectItem value="any">{t('places.anyHechsher')}</SelectItem>
                 {hechsherOptions.map(h => (
                   <SelectItem key={h.id} value={h.id}>{h.short_name || h.name}</SelectItem>
+                ))}
+              </SelectContent>
+            </Select>
+          )}
+          {meatDairyOptions.length > 0 && (
+            <Select
+              value={filters.meatDairy || 'any'}
+              onValueChange={v => setFilters(prev => ({ ...prev, meatDairy: v === 'any' ? null : v as MeatDairyFilter }))}
+            >
+              <SelectTrigger
+                aria-label={t('places.meatDairyLabel')}
+                className={`shrink-0 h-auto w-auto gap-1.5 rounded-full border bg-card/95 backdrop-blur px-3 py-1.5 text-xs font-medium shadow-sm ${filters.meatDairy ? 'ring-2 ring-primary' : ''}`}
+              >
+                <SelectValue placeholder={t('places.anyMeatDairy')} />
+              </SelectTrigger>
+              <SelectContent>
+                <SelectItem value="any">{t('places.anyMeatDairy')}</SelectItem>
+                {meatDairyOptions.map(md => (
+                  <SelectItem key={md} value={md}>{t(`places.meatDairy.${md}`)}</SelectItem>
                 ))}
               </SelectContent>
             </Select>

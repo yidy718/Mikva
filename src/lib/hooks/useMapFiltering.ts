@@ -25,6 +25,12 @@ export function useMapFiltering({ mikvahs, filters }: UseMapFilteringProps) {
       result = result.filter(m => m.hechsher_ids?.includes(filters.hechsherId as string))
     }
 
+    if (filters.meatDairy) {
+      const want = filters.meatDairy
+      result = result.filter(m => m.meat_dairy === want ||
+        (m.meat_dairy === 'mixed' && (want === 'meat' || want === 'dairy')))
+    }
+
     // Filter by search query
     if (filters.searchQuery) {
       const query = filters.searchQuery.toLowerCase()

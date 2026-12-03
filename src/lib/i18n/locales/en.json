@@ -295,6 +295,7 @@
     },
     "hechsher": "Hechsher",
     "anyHechsher": "Any hechsher",
+    "anyMeatDairy": "Meat or dairy",
     "noHechsher": "Hechsher not listed - check before you eat",
     "kosherSection": "A store with a kosher section - not everything here is kosher.",
     "fromOsm": "From OpenStreetMap - may be out of date. Use Suggest Edit to fix it.",

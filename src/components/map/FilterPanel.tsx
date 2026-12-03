@@ -9,9 +9,14 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { cn } from '@/lib/utils'
 import { MIKVAH_TYPES, MIKVAH_TYPE_LABEL_KEY } from '@/lib/mikvah-types'
 
+// a 'mixed' place (meat and dairy) shows under both meat and dairy
+export const MEAT_DAIRY_FILTERS = ['meat', 'dairy', 'pareve', 'fish'] as const
+export type MeatDairyFilter = (typeof MEAT_DAIRY_FILTERS)[number]
+
 export interface FilterOptions {
   types: string[]
   hechsherId?: string | null
+  meatDairy?: MeatDairyFilter | null
   searchQuery: string
   sortBy: 'nearest' | 'name' | 'newest'
   maxDistance?: number
