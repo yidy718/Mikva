@@ -1,0 +1,620 @@
+[
+ {
+  "id": "93c5f6e8-82b8-4fad-ad1d-e1016ec3cf40",
+  "name": "Pizza Hut",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "46675c06-5716-46d8-9fcd-877793b05261",
+  "name": "Kosher cafe, Ever HaYarkon Industrial area, Tel Aviv",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "3fb8b24c-807e-43ba-9588-526c391a37d2",
+  "name": "Panino",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "de4ffd2b-df58-4f73-b5f5-dfe93d240bc4",
+  "name": "Arais Mahne Yuda",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "4e997279-0340-42cf-8aba-219372a43303",
+  "name": "Night Shift",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.atly.com/location/NightShift",
+    "says": "Atly: kosher bar, Chayim Vital 9; closed Friday night",
+    "date": null
+   }
+  ],
+  "notes": "Found via one search"
+ },
+ {
+  "id": "cfccd0a3-8ef2-475d-9058-d825112257d6",
+  "name": "Kosher takeout, Shabazi, Tel Aviv",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "110918ab-6692-4d06-ab3f-2403266b92dc",
+  "name": "Turk Lahmajun",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "034a6e88-8cdc-45ca-acb4-618ee13d9d74",
+  "name": "Goshen",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut Tel Aviv",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.eluna.com/Rest/goshen.asp",
+    "says": "eLuna lists Goshen, Nahalat Binyamin 30, kashrut Rabbanut Tel Aviv (meat)",
+    "date": null
+   }
+  ],
+  "notes": "Found via one search"
+ },
+ {
+  "id": "88ce11c8-99d2-4cfd-bd71-d9ee77c77746",
+  "name": "Maadaney Gorme",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "02c31ace-befe-41cd-a51a-b2fefdbed16b",
+  "name": "Sweet Box",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.mako.co.il/food-restaurants/restaurant-news/Article-bcc9f2be9d04651006.htm",
+    "says": "Mako lists Hachalutzim 6 as kosher; HappyCow: kosher American bakery",
+    "date": null
+   }
+  ],
+  "notes": "Found via one search"
+ },
+ {
+  "id": "35ad13c6-b21d-45a2-b09f-17e5bfae64b4",
+  "name": "Humus Eliyahoo",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "fc176736-9a13-4643-b3aa-311987d35508",
+  "name": "Almaz Mendel",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "682b9587-0596-4e83-8d98-16a8f6b58556",
+  "name": "Cafe Tov",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "862944b5-2b8f-4c0f-be99-6b9ae6bd5c9b",
+  "name": "Bazillicom Pizza",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "baf146d9-e3bf-42d4-be42-b5873b2a0b84",
+  "name": "Shok Al Yarech",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "bb28430d-a127-4649-9c6d-0bb873ae718f",
+  "name": "Nuna",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "a6103c31-2fe9-49b5-aceb-f8edc36a8b9f",
+  "name": "Kosher butcher, תל אביב-יפו",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "ca688d5b-7498-4df9-a25d-49775aa2efc4",
+  "name": "Sabich Frishman",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "497b9e78-dcb2-4d6b-bd2d-37d87f4e7dff",
+  "name": "Kosher takeout, תל אביב-יפו",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "db99715c-0fa0-4854-9f7a-6fd5c8ca5097",
+  "name": "Shmulik Cohen Resturant",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.timeout.com/israel/restaurants/shmulik-cohen",
+    "says": "Time Out: kosher Jewish comfort food, Herzl 146; TotallyJewishTravel lists it as kosher",
+    "date": null
+   }
+  ],
+  "notes": "Found via one search"
+ },
+ {
+  "id": "d20e793a-46e5-484c-813c-ac9d2edbc4af",
+  "name": "Kosher bakery, Old North, Tel Aviv",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "c797d9b1-3fe7-49c0-9340-b199065ee81b",
+  "name": "Nisim Tak",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "3db4e58b-9cc8-4f84-95b2-6ecd13892499",
+  "name": "Kosher takeout, Kiryat HaMelakha, Tel Aviv",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "dacd54de-b7c9-4cc1-b759-0e83cbe57345",
+  "name": "Kosher restaurant, Old North, Tel Aviv",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "41e5ac67-d42f-44aa-9058-f05dd7366106",
+  "name": "Tachanat HaHochel",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.atly.com/location/תחנת-האוכל-כשר.md",
+    "says": "Atly: \"תחנת האוכל - תל אביב (כשר)\" at Nahalat Yitzhak 22",
+    "date": null
+   }
+  ],
+  "notes": "Found via one search"
+ },
+ {
+  "id": "3ac8c600-9836-498b-aa96-30338985a816",
+  "name": "Aroma Espresso Bar",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "e950f463-7bf6-4ee2-9f2c-7ddaebc6a5c3",
+  "name": "Osher Ad",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "f94b6a03-c334-4dbd-995f-4bb07a38027a",
+  "name": "Kosher takeout, Hashmonaim, Tel Aviv",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "c0fd21ff-80dc-420e-8c50-26dbf7d3abfc",
+  "name": "Breadcafe",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "1d2afe44-ac5c-4606-bf82-f4a3bcb5c251",
+  "name": "Kosher takeout, Tel Giborim, Tel Aviv",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "1013c741-8b6a-4d2e-976d-3b2e59cbb661",
+  "name": "Elias Shawarma",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "8a553d70-48a1-44ba-b9c2-5bbfe9aff65d",
+  "name": "Esther The Queen",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut Tel Aviv",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://timeout.co.il/מסעדות-כשרות-תל-אביב/",
+    "says": "Time Out: kosher burger, Rothschild 8, Tel Aviv Rabbinate",
+    "date": null
+   }
+  ],
+  "notes": "Found via one search"
+ },
+ {
+  "id": "fe560bd2-f784-4d87-a0ca-cbb97fe91875",
+  "name": "Zoko",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "9d4d56d8-44ac-4698-acbb-a7cf9141aeaa",
+  "name": "PokeShop",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "be8cd89c-cda0-41ed-bc83-5eaf1a0400e4",
+  "name": "Kansai",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut Tel Aviv",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://wolt.com/da/Israel/Tel Aviv/restaurant/kansai-sushi",
+    "says": "Wolt/TotallyJewishTravel: Kansai Tel Aviv (Yigal Alon, Alon Towers) kosher under Tel Aviv Rabbinate",
+    "date": null
+   }
+  ],
+  "notes": "Found via one search"
+ },
+ {
+  "id": "366e2ff0-9de5-43b7-81da-4f0f46064fa3",
+  "name": "Chicken Station",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "0901796c-7ed1-481c-9f2b-cdcec7b58576",
+  "name": "Passador",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.atly.com/location/פסאדור---Passador",
+    "says": "Atly lists Passador at Yigal Alon 94 as kosher; certifier not named",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review) Found via one search"
+ },
+ {
+  "id": "33e671ae-174b-4695-83b8-385f5d219375",
+  "name": "Middle East",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "e730f69b-8918-4180-a166-2153992e2022",
+  "name": "Kosher takeout, Shabazi, Tel Aviv",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "f3a85fc4-8cf2-44e4-ae33-b3eaf7acae7a",
+  "name": "Red Meat",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "86c9f19f-3f75-46c0-9a58-2a4d3096b98e",
+  "name": "Cafe Taizu",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.cafetaizu.co.il/cafe-taizu-kosher",
+    "says": "Own site has a dedicated kosher Cafe Taizu page; Time Out \"טאיזו הכשרה\"",
+    "date": null
+   }
+  ],
+  "notes": "Found via one search"
+ },
+ {
+  "id": "31fc139c-8666-4f31-83f4-63a42e958d7e",
+  "name": "Donatello",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "9dadd2c8-21fe-4bd2-a1d3-b9148959a618",
+  "name": "Carne Bar",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.atly.com/location/CarneBar",
+    "says": "Atly: small kosher spot at Yehudit 27",
+    "date": null
+   }
+  ],
+  "notes": "Found via one search"
+ },
+ {
+  "id": "a495f141-88d1-4964-9cf1-04d6298c9bfd",
+  "name": "Wok Sushi 9",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "e3f06fa2-bfa4-44aa-9f47-1ee3dac23b92",
+  "name": "Levontin Bakery & Coffee",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "39250632-aa87-4146-a1d9-61b8e2df5230",
+  "name": "Kirsh Cafe",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.gokosher.com/en/f92768",
+    "says": "GoKosher directory lists Kirsh Cafe, Dizengoff 189",
+    "date": null
+   }
+  ],
+  "notes": "Found via one search"
+ },
+ {
+  "id": "870e02f0-0f41-42aa-b989-86a979280c45",
+  "name": "Babica",
+  "verdict": "kosher_shop",
+  "hechsher": "Mehadrin (certifier not named)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://timeout.co.il/בביקה-רוטשילד/",
+    "says": "Time Out: kosher-mehadrin dairy chef restaurant, Rothschild 60",
+    "date": null
+   }
+  ],
+  "notes": "Found via one search"
+ },
+ {
+  "id": "b49f6f37-3f1d-486e-b8fe-4ab70c27a773",
+  "name": "Sharon Ful",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut Tel Aviv",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://wolt.com/en/isr/tel-aviv/restaurant/-14",
+    "says": "Wolt: Eilat 22, kosher, Chief Rabbinate Tel Aviv-Yafo",
+    "date": null
+   }
+  ],
+  "notes": "Found via one search"
+ },
+ {
+  "id": "b0bd710c-19df-4b87-8a8f-c52935e484ec",
+  "name": "Biga",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut Tel Aviv",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.jpost.com/food-recipes/article-901143",
+    "says": "JPost: Biga Sarona kosher dairy, Tel Aviv Rabbinate",
+    "date": null
+   }
+  ],
+  "notes": "Found via one search"
+ },
+ {
+  "id": "bc95e7e7-36a1-4071-a600-bfafffad5642",
+  "name": "Bagel Cafe",
+  "verdict": "kosher_shop",
+  "hechsher": "Mehadrin (chain; certifier not named)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://timeout.co.il/%D7%91%D7%99%D7%99%D7%92%D7%9C-%D7%A7%D7%A4%D7%94/",
+    "says": "Time Out: Bagel Cafe HaArba 13 branch, chain kosher lemehadrin",
+    "date": null
+   }
+  ],
+  "notes": "Found via one search"
+ },
+ {
+  "id": "c8246ea8-6334-41f7-8f13-c2d288f37fd8",
+  "name": "Falafel Gina",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "8b1aa326-cc9a-4518-aee0-554773442156",
+  "name": "Chicken Station",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "c9a86560-bf1d-4055-bf52-2413c267c434",
+  "name": "Sumsum",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "658eded7-a9d5-4512-b868-c8d5dfb29947",
+  "name": "Itzik HaGadol Shawarma",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.kipa.co.il/1190953-0",
+    "says": "Kipa Oct 2024: Itzik HaGadol Jaffa and its branches became kosher (stand not named explicitly)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review) Found via one search"
+ },
+ {
+  "id": "f409d34d-46c5-4eeb-a764-f15bbb4f9716",
+  "name": "Grocery, Pardes Kaz, Tel Aviv",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "33a47ff1-2593-438c-b708-8ef66c3712c6",
+  "name": "Kosher restaurant, Baiyt Ba-Park, Tel Aviv",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "06603451-70cf-477a-b407-6788bf8ccf71",
+  "name": "Chicken Station",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ },
+ {
+  "id": "1887e4d6-cddb-436f-9449-5b36c1459cdf",
+  "name": "Kosher cafe, Ramot Menachem, Tel Aviv",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search"
+ }
+]

@@ -1,0 +1,1160 @@
+[
+ {
+  "id": "d78db370-1ad7-4887-8040-73d9e481f835",
+  "name": "Yapchik",
+  "verdict": "unknown",
+  "hechsher": "Kehillos Chareidim of Lakewood & Central Jersey (KCL)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.yapchik.com/",
+    "says": "OSM names certifier Kehillos Chareidim of Lakewood & Central Jersey (KCL); own website listed (not fetched)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "6f14cd4f-993a-4674-83b8-285b96eabe8e",
+  "name": "2nd Ave Deli",
+  "verdict": "kosher_shop",
+  "hechsher": "IKC (International Kosher Council)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://wikipedia.com/wiki/Second_Avenue_Deli",
+    "says": "Kosher deli at 162 E 33rd; certified by International Kosher Council, not all glatt, open Shabbat",
+    "date": null
+   }
+  ],
+  "notes": "Kosher but not Orthodox-Shabbat-observant"
+ },
+ {
+  "id": "c96e6155-330f-40b8-ad05-c87d4c6296c8",
+  "name": "Kosher West",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.gokosher.com/en/f91536",
+    "says": "GoKosher lists Kosher West as kosher grocery with deli",
+    "date": null
+   }
+  ],
+  "notes": "Supervision not named in snippet"
+ },
+ {
+  "id": "524339c6-9ec8-4051-9095-5d52b5caaa80",
+  "name": "Island Kosher",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.atly.com/location/IslandKosher",
+    "says": "Kosher supermarket/sushi/bakery/deli on Victory Blvd, Staten Island",
+    "date": null
+   }
+  ],
+  "notes": "No hechsher found"
+ },
+ {
+  "id": "9df43698-6f2c-4be2-b2fc-4a96b71aba52",
+  "name": "The Kosher Marketplace",
+  "verdict": "kosher_shop",
+  "hechsher": "Mehadrin Kashrus (Rabbi Marmorstein)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.westsiderag.com/2025/01/09/exclusively-kosher-supermarket-opens-on-the-uws-take-a-look-inside",
+    "says": "Exclusively kosher supermarket, 2442 Broadway UWS",
+    "date": null
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "4879e97f-5553-46b2-ad95-233ec0792ccf",
+  "name": "By the Way Bakery",
+  "verdict": "unknown",
+  "hechsher": "OK (commissary only)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.gokosher.com/en/f91728",
+    "says": "Bakery FAQ: OK supervises Pleasantville commissary but NOT the retail shops",
+    "date": null
+   }
+  ],
+  "notes": "Hastings retail shop not itself supervised"
+ },
+ {
+  "id": "85234c06-db7a-4a31-a5d0-08efaf3fa251",
+  "name": "The Pizano",
+  "verdict": "unknown",
+  "hechsher": "Rabbi Boruch Mordechai Spiegel",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.thepizano.com/",
+    "says": "OSM names certifier Rabbi Boruch Mordechai Spiegel; own website listed (not fetched)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "c1077969-fd81-464c-a84b-c4ecdfa5d369",
+  "name": "Mittelman's",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://ny.marketreportblog.com/search-by-neighborhood/brooklyn/borough-park",
+    "says": "Kosher store at 5024 16th Ave (owner Max Mittelman), closed Shabbat",
+    "date": null
+   }
+  ],
+  "notes": "Thin directory source"
+ },
+ {
+  "id": "9b8a44a8-0342-4fa7-b68e-ca25dca60bc2",
+  "name": "Einhorn's",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.atly.com/location/Einhorn's-Supermarket",
+    "says": "Kosher supermarket on 16th Ave, closed Shabbat",
+    "date": null
+   }
+  ],
+  "notes": "No hechsher found"
+ },
+ {
+  "id": "852f4388-1dd0-4c6d-bd34-074abe0930b6",
+  "name": "Brooklyn Strickly Kosher Meat Market",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.atly.com/location/BrooklynStricklyKosherMeatMarket",
+    "says": "Kosher butcher at 3604 Nostrand Ave",
+    "date": null
+   }
+  ],
+  "notes": "Thin aggregator source"
+ },
+ {
+  "id": "59b399a6-9ded-4c1b-8539-4029b02ff0d9",
+  "name": "Andre’s Hungarian Bakery",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.brownstoner.com/queens/shopping/its-kosher-andres-hungarian",
+    "says": "Article \"It's kosher\" but certifier/scope not stated",
+    "date": null
+   }
+  ],
+  "notes": "Could not confirm certifier"
+ },
+ {
+  "id": "75659265-6e02-43bc-aa7d-daadbf04a308",
+  "name": "Cho-Sen Garden",
+  "verdict": "kosher_shop",
+  "hechsher": "VHQ (Vaad Harabonim of Queens)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE16420-cho_sen_garden-Reviews-new_york_city_new_york.html",
+    "says": "Glatt kosher Chinese, VHQ",
+    "date": null
+   }
+  ],
+  "notes": "MapQuest shows Closed / atly mentions health shutdown; status unclear"
+ },
+ {
+  "id": "24548478-97f4-464e-a851-9c87e30885d6",
+  "name": "Slices",
+  "verdict": "unknown",
+  "hechsher": "Jersey Shore Orthodox Rabbinate (JSOR)",
+  "food_types": null,
+  "evidence": [],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "30f4a336-87e9-4a6e-8f32-af8213be3b2a",
+  "name": "Dougie's Bar-B-Que",
+  "verdict": "unknown",
+  "hechsher": "Jersey Shore Orthodox Rabbinate (JSOR)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://dougiesdeal.com/",
+    "says": "OSM names certifier Jersey Shore Orthodox Rabbinate (JSOR); own website listed (not fetched)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "69d67af8-1fed-4bff-85cc-4d1eecfde244",
+  "name": "2nd Floor Bar & Essen",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://thirstymag.com/mazel-tov-manhattan-now-has-a-kosher-craft-cocktail-bar/",
+    "says": "Kosher cocktail bar above 2nd Ave Deli, 1442 1st Ave",
+    "date": null
+   }
+  ],
+  "notes": "Hechsher not named; same building as 2nd Ave Deli"
+ },
+ {
+  "id": "44bc09b4-bc9d-4134-98eb-d5e4defca729",
+  "name": "Kosher in Midtown",
+  "verdict": "kosher_shop",
+  "hechsher": "OU",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.ckj.org/kosherinnyc",
+    "says": "Kosher In Midtown, 43 E 34th St, OU (list updated July 2024)",
+    "date": null
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "668eff49-4d7c-4923-bbca-fe3a939b8fbc",
+  "name": "R&M Glatt",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.timeout.com/newyork/shopping/r-m-glatt-supermarket",
+    "says": "Kosher supermarket at 63-64 108th St",
+    "date": null
+   }
+  ],
+  "notes": "Agency not named"
+ },
+ {
+  "id": "d194970c-493a-41c8-a7f8-45e6d6ce7ed6",
+  "name": "Bodhi Kosher Vegetarian Restaurant",
+  "verdict": "kosher_shop",
+  "hechsher": "Cup-K",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.timeout.com/newyork/restaurants/bodhi-kosher-vegetarian-restaurant",
+    "says": "Bodhi Kosher Vegetarian, 77 Mulberry; directory lists Cup-K",
+    "date": null
+   }
+  ],
+  "notes": "Agency from a directory, not official"
+ },
+ {
+  "id": "881e37f0-6a09-4b8d-a5b5-2fa3e8d75512",
+  "name": "Erin McKenna’s Bakery",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://theshopkeepers.com/shops/erin-mckennas-bakery/new-york-store/",
+    "says": "Retail listing says all kosher, vegan; no certifier; one listing says store closed",
+    "date": null
+   }
+  ],
+  "notes": "No hechsher, status unclear"
+ },
+ {
+  "id": "82969fb8-2dec-4454-b0de-b5c1856424fa",
+  "name": "Pastrami Queen",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://forward.com/food/421548/in-hospitality-haimish-is-hot-why-are-hotels-turning-to-jewish-delis/",
+    "says": "Manager: kosher deli supervised by a rabbi; Time Out calls it kosher pastrami counter",
+    "date": null
+   }
+  ],
+  "notes": "Agency not named"
+ },
+ {
+  "id": "ac6849be-0a83-428b-a3fb-2f57bed343a0",
+  "name": "Mocha Burger",
+  "verdict": "kosher_shop",
+  "hechsher": "OU",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.gokosher.com/en/f97600",
+    "says": "Strictly glatt kosher under OU, 496 LaGuardia Pl",
+    "date": null
+   }
+  ],
+  "notes": "Hours conflict; check still open"
+ },
+ {
+  "id": "f98272b8-d062-4067-94f1-a31124e1436d",
+  "name": "Kosher Food Depot",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.atly.com/location/KosherFoodDepot",
+    "says": "Listings put Kosher Food Depot at 1279 42nd St, not 4124 13th Ave",
+    "date": null
+   }
+  ],
+  "notes": "Address mismatch"
+ },
+ {
+  "id": "9d32a941-852c-4583-a902-62c37536bfda",
+  "name": "Park East Kosher Butchers & Fine Foods",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.ckj.org/kosherinnyc",
+    "says": "Glatt kosher butcher & bakery at 1733 First Ave",
+    "date": null
+   }
+  ],
+  "notes": "Agency not named"
+ },
+ {
+  "id": "8f648d07-f7fd-4d90-9454-3dc676b1de86",
+  "name": "Bravo Kosher Pizza",
+  "verdict": "kosher_shop",
+  "hechsher": "OK",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://directory.yeahthatskosher.com/listings/10324",
+    "says": "Bravo Kosher Pizza 17 Trinity Pl; one source OU, later OK Cholov Yisroel",
+    "date": null
+   }
+  ],
+  "notes": "Hechsher sources conflict"
+ },
+ {
+  "id": "1aabe614-1b51-4aaa-8921-ec000cb0a44f",
+  "name": "Ben's Delicatessen",
+  "verdict": "closed",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://forward.com/food/559992/how-a-religious-revival-fed-the-demise-of-the-midtown-kosher-deli",
+    "says": "Ben's Midtown merged with Mr. Broadway, now at 209 W 38th; NYC Tourism marks out of business",
+    "date": null
+   }
+  ],
+  "notes": "Ben's itself gone from this address"
+ },
+ {
+  "id": "c22edefe-c48a-4397-ba6a-87b030c26cdc",
+  "name": "Bunch o' Bagels",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "OSM tag only"
+ },
+ {
+  "id": "c8a84cff-2770-4595-930a-37f5940ba72d",
+  "name": "2nd Ave Deli",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://wikipedia.com/wiki/Second_Avenue_Deli",
+    "says": "Second branch at 1442 First Ave (E 75th St); kosher deli",
+    "date": null
+   }
+  ],
+  "notes": "OSM address wrongly says Roosevelt Island; it is UES"
+ },
+ {
+  "id": "5bf5e4d8-fd75-497c-8a23-6ff5cfb47c5e",
+  "name": "Kava",
+  "verdict": "unknown",
+  "hechsher": "Kehillos Chareidim of Lakewood & Central Jersey (KCL)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.kavacoffeeonline.com/",
+    "says": "OSM names certifier Kehillos Chareidim of Lakewood & Central Jersey (KCL); own website listed (not fetched)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "e9dc4df4-02d2-409f-9b68-762a173b38af",
+  "name": "Olympia Pita",
+  "verdict": "unknown",
+  "hechsher": "Kehilah Kashrus",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://yeahthatskosher.com/2019/07/olympic-pita-is-now-olympia-pita-brand-new-location-in-manhattan",
+    "says": "2019 YTK: Kehilah Kashrus at 126 MacDougal",
+    "date": null
+   }
+  ],
+  "notes": "Source old, current status unconfirmed"
+ },
+ {
+  "id": "6aab0fea-d4ca-4d90-bbd9-141396675dcf",
+  "name": "La Brochette Steakhouse",
+  "verdict": "kosher_shop",
+  "hechsher": "OU",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.gokosher.com/en/f96445",
+    "says": "Glatt kosher steakhouse, OU per GoKosher (R. Babad per other list)",
+    "date": null
+   }
+  ],
+  "notes": "Actually 340 Lexington Ave, not Times Square"
+ },
+ {
+  "id": "ef767b11-0baa-43e0-b588-5f1170a880d4",
+  "name": "Rothschild TLV",
+  "verdict": "kosher_shop",
+  "hechsher": "OU",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.ckj.org/kosherinnyc",
+    "says": "Rothschild TLV 1129 Lexington, OU",
+    "date": null
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "55b23964-7fe0-41d2-a625-7ea54e9ca3ac",
+  "name": "Modern Bread and Bagel",
+  "verdict": "kosher_shop",
+  "hechsher": "IKC (International Kosher Council)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.gokosher.com/en/f92362",
+    "says": "Modern Bread & Bagel certified kosher by IKC",
+    "date": null
+   }
+  ],
+  "notes": "Applies to both addresses; 14th St one may have closed (MapQuest)"
+ },
+ {
+  "id": "4a53aa3b-4641-4997-b72a-a15b5a992a7f",
+  "name": "Jerusalem Pizza",
+  "verdict": "unknown",
+  "hechsher": "Vaad HaRabbanim of Raritan Valley",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.jerusalempizzamenu.com/",
+    "says": "OSM names certifier Vaad HaRabbanim of Raritan Valley; own website listed (not fetched)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "b01b4aae-cb24-498d-8618-7b81a87e7270",
+  "name": "Effy's Cafe on York",
+  "verdict": "kosher_shop",
+  "hechsher": "IKC / Cup-K",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://yeahthatskosher.com/?p=26409",
+    "says": "YTK: York Ave location kosher (Cup-K/Rabbi Steinberg; later article says IKC)",
+    "date": null
+   }
+  ],
+  "notes": "Agency inconsistent"
+ },
+ {
+  "id": "44af7ebd-f7c8-44b3-992e-fbde0e0341ce",
+  "name": "Myrtle Plaza Kosher Supermarket",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": ""
+ },
+ {
+  "id": "2e9e6230-e041-4340-b57d-347d2c91b7e8",
+  "name": "Prept By Ray T",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": ""
+ },
+ {
+  "id": "9e29c9d1-47ca-4967-829d-d444598dab00",
+  "name": "Salt Steakhouse",
+  "verdict": "unknown",
+  "hechsher": "Jersey Shore Orthodox Rabbinate (JSOR)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.saltlb.com/",
+    "says": "OSM names certifier Jersey Shore Orthodox Rabbinate (JSOR); own website listed (not fetched)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "0b5625cc-3e0b-4f62-87e3-e892403a57af",
+  "name": "Modern Bread and Bagel",
+  "verdict": "kosher_shop",
+  "hechsher": "IKC (International Kosher Council)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.gokosher.com/en/f92362",
+    "says": "Modern Bread & Bagel certified kosher by IKC",
+    "date": null
+   }
+  ],
+  "notes": "Applies to both addresses; 14th St one may have closed (MapQuest)"
+ },
+ {
+  "id": "a4014dbf-1385-4cf0-941c-aea6caf591b2",
+  "name": "Seasons Queens Kosher Supermarket",
+  "verdict": "kosher_shop",
+  "hechsher": "VHQ (Vaad Harabonim of Queens)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://queensvaad.org/list-of-pas-yisroel-establishments-for-aseres-yemei-teshuvah-5780/",
+    "says": "Seasons, 68-18 Main St, listed by Queens Vaad",
+    "date": null
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "2d8c9ed2-0d32-4324-8e56-9587839e9c39",
+  "name": "Chakra",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://vrg.org/blog/2024/07/04/chakra-vegan-restaurant-in-nyc",
+    "says": "Vegan Thai-Indian restaurant; no kosher certification found",
+    "date": null
+   }
+  ],
+  "notes": "Vegan, not kosher-certified"
+ },
+ {
+  "id": "4ce5122a-c21c-49c5-b4fe-608281b4e2e0",
+  "name": "Bravo",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://directory.yeahthatskosher.com/listings/10324",
+    "says": "Bravo moved from 37th St; 378 5th Ave not confirmed",
+    "date": null
+   }
+  ],
+  "notes": "Address unconfirmed"
+ },
+ {
+  "id": "7720e06c-6603-429d-8000-8453398a16a3",
+  "name": "Rosner's",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "OSM tag only"
+ },
+ {
+  "id": "48bb015c-0c99-4360-ba47-9c221bad36a1",
+  "name": "Kaff Kafé",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "OSM tag only"
+ },
+ {
+  "id": "db688c15-7452-4b9b-b655-96fb34aa666d",
+  "name": "Refresh",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "OSM tag only"
+ },
+ {
+  "id": "4a20b99b-6123-4fd4-b3ee-32e3b8a5aee3",
+  "name": "Yerushalmi",
+  "verdict": "unknown",
+  "hechsher": "Kehillos Chareidim of Lakewood & Central Jersey (KCL)",
+  "food_types": null,
+  "evidence": [],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "1fdc3b5c-1e94-408f-bc86-2e4c3b23f0b0",
+  "name": "Yossi's Fish Market",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "OSM tag only"
+ },
+ {
+  "id": "4b35cff2-daf6-47d2-8f6f-179ddc71525a",
+  "name": "Mega 53",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "OSM tag only"
+ },
+ {
+  "id": "3bd4c8de-4827-49af-a97d-702425481530",
+  "name": "Center of Town",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "OSM tag only"
+ },
+ {
+  "id": "9a4f8040-b24a-4f45-9112-3e1d72d84f65",
+  "name": "Arons",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "OSM tag only"
+ },
+ {
+  "id": "a97d9b02-e929-41f3-81f5-617c0d75cf4e",
+  "name": "Duddy's Corner",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "OSM tag only"
+ },
+ {
+  "id": "93fada42-7a62-47ca-b887-574da1a576b7",
+  "name": "Tov Meod",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "OSM tag only"
+ },
+ {
+  "id": "80f745b4-9f14-4e87-a175-fa2495837751",
+  "name": "Kosher Discount",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.atly.com/location/KosherDiscount",
+    "says": "Kosher Discount, 4909 13th Ave, Borough Park",
+    "date": null
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "6a732ec6-7be7-4080-8de0-d6eeb3302b09",
+  "name": "Super 13",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.atly.com/location/Super13",
+    "says": "Super 13 kosher supermarket, 13th Ave",
+    "date": null
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "b9133567-34d7-4765-a13e-449a535f5ae3",
+  "name": "Yidels",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "OSM tag only"
+ },
+ {
+  "id": "be4d3927-16a5-4085-9297-ef687ae6f4b9",
+  "name": "Fialkoff's Kosher Pizza",
+  "verdict": "unknown",
+  "hechsher": "Vaad of MetroWest",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://fialkoffskosherpizza.com",
+    "says": "OSM names certifier Vaad of MetroWest; own website listed (not fetched)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "3ad42c4b-a4d1-4160-b82e-c2a9f929caf9",
+  "name": "Presto Pizza",
+  "verdict": "unknown",
+  "hechsher": "Kehillos Chareidim of Lakewood & Central Jersey (KCL)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.prestopies.com/",
+    "says": "OSM names certifier Kehillos Chareidim of Lakewood & Central Jersey (KCL); own website listed (not fetched)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "af8d25e5-eab2-4d2e-b92b-8b0caadadd0b",
+  "name": "Pizzaleh",
+  "verdict": "unknown",
+  "hechsher": "Kehillos Chareidim of Lakewood & Central Jersey (KCL)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.pizzalehmenu.com/",
+    "says": "OSM names certifier Kehillos Chareidim of Lakewood & Central Jersey (KCL); own website listed (not fetched)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "543ab126-4908-4288-b5fc-96643c738163",
+  "name": "Taquito",
+  "verdict": "unknown",
+  "hechsher": "Kehillos Chareidim of Lakewood & Central Jersey (KCL)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://eatattaquito.com/",
+    "says": "OSM names certifier Kehillos Chareidim of Lakewood & Central Jersey (KCL); own website listed (not fetched)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "da7c5bb4-9a17-40b4-a649-d27b7df78495",
+  "name": "Grandma's Cheese Cafe",
+  "verdict": "unknown",
+  "hechsher": "Jersey Shore Orthodox Rabbinate (JSOR)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.grandmascheesecafe.com/",
+    "says": "OSM names certifier Jersey Shore Orthodox Rabbinate (JSOR); own website listed (not fetched)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "6502e0e9-49f3-4e44-af72-4ab546a7a78c",
+  "name": "656 Ocean",
+  "verdict": "unknown",
+  "hechsher": "Jersey Shore Orthodox Rabbinate (JSOR)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://656ocean.com/",
+    "says": "OSM names certifier Jersey Shore Orthodox Rabbinate (JSOR); own website listed (not fetched)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "2a254f0b-d3de-41ec-afd7-5c60ed1f7a23",
+  "name": "BloomBar Café et Fleurs",
+  "verdict": "unknown",
+  "hechsher": "Vaad Kashrus Mehadrin (VKM)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.bloombar.com/",
+    "says": "OSM names certifier Vaad Kashrus Mehadrin (VKM); own website listed (not fetched)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "12299b33-e0f8-4d47-b0f8-7842ce4029d5",
+  "name": "Sheng Mao Sakura",
+  "verdict": "unknown",
+  "hechsher": "Jersey Shore Orthodox Rabbinate (JSOR)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.shengmaokosher.com/",
+    "says": "OSM names certifier Jersey Shore Orthodox Rabbinate (JSOR); own website listed (not fetched)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "a711821c-6b22-4d24-b8c0-0c5b485b64f2",
+  "name": "Abu-Laffa",
+  "verdict": "unknown",
+  "hechsher": "Jersey Shore Orthodox Rabbinate (JSOR)",
+  "food_types": null,
+  "evidence": [],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "498fdf32-6bd4-41b3-89a7-e3dbcaa12063",
+  "name": "Yalla Grill",
+  "verdict": "unknown",
+  "hechsher": "Jersey Shore Orthodox Rabbinate (JSOR)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://yallagrillnj.com/",
+    "says": "OSM names certifier Jersey Shore Orthodox Rabbinate (JSOR); own website listed (not fetched)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "7724a02c-16b8-467b-8c4d-95c595a7d532",
+  "name": "Basta",
+  "verdict": "unknown",
+  "hechsher": "Jersey Shore Orthodox Rabbinate (JSOR)",
+  "food_types": null,
+  "evidence": [],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "29377e3c-cccc-40c7-bc54-30a414376bea",
+  "name": "Nahum Bakery",
+  "verdict": "unknown",
+  "hechsher": "Jersey Shore Orthodox Rabbinate (JSOR)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://nahumbakery.com/",
+    "says": "OSM names certifier Jersey Shore Orthodox Rabbinate (JSOR); own website listed (not fetched)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "5434425a-8e47-404a-8ca8-1e76666bdcd3",
+  "name": "Kosher Square Pizza",
+  "verdict": "unknown",
+  "hechsher": "Jersey Shore Orthodox Rabbinate (JSOR)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.koshersquarepizza.com/",
+    "says": "OSM names certifier Jersey Shore Orthodox Rabbinate (JSOR); own website listed (not fetched)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "d7588779-5b97-43ba-8869-c80bd2fd19d1",
+  "name": "Fortune Cookie",
+  "verdict": "unknown",
+  "hechsher": "Jersey Shore Orthodox Rabbinate (JSOR)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.fortunecookie3949.com/",
+    "says": "OSM names certifier Jersey Shore Orthodox Rabbinate (JSOR); own website listed (not fetched)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "a646453b-071d-4d5a-b6a4-04ca469cbdeb",
+  "name": "Kepshuto",
+  "verdict": "unknown",
+  "hechsher": "Kehillos Chareidim of Lakewood & Central Jersey (KCL)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://kepshuto.com/",
+    "says": "OSM names certifier Kehillos Chareidim of Lakewood & Central Jersey (KCL); own website listed (not fetched)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "f3e915e6-b53a-4a49-ac8d-be52326480fc",
+  "name": "Glatt Bite",
+  "verdict": "unknown",
+  "hechsher": "Kehillos Chareidim of Lakewood & Central Jersey (KCL)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://glattbite.com/",
+    "says": "OSM names certifier Kehillos Chareidim of Lakewood & Central Jersey (KCL); own website listed (not fetched)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "18c029b0-5f96-466e-9142-38f53eb56787",
+  "name": "Quick Kosher 2 Go",
+  "verdict": "unknown",
+  "hechsher": "Tarnopol Kashrus",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.quickkosher2go.com/",
+    "says": "OSM names certifier Tarnopol Kashrus; own website listed (not fetched)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "bdc0515a-45e3-4c63-b594-4cef8b5e9c0a",
+  "name": "J2 Pizza North",
+  "verdict": "unknown",
+  "hechsher": "Kehillos Chareidim of Lakewood & Central Jersey (KCL)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://lakewoodj2pizza.com/",
+    "says": "OSM names certifier Kehillos Chareidim of Lakewood & Central Jersey (KCL); own website listed (not fetched)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "7e1b0886-d533-4fe2-a799-02e98465d9be",
+  "name": "Sushi Nation",
+  "verdict": "unknown",
+  "hechsher": "Kehillos Chareidim of Lakewood & Central Jersey (KCL)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://sushi-nation.com/",
+    "says": "OSM names certifier Kehillos Chareidim of Lakewood & Central Jersey (KCL); own website listed (not fetched)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "a8264002-cafe-4d4f-8582-3fcb08d80cb9",
+  "name": "Fish Grill",
+  "verdict": "unknown",
+  "hechsher": "Zichron Yaakov Kashrus (Rabbi Doniel Neustadt)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.fishgrill.com/",
+    "says": "OSM names certifier Zichron Yaakov Kashrus (Rabbi Doniel Neustadt); own website listed (not fetched)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "f59b8f7b-582b-40f3-8d0c-3de4f1cc745f",
+  "name": "Mi Cafe",
+  "verdict": "unknown",
+  "hechsher": "Passaic-Clifton Kashrus (PCK)",
+  "food_types": null,
+  "evidence": [],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "c136b24b-029e-4007-acd3-aa671e482818",
+  "name": "King of Delancey",
+  "verdict": "unknown",
+  "hechsher": "Passaic-Clifton Kashrus (PCK)",
+  "food_types": null,
+  "evidence": [],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "22ad4281-35b2-4bc9-9758-5b42131ba50f",
+  "name": "The Main Ingredient",
+  "verdict": "unknown",
+  "hechsher": "Passaic-Clifton Kashrus (PCK)",
+  "food_types": null,
+  "evidence": [],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "cf0d4c63-4844-444a-a72b-f42ce413e976",
+  "name": "Panini Cafe",
+  "verdict": "unknown",
+  "hechsher": "Kehillos Chareidim of Lakewood & Central Jersey (KCL)",
+  "food_types": null,
+  "evidence": [],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "bea6ed72-520b-4e41-a3a1-53121db2e633",
+  "name": "Village Pizza South",
+  "verdict": "unknown",
+  "hechsher": "Kehillos Chareidim of Lakewood & Central Jersey (KCL)",
+  "food_types": null,
+  "evidence": [],
+  "notes": "(downgraded on review: only the OSM tag / own site not read) Accepted on OSM certifier tag + own site; not independently verified"
+ },
+ {
+  "id": "b5477ba8-c408-4505-8b61-df6202202584",
+  "name": "Bison & Bourbon",
+  "verdict": "kosher_shop",
+  "hechsher": "Tartikov Kashrus",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.gokosher.com/en/f98864",
+    "says": "Glatt kosher steakhouse, Tartikov Kashrus",
+    "date": null
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "41047c0a-3cd6-416d-97af-271729504b80",
+  "name": "Boutique Butcher",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE55001-shop_boutique_butcher-Reviews-brooklyn_new_york_city.html",
+    "says": "Listed as kosher butcher, Brooklyn",
+    "date": null
+   }
+  ],
+  "notes": "Agency not named"
+ },
+ {
+  "id": "7ebefb56-77b3-4800-b557-5e2ead29eab5",
+  "name": "Moishe's Discount Supermarket",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.atly.com/location/Moisha's-Supermarket",
+    "says": "Moisha's Discount Supermarket, Ave M, kosher",
+    "date": null
+   }
+  ],
+  "notes": "Number 315 vs 325 Ave M"
+ },
+ {
+  "id": "95e4f0fd-6a3c-4718-b771-f3be10c2e794",
+  "name": "L'estis Desserts",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.theknot.com/marketplace/lestis-desserts%C2%AE-manhattan-ny-2003955",
+    "says": "Reviewers say kosher/parve cakes; no certifier",
+    "date": null
+   }
+  ],
+  "notes": "No hechsher found"
+ },
+ {
+  "id": "2a34bd0d-7bae-41af-995a-5e3ad7108f22",
+  "name": "KRM Kollel Supermarket",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.atly.com/location/KRMKollelSupermarket",
+    "says": "Kosher discount supermarket, 1325 39th St",
+    "date": null
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "4e475031-3f39-4571-8caa-c0661f0d76ee",
+  "name": "Grüit",
+  "verdict": "kosher_shop",
+  "hechsher": "CHK (Crown Heights)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://collive.com/owners-of-abes-corner-purchase-gruit-restaurant/",
+    "says": "Gruit by Abe's under CHK supervision",
+    "date": null
+   }
+  ],
+  "notes": "2023 article"
+ },
+ {
+  "id": "4d4381fb-9fa9-4d36-ab78-c0c7b57c5d72",
+  "name": "Greenfresh Kosher Supermarket",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://patch.com/new-york/bed-stuy/new-kosher-supermarket-debuts",
+    "says": "Green Fresh kosher supermarket is at 527 DeKalb, Bed-Stuy",
+    "date": null
+   }
+  ],
+  "notes": "Location differs"
+ }
+]

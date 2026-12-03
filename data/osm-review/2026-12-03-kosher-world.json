@@ -1,0 +1,242 @@
+[
+ {
+  "id": "09a5a83d-cc94-4f41-a074-83b3972615c9",
+  "name": "7/40",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Baku, no info"
+ },
+ {
+  "id": "3ae3e3f8-cab5-40f7-88b4-b55b434f44fb",
+  "name": "Тандыр сомса",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Uzbek tandoor cafe"
+ },
+ {
+  "id": "8d5738a8-9888-487c-902e-44aa7a637812",
+  "name": "Dufrapé",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No info"
+ },
+ {
+  "id": "a14eff97-ce4a-419b-bd56-10cc6f58e759",
+  "name": "MashAllah Restaurant",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Halal restaurant, Karachi"
+ },
+ {
+  "id": "cfd32c8e-77b4-47b9-8651-b06682f5e6d1",
+  "name": "Súper Kosher",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "(downgraded on review) Name indicates kosher market in Belgrano; no source found (caller said known real)"
+ },
+ {
+  "id": "db8c1377-9e8c-4132-93d1-ba2cef84ab73",
+  "name": "Хлеб-Соль",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary Russian grocery"
+ },
+ {
+  "id": "afc05e7f-3f3c-47a4-986e-c7ebd7554aaa",
+  "name": "Tu Tienda de Barrio",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Neighborhood shop, no info"
+ },
+ {
+  "id": "3863b82e-9063-4de2-b4d8-89ac7020c35e",
+  "name": "Tienda de Variedades",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Neighborhood shop, no info"
+ },
+ {
+  "id": "c72f1a3f-5e1e-4752-9391-54e149b23a76",
+  "name": "Бояровъ",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary Russian grocery"
+ },
+ {
+  "id": "f5df9d7e-dcce-4fd4-8fff-6ec197fe7b4b",
+  "name": "Pyaterochka",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket chain"
+ },
+ {
+  "id": "2090b0a9-3775-4f63-a093-e00d21c53b74",
+  "name": "Indigo",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary restaurant in Irkutsk"
+ },
+ {
+  "id": "6bc6143b-8885-4ebf-bdd1-cc07cad06038",
+  "name": "Амкофе",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary cafe in Irkutsk"
+ },
+ {
+  "id": "41b48234-2f85-4bd1-a8d1-bd712a0d073a",
+  "name": "Palermo Kosher",
+  "verdict": "kosher_shop",
+  "hechsher": "Ajdut Kosher",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE63572-shop_el_jaial_palermo_kosher_market-Reviews-buenos_aires_city_argentina.html",
+    "says": "El Jaial Palermo Kosher Market, Ajdut Kosher",
+    "date": null
+   }
+  ],
+  "notes": "Likely same shop; match by name/area"
+ },
+ {
+  "id": "f4329d2e-3994-4ff6-98de-7b46067db8a6",
+  "name": "McDonald's",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Possibly the former kosher McDonald's (Abasto area); unconfirmed"
+ },
+ {
+  "id": "601a0d31-913e-46e2-819c-5e30c509ef82",
+  "name": "Turkish Days",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Oman restaurant, no kosher presence"
+ },
+ {
+  "id": "2ed6f8ac-894d-42a2-99b3-39b474c2ebb8",
+  "name": "Mosaic Restaurant",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Hurghada, no info"
+ },
+ {
+  "id": "65d8e52b-3b37-4309-a167-dd50f6a23489",
+  "name": "Turquoise Restaurant",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Hurghada, no info"
+ },
+ {
+  "id": "8cd4dc6c-cb7c-47ba-b3ef-d1996019b8c7",
+  "name": "Bake & Roll",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.gokosher.com/en/f98808",
+    "says": "Mas Pan / Bake & Roll, kosher bakery and dairy restaurant, Playa del Carmen",
+    "date": null
+   }
+  ],
+  "notes": "Agency not found"
+ },
+ {
+  "id": "23fca551-51fc-4afd-9f6f-9ae837fa559c",
+  "name": "Panadería",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Generic bakery name"
+ },
+ {
+  "id": "1c423a8b-02d3-4200-a6e0-0e2cb8fbd153",
+  "name": "Malka",
+  "verdict": "kosher_shop",
+  "hechsher": "NKS",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.gokosher.com/en/f95897",
+    "says": "Malka Kosher dairy restaurant, Playa del Carmen",
+    "date": null
+   }
+  ],
+  "notes": "Agency per one listing"
+ },
+ {
+  "id": "5003408e-9e5f-4d6a-baf1-c6b7486da245",
+  "name": "Moshe Cube",
+  "verdict": "kosher_shop",
+  "hechsher": "Chabad Playa del Carmen",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.opentable.ca/r/moshe-cube-kosher-playa-del-carmen",
+    "says": "Moshe Cube Kosher, Middle Eastern fast casual",
+    "date": null
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "e339b099-d902-4546-82b1-7f3aa83b4d03",
+  "name": "Lenta",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket chain"
+ },
+ {
+  "id": "2a1247a2-4832-4435-a944-cd32c7826aec",
+  "name": "Supermercado Damasco Ltda",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary Brazilian supermarket"
+ },
+ {
+  "id": "0f11cc8a-ac37-4adc-bd6f-19791ebe689b",
+  "name": "ab chicken stall",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary butcher, India"
+ }
+]

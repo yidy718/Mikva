@@ -188,6 +188,9 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   Dallas: dallaskosher.org (Squarespace; ?format=json gives the page) is free text, so data/curated/dallas.json is
   built from it by hand (confirmed, agency). OSM around Dallas/Plano had 24 mainstream chains tagged kosher
   (Subway, Chick-fil-A, IHOP...): all hidden. Watch for this elsewhere: OSM diet:kosher=only is not reliable.
+  OSM 'fully kosher' review 2026-12-03 (399 places no agency confirmed; data/osm-review/2026-12-03-kosher-*.json):
+  100 confirmed kosher with evidence (researched source, amber box), 64 hidden (mis-tags/closed), 234 unknown = unchanged.
+  Review rule: a verdict resting only on the OSM tag or a name match is 'unknown', not kosher.
   Sources used 2026-12-03: Budapest = Chabad Hungary directory (chabadhungary.com/en/food/<id>/, names the supervisor);
   Vienna = IKG Wien Drink & Dine map (place list with lat/lng in the page's `:initial-places`, no supervisor per
   place: hechsher "IKG Wien list") + kosherwien.com (Komitee Kosher Wien); Krakow = kosherkrakow.com only

@@ -1,0 +1,332 @@
+[
+ {
+  "id": "b45291ed-56cc-479d-a2e4-f4aafbacc71f",
+  "name": "Bavel",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://guide.michelin.com/en/california/us-los-angeles/restaurant/bavel",
+    "says": "Ordinary Middle Eastern restaurant (Michelin Plate); no kosher listing",
+    "date": null
+   }
+  ],
+  "notes": "Not kosher"
+ },
+ {
+  "id": "dd52ffdd-8f73-4dc0-a726-e04cff4b3641",
+  "name": "Murray Avenue Kosher",
+  "verdict": "kosher_shop",
+  "hechsher": "Vaad Harabanim of Greater Pittsburgh",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE16824-shop_murray_avenue_kosher-Reviews-pittsburgh_pennsylvania.html",
+    "says": "Kosher grocery/butcher under Vaad Harabanim of Greater Pittsburgh",
+    "date": null
+   }
+  ],
+  "notes": "Consumer alert (health) posted at store, still operating"
+ },
+ {
+  "id": "d6ca8a7e-7a04-4473-9968-ac01bdf8d7f9",
+  "name": "Shalom Kosher",
+  "verdict": "kosher_shop",
+  "hechsher": "Vaad of Greater Washington",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.gokosher.com/en/f91223",
+    "says": "Shalom Kosher supermarket, Rabbinical Council of Greater Washington (Vaad)",
+    "date": null
+   }
+  ],
+  "notes": "Kosher supermarket since 1973"
+ },
+ {
+  "id": "9928040f-9394-4b62-8f8d-b88a133e2524",
+  "name": "The Kosher Spot",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.gokosher.com/en/f90370",
+    "says": "Kosher grocery at 4214 Minnetonka Blvd, St. Louis Park",
+    "date": "2025"
+   }
+  ],
+  "notes": "Agency not found"
+ },
+ {
+  "id": "222dec95-13b0-4ba3-a930-5e7afd4fb3fc",
+  "name": "New Moon Café",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary cafe"
+ },
+ {
+  "id": "d370a961-e016-4e6c-8b91-b001e1814658",
+  "name": "MOYO",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary cafe in Moab"
+ },
+ {
+  "id": "37d1f64e-1e11-48f9-a8bd-59e82cfeddaf",
+  "name": "Veggie Life",
+  "verdict": "kosher_shop",
+  "hechsher": "Va'ad Harabanim of Greater Seattle",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.gokosher.com/en/f90379",
+    "says": "Kosher vegan restaurant under Va'ad of Seattle",
+    "date": null
+   }
+  ],
+  "notes": "Reported closing Jan 2026 then reopening Jan 7; current status unconfirmed"
+ },
+ {
+  "id": "e3e55289-52f3-4a4e-93bb-deb96f8ce842",
+  "name": "Tel Aviv Pizza",
+  "verdict": "kosher_shop",
+  "hechsher": "cRc (Chicago Rabbinical Council)",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://consumer.crckosher.org/kosher-establishments",
+    "says": "cRc lists Tel Aviv Pizza, 3517 W Devon",
+    "date": null
+   }
+  ],
+  "notes": "Cholov Yisroel"
+ },
+ {
+  "id": "c714e888-3647-4a2a-a0e2-d0cb805cfd1e",
+  "name": "Roladin",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.opentable.com/cuisine/best-kosher-restaurants-los-angeles-reseda",
+    "says": "Listed as kosher restaurant/bakery, 19365 Victory Blvd Reseda",
+    "date": null
+   }
+  ],
+  "notes": "Directory listings only; agency not found"
+ },
+ {
+  "id": "2f221330-96b1-4f90-ad35-ea234b9f586e",
+  "name": "Grins",
+  "verdict": "kosher_shop",
+  "hechsher": "Nashville Kosher Commission",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://studentorg.vanderbilt.edu/vuhillel/grins-vegetarian-cafe/",
+    "says": "Kosher vegetarian cafe in Vanderbilt Schulman Center",
+    "date": null
+   }
+  ],
+  "notes": "Seasonal/campus hours"
+ },
+ {
+  "id": "3b908845-4333-45e2-88b5-ef9128374e28",
+  "name": "Pabla Indian Cuisine",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Indian restaurant"
+ },
+ {
+  "id": "eb1de16c-cda7-4c2f-a87c-f07e1914b709",
+  "name": "Fooderie",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE54864-shop_the_fooderie_market-Reviews-montreal_quebec.html",
+    "says": "The Fooderie Market, all-kosher supermarket, 6680 Park Ave Montreal",
+    "date": null
+   }
+  ],
+  "notes": "Agency not found; OSM point is in Rosemont but market is on Park Ave"
+ },
+ {
+  "id": "c803493f-4f1b-4698-a029-5b53e33f8a1b",
+  "name": "Strawberry Blonde Bakery",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://ottawajewishbulletin.com/jewish-ottawa/strawberry-blonde-bakery-is-now-kosher",
+    "says": "Bakery became kosher certified (Ottawa Vaad)",
+    "date": "2019-11"
+   }
+  ],
+  "notes": "Kosher in 2019; current status unconfirmed"
+ },
+ {
+  "id": "1be9a0bb-2b91-4698-a772-38b9efbe4a5d",
+  "name": "Ricotta Pizza & Bakery",
+  "verdict": "kosher_shop",
+  "hechsher": "New Haven Vaad HaKashrus",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://yeahthatskosher.com/?p=31525",
+    "says": "Kosher dairy, Cholov Yisroel and Pas Yisroel, New Haven Vaad",
+    "date": null
+   }
+  ],
+  "notes": "Kosher dairy pizzeria/bakery"
+ },
+ {
+  "id": "c00e55c6-f6b6-4d6f-9d2a-2237d420d037",
+  "name": "Bodhi Thai",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary Thai restaurant"
+ },
+ {
+  "id": "93f2fc84-c478-4b24-9b58-ffb17b0d6bae",
+  "name": "Santa Monica Kosher Market",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.atly.com/location/SantaMonicaKosherMarket",
+    "says": "Kosher market, West LA",
+    "date": null
+   }
+  ],
+  "notes": "Directory listings only; agency not found"
+ },
+ {
+  "id": "45fa1851-7cc8-4e19-b527-2963487521f9",
+  "name": "Kosher Food Warehouse",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE63695-shop_kosher_food_warehouse-Reviews-vancouver_british_columbia.html",
+    "says": "Kosher meat/deli/grocery since 1999, 612 Kingsway",
+    "date": null
+   }
+  ],
+  "notes": "Agency not found"
+ },
+ {
+  "id": "bf8f406b-30a1-4e55-a771-74403b70a87c",
+  "name": "Omnitsky Delicatessen",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.jewishindependent.ca/omnitskys-new-place/",
+    "says": "Omnitsky Kosher deli moved to Fraser Street (Reuben's Deli by Omnitsky)",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review) Kosher deli; may now trade as Reuben's Deli"
+ },
+ {
+  "id": "6b76d222-83bc-4656-8bf4-6ce6ccdce08e",
+  "name": "Marble Slab Creamery",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ice cream chain"
+ },
+ {
+  "id": "d0e324fc-487c-4cfd-9b01-79cf0cdff172",
+  "name": "Lulu's",
+  "verdict": "unknown",
+  "hechsher": "Sephardic Kosher Supervision",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://phoenix.aws.mapquest.com/us/florida/lulus-kosher-grill-catering-712846895",
+    "says": "Lulu's Kosher Grill & Catering, marked Closed on MapQuest (undated)",
+    "date": null
+   }
+  ],
+  "notes": "Kosher grill; possibly closed, unconfirmed"
+ },
+ {
+  "id": "4299dc7c-8fc9-4f7c-a9b0-af4ff140adbd",
+  "name": "Manhattan Deli",
+  "verdict": "kosher_shop",
+  "hechsher": "Chabad of Santa Fe",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.gokosher.com/en/f96051",
+    "says": "Kosher deli in Santa Fe Jewish Center, Chabad supervision",
+    "date": "2025"
+   }
+  ],
+  "notes": "Opened Dec 2024"
+ },
+ {
+  "id": "e1ca6f62-f4fb-49a1-8efa-a76c0d3c6565",
+  "name": "Shaevitz Kosher Market",
+  "verdict": "kosher_shop",
+  "hechsher": "NKS",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.juf.org/jewish-chicago/meat-the-new-owners/",
+    "says": "Kosher meat market, new owners (Gliksberg)",
+    "date": null
+   }
+  ],
+  "notes": "Supervision per input NKS; sources vary"
+ },
+ {
+  "id": "7feb6ff4-c52f-4eb0-858e-2fc0376698a9",
+  "name": "Strawberry Blonde Bakery",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://ottawajewishbulletin.com/jewish-ottawa/strawberry-blonde-bakery-is-now-kosher",
+    "says": "Bakery became kosher certified (Ottawa Vaad)",
+    "date": "2019-11"
+   }
+  ],
+  "notes": "Kosher in 2019; current status unconfirmed"
+ },
+ {
+  "id": "bd1839a5-4503-4e97-b62f-299827123669",
+  "name": "Kosher Chobee Boca",
+  "verdict": "kosher_shop",
+  "hechsher": "ORB",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.atly.com/location/KosherChobeeBoca",
+    "says": "Kosher Chobee Boca, 21077 Powerline Rd, ORB-certified",
+    "date": null
+   }
+  ],
+  "notes": ""
+ }
+]

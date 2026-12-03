@@ -1,0 +1,395 @@
+[
+ {
+  "id": "88a96610-5c9a-40ea-94d9-095834e8949e",
+  "name": "Pizza BaRibua",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search; left as is"
+ },
+ {
+  "id": "eb2bf61c-6ba1-4b85-acf2-5fa19f4e2d85",
+  "name": "Kosher deli, Shoham",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search; left as is"
+ },
+ {
+  "id": "15e5902a-495c-432e-824b-1a219c6b36df",
+  "name": "Kosher takeout, Givat Ram, Karmiel",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search; left as is"
+ },
+ {
+  "id": "95e5390e-3192-4b5b-8604-b2f585be4d28",
+  "name": "Rami Levi",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search; left as is"
+ },
+ {
+  "id": "e03ea39b-cc62-4724-8926-c37ab12d4624",
+  "name": "Crusaders",
+  "verdict": "unknown",
+  "hechsher": "בד\"ץ בית יוסף",
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search; left as is"
+ },
+ {
+  "id": "a88ec744-9a0a-446d-ad25-499dece3cf65",
+  "name": "Aroma",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No current branch-specific kashrut source found"
+ },
+ {
+  "id": "ce54eb84-48cf-47ff-9aa0-24cffaebd40e",
+  "name": "McDonald's",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Chain: only ~25-69 of 150-228 branches kosher; no branch-level source found for Kiryat Shmona"
+ },
+ {
+  "id": "a1f479b0-7b8c-422f-b8df-714820776795",
+  "name": "Boutique HaPita",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search; left as is"
+ },
+ {
+  "id": "795101ca-b4c4-4e31-8a20-9501057d826b",
+  "name": "Pizza Hut",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Pizza Hut Israel mostly kosher but no branch-specific source"
+ },
+ {
+  "id": "ebefdbe6-f41e-4903-a5c0-ebb1ed2db367",
+  "name": "Pizza King",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search; left as is"
+ },
+ {
+  "id": "89017563-9ae7-439a-8003-913a5dd1b875",
+  "name": "Kosher restaurant, D, Beersheba",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search; left as is"
+ },
+ {
+  "id": "a35b194e-7164-43fa-9998-d6822b4cedb2",
+  "name": "Kosher takeout, Givat Eden, Zikhron Yaakov",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search; left as is"
+ },
+ {
+  "id": "3d1728c8-605d-4178-bcc7-21550ebb2578",
+  "name": "Greg Cafe",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://gregcafe.co.il/branch/יקנעם/",
+    "says": "Branch page labelled \"כשר למהדרין\"; certifier not named",
+    "date": null
+   }
+  ],
+  "notes": "Kosher lemehadrin per branch page"
+ },
+ {
+  "id": "ab2aa00d-dea0-40b3-8bf5-29ec09916128",
+  "name": "Pizza Hut",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Pizza Hut Israel mostly kosher but no Yokneam-specific source"
+ },
+ {
+  "id": "3e2361d3-dc7f-43ff-a251-c0be82839de0",
+  "name": "Roladin",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search; left as is"
+ },
+ {
+  "id": "63873e8e-d816-4ab9-bf26-6b6765435d3d",
+  "name": "Agvania",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search; left as is"
+ },
+ {
+  "id": "85226fdb-eea9-406a-95a4-1717cca24846",
+  "name": "Haburganim",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search; left as is"
+ },
+ {
+  "id": "310b7b38-25bc-4856-be8b-1b8ec37f2530",
+  "name": "McDonald's",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Old article says no Jerusalem McDonald's branch holds kosher certification; not branch-specific/current, left unknown"
+ },
+ {
+  "id": "b351eebd-a1a8-4e02-8ad7-f1c308bf6a2e",
+  "name": "Kosher butcher, Yoqneam HaMoshava",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search; left as is"
+ },
+ {
+  "id": "a2bb0b08-9c4e-4974-8d32-b91b5417158c",
+  "name": "Pizza Patzatz",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "easy.co.il lists the chain as kosher/mehadrin but also \"supervised without certificate\"; branch not confirmed"
+ },
+ {
+  "id": "068fe588-afd7-4dbe-8735-13362bbf1416",
+  "name": "Hashbea Shwarma",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search; left as is"
+ },
+ {
+  "id": "aae5558e-c990-4ca6-8fe5-8a2a6ea208de",
+  "name": "Biga",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search; left as is"
+ },
+ {
+  "id": "e95bdddf-7231-4a06-b19e-87508edf98f5",
+  "name": "Grocery, מודיעין עילית - ברכפלד, Modi'in Illit",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search; left as is"
+ },
+ {
+  "id": "3f35afe6-bf8a-4ea0-9cfa-cfb501d0cfb6",
+  "name": "Landwer",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://wolt.com/he/isr/hasharon/restaurant/landwer-netanya",
+    "says": "Wolt page titled \"לנדוור כשר | סוהו נתניה\"; certifier not shown",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review) Soho Netanya (Mifi) branch; address not confirmed on page"
+ },
+ {
+  "id": "a21642cf-ec6b-4824-bc0f-ff044a0f1b28",
+  "name": "Pizza Hut",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.pizzahut.co.il/branch/ramat-ishay/",
+    "says": "Branch page lists \"כשר\" / \"כשרות למהדרין\"; certifier not named",
+    "date": null
+   }
+  ],
+  "notes": "Kosher lemehadrin per branch page"
+ },
+ {
+  "id": "ccc8924c-3e28-49d5-a44f-b25728dee49c",
+  "name": "Ruben",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut Karmiel",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://rubenisrael.co.il/branches/karmiel/",
+    "says": "Karmiel branch page: \"כשר רבנות\"",
+    "date": null
+   }
+  ],
+  "notes": "Rabbanut kosher per branch page"
+ },
+ {
+  "id": "93d3304b-6fdd-4e52-8aa7-6f489e94abff",
+  "name": "Atza Sushi Bar",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search; left as is"
+ },
+ {
+  "id": "562541bb-21a9-496c-967d-0f5f9edcdc72",
+  "name": "Coffee HOOD",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search; left as is"
+ },
+ {
+  "id": "2c653e05-93db-4fe2-9414-bab74572f05d",
+  "name": "Black Sheep",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search; left as is"
+ },
+ {
+  "id": "51054cae-5143-4e58-aa48-650fc37042c5",
+  "name": "Golda",
+  "verdict": "unknown",
+  "hechsher": "בד\"צ בית יוסף",
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search; left as is"
+ },
+ {
+  "id": "9819709a-88da-4dc4-85a4-58c1a25a9a33",
+  "name": "Judith Gluten Free",
+  "verdict": "unknown",
+  "hechsher": "בד\"ץ מהדרין",
+  "food_types": null,
+  "evidence": [],
+  "notes": "Third-party listing says kosher mehadrin bakery, but address (Hashaked 19) differs from Agripas 21; unconfirmed"
+ },
+ {
+  "id": "fe824540-c2cc-4c81-ac9f-3c55be019364",
+  "name": "Helen Family Bakers",
+  "verdict": "unknown",
+  "hechsher": "בד״ץ מהדרין ירושלים",
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search; left as is"
+ },
+ {
+  "id": "d066884e-5fc6-4d25-a5ce-e5002d4f99c2",
+  "name": "Oak",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search; left as is"
+ },
+ {
+  "id": "a1ebd37b-1133-445e-ae02-207e5f197c10",
+  "name": "Besora",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://besora.co.il/",
+    "says": "Karmiel page (HaHaroshet 15) says it offers a kosher menu (\"תפריט כשר\"); no certificate shown",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review) Weak: kosher claim without named certifier"
+ },
+ {
+  "id": "e370f7f9-38c6-406e-a19a-4a82211b654f",
+  "name": "lea'le",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut of the regional council",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://coffeetrail.co.il/coffeecart/leahlecafe/",
+    "says": "Cart has kosher certificate from the regional council rabbinate (kosher tag, certificate image)",
+    "date": null
+   }
+  ],
+  "notes": "Kosher per coffeetrail listing"
+ },
+ {
+  "id": "da66c71c-e81d-4629-9afd-4da81bab9d70",
+  "name": "Helena",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://helena-troy.co.il/",
+    "says": "Beit Shean branch (Shaul HaMelech 100) \"כשר למהדרין\"; certifier not named",
+    "date": null
+   }
+  ],
+  "notes": "Kosher lemehadrin per own site"
+ },
+ {
+  "id": "b5cecaa0-a919-4e3e-be5e-7788f06f6f6e",
+  "name": "Biga",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search; left as is"
+ },
+ {
+  "id": "74e63c5c-6cf9-40cc-8adf-df89050ebbc9",
+  "name": "Shawarma BeRama",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search; left as is"
+ },
+ {
+  "id": "88ef0c1f-a35b-45fb-9671-eba8e0906e05",
+  "name": "HaShnizelia",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "No branch-specific source found in quick search; left as is"
+ }
+]

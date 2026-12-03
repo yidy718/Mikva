@@ -1,0 +1,1174 @@
+[
+ {
+  "id": "3fba4b89-1265-4da0-99a2-098d2668a646",
+  "name": "Бильярд-кафе Зелёная поляна",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "e8b2b309-fc55-4dfe-97c7-d6959f956c4a",
+  "name": "Marrusch",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.swipein.restaurant/en/restaurant/restaurant-marrusch-innsbruck-tirol",
+    "says": "Syrian/Middle Eastern, described as halal; no kosher mention",
+    "date": null
+   }
+  ],
+  "notes": "Syrian/halal restaurant, no kosher evidence"
+ },
+ {
+  "id": "cce5963e-af62-4ea7-bd3f-2db4ff724fb9",
+  "name": "U Express",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "dc779754-e093-4f9b-85da-24605f83889a",
+  "name": "Vietnam Thai Express",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "10506a2a-5cbb-4104-8620-98d7430d00b6",
+  "name": "Baja",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "5b8a9097-8c1e-40bc-89bd-55113c522955",
+  "name": "Kosherlife Koshere Lebensmittel",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.gokosher.com/en/f90191",
+    "says": "Kosherlife Supermarket, Brunnenstr 31, Berlin; supervision 'check at location'",
+    "date": null
+   },
+   {
+    "url": "https://www.juedische-allgemeine.de/gemeinden/bamba-in-der-brunnenstrasse/",
+    "says": "Berlin's only kosher supermarket",
+    "date": null
+   }
+  ],
+  "notes": "Berlin kosher supermarket; no external certifier named in sources"
+ },
+ {
+  "id": "1209107e-ee8f-4baf-a59b-0fadf8964714",
+  "name": "Hadar Kosher Supermarket",
+  "verdict": "kosher_shop",
+  "hechsher": "Local Rabbanut",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE54983-shop_hadar_kosher_supermarket-Reviews-edgware_london_borough_of_barnet.html",
+    "says": "Hadar Kosher Supermarket listed, supervision Local Rabbanut; KLBD only covers Sushi Haven inside",
+    "date": null
+   }
+  ],
+  "notes": "Kosher supermarket Edgware"
+ },
+ {
+  "id": "190cc6ed-49ce-4b16-b594-4c4a93b72a2c",
+  "name": "Kosher Savers",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.lchaim.org.uk/templates/articlecco_cdo/aid/1100748/jewish/Kosher-Manchester.htm",
+    "says": "Listed in L'Chaim Kosher Manchester guide",
+    "date": null
+   }
+  ],
+  "notes": "Kosher grocer in Manchester area; certifier not confirmed"
+ },
+ {
+  "id": "43fd3e9a-4fcd-435b-9b12-5f95760f2f97",
+  "name": "BeKeF",
+  "verdict": "kosher_shop",
+  "hechsher": "Chief Rabbi of Poland",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://warszawa.jewish.org.pl/en/kosher",
+    "says": "Warsaw Jewish community kosher guide lists BeKeF; kosher supervised by Chief Rabbi of Poland",
+    "date": null
+   }
+  ],
+  "notes": "Kosher Israeli restaurant Warsaw (address in OSM may be outdated; other sources give Al. Jana Pawla II 11)"
+ },
+ {
+  "id": "d7fdafa8-ec22-4dd0-ba74-1764843883f8",
+  "name": "Filippinska Asian Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "d78b2f54-c5d2-4d95-9b21-50717f086294",
+  "name": "Albert Heijn",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "828a61bb-c239-4eb6-97f9-91e74f120106",
+  "name": "Ristorante Fornelli",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "d46e5a57-b23c-4df8-a632-f70e7805f806",
+  "name": "Hypercacher",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hypercacher",
+    "says": "Hypercacher: French kosher supermarket chain",
+    "date": null
+   }
+  ],
+  "notes": "Hypercacher is a kosher supermarket chain; individual branch not checked"
+ },
+ {
+  "id": "fd9f858c-e332-4867-8ef7-0baaba22c1ae",
+  "name": "Evroopt Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "5a67485e-9da3-427b-9001-8fc56e2ea6bd",
+  "name": "Albert",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "7c74a829-fba6-47e4-a0f0-34e2d3e4b82c",
+  "name": "Leader Cash",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "09cfb09d-4a3c-4f3f-acb0-c9566174a935",
+  "name": "Boucherie Marcel",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.petitfute.com/r15-normandie/c650-produits-gourmands-vins/c1116-viandes-et-volailles/c709-halal",
+    "says": "Listed among halal butchers in Normandy",
+    "date": null
+   }
+  ],
+  "notes": "Halal merguez butcher in Caen"
+ },
+ {
+  "id": "cb956375-7866-46fc-a853-493c3a148a4c",
+  "name": "Tridico",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "66555708-4cab-410c-bdf3-05803b6f6d6e",
+  "name": "Super Cacher Koskas",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Name is 'Super Cacher' kosher supermarket; branch not individually checked"
+ },
+ {
+  "id": "3adb4591-834a-4eb8-a12c-e3a3d74ff0c8",
+  "name": "Kosher cafe, Uschod",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "92d93801-3281-4e8f-8e1a-ff9474aa1261",
+  "name": "Fleischerei Richter",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "ff1ef37e-8ee8-4309-9f70-a4ff573dcc65",
+  "name": "Ierusalim",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.restoclub.ru/msk/place/ierusalim/opinions",
+    "says": "Kosher restaurant Ierusalim, Bolshaya Bronnaya 6, open",
+    "date": null
+   },
+   {
+    "url": "https://kudago.com/msk/place/restoran-ierusalim/",
+    "says": "page marked 'closed'",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review) Kosher restaurant at Moscow Choral Synagogue; KudaGo marks closed, Restoclub/Yandex show open"
+ },
+ {
+  "id": "afcb6313-95c8-4316-afbb-6d3a160eb15d",
+  "name": "Сайгон",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "63f5e3c5-a5d6-4037-b758-737c8d7208ec",
+  "name": "Norfa XL",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "448bc9bb-bfc5-465b-b7d9-e37373b66eb8",
+  "name": "Hypercacher",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hypercacher",
+    "says": "Hypercacher: French kosher supermarket chain",
+    "date": null
+   }
+  ],
+  "notes": "Hypercacher is a kosher supermarket chain; individual branch not checked"
+ },
+ {
+  "id": "d3a5b950-4f97-44c9-8e39-98ab895992ff",
+  "name": "Hypercacher",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hypercacher",
+    "says": "Hypercacher: French kosher supermarket chain",
+    "date": null
+   }
+  ],
+  "notes": "Hypercacher is a kosher supermarket chain; individual branch not checked"
+ },
+ {
+  "id": "7dd93162-ce55-4288-bb83-926f68d244dd",
+  "name": "Dominion Food Revolution",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "073e0f1d-107d-4dc3-8d26-f03471873955",
+  "name": "Hypercacher",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hypercacher",
+    "says": "Hypercacher: French kosher supermarket chain",
+    "date": null
+   }
+  ],
+  "notes": "Hypercacher is a kosher supermarket chain; individual branch not checked"
+ },
+ {
+  "id": "4e0a9010-6834-4564-bc0d-0cdc9b6ac9e5",
+  "name": "La Boucherie Gourmet",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "9a06a3f0-7764-4987-becc-12c09d80958f",
+  "name": "Ришон",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "e5f4797b-664b-46eb-8373-c24a0ad4c084",
+  "name": "Пицца Маркет",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "a4fcd7dc-4b3f-410a-badf-7be73c1b6fb5",
+  "name": "Cool Coffee",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "f4afb9d8-a260-491f-bdda-7fa641e03b97",
+  "name": "Tongue and Brisket",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "b1723025-2d8e-473d-af9e-d9c51cacb389",
+  "name": "Цімохін закуток",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "a247ef47-757d-4830-89d9-6901862f064a",
+  "name": "City Kiosk",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "ff5ba217-b5e1-4298-9dd2-a1e4f410a900",
+  "name": "Taim Café Dorotheergasse",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://jmw.at/en/cafe_taim",
+    "says": "Cafe Taim in Jewish Museum Vienna; no hechsher stated",
+    "date": null
+   }
+  ],
+  "notes": "Jewish Museum Vienna cafe; vegetarian/dairy but no kosher certification found"
+ },
+ {
+  "id": "9119c551-2e94-4ed6-8a5a-d087df3612af",
+  "name": "Green",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "d743ab58-1397-4b22-acfb-4de3177c8c42",
+  "name": "Dahler Stube",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "0287afa4-cb40-4169-bf53-463532152728",
+  "name": "Chez David",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "c460d45c-1d6b-4ebc-b9fa-eb811c3a79ae",
+  "name": "Pukka",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "217f3caf-1b8b-4ba0-80e0-8eb4184f9e44",
+  "name": "A.Szyc & J. Lipka",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Warsaw kosher.com.pl deli; not verified"
+ },
+ {
+  "id": "55fa05a2-3a11-4a8f-8936-ab8c74b7c185",
+  "name": "Kosher Market",
+  "verdict": "kosher_shop",
+  "hechsher": "Orthodox Community of Budapest",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE62587-piac_kosher_market_budapest-Reviews-budapest_hungary.html",
+    "says": "Kosher Market, Dohany u 36, supervised by Orthodox Community of Budapest",
+    "date": null
+   }
+  ],
+  "notes": "Kosher market in Budapest Jewish quarter"
+ },
+ {
+  "id": "bb2e3a66-1566-428b-bd9e-253853e4986d",
+  "name": "Dodo Pizza",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "1ec0feef-b14f-432c-be61-b3d48051abc3",
+  "name": "Hypercacher",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hypercacher",
+    "says": "Hypercacher: French kosher supermarket chain",
+    "date": null
+   }
+  ],
+  "notes": "Hypercacher is a kosher supermarket chain; individual branch not checked"
+ },
+ {
+  "id": "b5e67e95-bf50-43ef-b401-2740fff7ceec",
+  "name": "Au Club Market",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "b9c77f51-8e52-47f4-8b83-d4f28edd648d",
+  "name": "Hypercacher",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hypercacher",
+    "says": "Hypercacher: French kosher supermarket chain",
+    "date": null
+   }
+  ],
+  "notes": "Hypercacher is a kosher supermarket chain; individual branch not checked"
+ },
+ {
+  "id": "56b9e68d-1764-4aa7-b3f1-6c45c36da19a",
+  "name": "Lechaim Düsseldorf",
+  "verdict": "kosher_shop",
+  "hechsher": "Chabad",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE54974-shop_lechaim_dusseldorf-Reviews-dusseldorf_germany.html",
+    "says": "Lechaim Dusseldorf, supervision Chabad",
+    "date": null
+   },
+   {
+    "url": "https://www.juedische-allgemeine.de/gemeinden/alles-koscher-5/",
+    "says": "Lechaim, Rossstr 44, wide kosher range, opened May 2017",
+    "date": null
+   }
+  ],
+  "notes": "Kosher shop in Dusseldorf"
+ },
+ {
+  "id": "0b3fb474-1277-4b5a-a216-8f12f9913f3d",
+  "name": "Golden Pizza",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "ca842f94-4029-4abc-91ee-a54a6b4134de",
+  "name": "Arni's",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "9ab2c0c3-8d9a-4f7b-b2b5-b43ac167a5bf",
+  "name": "OFI Immobilier",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "3839fd01-4d98-42cb-ad74-ed81fc62bf63",
+  "name": "Boucherie Henry",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "f166b723-9ee2-404d-80ce-5105854bec1d",
+  "name": "IKEA Restaurant",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "5d038605-b0ba-4763-8613-1e7de040b4ca",
+  "name": "Kleegrün - Unverpackt in Fuerth",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "a9f2d421-656d-4164-b661-e8dfc3265cac",
+  "name": "FB Espace Casher",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "8a902503-06bc-4312-b63c-066537cc3c4c",
+  "name": "Maxi",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "1b6d988b-d356-4e2f-bb33-e684597f17f4",
+  "name": "Sen Viet",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "13cb6a88-d07f-4a73-863c-3d28cc6b3b88",
+  "name": "Копеечка",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "0d2f1e06-decd-467d-86c3-790536aaf0a4",
+  "name": "Berbeche",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "82c9580f-5382-4b07-a947-fe8828323312",
+  "name": "Chez Victor",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "24060a1d-e89c-4d40-b02a-b4e776caf774",
+  "name": "Kosher takeout, Uschod",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "66037cd8-e723-4a31-a78d-4c782f60e6e0",
+  "name": "Любимый",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "8fd7acb7-9379-409e-bf7b-710ad4798908",
+  "name": "Индюшонок",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "6ddcc078-6034-4d3e-88c6-db3f111ddc44",
+  "name": "Cárnicas Araceli",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "1e157d86-6f6c-4637-b194-da0e6244cacd",
+  "name": "Pizzeria Casher",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "61db3a88-404b-4a44-ad8c-4c682618eca1",
+  "name": "Carrefour City",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "33b01c58-0b00-4602-b4ab-88fa47943e42",
+  "name": "Hamakom",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Hamakom Saint-Gilles not found in searches"
+ },
+ {
+  "id": "9e28ad3e-c70e-41cb-a656-4c1022fd5107",
+  "name": "Varka",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "d4fa609e-4c98-48fd-a345-04b2e2795f49",
+  "name": "Trdelník & Coffee",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "deb1f068-1fec-48d3-b0a6-187ebad24c44",
+  "name": "Danel Feinkost",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbi Steven Langnas-Glatt",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE18685-shop_danel_feinkost-Reviews-munich_germany.html",
+    "says": "Danel Feinkost, supervision Rabbi Steven Langnas-Glatt",
+    "date": null
+   },
+   {
+    "url": "https://www.juedische-allgemeine.de/gemeinden/koscher-in-haidhausen/",
+    "says": "Only southern German shop selling exclusively kosher meat/food",
+    "date": null
+   }
+  ],
+  "notes": "Kosher deli in Munich"
+ },
+ {
+  "id": "a7d15b1d-fbbd-44e6-aafa-d79be5fe14c2",
+  "name": "Reichs",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "671c6b37-1f7a-43c1-a476-c90f78046a53",
+  "name": "Shefa Mehadrin",
+  "verdict": "kosher_shop",
+  "hechsher": "KF",
+  "food_types": null,
+  "evidence": [],
+  "notes": "Kosher butcher Golders Green; KF per OSM tag"
+ },
+ {
+  "id": "062801af-4729-466c-8ac1-d682ca779737",
+  "name": "Kosher takeout, Uschod",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "1a2ead21-9b87-4308-a002-120246c76162",
+  "name": "Tea One",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "27cdcb5d-8eeb-4390-b924-0a38f66c2452",
+  "name": "Damyel",
+  "verdict": "unknown",
+  "hechsher": "Beth Din of Paris",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE50382-damyel-Reviews-sarcelles_france.html",
+    "says": "Damyel listed, Beth Din de Paris",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review) Damyel kosher pareve bakery/chocolatier; branch not individually checked"
+ },
+ {
+  "id": "ea9cc726-c864-45db-91d0-dc9b39c7e01b",
+  "name": "André Krief",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "db9c4625-cb31-403f-8471-6a957ce61e50",
+  "name": "Gross Butcher",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "348f28f5-cbeb-42f0-8935-b9e4eb7047b9",
+  "name": "Amors",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "fd7b8009-b197-4273-b0b4-c6575945098d",
+  "name": "Beth Hamidrach Cacherout",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "589f8e00-d078-4c6f-aa7b-a2fa3111d22e",
+  "name": "Hypercacher",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hypercacher",
+    "says": "Hypercacher: French kosher supermarket chain",
+    "date": null
+   }
+  ],
+  "notes": "Hypercacher is a kosher supermarket chain; individual branch not checked"
+ },
+ {
+  "id": "c9d7d574-9f40-4a2e-aa88-38dc671572da",
+  "name": "Mahnaz",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "a5e55bf4-c25e-4c31-9cea-aa8501961ad0",
+  "name": "Premium Kosher",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "221a3cc7-5fd0-4556-996f-3461dc3cda5d",
+  "name": "Ashis",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "2ab7da7a-2dcb-4d52-af62-8467812cf821",
+  "name": "Met Su Yan",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "091cb884-cbee-4d26-8d08-6e10ed920d2f",
+  "name": "Shefa Mehadrin",
+  "verdict": "kosher_shop",
+  "hechsher": "KF",
+  "food_types": null,
+  "evidence": [],
+  "notes": "Shefa Mehadrin Edgware branch of kosher butcher; not individually verified"
+ },
+ {
+  "id": "f1736149-63a2-4b6e-a824-00228a40fbbd",
+  "name": "Basar",
+  "verdict": "kosher_shop",
+  "hechsher": "London Board of Shechita",
+  "food_types": null,
+  "evidence": [],
+  "notes": "Kosher butcher Edgware per OSM hechsher tag"
+ },
+ {
+  "id": "88fa5c72-76e8-4614-af75-3d2d4e76b0a2",
+  "name": "Viva Bio-Markt",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "b382746b-048d-4d5c-a683-e80fde45f34f",
+  "name": "Bagel",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "47150bf3-cffd-460d-b5ff-2e0ca506c308",
+  "name": "Fein und Dein",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "bc06fac5-cc32-4410-8c67-c4efd1242aef",
+  "name": "Marceau Café",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "7182e7ba-780d-40a5-a94f-4cb1910b2767",
+  "name": "Kosherie",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.foodhygieneratings.org.uk/the-kosherie",
+    "says": "The Kosherie, 124 Hamlet Court Rd, retailer, hygiene rating 4",
+    "date": null
+   }
+  ],
+  "notes": "Kosherie shop in Westcliff; no certifier found"
+ },
+ {
+  "id": "1a6c86ca-3be5-4ada-acc6-1e37e760704d",
+  "name": "Kosher Land",
+  "verdict": "unknown",
+  "hechsher": "Taam Kosher Glatt",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.gokosher.com/en/f97175",
+    "says": "Kosher Deli/Kosher Land, Sip utca 12, Budapest, run by Mazsihisz, supervision Taam Kosher Glatt",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review) Kosher deli/restaurant and grocery near Dohany synagogue (OSM address not exact)"
+ },
+ {
+  "id": "2310d07a-272c-4782-8f57-3f51d4f36db3",
+  "name": "Kosher Land",
+  "verdict": "unknown",
+  "hechsher": "Taam Kosher Glatt",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.gokosher.com/en/f97175",
+    "says": "Kosher Deli/Kosher Land, Sip utca 12, Budapest, run by Mazsihisz, supervision Taam Kosher Glatt",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review) Kosher deli/restaurant and grocery near Dohany synagogue (OSM address not exact)"
+ },
+ {
+  "id": "679695ae-03da-47f4-bff1-fd985fa75ce5",
+  "name": "Damyel",
+  "verdict": "unknown",
+  "hechsher": "Beth Din of Paris",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE50382-damyel-Reviews-sarcelles_france.html",
+    "says": "Damyel listed, Beth Din de Paris",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review) Damyel kosher pareve bakery/chocolatier; branch not individually checked"
+ },
+ {
+  "id": "76ca78f1-cc73-4a77-bc6d-b1d8ecf41570",
+  "name": "Life Deli",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.juedischesmuseum.de/en/visit/life-deli",
+    "says": "Life Deli: vegan and kosher restaurant at Jewish Museum Frankfurt",
+    "date": null
+   }
+  ],
+  "notes": "Kosher vegan deli in Jewish Museum Frankfurt"
+ },
+ {
+  "id": "233d0a66-47b0-40cb-9433-b42cdccabc70",
+  "name": "Silvermans",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "93cf7989-7814-4b43-9ae1-7b7778b33cfa",
+  "name": "K Shop",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "50e76cc8-2a7a-4acd-b700-499706319997",
+  "name": "Sulam's",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "e4d8507d-0908-48c9-ab99-e1285655d028",
+  "name": "TA Market",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "1c32b37e-d738-46d9-b895-477f794a34f2",
+  "name": "Hypercacher",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hypercacher",
+    "says": "Hypercacher: French kosher supermarket chain",
+    "date": null
+   }
+  ],
+  "notes": "Hypercacher is a kosher supermarket chain; individual branch not checked"
+ },
+ {
+  "id": "cd2fa443-ceb4-4100-bbd9-b988101dd2e4",
+  "name": "Damyel",
+  "verdict": "unknown",
+  "hechsher": "Beth Din of Paris",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE50382-damyel-Reviews-sarcelles_france.html",
+    "says": "Damyel listed, Beth Din de Paris",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review) Damyel kosher pareve bakery/chocolatier; branch not individually checked"
+ },
+ {
+  "id": "32df43bb-4a53-4939-929d-e9c84d746824",
+  "name": "Koltouv Market",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "03017428-da3c-42ee-bc1c-b7218c636b74",
+  "name": "Euroopt Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "00325d73-42a7-4ff3-a65a-1592e15bc0e1",
+  "name": "Olam Grillades du lac",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "85a0f009-09c5-48a5-bd36-36f3749d62e6",
+  "name": "Kosher restaurant, Мінск",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "810a64b1-1337-4601-a112-1d3168d55817",
+  "name": "Soyo",
+  "verdict": "kosher_shop",
+  "hechsher": "KF",
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE62817-soyo_golders_green-Reviews-golders_green_london_borough_of_barnet.html",
+    "says": "Soyo Golders Green, supervision KF Kosher",
+    "date": null
+   }
+  ],
+  "notes": "Kosher dairy restaurant Golders Green"
+ },
+ {
+  "id": "55ca8088-709e-4cf9-bc70-f98eb0ca81bb",
+  "name": "DARNA",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ },
+ {
+  "id": "00574611-20d3-4adc-9c3b-d4314abc482d",
+  "name": "Пузата Хата",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "2cbff7d8-a2c0-4540-8b87-287f97e4736c",
+  "name": "Hyper Casher",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Name 'Hyper Casher' kosher supermarket; branch not individually checked"
+ },
+ {
+  "id": "66385f6d-bca5-4892-81b7-6260a7658559",
+  "name": "Cárnicas Araceli",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Ordinary non-kosher business / obvious OSM mis-tag"
+ },
+ {
+  "id": "859b6913-23b8-48cc-9a4b-0ff226b31606",
+  "name": "Grocery, Korolev Stan",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Plausibly kosher or not; no evidence found"
+ }
+]
