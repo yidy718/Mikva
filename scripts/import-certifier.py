@@ -136,6 +136,52 @@ def fetch_ksr(cache):
     return out
 
 
+# ---------- COR (Kashruth Council of Canada, Toronto; certifies across Canada) ----------
+COR_AJAX = "https://cor.ca/wp-admin/admin-ajax.php"
+COR_PAGE = "https://cor.ca/consumers/kosher-dining-in-toronto/"
+COR_LISTS = [("restaurant", "restaurant"), ("bakery", "bakery"), ("butcher", "butcher"), ("candy", "bakery"),
+             ("caterer", "caterer"), ("grocery", "grocery")]  # the site's buttons -> our main kind
+COR_TAGS = [(r"\bglatt\b", "glatt"), (r"(?<!not )cholov yisroel", "cholov_yisroel"),
+            (r"(?<!not )pas yisroel", "pas_yisroel"), (r"\byoshon\b", "yoshon")]
+CHAIN = re.compile(r"superstore|sobeys|loblaw|no frills|metro\b|walmart|costco|fortinos|longo|freshco|food basics|farm boy", re.I)
+
+
+def fetch_cor(cache):
+    """cor.ca 'Kosher Dining in Toronto': admin-ajax cor_establishment_search per button, JSON with lat/long."""
+    by = {}
+    for button, kind in COR_LISTS:
+        res = json.loads(http(COR_AJAX, {"action": "cor_establishment_search", "search": button}))["result"]
+        (cache / f"{button}.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
+        for e in res:
+            key = (e["name"].strip(), (e.get("address") or "").strip())
+            by.setdefault(key, {"e": e, "kinds": []})["kinds"].append(kind)
+        time.sleep(1)
+    out = []
+    for (name, address), v in by.items():
+        e, cat = v["e"], v["e"].get("category") or ""
+        low = cat.lower()
+        plain = re.sub(r"restaurants/cafes/take-out|caterers/take-out", "", low)  # COR's group labels, not a kind
+        kinds = list(dict.fromkeys(v["kinds"]))
+        for rx, kind in ((r"take-?out", "takeout"), (r"\bcafe\b|ice cream|yogurt", "cafe"), (r"pizz", "pizza"),
+                         (r"bakery|baked goods|cakes", "bakery"), (r"catering services|caterers", "caterer")):
+            if re.search(rx, plain + " " + name.lower()) and kind not in kinds: kinds.append(kind)
+        if "pizz" in name.lower(): kinds = ["pizza"] + [k for k in kinds if k != "pizza"]
+        num = re.search(r"\d+", address)
+        out.append({
+            "agency_id": f"{norm_name(name)[:40]}-{num.group(0) if num else ''}", "url": COR_PAGE, "name": name,
+            "address": address if re.search(r"\d", address) else "", "phone": e.get("phone") or "",
+            "website": ("https://" + e["web_site"].strip().removeprefix("https://").removeprefix("http://")) if e.get("web_site") else None,
+            "lat": float(e["lat"]) if e.get("lat") else None, "lon": float(e["long"]) if e.get("long") else None,
+            "business_type": cat,  # a grocery sells everything: no meat / dairy label
+            "kashrus_type": "" if kinds[0] == "grocery" else ", ".join(w for w in ("Meat", "Dairy", "Pareve", "Fish") if re.search(rf"\b{w}\b", cat)),
+            "certificate": None, "food_types": kinds,
+            "kosher_tags": [t for rx, t in COR_TAGS if re.search(rx, low)],
+            "kosher_section": bool(CHAIN.search(name)) and "kosher food/novelty" not in low,
+        })
+    print(f"  cor: {len(out)} listed places", flush=True)
+    return out
+
+
 AGENCIES = {
     # hechsher_name: name in the hechshers table. area: lat/lon box the agency covers (for "no longer listed").
     "mk": {"fetch": fetch_mk, "withdrawn": withdrawn_mk, "label": "MK (Montreal Kosher)", "hechsher_name": "Montreal Kosher (Va'ad Ha'ir)",
@@ -143,6 +189,8 @@ AGENCIES = {
     "ksr": {"fetch": fetch_ksr, "label": "KSR (Grand Rabbinat du Québec)",
             "hechsher_name": "Kashrut Supervision du Rabbinat (Grand Rabbinat du Québec)",
             "area": (44.95, 46.10, -74.60, -71.40), "geocode_hint": "Quebec, Canada"},  # Montreal + Sherbrooke/Magog
+    "cor": {"fetch": fetch_cor, "label": "COR (Kashruth Council of Canada)", "hechsher_name": "Kashruth Council of Canada",
+            "area": (41.5, 62.0, -141.0, -52.0), "geocode_hint": "Toronto, Ontario, Canada"},  # all of Canada
 }
 
 # ---------- mapping ----------
@@ -282,7 +330,10 @@ def main():
         if not (s <= x["lat"] <= n and w <= x["lon"] <= e):
             report["skipped"].append({**x, "why": f"located outside the agency's area ({x['lat']:.3f},{x['lon']:.3f})"}); continue
 
-        ft = food_types(x["business_type"], x["name"])
+        # an agency adapter may give food_types / kosher_tags / kosher_section itself (COR does)
+        ft = x.get("food_types") or food_types(x["business_type"], x["name"])
+        section = x.get("kosher_section", "@" in x["name"] or "counter" in x["business_type"].lower())
+        tags = x.get("kosher_tags") or []
         md = meat_dairy(x["kashrus_type"]) or meat_dairy(" , ".join(re.findall(r"\b(meat|dairy|parve|pareve|fish)\b", (x["business_type"] + " " + x["name"]).lower())))
         if match:
             seen_ids.add(match["id"])
@@ -290,10 +341,13 @@ def main():
                      "status": "approved", "is_operational": True}
             if md and not match["meat_dairy"]: patch["meat_dairy"] = md
             if not match["phone"] and x["phone"]: patch["phone"] = x["phone"]
+            have = match["kosher_tags"] or []
+            new_tags = have + [t for t in tags if t not in have]
             # a store the agency certifies as a whole is a kosher store, not a regular store with a kosher section
-            if "kosher_section" in (match["kosher_tags"] or []) and "@" not in x["name"] and "counter" not in x["business_type"].lower():
-                patch["kosher_tags"] = [t for t in match["kosher_tags"] if t != "kosher_section"]
+            if "kosher_section" in have and not section:
+                new_tags = [t for t in new_tags if t != "kosher_section"]
                 patch["food_types"] = ft
+            if new_tags != have: patch["kosher_tags"] = new_tags
             if not DRY: db(f"places?id=eq.{match['id']}", "PATCH", patch, "return=minimal")
             report["updated"].append({"listed": x, "ours": match, "why": why, "patch": patch})
             place_id = match["id"]
@@ -301,10 +355,9 @@ def main():
             row = {"category": "food", "status": "approved", "source": agency, "external_id": x["agency_id"],
                    "name_en": x["name"], "address": x["address"], "phone": x["phone"] or None, "website": x["website"],
                    "latitude": round(x["lat"], 7), "longitude": round(x["lon"], 7),
-                   "food_types": ft, "meat_dairy": md, "kosher_tags": [], "hechsher_ids": [hid],
+                   "food_types": ft, "meat_dairy": md, "kosher_tags": tags + (["kosher_section"] if section else []),
+                   "hechsher_ids": [hid],
                    "last_verified_at": NOW, "is_operational": True}
-            if "@" in x["name"] or "counter" in x["business_type"].lower():
-                row["kosher_tags"] = ["kosher_section"]
             place_id = None
             if not DRY:
                 r = db("places?on_conflict=source,external_id", "POST", [row],
@@ -341,7 +394,7 @@ def write_report(agency, A, listed, r, sources_ok):
         for u in r["unsure"]] + [""]
     L += ["## Updated"] + [f"- {u['ours']['name_en']} <- {u['listed']['name']} ({u['why']}): {', '.join(u['patch'])}" for u in r["updated"]] + [""]
     L += ["## Added"] + [f"- {a['listed']['name']} - {a['listed']['business_type']} / {a['listed']['kashrus_type']} -> "
-                         f"{','.join(a['row']['food_types'])} {a['row']['meat_dairy'] or ''}{' (kosher section)' if a['row']['kosher_tags'] else ''}"
+                         f"{','.join(a['row']['food_types'])} {a['row']['meat_dairy'] or ''} {' '.join(a['row']['kosher_tags'])}"
                          for a in r["added"]] + [""]
     L += ["## Skipped"] + [f"- {x['name']} - {x['business_type']}{' - ' + x['why'] if x.get('why') else ''}" for x in r["skipped"]]
     f = Path.home() / ".cache" / "mikva-certifiers" / agency / f"report-{day}.md"
