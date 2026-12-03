@@ -1,5 +1,5 @@
 {
- "city": "Mexico (outside CDMX)",
+ "city": "Mexico",
  "country": "Mexico",
  "checked": "2026-12-03",
  "area": [
@@ -68,6 +68,11 @@
    "name": "Comunidad Israelita de Guadalajara (Rabinato)",
    "short_name": "Comunidad Israelita Guadalajara",
    "website": "https://www.comunidadisraelitadeguadalajara.com/"
+  },
+  {
+   "name": "KA Kosher (Kosher Alef, Mexico City)",
+   "short_name": "KA",
+   "website": "https://kakosher.com/"
   }
  ],
  "places": [
@@ -807,6 +812,131 @@
     }
    ],
    "notes": "Small community-run shop inside the Jewish community center selling packaged kosher products and frozen kosher meat (products carry their own hechshers; the hechsher field names the operator). No dated 2025-26 post found - call before going. Chabad of Guadalajara (Rabbi Abraham Srugo, Domingo Sarmiento 3043, Prados Providencia) publishes no food outlet."
+  },
+  {
+   "name": "El Rey del Falafel Interlomas",
+   "address": "Plaza Interlomas, Boulevard Magnocentro, Lomas Anáhuac, 52786 Huixquilucan, Estado de México",
+   "phone": "55-52-90-21-99",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "KA Kosher (Kosher Alef, Mexico City)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kakosher.com/establecimientos/",
+     "kind": "agency",
+     "says": "Listed under Restaurantes: 'Supervisión / Previa solicitud'",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": "KA's list (page dated 2024). Meat is a guess from the menu type."
+  },
+  {
+   "name": "El Rey del Falafel Tecamachalco",
+   "address": "Av. de los Bosques 234, Lomas de Tecamachalco, 52780 Naucalpan de Juárez, Estado de México",
+   "phone": "55-52-51-77-47",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "KA Kosher (Kosher Alef, Mexico City)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kakosher.com/establecimientos/",
+     "kind": "agency",
+     "says": "Listed under Restaurantes: 'Supervisión / Previa solicitud'",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": "KA's list (page dated 2024). Meat is a guess from the menu type."
+  },
+  {
+   "name": "Ranch Burguer",
+   "address": "Av. de los Bosques 234, Lomas de Tecamachalco, 52780 Naucalpan de Juárez, Estado de México",
+   "phone": "55-59-25-37-16",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "KA Kosher (Kosher Alef, Mexico City)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kakosher.com/establecimientos/",
+     "kind": "agency",
+     "says": "Listed under Restaurantes: 'Supervisión / Previa solicitud'",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": "KA's list (page dated 2024). Meat is a guess from the menu type."
+  },
+  {
+   "name": "Taquería el Carboncito",
+   "address": "Av. Stim 1379, Lomas del Chamizal, Cuajimalpa de Morelos, 05129 Ciudad de México",
+   "phone": "55-55-03-40-71",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "KA Kosher (Kosher Alef, Mexico City)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kakosher.com/establecimientos/",
+     "kind": "agency",
+     "says": "Listed under Restaurantes: 'Supervisión / Previa solicitud'",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": "KA's list (page dated 2024). Meat is a guess from the menu type."
+  },
+  {
+   "name": "Fuego Sushi & Steak House",
+   "address": "Av. Stim 1368, Lomas del Chamizal, Cuajimalpa de Morelos, 05129 Ciudad de México",
+   "phone": "56-24-81-25-88",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "KA Kosher (Kosher Alef, Mexico City)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kakosher.com/establecimientos/",
+     "kind": "agency",
+     "says": "Listed under Restaurantes: 'Supervisión / Previa solicitud'",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": "KA's list (page dated 2024). Meat is a guess from the menu type."
   }
  ],
  "not_kosher_or_closed": [

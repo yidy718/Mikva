@@ -198,7 +198,9 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   las Fuentes: 8-15 places share one pin). KMD_ADDR_FIX holds hand fixes (Cancún 'km' addresses pinned by hand).
   Rest of Mexico: data/curated/mexico.json (research agent: Playa, Cozumel, Isla Mujeres, Tulum, Cabo, Vallarta,
   San Miguel, Guadalajara; mostly Chabad, one hechsher per Chabad house). Its Playa/Cozumel pins were set from OSM
-  street corners ('Av. 10 entre Calle 6 y 8'). Cancún's restaurants are all KMD. Bake & Roll (Playa) has no
+  street corners ('Av. 10 entre Calle 6 y 8'). Cancún's restaurants are all KMD. CDMX's other agency, KA Kosher
+  (kakosher.com/establecimientos, ~19 entries, mostly caterers on request) gave 5 walk-in restaurants, also in
+  mexico.json. Bake & Roll (Playa) has no
   certifier anywhere: left as it was.
   OSM 'fully kosher' review 2026-12-03 (399 places no agency confirmed; data/osm-review/2026-12-03-kosher-*.json):
   100 confirmed kosher with evidence (researched source, amber box), 64 hidden (mis-tags/closed), 234 unknown = unchanged.
