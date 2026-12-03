@@ -344,7 +344,7 @@ def fetch_klbd(cache):
 
 # ---------- cRc (Chicago Rabbinical Council, consumer.crckosher.org) ----------
 CRC_PAGE = "https://consumer.crckosher.org/kosher-establishments/"
-US_CHAIN = re.compile(r"jewel|mariano|walmart|costco|target\b|whole foods|trader joe|kroger|meijer|sam'?s club", re.I)
+US_CHAIN = re.compile(r"jewel|mariano|walmart|costco|target\b|whole foods|trader joe|kroger|meijer|sam'?s club|shoprite|stop ?& ?shop|acme|wegmans", re.I)
 
 
 def fetch_crc(cache):
@@ -388,6 +388,47 @@ def fetch_crc(cache):
                                           "meat", "vegetable_checking", "hashgachah", "facility", "updated_at") if d.get(k)},
         })
     print(f"  crc: {len(out)} listed businesses", flush=True)
+    return out
+
+
+# ---------- RCBC (Rabbinical Council of Bergen County, rcbcvaad.org) ----------
+RCBC_API = "https://rcbcvaad.org/wp-json/wp/v2/stores?per_page=100"
+RCBC_SKIP = re.compile(r"nursing|event space|party rental|employee cafe|commercial meat|meat delivery", re.I)
+
+
+def fetch_rcbc(cache):
+    """rcbcvaad.org/stores/: a WordPress post type; the API gives names and links, each store page has
+    'Business Type', 'Kashrus Type', Cholov / Pas Yisrael, Yoshon, Exceptions, then address, phone, website."""
+    stores = json.loads(http(RCBC_API))
+    pages = cache / "pages"; pages.mkdir(exist_ok=True)
+    out = []
+    for st in stores:
+        f = pages / f"{st['id']}.html"
+        if REFETCH or not f.exists():
+            f.write_text(http(st["link"]).decode(errors="replace")); time.sleep(1)
+        page = re.sub(r"<script.*?</script>|<style.*?</style>|<nav.*?</nav>|<header.*?</header>|<footer.*?</footer>", "",
+                      f.read_text(), flags=re.S)
+        lines = [l.strip() for l in html.unescape(re.sub(r"<[^>]+>", "\n", page)).splitlines() if l.strip()]
+        field = lambda k: next((l.split(":", 1)[1].strip() for l in lines if l.lower().startswith(k.lower() + ":")), "")
+        name, btype, ktype = html.unescape(st["title"]["rendered"]).strip(), field("Business Type"), field("Kashrus Type").split("\t")[0].strip()
+        if RCBC_SKIP.search(btype): continue
+        info = lines[lines.index("Business Information") + 1:] if "Business Information" in lines else []
+        info = info[:info.index("Map")] if "Map" in info else info[:3]
+        address = next((l for l in info if re.match(r"\d", l) and re.search(r"\bNJ\b|New Jersey", l)), "")
+        phone = next((l for l in info if re.fullmatch(r"[\d\s().+-]{10,}", l)), "")
+        website = next((l for l in info if l.startswith("http")), None)
+        tags = [t for k, t in (("Cholov Yisrael", "cholov_yisroel"), ("Pas Yisrael", "pas_yisroel"), ("Yoshon", "yoshon"))
+                if field(k).lower().startswith("yes")]
+        out.append({
+            "agency_id": str(st["id"]), "url": st["link"], "name": re.sub(r"\s*\(.*?only\)\s*$", "", name, flags=re.I),
+            "address": address, "phone": phone, "website": website, "lat": None, "lon": None,
+            "business_type": btype, "kashrus_type": ktype, "certificate": None,
+            "food_types": ["grocery"] if re.search(r"(?i)pickle|fish", btype) else food_types(btype, name), "kosher_tags": tags,
+            "kosher_section": btype.lower() == "supermarket" and bool(US_CHAIN.search(name)),
+            "details": {k: v for k, v in (("exceptions", field("Exceptions")), ("note", name if "only)" in name.lower() else ""),
+                                          ("modified", st.get("modified"))) if v},
+        })
+    print(f"  rcbc: {len(out)} listed businesses", flush=True)
     return out
 
 
@@ -572,6 +613,9 @@ AGENCIES = {
             "area": (36.0, 49.5, -97.0, -80.0), "geocode_hint": "Illinois, USA"},  # Chicago + the Midwest
     "mbd": {"fetch": fetch_mbd, "label": "MBD (Manchester Beth Din)", "hechsher_name": "Manchester Beth Din",
             "area": (49.8, 58.8, -8.2, 1.8), "geocode_hint": "Manchester, United Kingdom"},
+    "rcbc": {"fetch": fetch_rcbc, "label": "RCBC (Rabbinical Council of Bergen County)",
+             "hechsher_name": "Rabbinical Council of Bergen County", "area": (40.70, 41.20, -74.35, -73.85),
+             "geocode_hint": "Bergen County, New Jersey, USA"},   # Bergen County, NJ
     "rcc": {"fetch": fetch_rcc, "label": "RCC (Rabbinical Council of California)", "hechsher_name": "Rabbinical Council of California",
             "area": (32.4, 36.5, -121.0, -114.0), "geocode_hint": "California, USA"},   # Southern California
     "bdp": {"fetch": fetch_bdp, "label": "Beth Din de Paris (Consistoire)", "hechsher_name": "Beth Din de Paris",
@@ -692,7 +736,8 @@ def geocode(address, hint):
         lat, lon = census(one if US_ADDR.search(one) else f"{one}, {hint.replace(', USA', '')}")
         if lat is not None: return lat, lon
     words = set(re.findall(r"[a-z]+", address.lower()))
-    q = address if words & {"quebec", "qc", "fl", "florida", "on", "ontario"} else f"{address}, {hint}"
+    # an address that already names its state/province is asked as is (Photon finds nothing for "..., NJ 07603, Bergen County, ...")
+    q = address if words & {"quebec", "qc", "fl", "florida", "on", "ontario"} or US_ADDR.search(address) else f"{address}, {hint}"
     if q in GEOCACHE:
         return tuple(GEOCACHE[q])
     # then the same without suite / unit / building parts, and the first of two addresses
@@ -782,6 +827,9 @@ def main():
 
     report = {"added": [], "updated": [], "skipped": [], "gone": [], "unsure": [], "withdrawn": []}
     seen_ids = set()
+    taken = set()                                   # our places already matched in this run
+    # best name match first, so "Hummus Elite" claims our Hummus Elite before "Pressed Elite" (same phone) can
+    listed.sort(key=lambda x: -max([alike(p["name_en"], x["name"]) for p in by_phone.get(digits(x["phone"]), [])] or [0]))
     for x in listed:
         if SKIP.search(x["business_type"]):
             report["skipped"].append(x); continue
@@ -796,6 +844,7 @@ def main():
                 match, why = p, "already from this list"
         if not match:
             for p in by_phone.get(digits(x["phone"]), []):
+                if p["id"] in taken: continue   # two listed businesses sharing a phone (Hummus Elite / Pressed Elite)
                 # branches of a chain share one phone number: same phone + far apart is another branch
                 if x["lat"] and meters(x["lat"], x["lon"], p["latitude"], p["longitude"]) > 1000: continue
                 if alike(p["name_en"], x["name"]) > 0.5 or \
@@ -803,7 +852,7 @@ def main():
                     match, why = p, "same phone"
         if not match and x["lat"]:
             near = [(alike(p["name_en"], x["name"]), p) for p in ours
-                    if meters(x["lat"], x["lon"], p["latitude"], p["longitude"]) < 150]
+                    if p["id"] not in taken and meters(x["lat"], x["lon"], p["latitude"], p["longitude"]) < 150]
             near.sort(key=lambda t: -t[0])
             close = near and meters(x["lat"], x["lon"], near[0][1]["latitude"], near[0][1]["longitude"]) < 40
             if near and (near[0][0] >= 0.75 or close and near[0][0] >= 0.6):
@@ -811,7 +860,7 @@ def main():
             elif near and near[0][0] >= 0.45:
                 report["unsure"].append({"listed": x, "ours": near[0][1], "score": near[0][0]})
         if not x["lat"]:
-            report["skipped"].append({**x, "why": "no address on the agency page"}); continue
+            report["skipped"].append({**x, "why": "could not geocode the address" if x["address"] else "no address on the agency page"}); continue
         if not (s <= x["lat"] <= n and w <= x["lon"] <= e):
             report["skipped"].append({**x, "why": f"located outside the agency's area ({x['lat']:.3f},{x['lon']:.3f})"}); continue
 
@@ -842,7 +891,7 @@ def main():
             if new_tags != have: patch["kosher_tags"] = new_tags
             if not DRY: db(f"places?id=eq.{match['id']}", "PATCH", patch, "return=minimal")
             report["updated"].append({"listed": x, "ours": match, "why": why, "patch": patch})
-            place_id = match["id"]
+            place_id = match["id"]; taken.add(place_id)
         else:
             row = {"category": "food", "status": "approved", "source": agency, "external_id": x["agency_id"],
                    "name_en": x["name"], "address": x["address"], "phone": x["phone"] or None, "website": x["website"],

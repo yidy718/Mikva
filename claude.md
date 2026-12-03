@@ -181,6 +181,10 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   that were neither chains nor kosher-named: 218 hidden (not kosher / mis-tagged), 13 made kosher shops (with a
   researched source = amber box), rest unknown and left as is. cRc's own lat/long is wrong for some Skokie
   addresses (~4.4 km west): fixed Sarah's Tent, Ken's Diner, Sandwich Club by hand (updates never move pins).
+  RCBC (Bergen County NJ): rcbcvaad.org/wp-json/wp/v2/stores lists the 70 stores; each store page has Business /
+  Kashrus Type, Cholov/Pas Yisrael, Yoshon, Exceptions, address, phone, site. Nursing/event/party/delivery skipped.
+  Matching: a place matched once in a run is not matched again (two businesses sharing a phone), and the best
+  name match goes first. US address with its state: Photon is asked without the region hint.
   Sources used 2026-12-03: Budapest = Chabad Hungary directory (chabadhungary.com/en/food/<id>/, names the supervisor);
   Vienna = IKG Wien Drink & Dine map (place list with lat/lng in the page's `:initial-places`, no supervisor per
   place: hechsher "IKG Wien list") + kosherwien.com (Komitee Kosher Wien); Krakow = kosherkrakow.com only

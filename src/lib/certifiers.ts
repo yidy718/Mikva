@@ -11,6 +11,7 @@ export const CERTIFIERS: Record<string, Certifier> = {
   klbd: { label: 'KLBD', site: 'kosher.org.uk' },
   bdp: { label: 'Beth Din de Paris', site: 'consistoire.org' },
   rcc: { label: 'RCC', site: 'rccvaad.org' },
+  rcbc: { label: 'RCBC', site: 'rcbcvaad.org' },
   mbd: { label: 'MK (Manchester)', site: 'mbd.org.uk' },
   crc: { label: 'cRc', site: 'crckosher.org' },
   cor: { label: 'COR', site: 'cor.ca' },
