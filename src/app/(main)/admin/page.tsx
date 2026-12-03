@@ -83,7 +83,7 @@ export default function AdminPage() {
       <h1 className="text-3xl font-bold mb-8">{t('admin.title')}</h1>
 
       <Tabs defaultValue="pending" className="space-y-6">
-        <TabsList className="w-full justify-start overflow-x-auto">
+        <TabsList className="w-full justify-start overflow-x-auto [&>*]:shrink-0">
           <TabsTrigger value="pending">
             {t('admin.pending')} ({pendingMikvahs.length})
           </TabsTrigger>

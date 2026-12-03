@@ -162,7 +162,7 @@
     "owners": "Owners",
     "claimsTitle": "Requests to manage a place",
     "noClaims": "No requests waiting.",
-    "callFirst": "Call {{phone}} to check before approving.",
+    "callFirst": "call to check before approving",
     "revoke": "Remove",
     "approvedTitle": "Approved owners",
     "noApproved": "No approved owners yet.",

@@ -44,7 +44,7 @@ export function AdminOwners() {
               <p><b>{t(`claims.roles.${c.role}`)}</b>{c.contact_name ? `: ${c.contact_name}` : ''}{c.email ? ` · ${c.email}` : ''}</p>
               <p className="flex items-center gap-1"><Phone className="h-3.5 w-3.5" />
                 <a href={`tel:${c.phone.replace(/[^\d+]/g, '')}`} className="text-primary" dir="ltr">{c.phone}</a>
-                <span className="text-muted-foreground"> · {t('admin.callFirst', { phone: c.phone })}</span>
+                <span className="text-muted-foreground"> · {t('admin.callFirst')}</span>
               </p>
               {c.note && <p className="text-muted-foreground" dir="auto">{c.note}</p>}
               <p className="text-xs text-muted-foreground">{when(c.created_at, locale)}</p>
