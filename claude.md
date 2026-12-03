@@ -109,7 +109,10 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
 - `import-osm-mikvahs.py`, `import-osm-places.py`: OpenStreetMap mikvahs / kosher food / shuls (`source='osm'`).
 - `import-certifier.py <agency> [--dry-run] [--refetch]`: a kashrus agency's own list, one agency (= one city) at a time.
   Agencies: `mk` (MK, Montreal; mk.ca, with certificates) and `ksr` (KSR, Sephardic, Grand Rabbinat du Québec; ksrkosher.com,
-  one page, geocoded with Photon). Montreal checked 2026-12-03: no other agency publishes a list (COR is national: do it with Toronto).
+  one page, geocoded with Photon) and `cor` (COR, Toronto + rest of Canada; cor.ca admin-ajax `cor_establishment_search` per
+  button, JSON with lat/long and Glatt / Cholov Yisroel / Pas Yisroel / Yoshon, which go into `kosher_tags`).
+  Montreal checked 2026-12-03: no other agency publishes a list. Adapters may set `food_types`, `kosher_tags` and
+  `kosher_section` themselves (COR: chain supermarkets with a COR department = kosher section).
   Run monthly with `--refetch`; always `--dry-run` first after code changes. A new agency also needs its hechsher in
   `hechshers` (migration) and an entry in `src/lib/certifiers.ts` (label shown in the "Certified by" box).
   - Matches to our places (same agency id > same phone > within 150 m with a similar name), else adds.
