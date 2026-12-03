@@ -1,0 +1,47 @@
+{
+"city":"Kraków","country":"Poland","checked":"2026-12-03",
+"hechshers":[
+{"name":"Chabad-Lubavitch of Kraków (Rabbi Eliezer Gurary)","short_name":"Chabad Kraków","website":"https://chabadkrakow.org"}
+],
+"places":[
+{"name":"Falafel Shelanu","address":"ul. Berka Joselewicza 9, 31-039 Kraków","phone":"+48 508 316 348","website":"https://kosherkrakow.com","lat":null,"lon":null,
+"food_types":["restaurant","takeout"],"meat_dairy":"pareve","kosher_tags":[],
+"hechsher":"Chabad-Lubavitch of Kraków (Rabbi Eliezer Gurary)","mehadrin":null,"confidence":"confirmed",
+"evidence":[
+{"url":"https://kosherkrakow.com","kind":"own_site","says":"Kosher vegetarian cuisine, 'all our food is strictly kosher', under supervision of Chabad-Lubavitch of Kraków, Rabbi Eliezer Gurary. Hours Mon-Thu 9:30-20:00, Fri 9:30-14:00, Sun 9:30-20:00, Sat closed. No certificate shown.","date":"page modified 2025-07-17"},
+{"url":"https://www.totallyjewishtravel.com/Kosher_Restaurant-TE65708-falafel_shelanu-Reviews-krakow_poland.html","kind":"secondary","says":"Listed at Berka Joselewicza 9, Rabbi Eliezer Gurary supervision","date":null}],
+"notes":"Vegetarian (falafel). Site is own-hosted statement without a dated certificate; chabadkrakow.org blocks automated access (HTTP 403) so the Chabad-side list could not be checked. Possibly successor/rename of 'Szalom Falafel' (unverified). Closed Saturdays; Friday closes early."},
+{"name":"Cafe Hafuch (JCC Kraków)","address":"ul. Józefa 25, 31-056 Kraków","phone":"+48 881 054 488","website":null,"lat":null,"lon":null,
+"food_types":["cafe"],"meat_dairy":null,"kosher_tags":[],
+"hechsher":"Unknown","mehadrin":null,"confidence":"unclear",
+"evidence":[
+{"url":"https://www.inyourpocket.com/krakow/cafe-hafuch_174278v","kind":"secondary","says":"Run by the JCC, 'one of Kraków's only kosher-certified cafes'; certifier not named. Hours 9:30-18:00, Fri to 15:00, closed Sat.","date":"listing updated ~Dec 2025 per search snippet"},
+{"url":"https://viptransfers.pl/en/jewish-heritage-tours/guides/kosher-krakow-dining-guide/","kind":"secondary","says":"Contradicting guide: none of the JCC, Beit Kraków or Chabad-linked venues holds kosher certification (generic claim).","date":null}],
+"notes":"No primary source found; no certifier named. Do not rely without asking the JCC (jcckrakow.info). Hechsher field must be set to a real entry or the place dropped if unverified."},
+{"name":"Ohel Avraham (R. Avraham Zoldan), Hachnasat Orchim","address":"ul. Szeroka 39, Kraków","phone":null,"website":null,"lat":null,"lon":null,
+"food_types":["restaurant"],"meat_dairy":null,"kosher_tags":[],
+"hechsher":"Chabad-Lubavitch of Kraków (Rabbi Eliezer Gurary)","mehadrin":null,"confidence":"unclear",
+"evidence":[
+{"url":"https://www.totallyjewishtravel.com/Kosher_Restaurant-TE67650-ohel_avraham_by_r_avraham_zoldan-Reviews-krakow_poland.html","kind":"secondary","says":"Listing says kosher supervision by Chabad of Krakow (page returned 404 on re-fetch; seen only in search snippet)","date":null}],
+"notes":"Secondary only; no primary source or sign of current operation found. Listing says meals/hospitality; confirm with Chabad."},
+{"name":"Kosher Delight (Kraków catering)","address":"ul. Kupa 15, Kraków (address unverified)","phone":null,"website":"https://www.kosherdelight.com","lat":null,"lon":null,
+"food_types":["caterer"],"meat_dairy":"meat","kosher_tags":["glatt"],
+"hechsher":"Unknown","mehadrin":null,"confidence":"unclear",
+"evidence":[
+{"url":"https://www.gokosher.com/en/f97104","kind":"secondary","says":"Search snippet: Kraków catering glatt with on-site mashgichim (page blocked, 403)","date":null}],
+"notes":"Own site homepage had no Kraków info; no named supervisor; Kupa address from the lead list not confirmed. Likely only on pre-order. Drop unless confirmed."},
+{"name":"Holiday Inn Kraków City Centre (kosher catering on order)","address":"ul. Wielopole 4, 31-072 Kraków (address unverified)","phone":null,"website":null,"lat":null,"lon":null,
+"food_types":["caterer"],"meat_dairy":"meat","kosher_tags":[],
+"hechsher":"Chabad-Lubavitch of Kraków (Rabbi Eliezer Gurary)","mehadrin":null,"confidence":"unclear",
+"evidence":[
+{"url":"https://www.totallyjewishtravel.com/Kosher_Restaurant-TE63979-holiday_inn_krakow_city_centre-Reviews-krakow_poland.html","kind":"secondary","says":"Hotel not kosher; catered meals supervised by Rabbi Eliezer Gurary Chabad on request, groups call ahead","date":null}],
+"notes":"Secondary only; groups, pre-order. Hotel kitchen itself is not kosher."}
+],
+"not_kosher_or_closed":[
+{"name":"Chabad House Kraków kosher store (ul. Świętego Sebastiana 23)","reason":"A TotallyJewishTravel URL slug says 'closed until further notice'; page itself gives no status or date; no primary source. Treat as not available until confirmed.","url":"https://www.totallyjewishtravel.com/Kosher_Restaurant-TE65709-chabad_house_krakow_kosher_store_closed_until_further_notice-Reviews-krakow_poland.html"},
+{"name":"Szalom Falafel","reason":"Old (2017-era) listings; no certificate seen; possibly renamed to Falafel Shelanu. Not listed separately.","url":"https://worldjewishtravel.org/listing/szalom-falafel"},
+{"name":"Tasty Kosher Food Truck (ul. Kupa 10)","reason":"Seasonal truck under Rabbi Gurary per old listing; no current source; not operating in December.","url":"https://www.totallyjewishtravel.com/Kosher_Restaurant-TE67651-tasty_kosher_food_truck_seasonal-Reviews-krakow_poland.html"},
+{"name":"Lauder-Szancer Cafe (Galicia Jewish Museum)","reason":"Museum site says it offers 'kosher products' alongside non-kosher; no supervision stated. Not a kosher-certified cafe.","url":"https://galiciajewishmuseum.org/en/visit/cafe/"},
+{"name":"Klezmer-Hois, Ariel, Dawno temu na Kazimierzu, Szara, Hamsa Hummus & Happiness, Olive Tree, Cheder Cafe","reason":"Jewish-style Kazimierz venues; not kosher-certified (guide says none holds certification).","url":"https://viptransfers.pl/en/jewish-heritage-tours/guides/kosher-krakow-dining-guide/"}
+]
+}

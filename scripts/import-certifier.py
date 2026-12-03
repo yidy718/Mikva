@@ -381,6 +381,19 @@ def norm_name(s):
     return re.sub(r"[^a-z0-9א-ת]", "", s.replace("&", "and"))
 
 
+GENERIC = re.compile(r"\b(kosher|koscher|koszer|kóser|cacher|glatt|orthodox|restaurant|restaurante|koscheres|"
+                     r"supermarkt|supermarket|market|markt|shop|store|the|and)\b", re.I)
+
+
+def alike(a, b):
+    """name similarity without the generic words ("Kosher Market" is not "Kosher MeatUp"; "Hanna" is
+    "Hanna Orthodox Kosher Restaurant")"""
+    ca, cb = norm_name(GENERIC.sub(" ", a or "")), norm_name(GENERIC.sub(" ", b or ""))
+    if not ca and not cb: ca, cb = norm_name(a), norm_name(b)
+    elif not ca or not cb: return 0.0          # only one is all generic words
+    return SequenceMatcher(None, ca, cb).ratio()
+
+
 def meters(a, b, c, d):
     dl, dn = math.radians(c - a), math.radians(d - b)
     h = math.sin(dl / 2) ** 2 + math.cos(math.radians(a)) * math.cos(math.radians(c)) * math.sin(dn / 2) ** 2
@@ -491,11 +504,11 @@ def main():
                 match, why = p, "already from this list"
         if not match:
             for p in by_phone.get(digits(x["phone"]), []):
-                if SequenceMatcher(None, norm_name(p["name_en"]), norm_name(x["name"])).ratio() > 0.5 or \
+                if alike(p["name_en"], x["name"]) > 0.5 or \
                    (x["lat"] and meters(x["lat"], x["lon"], p["latitude"], p["longitude"]) < 150):
                     match, why = p, "same phone"
         if not match and x["lat"]:
-            near = [(SequenceMatcher(None, norm_name(p["name_en"]), norm_name(x["name"])).ratio(), p) for p in ours
+            near = [(alike(p["name_en"], x["name"]), p) for p in ours
                     if meters(x["lat"], x["lon"], p["latitude"], p["longitude"]) < 150]
             near.sort(key=lambda t: -t[0])
             if near and near[0][0] >= 0.75:
@@ -559,10 +572,11 @@ def main():
             report["gone"].append(p)
     # research says "not kosher / closed": do we show any of them? (reported only, never changed here)
     report["contradicted"] = []
+    flagged = set()
     for c in report_extra:
         for p in ours:
-            if SequenceMatcher(None, norm_name(p["name_en"]), norm_name(c["name"])).ratio() >= 0.75:
-                report["contradicted"].append({"ours": p, "research": c})
+            if p["id"] not in flagged and p["id"] not in seen_ids and alike(p["name_en"], c["name"]) >= 0.75:
+                flagged.add(p["id"]); report["contradicted"].append({"ours": p, "research": c})
     report["not_kosher"] = report_extra
 
     write_report(cache.name, A, listed, report, sources_ok)

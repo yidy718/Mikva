@@ -167,6 +167,7 @@ export default function MikvahDetailPage() {
               </div>
             )}
 
+            {mikvah.mikvah_type && (  // food places and shuls have none
             <div className="flex items-start gap-3">
               <Clock className="h-5 w-5 text-muted-foreground mt-0.5" />
               <div>
@@ -176,6 +177,7 @@ export default function MikvahDetailPage() {
                 </p>
               </div>
             </div>
+            )}
 
             {mikvah.price_info && (
               <div className="flex items-start gap-3">

@@ -1,0 +1,1107 @@
+{
+ "city": "Vienna",
+ "country": "Austria",
+ "checked": "2026-12-03",
+ "hechshers": [
+  {
+   "name": "Israelitische Kultusgemeinde Wien (kosher list)",
+   "short_name": "IKG Wien list",
+   "website": "https://www.ikg-wien.at/en/experience/drink-and-dine"
+  },
+  {
+   "name": "Komitee Kosher Wien",
+   "short_name": "Kosher Wien",
+   "website": "https://kosherwien.com/"
+  },
+  {
+   "name": "Machzikei Hadass Wien",
+   "short_name": "Machsike Hadass",
+   "website": null
+  }
+ ],
+ "places": [
+  {
+   "name": "Alef Alef Koscheres Restaurant",
+   "address": "Seitenstettengasse 2, 1010 Wien",
+   "phone": "+43 676 3352530",
+   "website": null,
+   "lat": 48.211686,
+   "lon": 16.3743385,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Israelitische Kultusgemeinde Wien (kosher list)",
+   "mehadrin": true,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on IKG Wien's current kosher list (Drink & Dine) as \"Restaurant Alef Alef\"",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on the IKG Wien 'Kosher Map' (drink and dine); Rabbinate states it oversees kashrut of the businesses it lists. Page gives no supervisor per place and no date.",
+     "date": null
+    },
+    {
+     "url": "https://kosherwien.com/restaurants/",
+     "kind": "agency",
+     "says": "Listed as restaurant under Komitee Kosher Wien restaurant list (no supervisor/date on page)",
+     "date": null
+    },
+    {
+     "url": "https://chabadvienna.com/en/food/",
+     "kind": "agency",
+     "says": "Listed as meat restaurant, Seitenstettengasse 2 (no supervisor stated)",
+     "date": null
+    },
+    {
+     "url": "https://easykoshertravel.com/?p=7231",
+     "kind": "secondary",
+     "says": "Mehadrin, Rabbi Avraham Yona Schwartz",
+     "date": "June 2026"
+    }
+   ],
+   "notes": "Supervisor named only by secondary source (easykoshertravel, June 2026); confirm on IKG map or with Rabbinate before relying. Sources disagree: easykoshertravel says Rabbi Schwartz; a search snippet said Rabbi Hotobli."
+  },
+  {
+   "name": "Bahur Tov",
+   "address": "Taborstraße 19, 1020 Wien",
+   "phone": "+43 676 847761211",
+   "website": null,
+   "lat": 48.216646000889305,
+   "lon": 16.38056665517897,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Israelitische Kultusgemeinde Wien (kosher list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on IKG Wien's current kosher list (Drink & Dine) as \"Bahur Tov\"",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on the IKG Wien 'Kosher Map' (drink and dine); Rabbinate states it oversees kashrut of the businesses it lists. Page gives no supervisor per place and no date.",
+     "date": null
+    },
+    {
+     "url": "https://chabadvienna.com/en/food/",
+     "kind": "agency",
+     "says": "Listed as meat restaurant (no supervisor stated)",
+     "date": null
+    },
+    {
+     "url": "https://easykoshertravel.com/?p=7231",
+     "kind": "secondary",
+     "says": "Strict, Rabbi Binyamin Aminov",
+     "date": "June 2026"
+    }
+   ],
+   "notes": "Supervisor named only by secondary source (easykoshertravel, June 2026); confirm on IKG map or with Rabbinate before relying. "
+  },
+  {
+   "name": "Mea Shearim Kosher Restaurant (Asian)",
+   "address": "Schmelzgasse 3, 1020 Wien",
+   "phone": "+43 1 3999595",
+   "website": null,
+   "lat": 48.21606180000001,
+   "lon": 16.3813807,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Israelitische Kultusgemeinde Wien (kosher list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on IKG Wien's current kosher list (Drink & Dine) as \"Restaurant Mea Shearim\"",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on the IKG Wien 'Kosher Map' (drink and dine); Rabbinate states it oversees kashrut of the businesses it lists. Page gives no supervisor per place and no date.",
+     "date": null
+    },
+    {
+     "url": "https://chabadvienna.com/en/food/",
+     "kind": "agency",
+     "says": "Listed as meat restaurant (no supervisor stated)",
+     "date": null
+    },
+    {
+     "url": "https://easykoshertravel.com/?p=7231",
+     "kind": "secondary",
+     "says": "Strict, Rabbi Aminov",
+     "date": "June 2026"
+    }
+   ],
+   "notes": "Supervisor named only by secondary source (easykoshertravel, June 2026); confirm on IKG map or with Rabbinate before relying. Serves sushi/Asian."
+  },
+  {
+   "name": "Mea Shearim Fine Dining",
+   "address": "Heinestraße 25, 1020 Wien",
+   "phone": "+43 1 3999595",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Israelitische Kultusgemeinde Wien (kosher list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on IKG Wien's current kosher list (Drink & Dine) as \"Mea Shearim - Fine Dining\"",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on the IKG Wien 'Kosher Map' (drink and dine); Rabbinate states it oversees kashrut of the businesses it lists. Page gives no supervisor per place and no date.",
+     "date": null
+    },
+    {
+     "url": "https://chabadvienna.com/en/food/",
+     "kind": "agency",
+     "says": "Listed as meat restaurant (no supervisor stated)",
+     "date": null
+    },
+    {
+     "url": "https://easykoshertravel.com/?p=7231",
+     "kind": "secondary",
+     "says": "Strict, Rabbi Aminov",
+     "date": "June 2026"
+    }
+   ],
+   "notes": "Supervisor named only by secondary source (easykoshertravel, June 2026); confirm on IKG map or with Rabbinate before relying. "
+  },
+  {
+   "name": "Simchas Kosher Restaurant",
+   "address": "Taborstraße 47, 1020 Wien",
+   "phone": "+43 650 3333384",
+   "website": null,
+   "lat": 48.2206511,
+   "lon": 16.3814259,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Israelitische Kultusgemeinde Wien (kosher list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on IKG Wien's current kosher list (Drink & Dine) as \"Simchas\"",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://chabadvienna.com/en/food/",
+     "kind": "agency",
+     "says": "Listed as meat restaurant, Taborstraße 47",
+     "date": null
+    },
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on IKG map as 'Simchas', Taborstraße 47",
+     "date": null
+    },
+    {
+     "url": "https://jewishviennesefood.com/best-of-jewish-viennese-food/the-10-best-jewish-israeli-kosher-restaurants-in-vienna/",
+     "kind": "secondary",
+     "says": "Hashgacha of Sefardisches Kaschrut-Komitee (Chalak-Beit Yosef)",
+     "date": null
+    }
+   ],
+   "notes": "Listed by IKG map and Chabad, but supervisor only from a secondary source and no recent activity verified. Not in easykoshertravel June 2026 list."
+  },
+  {
+   "name": "Restaurant Tzfas",
+   "address": "Kleine Sperlgasse 6, 1020 Wien",
+   "phone": "+43 1 9568025",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Machzikei Hadass Wien",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://chabadvienna.com/en/food/",
+     "kind": "agency",
+     "says": "Restaurant Tzfas plus 'Schabbes Schuk - Tzfas' Shabbat meals to go",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://easykoshertravel.com/?p=7231",
+     "kind": "secondary",
+     "says": "Machzikei Hadass, Rabbi Moshe Eliezer Weiss",
+     "date": "June 2026"
+    }
+   ],
+   "notes": "Machzikei Hadass (Rabbi Moshe Eliezer Weiss) per easykoshertravel, June 2026; listed on Chabad Vienna's food page, not on IKG Wien's list. Shabbat meals to go via Schabbes Schuk (order ahead)."
+  },
+  {
+   "name": "Kosher Deli",
+   "address": "Kleine Sperlgasse 7, 1020 Wien",
+   "phone": null,
+   "website": null,
+   "lat": 48.2159752,
+   "lon": 16.3791053,
+   "food_types": [
+    "deli",
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Israelitische Kultusgemeinde Wien (kosher list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on IKG Wien's current kosher list (Drink & Dine) as \"Imbiss Kosher Deli\"",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on the IKG Wien 'Kosher Map' (drink and dine); Rabbinate states it oversees kashrut of the businesses it lists. Page gives no supervisor per place and no date.",
+     "date": null
+    },
+    {
+     "url": "https://chabadvienna.com/en/food/",
+     "kind": "agency",
+     "says": "Listed as catering/deli, meat",
+     "date": null
+    },
+    {
+     "url": "https://easykoshertravel.com/?p=7231",
+     "kind": "secondary",
+     "says": "Machzikei Hadass, Rabbi Moshe Eliezer Weiss",
+     "date": "June 2026"
+    }
+   ],
+   "notes": "Supervisor per a secondary source: Machzikei Hadass Wien. Supervisor named only by secondary source (easykoshertravel, June 2026); confirm on IKG map or with Rabbinate before relying. "
+  },
+  {
+   "name": "Novellino",
+   "address": "Zirkusgasse 15, 1020 Wien",
+   "phone": "+43 1 2128169",
+   "website": null,
+   "lat": 48.2156215,
+   "lon": 16.383452,
+   "food_types": [
+    "restaurant",
+    "pizza"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Komitee Kosher Wien",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosherwien.com/restaurants/",
+     "kind": "agency",
+     "says": "Listed as restaurant under Komitee Kosher Wien restaurant list (no supervisor/date on page)",
+     "date": null
+    },
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on the IKG Wien 'Kosher Map' (drink and dine); Rabbinate states it oversees kashrut of the businesses it lists. Page gives no supervisor per place and no date.",
+     "date": null
+    },
+    {
+     "url": "https://chabadvienna.com/en/food/",
+     "kind": "agency",
+     "says": "Dairy restaurant",
+     "date": null
+    },
+    {
+     "url": "https://easykoshertravel.com/?p=7231",
+     "kind": "secondary",
+     "says": "Strict, Rabbi Avraham Yona Schwartz",
+     "date": "June 2026"
+    },
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on IKG Wien's current kosher list (Drink & Dine) as \"Restaurant Novellino\"",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": "Komitee Kosher Wien (Chief Rabbi Schwartz) restaurant list; rabbi named by secondary source. Pizzeria."
+  },
+  {
+   "name": "Pizza Prego & Prego Backshop",
+   "address": "Taborstraße 43, 1020 Wien",
+   "phone": "+43 1 2163089",
+   "website": null,
+   "lat": 48.2200643,
+   "lon": 16.3812167,
+   "food_types": [
+    "pizza",
+    "bakery",
+    "restaurant"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Israelitische Kultusgemeinde Wien (kosher list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on IKG Wien's current kosher list (Drink & Dine) as \"Pizza Prego\"",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on the IKG Wien 'Kosher Map' (drink and dine); Rabbinate states it oversees kashrut of the businesses it lists. Page gives no supervisor per place and no date.",
+     "date": null
+    },
+    {
+     "url": "https://chabadvienna.com/en/food/",
+     "kind": "agency",
+     "says": "Dairy restaurant; bakery dairy/pareve",
+     "date": null
+    },
+    {
+     "url": "https://easykoshertravel.com/?p=7231",
+     "kind": "secondary",
+     "says": "Strict, Rav Hotobli",
+     "date": "June 2026"
+    }
+   ],
+   "notes": "Supervisor named only by secondary source (easykoshertravel, June 2026); confirm on IKG map or with Rabbinate before relying. "
+  },
+  {
+   "name": "Milano Café & Gelato",
+   "address": "Taborstraße 41, 1020 Wien",
+   "phone": "+43 676 847564445",
+   "website": null,
+   "lat": 48.2198533,
+   "lon": 16.3811276,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Komitee Kosher Wien",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosherwien.com/restaurants/",
+     "kind": "agency",
+     "says": "Listed as restaurant under Komitee Kosher Wien restaurant list (no supervisor/date on page)",
+     "date": null
+    },
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on the IKG Wien 'Kosher Map' (drink and dine); Rabbinate states it oversees kashrut of the businesses it lists. Page gives no supervisor per place and no date.",
+     "date": null
+    },
+    {
+     "url": "https://easykoshertravel.com/?p=7231",
+     "kind": "secondary",
+     "says": "Strict, Rabbi Avraham Yona Schwartz; dairy",
+     "date": "June 2026"
+    },
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on IKG Wien's current kosher list (Drink & Dine) as \"Milano Cafe & Gelato\"",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": "Cafe and ice cream. Supervisor named only by secondary source (easykoshertravel, June 2026); confirm on IKG map or with Rabbinate before relying. "
+  },
+  {
+   "name": "VeAhavta - Kosher Bistro",
+   "address": "Taborstraße 20A, 1020 Wien",
+   "phone": "+43 1 2265566",
+   "website": null,
+   "lat": 48.21635239929104,
+   "lon": 16.38080496867184,
+   "food_types": [
+    "restaurant",
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Israelitische Kultusgemeinde Wien (kosher list)",
+   "mehadrin": true,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on IKG Wien's current kosher list (Drink & Dine) as \"VeAhavta - Kosher Bistro\"",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on the IKG Wien 'Kosher Map' (drink and dine); Rabbinate states it oversees kashrut of the businesses it lists. Page gives no supervisor per place and no date.",
+     "date": null
+    },
+    {
+     "url": "https://chabadvienna.com/en/food/",
+     "kind": "agency",
+     "says": "Listed on Chabad Vienna food page, dairy/pareve",
+     "date": null
+    },
+    {
+     "url": "https://easykoshertravel.com/?p=7231",
+     "kind": "secondary",
+     "says": "Mehadrin, Rabbi Avraham Biderman, Chabad Vienna",
+     "date": "June 2026"
+    }
+   ],
+   "notes": "Supervisor named only by secondary source (easykoshertravel, June 2026); confirm on IKG map or with Rabbinate before relying. Chabad-affiliated."
+  },
+  {
+   "name": "Sababa Kosher Restaurant",
+   "address": "Taborstraße 81, 1020 Wien",
+   "phone": "+43 676 847761211",
+   "website": null,
+   "lat": 48.2244039,
+   "lon": 16.3829879,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Israelitische Kultusgemeinde Wien (kosher list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on IKG Wien's current kosher list (Drink & Dine) as \"Sababa Kosher Restaurant\"",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on the IKG Wien 'Kosher Map' (drink and dine); Rabbinate states it oversees kashrut of the businesses it lists. Page gives no supervisor per place and no date.",
+     "date": null
+    },
+    {
+     "url": "https://chabadvienna.com/en/food/",
+     "kind": "agency",
+     "says": "Listed (former Malka)",
+     "date": null
+    },
+    {
+     "url": "https://easykoshertravel.com/?p=7231",
+     "kind": "secondary",
+     "says": "Strict, Rabbi Nehemiah Rotenberg; dairy",
+     "date": "June 2026"
+    }
+   ],
+   "notes": "Supervisor named only by secondary source (easykoshertravel, June 2026); confirm on IKG map or with Rabbinate before relying. Chabad page labels it meat, easykoshertravel dairy: conflict, so meat_dairy uncertain; phone same as Bahur Tov in source (possibly error)."
+  },
+  {
+   "name": "Rustico Pizza Napoletana",
+   "address": "Rotensterngasse 3, 1020 Wien",
+   "phone": "+43 660 6079510",
+   "website": null,
+   "lat": 48.2180616,
+   "lon": 16.3813409,
+   "food_types": [
+    "pizza",
+    "restaurant"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Israelitische Kultusgemeinde Wien (kosher list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on IKG Wien's current kosher list (Drink & Dine) as \"Rustico\"",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on the IKG Wien 'Kosher Map' (drink and dine); Rabbinate states it oversees kashrut of the businesses it lists. Page gives no supervisor per place and no date.",
+     "date": null
+    },
+    {
+     "url": "https://easykoshertravel.com/?p=7231",
+     "kind": "secondary",
+     "says": "Strict, Rabbi Aminov; dairy",
+     "date": "June 2026"
+    }
+   ],
+   "notes": "Supervisor named only by secondary source (easykoshertravel, June 2026); confirm on IKG map or with Rabbinate before relying. "
+  },
+  {
+   "name": "LOX & TRUFFLES Deli",
+   "address": "Steindlgasse 6, 1010 Wien",
+   "phone": "+43 699 10107707",
+   "website": null,
+   "lat": 48.21085986122481,
+   "lon": 16.369360353189894,
+   "food_types": [
+    "cafe",
+    "deli"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel",
+    "pas_yisroel"
+   ],
+   "hechsher": "Israelitische Kultusgemeinde Wien (kosher list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on IKG Wien's current kosher list (Drink & Dine) as \"Lox and Truffles\"",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on the IKG Wien 'Kosher Map' (drink and dine); Rabbinate states it oversees kashrut of the businesses it lists. Page gives no supervisor per place and no date.",
+     "date": null
+    },
+    {
+     "url": "https://chabadvienna.com/en/food/",
+     "kind": "agency",
+     "says": "Cafe, dairy",
+     "date": null
+    },
+    {
+     "url": "https://easykoshertravel.com/?p=7231",
+     "kind": "secondary",
+     "says": "Strict, Rabbi Hofmeister, Chalab Yisrael and Pat Yisrael",
+     "date": "June 2026"
+    }
+   ],
+   "notes": "Supervisor named only by secondary source (easykoshertravel, June 2026); confirm on IKG map or with Rabbinate before relying. "
+  },
+  {
+   "name": "Bäckerei Ohel Moshe (Supermarkt/Bäckerei)",
+   "address": "Lilienbrunngasse 18, 1020 Wien",
+   "phone": "+43 1 2145617",
+   "website": null,
+   "lat": 48.2152861,
+   "lon": 16.3785352,
+   "food_types": [
+    "bakery",
+    "grocery"
+   ],
+   "meat_dairy": "pareve",
+   "kosher_tags": [],
+   "hechsher": "Israelitische Kultusgemeinde Wien (kosher list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on IKG Wien's current kosher list (Drink & Dine) as \"Supermarkt/Bäckerei Ohel Moshe\"",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on the IKG Wien 'Kosher Map' (drink and dine); Rabbinate states it oversees kashrut of the businesses it lists. Page gives no supervisor per place and no date.",
+     "date": null
+    },
+    {
+     "url": "https://chabadvienna.com/en/food/",
+     "kind": "agency",
+     "says": "Bakery Ohel, dairy/pareve",
+     "date": null
+    },
+    {
+     "url": "https://easykoshertravel.com/?p=7231",
+     "kind": "secondary",
+     "says": "Strict, Rabbi Asher Margolis",
+     "date": "June 2026"
+    }
+   ],
+   "notes": "Supervisor named only by secondary source (easykoshertravel, June 2026); confirm on IKG map or with Rabbinate before relying. "
+  },
+  {
+   "name": "Shefa Markt",
+   "address": "Heinestraße 24-28, 1020 Wien",
+   "phone": "+43 1 2646159",
+   "website": null,
+   "lat": 48.2198269,
+   "lon": 16.386199,
+   "food_types": [
+    "grocery",
+    "cafe"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Israelitische Kultusgemeinde Wien (kosher list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on IKG Wien's current kosher list (Drink & Dine) as \"Supermarkt Shefa Markt – Rafael Handels GmbH\"",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on the IKG Wien 'Kosher Map' (drink and dine); Rabbinate states it oversees kashrut of the businesses it lists. Page gives no supervisor per place and no date.",
+     "date": null
+    },
+    {
+     "url": "https://kosherwien.com/supermarkets/",
+     "kind": "agency",
+     "says": "Listed as kosher supermarket but 'not under our supervision' (Komitee Kosher Wien)",
+     "date": null
+    },
+    {
+     "url": "https://easykoshertravel.com/?p=7231",
+     "kind": "secondary",
+     "says": "Rabbi Mordechai Gross, Bnei Brak",
+     "date": "June 2026"
+    }
+   ],
+   "notes": "Conflict: listed on IKG map; Komitee Kosher Wien says it does not supervise it. Supervisor per secondary source Rabbi Gross."
+  },
+  {
+   "name": "LaMehadrin Koscher Supermarkt",
+   "address": "Taborstraße 48a, 1020 Wien",
+   "phone": null,
+   "website": null,
+   "lat": 48.219947,
+   "lon": 16.381583,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Israelitische Kultusgemeinde Wien (kosher list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on IKG Wien's current kosher list (Drink & Dine) as \"LaMehadrin\"",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on the IKG Wien 'Kosher Map' (drink and dine); Rabbinate states it oversees kashrut of the businesses it lists. Page gives no supervisor per place and no date.",
+     "date": null
+    },
+    {
+     "url": "https://kosherwien.com/supermarkets/",
+     "kind": "agency",
+     "says": "Listed as kosher supermarket, not under Komitee Kosher Wien supervision",
+     "date": null
+    }
+   ],
+   "notes": "Supervisor not found in any source."
+  },
+  {
+   "name": "Fetman's Koscher Markt",
+   "address": "Hollandstraße 10, 1020 Wien",
+   "phone": null,
+   "website": null,
+   "lat": 48.2154898,
+   "lon": 16.377101,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Israelitische Kultusgemeinde Wien (kosher list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on IKG Wien's current kosher list (Drink & Dine) as \"Fetman’s Koscher Markt\"",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on the IKG Wien 'Kosher Map' (drink and dine); Rabbinate states it oversees kashrut of the businesses it lists. Page gives no supervisor per place and no date.",
+     "date": null
+    },
+    {
+     "url": "https://kosherwien.com/supermarkets/",
+     "kind": "agency",
+     "says": "Listed as kosher supermarket, not under Komitee Kosher Wien supervision",
+     "date": null
+    }
+   ],
+   "notes": "Supervisor unknown."
+  },
+  {
+   "name": "Kosher Fleisch Hager",
+   "address": "Große Stadtgutgasse 7, 1020 Wien",
+   "phone": "+43 1 2145621",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "butcher",
+    "deli"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Komitee Kosher Wien",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosherwien.com/restaurants/",
+     "kind": "agency",
+     "says": "Listed as restaurant under Komitee Kosher Wien restaurant list (no supervisor/date on page)",
+     "date": null
+    },
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on the IKG Wien 'Kosher Map' (drink and dine); Rabbinate states it oversees kashrut of the businesses it lists. Page gives no supervisor per place and no date.",
+     "date": null
+    },
+    {
+     "url": "https://chabadvienna.com/en/food/",
+     "kind": "agency",
+     "says": "Butcher, meat",
+     "date": null
+    },
+    {
+     "url": "https://easykoshertravel.com/?p=7231",
+     "kind": "secondary",
+     "says": "Strict, Rabbi Avraham Yona Schwartz",
+     "date": "June 2026"
+    }
+   ],
+   "notes": "Komitee Kosher Wien lists Hager (Daniel Hager e.U.) as meat snack bar/butcher."
+  },
+  {
+   "name": "Golda Ice Cream",
+   "address": "Seilerstätte 16, 1010 Wien",
+   "phone": "+43 660 3908304",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Israelitische Kultusgemeinde Wien (kosher list)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://chabadvienna.com/en/food/",
+     "kind": "agency",
+     "says": "Listed as ice cream, dairy, no address",
+     "date": null
+    },
+    {
+     "url": "https://easykoshertravel.com/?p=7231",
+     "kind": "secondary",
+     "says": "'Strict', no rabbi named",
+     "date": "June 2026"
+    }
+   ],
+   "notes": "Not on IKG map; supervisor unknown."
+  },
+  {
+   "name": "Yudale",
+   "address": "Volkertplatz 5, 1020 Wien",
+   "phone": "+43 1 2127444",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Israelitische Kultusgemeinde Wien (kosher list)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://easykoshertravel.com/?p=7231",
+     "kind": "secondary",
+     "says": "Rabbi Binyamin Aminov",
+     "date": "June 2026"
+    }
+   ],
+   "notes": "Only secondary source; not on IKG map or Chabad list."
+  },
+  {
+   "name": "Schalom Food",
+   "address": "Rotensterngasse 16, 1020 Wien",
+   "phone": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Israelitische Kultusgemeinde Wien (kosher list)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://easykoshertravel.com/?p=7231",
+     "kind": "secondary",
+     "says": "Rav Aminov and Rav Moshe Israelov",
+     "date": "June 2026"
+    }
+   ],
+   "notes": "Only secondary source."
+  },
+  {
+   "name": "Misada",
+   "address": "Rotensterngasse 33-35, 1020 Wien",
+   "phone": "+43 664 3905335",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Israelitische Kultusgemeinde Wien (kosher list)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://easykoshertravel.com/?p=7231",
+     "kind": "secondary",
+     "says": "Strict, Rabbi Hotobli",
+     "date": "June 2026"
+    }
+   ],
+   "notes": "Only secondary source."
+  },
+  {
+   "name": "Shwarma & Co",
+   "address": "Taborstraße 20, 1020 Wien",
+   "phone": null,
+   "website": null,
+   "lat": 48.216159,
+   "lon": 16.3783284,
+   "food_types": [
+    "restaurant",
+    "takeout"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Israelitische Kultusgemeinde Wien (kosher list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on IKG Wien's current kosher list (Drink & Dine) as \"Shwarma & Co\"",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on the IKG Wien 'Kosher Map' (drink and dine); Rabbinate states it oversees kashrut of the businesses it lists. Page gives no supervisor per place and no date.",
+     "date": null
+    }
+   ],
+   "notes": "On IKG map only; no supervisor or type given."
+  },
+  {
+   "name": "Fischgeschäft David Refaelo",
+   "address": "Hannovermarkt 49+70, 1200 Wien",
+   "phone": null,
+   "website": null,
+   "lat": 48.231848,
+   "lon": 16.368898,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": "fish",
+   "kosher_tags": [],
+   "hechsher": "Israelitische Kultusgemeinde Wien (kosher list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on IKG Wien's current kosher list (Drink & Dine) as \"Fischgeschäft, David Refaelo\"",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://www.ikg-wien.at/en/experience/drink-and-dine",
+     "kind": "agency",
+     "says": "Listed on the IKG Wien 'Kosher Map' (drink and dine); Rabbinate states it oversees kashrut of the businesses it lists. Page gives no supervisor per place and no date.",
+     "date": null
+    }
+   ],
+   "notes": "Fish stall on IKG map; no further detail."
+  },
+  {
+   "name": "Lunch King",
+   "address": "Rabbiner-Schneerson-Platz 2, 1020 Wien",
+   "phone": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "caterer",
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Israelitische Kultusgemeinde Wien (kosher list)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://chabadvienna.com/en/food/",
+     "kind": "agency",
+     "says": "Catering, meat",
+     "date": null
+    }
+   ],
+   "notes": "Chabad page only; supervisor not stated. Chabad Vienna is a likely supervisor but not stated."
+  }
+ ],
+ "not_kosher_or_closed": [
+  {
+   "name": "Miznon Vienna",
+   "address": "Schulerstraße 4, 1010 Wien",
+   "reason": "Reported closed (Falter 'Lokale, die wir vermissen'); no kosher certification found",
+   "url": "https://www.falter.at/lokalfuehrer/lokale-die-wir-vermissen"
+  },
+  {
+   "name": "Taim Café",
+   "address": "Dorotheergasse 11, 1010 Wien",
+   "reason": "No evidence found of existence or kosher certification",
+   "url": ""
+  },
+  {
+   "name": "Shabbeskitchen",
+   "address": "Ungargasse 6, 1030 Wien",
+   "reason": "Not on IKG map, Chabad list or easykoshertravel; not verified",
+   "url": ""
+  },
+  {
+   "name": "Maimonides Zentrum / Vayalen Boutique Hotel",
+   "address": "Simon-Wiesenthal-Gasse 3-5 / Taborstraße 47-49",
+   "reason": "Institutional/hotel kitchens on IKG map, not public food places; omitted",
+   "url": "https://www.ikg-wien.at/en/experience/drink-and-dine"
+  },
+  {
+   "name": "Billa",
+   "address": "Florianigasse 11",
+   "reason": "no evidence of a supervised kosher section (Komitee Kosher Wien only says approved kosher products are sold in Spar/Billa/Hofer generally; no branch-specific kosher section)",
+   "url": "https://kosherwien.com/supermarkets/"
+  },
+  {
+   "name": "Spar",
+   "address": "Engerthstraße 193-195",
+   "reason": "no evidence of a supervised kosher section (Komitee Kosher Wien only says approved kosher products are sold in Spar/Billa/Hofer generally; no branch-specific kosher section)",
+   "url": "https://kosherwien.com/supermarkets/"
+  },
+  {
+   "name": "Eurospar",
+   "address": "Vorgartenstraße 134-138",
+   "reason": "no evidence of a supervised kosher section (Komitee Kosher Wien only says approved kosher products are sold in Spar/Billa/Hofer generally; no branch-specific kosher section)",
+   "url": "https://kosherwien.com/supermarkets/"
+  },
+  {
+   "name": "Hofer (Meidling)",
+   "address": "Meidling",
+   "reason": "no evidence of a supervised kosher section (Komitee Kosher Wien only says approved kosher products are sold in Spar/Billa/Hofer generally; no branch-specific kosher section)",
+   "url": "https://kosherwien.com/supermarkets/"
+  },
+  {
+   "name": "Billa",
+   "address": "Universitätsstraße 6-8",
+   "reason": "no evidence of a supervised kosher section (Komitee Kosher Wien only says approved kosher products are sold in Spar/Billa/Hofer generally; no branch-specific kosher section)",
+   "url": "https://kosherwien.com/supermarkets/"
+  },
+  {
+   "name": "Billa Plus",
+   "address": "1020 Wien",
+   "reason": "no evidence of a supervised kosher section (Komitee Kosher Wien only says approved kosher products are sold in Spar/Billa/Hofer generally; no branch-specific kosher section)",
+   "url": "https://kosherwien.com/supermarkets/"
+  },
+  {
+   "name": "Nah & Frisch",
+   "address": "Lassallestraße 11",
+   "reason": "no evidence of a supervised kosher section (Komitee Kosher Wien only says approved kosher products are sold in Spar/Billa/Hofer generally; no branch-specific kosher section)",
+   "url": "https://kosherwien.com/supermarkets/"
+  },
+  {
+   "name": "Penny",
+   "address": "Engerthstraße",
+   "reason": "no evidence of a supervised kosher section (Komitee Kosher Wien only says approved kosher products are sold in Spar/Billa/Hofer generally; no branch-specific kosher section)",
+   "url": "https://kosherwien.com/supermarkets/"
+  }
+ ]
+}

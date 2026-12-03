@@ -1,0 +1,425 @@
+{
+ "city": "Budapest",
+ "country": "Hungary",
+ "checked": "2026-12-03",
+ "hechshers": [
+  {
+   "name": "Beth Din Tzedek of the Chareidi Communities of Budapest",
+   "short_name": "Budapest Beis Din (R. Oberlander)",
+   "website": "https://chabadhungary.com/en/food/"
+  },
+  {
+   "name": "Hisachdus HaRabonim (Central Rabbinical Congress)",
+   "short_name": "CRC",
+   "website": null
+  },
+  {
+   "name": "Chug Chasam Sofer Petach Tikva",
+   "short_name": "Chug Chasam Sofer",
+   "website": null
+  }
+ ],
+ "places": [
+  {
+   "name": "Carmel",
+   "address": "Kazinczy utca 31, 1075 Budapest, Hungary",
+   "phone": "+36 1 322 1834",
+   "website": "https://www.carmelrestaurant.hu/en",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt"
+   ],
+   "hechsher": "Beth Din Tzedek of the Chareidi Communities of Budapest",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadhungary.com/en/food/92/",
+     "kind": "agency",
+     "says": "Kashrut: Beth Din Tzedek of the Chareidi Communities of Budapest, Rav Boruch Oberlander Av Beth Din; glatt kosher for nearly 10 years; Shabbat meals available",
+     "date": "undated live directory page, fetched 2026-12-03"
+    },
+    {
+     "url": "https://hungaryunlocked.com/kosher-jewish-food-budapest-guide/",
+     "kind": "secondary",
+     "says": "Operator sources checked 2026-10-10; lists it as kosher per Chabad directory",
+     "date": "2026-10-19"
+    }
+   ],
+   "notes": "Shabbat and holiday meals available (order ahead). Open Sun-Thu 12:00-22:30, Fri 12:00-13:30."
+  },
+  {
+   "name": "Tel Aviv Cafe",
+   "address": "Kazinczy utca 28, 1075 Budapest, Hungary",
+   "phone": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe",
+    "restaurant"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Beth Din Tzedek of the Chareidi Communities of Budapest",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadhungary.com/en/food/90/",
+     "kind": "agency",
+     "says": "Dairy. Kashrut: Beth Din Tzedek of the Chareidi Communities of Budapest, Rav Boruch Oberlander Av Beth Din",
+     "date": "undated live directory page, fetched 2026-12-03"
+    },
+    {
+     "url": "https://hungaryunlocked.com/kosher-jewish-food-budapest-guide/",
+     "kind": "secondary",
+     "says": "Operator sources checked 2026-10-10; lists it as kosher per Chabad directory",
+     "date": "2026-10-19"
+    }
+   ],
+   "notes": "Breakfast-focused dairy cafe. Sun-Thu 08:30-21:00, Fri 08:30-16:00. Website per aggregator: telavivcafe.hu; phone not captured."
+  },
+  {
+   "name": "Kosher MeatUp",
+   "address": "Nagy Diófa utca 4, 1072 Budapest, Hungary",
+   "phone": "+36 20 388 5453",
+   "website": "https://www.facebook.com/KosherMeatUp/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "takeout",
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Beth Din Tzedek of the Chareidi Communities of Budapest",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadhungary.com/en/food/101/",
+     "kind": "agency",
+     "says": "Listed as Meetup, meat restaurant. Kashrut: Beth Din Tzedek of the Chareidi Communities of Budapest, Rav Boruch Oberlander Av Beth Din",
+     "date": "undated live directory page, fetched 2026-12-03"
+    },
+    {
+     "url": "https://hungaryunlocked.com/kosher-jewish-food-budapest-guide/",
+     "kind": "secondary",
+     "says": "Operator sources checked 2026-10-10; lists it as kosher per Chabad directory",
+     "date": "2026-10-19"
+    }
+   ],
+   "notes": "Fast-food style. Sun-Thu 13:00-22:00; closed Fri/Sat per directory."
+  },
+  {
+   "name": "Brooklyn Bagel",
+   "address": "Újpesti rakpart 1, 1137 Budapest, Hungary",
+   "phone": "+36 30 319 4356",
+   "website": "https://www.brooklynbagel.hu/en",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe",
+    "bakery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Beth Din Tzedek of the Chareidi Communities of Budapest",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadhungary.com/en/food/152/",
+     "kind": "agency",
+     "says": "Dairy. Kashrut: Beth Din Tzedek of the Chareidi Communities of Budapest, Rav Boruch Oberlander Av Beth Din",
+     "date": "undated live directory page, fetched 2026-12-03"
+    },
+    {
+     "url": "https://hungaryunlocked.com/kosher-jewish-food-budapest-guide/",
+     "kind": "secondary",
+     "says": "Brooklyn Bagel described as lamehadrin dairy; airport lounge dairy menu from June 2026",
+     "date": "2026-10-19"
+    }
+   ],
+   "notes": "Next to Zsilip Jewish community centre. Sun 09-18, Mon-Thu 09-21, Fri 09-15."
+  },
+  {
+   "name": "Hanna Orthodox Kosher Restaurant",
+   "address": "Kazinczy utca 29-31, 1075 Budapest, Hungary",
+   "phone": "+36 20 395 1746",
+   "website": "https://www.hannabudapest.com/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt"
+   ],
+   "hechsher": "Hisachdus HaRabonim (Central Rabbinical Congress)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadhungary.com/en/food/864/",
+     "kind": "agency",
+     "says": "Meat/Parve. Kashrut: CRC (Hebrew wording on the directory page)",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://www.hannabudapest.com/",
+     "kind": "own_site",
+     "says": "Glatt Kosher Restaurant; no certifier named; says reopening with new menu and redesigned interior",
+     "date": null
+    }
+   ],
+   "notes": "Chabad's directory gives the CRC (Hisachdus HaRabonim) as the hechsher; the restaurant's own site says Glatt Kosher. Run by the Orthodox community (Kazinczy synagogue)."
+  },
+  {
+   "name": "Marrakesh kosher restaurant",
+   "address": "Wesselényi utca 30, 1077 Budapest, Hungary",
+   "phone": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Beth Din Tzedek of the Chareidi Communities of Budapest",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadhungary.com/en/food/986/",
+     "kind": "agency",
+     "says": "Meat. Kashrut (Hebrew): Rabbi Baruch Oberlander, rabbi of the Chareidi community of Budapest; 'strictly kosher, under strict supervision'",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": "Part of Tamar Cafe Group complex with Falafel Bar. Hebrew wording names the rabbi, not the Beth Din formally. Sun-Thu 12:00-24:00."
+  },
+  {
+   "name": "Falafel Bar",
+   "address": "Wesselényi utca 30, 1077 Budapest, Hungary",
+   "phone": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Beth Din Tzedek of the Chareidi Communities of Budapest",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadhungary.com/en/food/838/",
+     "kind": "agency",
+     "says": "Meat/Parve. Kashrut (Hebrew): Beit Din Tzedek of the Chareidi communities of Budapest headed by Rabbi Baruch Oberlander",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": "Israeli shawarma/falafel; same complex as Marrakesh (Tamar Cafe Group). Directory hours odd (12:00-12:00; Sat 19:00-01:00) - verify."
+  },
+  {
+   "name": "Shuk HaCarmel",
+   "address": "Kazinczy utca 32, 1075 Budapest, Hungary",
+   "phone": "+36 30 115 0242",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Beth Din Tzedek of the Chareidi Communities of Budapest",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadhungary.com/en/food/1041/",
+     "kind": "agency",
+     "says": "Parve/Meat. Kashrut (Hebrew): Beit Din Tzedek of the Chareidi communities of Budapest headed by Rabbi Baruch Oberlander",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://welovebudapest.com/cikk/2026/02/02/shuk-hacarmel-budapest-koser-street-food-kazinczy-utca-erzsebetvaros/",
+     "kind": "secondary",
+     "says": "New meat kitchen on Kazinczy; religious supervisor checks eggs",
+     "date": "2026-02-02"
+    }
+   ],
+   "notes": "Opened around early 2026 (new). Sun-Thu 12:00-23:30."
+  },
+  {
+   "name": "Hummusbar Kosher",
+   "address": "Wesselényi utca 14, 1077 Budapest, Hungary",
+   "phone": "+36 70 466 2496",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "pareve",
+   "kosher_tags": [],
+   "hechsher": "Chug Chasam Sofer Petach Tikva",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadhungary.com/en/food/1032/",
+     "kind": "agency",
+     "says": "Parve/falafel. Kashrut (Hebrew): Chug Chasam Sofer Petach Tikva (a different, non-Budapest body)",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": "Supervising body is not the Budapest Beth Din; local standing unverified. Sun-Thu 12-23, Fri 11-16."
+  },
+  {
+   "name": "Uptown Kosher Bakery",
+   "address": "Nagy Diófa utca 4, 1072 Budapest, Hungary",
+   "phone": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": "mixed",
+   "kosher_tags": [],
+   "hechsher": "Beth Din Tzedek of the Chareidi Communities of Budapest",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadhungary.com/en/food/641/",
+     "kind": "agency",
+     "says": "Bakery, dairy/parve. Kashrut: Beth Din Tzedek of the Chareidi Communities of Budapest, Rav Boruch Oberlander Av Beth Din",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": "Directory address Nagy Diófa 4 (Hungary Unlocked says Nagy Diófa 19 and could not confirm certification). Sun-Thu 08-18, Fri 08-15. Verify address."
+  },
+  {
+   "name": "Kurotosh and Kosher Ice Cream Shop",
+   "address": "Nagy Diófa utca 21, 1077 Budapest, Hungary",
+   "phone": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Beth Din Tzedek of the Chareidi Communities of Budapest",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadhungary.com/en/food/1025/",
+     "kind": "agency",
+     "says": "Ice cream/kürtőskalács. Kashrut (Hebrew): Beit Din Tzedek of the Chareidi communities of Budapest, Rabbi Baruch Oberlander",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": "Seasonal hours possible. Sun-Thu 11-23, Fri 09-14."
+  },
+  {
+   "name": "Kosher Market",
+   "address": "Dohány utca 36, 1074 Budapest, Hungary",
+   "phone": "+36 1 615 9606",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Beth Din Tzedek of the Chareidi Communities of Budapest",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://chabadhungary.com/en/food/138/",
+     "kind": "agency",
+     "says": "Listed as 'Kosher products store', Hungary's leading kosher store; no kashrut line stated",
+     "date": "undated live directory page, fetched 2026-12-03"
+    }
+   ],
+   "notes": "Store-level hechsher not stated; products are individually certified. Hechsher field is an inference (Chabad listing). Mon-Thu 08-17, Fri 08-16, Sun 10-16."
+  },
+  {
+   "name": "Kosher Land (formerly Kosher Deli)",
+   "address": "Síp utca 12, 1075 Budapest, Hungary",
+   "phone": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery",
+    "restaurant"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Beth Din Tzedek of the Chareidi Communities of Budapest",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://www.centropa.org/media/66154/download",
+     "kind": "secondary",
+     "says": "Kosher Land at Síp utca 12, former Kosher Deli, grocery with dairy restaurant",
+     "date": null
+    }
+   ],
+   "notes": "Not in Chabad directory; no primary source found. Hechsher field unverified guess."
+  }
+ ],
+ "not_kosher_or_closed": [
+  {
+   "name": "Rosenstein",
+   "reason": "Jewish-style, not certified; menu includes pork; not in Chabad directory",
+   "url": "https://hungaryunlocked.com/kosher-jewish-food-budapest-guide/"
+  },
+  {
+   "name": "Mazel Tov",
+   "reason": "Not certified; mixes meat and dairy; not in directory",
+   "url": "https://hungaryunlocked.com/kosher-jewish-food-budapest-guide/"
+  },
+  {
+   "name": "Macesz",
+   "reason": "Jewish-style, not certified (per task brief; not independently re-checked)",
+   "url": ""
+  },
+  {
+   "name": "Cafe Tamar (Nagy Diófa 3)",
+   "reason": "Self-described kosher lamehadrin on Facebook but not in Chabad directory; supervision unconfirmed (same owners as Marrakesh/Falafel Bar)",
+   "url": "https://hungaryunlocked.com/kosher-jewish-food-budapest-guide/"
+  },
+  {
+   "name": "Ashis",
+   "reason": "No current primary source found; not in Chabad directory; only an Instagram handle and older guides (easykoshertravel said Oberlander hechsher). Status unverified",
+   "url": "https://easykoshertravel.com/kosher-restaurants-in-budapest/"
+  },
+  {
+   "name": "Kosher SweetUp / Slow Moe's Kosher Bakery / Nitavalo / CatchUp",
+   "reason": "Mentioned by secondary guides only; not in Chabad directory; not verified",
+   "url": "https://www.myjewishlearning.com/the-nosher/the-best-jewish-restaurants-in-budapest/"
+  }
+ ]
+}

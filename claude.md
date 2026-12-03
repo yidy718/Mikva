@@ -129,6 +129,17 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   - New agency: write `fetch_<agency>(cache)` returning the same dict shape as `fetch_mk`, add it to `AGENCIES` with the
     hechsher's exact name in the `hechshers` table and a lat/lon box of its area. MK's list comes from the WordPress
     admin-ajax actions behind its "Load More" button; each place page has `lat = ...` / `lon = ...` and the certificate.
+- `import-certifier.py curated:<city> [--dry-run]`: cities with no agency list (budapest, vienna, krakow so far). Reads
+  `data/curated/<city>.json`: places researched by hand / by a research agent, each with `hechsher`, `confidence` and
+  `evidence` URLs. New hechshers named there are created (`region` = city). `confirmed` (a current official list or the
+  supervisor names it) = live + verified; `likely` = live, NOT verified, amber "not confirmed recently" box; `unclear` =
+  left out. `not_kosher_or_closed` is only reported (places we show that it contradicts). `source='curated'`,
+  `external_id='<city>:<name>'`. Names are compared without generic words (kosher, restaurant, market...).
+  Re-running adds hechshers but never removes one: fix a changed hechsher by hand.
+  Sources used 2026-12-03: Budapest = Chabad Hungary directory (chabadhungary.com/en/food/<id>/, names the supervisor);
+  Vienna = IKG Wien Drink & Dine map (place list with lat/lng in the page's `:initial-places`, no supervisor per
+  place: hechsher "IKG Wien list") + kosherwien.com (Komitee Kosher Wien); Krakow = kosherkrakow.com only
+  (chabadkrakow.org refuses automated requests). Vienna's OSM supermarket "kosher sections" have no evidence: reported, not changed.
 - `apply-migration.py supabase/migrations/<file>.sql`: runs a migration on the project through the Supabase Management
   API (`SUPABASE_ACCESS_TOKEN` in `.env.local`, git-ignored). No Supabase CLI link here. Applied so far: all in `supabase/migrations/`.
 
