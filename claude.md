@@ -174,6 +174,9 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   Supermarket kosher sections are left out wherever the city has real kosher shops (Yidy, for Vienna).
   A curated file may set "area": [s, n, w, e] when it covers more than one city.
   kashrut.com/travel/Europe is a link list (mostly dead links); useful only as leads.
+  OSM (import-osm-places.py): diet:kosher=yes on a shop -> 'kosher_section', unless the name says kosher/cacher/glatt.
+  A re-import skips OSM places that an agency/researched list matched (place_sources row other than osm) or that
+  users checked (verification_count > 0), so their hechsher/kind/tags are not wiped. Hidden (rejected) stay hidden.
   Sources used 2026-12-03: Budapest = Chabad Hungary directory (chabadhungary.com/en/food/<id>/, names the supervisor);
   Vienna = IKG Wien Drink & Dine map (place list with lat/lng in the page's `:initial-places`, no supervisor per
   place: hechsher "IKG Wien list") + kosherwien.com (Komitee Kosher Wien); Krakow = kosherkrakow.com only
