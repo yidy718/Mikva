@@ -53,7 +53,8 @@ export function zmanimFor(lat: number, lng: number, tz: string, day = new Date()
 
 type Timed = Pick<Minyan, 'time_type' | 'fixed_time' | 'zman' | 'offset_minutes'>
 
-/** Minutes after local midnight when this minyan is, on the day containing `day`; null if unknown. */
+/** Minutes after local midnight when this minyan is, on the day containing `day`; null if unknown.
+ *  Can be >= 1440 when a zman + offset goes past midnight (e.g. tzeis + 90 min in a northern summer). */
 export function minyanMinutes(m: Timed, lat: number, lng: number, tz: string, day = new Date()): number | null {
   if (m.time_type !== 'zman') {
     if (!m.fixed_time) return null
@@ -63,30 +64,41 @@ export function minyanMinutes(m: Timed, lat: number, lng: number, tz: string, da
   if (!m.zman) return null
   const z = zmanimFor(lat, lng, tz, day)[m.zman]
   if (!z) return null
-  return tzParts(new Date(z.getTime() + m.offset_minutes * 60000), tz).minutes
+  const at = tzParts(new Date(z.getTime() + m.offset_minutes * 60000), tz)
+  const base = tzParts(day, tz)
+  const dayDiff = Math.round((Date.UTC(at.y, at.m - 1, at.d) - Date.UTC(base.y, base.m - 1, base.d)) / 86400000)
+  return dayDiff * 1440 + at.minutes
 }
 
 export function formatMinutes(minutes: number, locale: string) {
-  return new Date(2000, 0, 1, Math.floor(minutes / 60), minutes % 60)
+  const m = ((minutes % 1440) + 1440) % 1440
+  return new Date(2000, 0, 1, Math.floor(m / 60), m % 60)
     .toLocaleTimeString(locale, { hour: 'numeric', minute: '2-digit' })
 }
 
-/** The next minyan from now (in the place's time zone), looking up to a week ahead. */
+/** The next minyan from now (in the place's time zone), up to a full week ahead (same weekday next week too). */
 export function nextMinyan<T extends Timed & { days: number[] }>(
   rows: T[], lat: number, lng: number, tz: string, now = new Date(),
 ): { row: T; minutes: number; dayOffset: number } | null {
   const today = tzParts(now, tz)
-  for (let dayOffset = 0; dayOffset < 7; dayOffset++) {
-    const day = new Date(now.getTime() + dayOffset * 86400000)
-    const weekday = (today.weekday + dayOffset) % 7
-    let best: { row: T; minutes: number; dayOffset: number } | null = null
+  // local noon today: adding whole days to noon never lands on the wrong date, even across a clock change
+  const noon = new Date(now.getTime() + (720 - today.minutes) * 60000)
+  let found: { row: T; minutes: number; dayOffset: number; abs: number } | null = null
+  for (let dayOffset = 0; dayOffset <= 7; dayOffset++) {
+    const day = new Date(noon.getTime() + dayOffset * 86400000)
+    const weekday = tzParts(day, tz).weekday
     for (const row of rows) {
       if (!row.days.includes(weekday)) continue
       const minutes = minyanMinutes(row, lat, lng, tz, day)
-      if (minutes === null || (dayOffset === 0 && minutes <= today.minutes)) continue
-      if (!best || minutes < best.minutes) best = { row, minutes, dayOffset }
+      if (minutes === null) continue
+      const abs = dayOffset * 1440 + minutes // minutes from today's midnight
+      if (abs <= today.minutes) continue
+      if (!found || abs < found.abs) found = { row, minutes, dayOffset, abs }
     }
-    if (best) return best
+    if (found && found.abs < (dayOffset + 1) * 1440) break // nothing later in the loop can be earlier
   }
-  return null
+  if (!found) return null
+  // a time past midnight belongs to the next calendar day
+  const extra = Math.floor(found.minutes / 1440)
+  return { row: found.row, minutes: found.minutes - extra * 1440, dayOffset: found.dayOffset + extra }
 }

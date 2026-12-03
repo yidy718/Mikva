@@ -26,7 +26,13 @@ function LoginForm() {
   const searchParams = useSearchParams()
   // only paths on this site (never another site)
   const wanted = searchParams.get('redirectTo') || ''
-  const redirectTo = wanted.startsWith('/') && !wanted.startsWith('//') ? wanted : '/map'
+  const redirectTo = (() => {
+    if (!wanted.startsWith('/') || wanted.startsWith('//') || wanted.includes('\\')) return '/map'
+    try {
+      const u = new URL(wanted, window.location.origin)
+      return u.origin === window.location.origin ? u.pathname + u.search : '/map'
+    } catch { return '/map' }
+  })()
   const [isLoading, setIsLoading] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const supabase = createClient()

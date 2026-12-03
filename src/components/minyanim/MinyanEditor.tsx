@@ -18,7 +18,8 @@ export type MinyanDraft = {
   time_type: 'fixed' | 'zman'
   fixed_time: string | null
   zman: Zman | null
-  offset_minutes: number
+  offset_minutes: number // always >= 0 here; `before` says which side of the zman
+  before: boolean
   notes: string | null
 }
 
@@ -28,17 +29,17 @@ export function toDrafts(rows: Pick<Minyan, 'prayer' | 'days' | 'time_type' | 'f
   return rows.map(r => ({
     key: newKey(), prayer: r.prayer, days: [...r.days], time_type: r.time_type,
     fixed_time: r.fixed_time ? r.fixed_time.slice(0, 5) : null, zman: r.zman,
-    offset_minutes: r.offset_minutes, notes: r.notes,
+    offset_minutes: Math.abs(r.offset_minutes), before: r.offset_minutes < 0, notes: r.notes,
   }))
 }
 
 /** -> the JSON the database functions take (replace_minyanim / minyan_suggestions.schedule) */
 export function toSchedule(drafts: MinyanDraft[]) {
-  return drafts.map(({ key: _k, ...r }) => ({
+  return drafts.map(({ key: _k, before, ...r }) => ({
     ...r,
     fixed_time: r.time_type === 'fixed' ? r.fixed_time : null,
     zman: r.time_type === 'zman' ? r.zman : null,
-    offset_minutes: r.time_type === 'zman' ? r.offset_minutes : 0,
+    offset_minutes: r.time_type === 'zman' ? (before ? -r.offset_minutes : r.offset_minutes) : 0,
     notes: r.notes?.trim() || null,
   }))
 }
@@ -58,7 +59,7 @@ export function MinyanEditor({ value, onChange }: { value: MinyanDraft[]; onChan
     onChange(value.map(d => (d.key === key ? { ...d, ...patch } : d)))
   const add = () => onChange([...value, {
     key: newKey(), prayer: 'shacharis', days: [0, 1, 2, 3, 4], time_type: 'fixed', fixed_time: '07:00',
-    zman: null, offset_minutes: 0, notes: null,
+    zman: null, offset_minutes: 0, before: false, notes: null,
   }])
 
   return (
@@ -91,14 +92,11 @@ export function MinyanEditor({ value, onChange }: { value: MinyanDraft[]; onChan
               ) : (
                 <div className="flex flex-wrap gap-1.5 items-center">
                   <Input type="number" min={0} max={180} className="w-20" aria-label={t('minyan.minutes')}
-                    value={Math.abs(d.offset_minutes)}
-                    onChange={e => {
-                      const n = Math.min(180, Math.max(0, Number(e.target.value) || 0))
-                      set(d.key, { offset_minutes: d.offset_minutes < 0 ? -n : n })
-                    }} />
+                    value={d.offset_minutes}
+                    onChange={e => set(d.key, { offset_minutes: Math.min(180, Math.max(0, Number(e.target.value) || 0)) })} />
                   <span className="text-sm">{t('minyan.min')}</span>
-                  <Select value={d.offset_minutes < 0 ? 'before' : 'after'}
-                    onValueChange={v => set(d.key, { offset_minutes: v === 'before' ? -Math.abs(d.offset_minutes) : Math.abs(d.offset_minutes) })}>
+                  <Select value={d.before ? 'before' : 'after'}
+                    onValueChange={v => set(d.key, { before: v === 'before' })}>
                     <SelectTrigger className="w-28"><SelectValue /></SelectTrigger>
                     <SelectContent>
                       <SelectItem value="before">{t('minyan.before')}</SelectItem>

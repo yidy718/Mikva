@@ -155,6 +155,11 @@ export default function SubmitPage() {
   const sendingRef = useRef(false)
   const onSubmit = async (data: MikvahSubmissionData) => {
     if (sendingRef.current) return // one send per click
+    if (data.category === 'shul' && !draftsValid(minyanim)) {
+      toast.error(t('minyan.fixRows'))
+      setStep(3)
+      return
+    }
     sendingRef.current = true
     setIsLoading(true)
 
@@ -186,7 +191,10 @@ export default function SubmitPage() {
 
       if (cat === 'shul' && minyanim.length > 0 && created) {
         const { error: mErr } = await supabase.rpc('replace_minyanim', { p_place: created.id, p_schedule: toSchedule(minyanim) })
-        if (mErr) console.error('Minyan times not saved:', mErr)
+        if (mErr) {
+          console.error('Minyan times not saved:', mErr)
+          toast.warning(t('submit.sentNoTimes'), { description: t('submit.sentNoTimesDesc') })
+        }
       }
 
       toast.success(t('submit.sent'), {

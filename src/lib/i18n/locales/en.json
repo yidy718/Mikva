@@ -140,7 +140,9 @@
     "kosherDetails": "Kosher details",
     "minyanHint": "Optional - you can add times later too.",
     "sent": "Thank you! Sent for review",
-    "sentDesc": "It shows on the map once it is approved."
+    "sentDesc": "It shows on the map once it is approved.",
+    "sentNoTimes": "The minyan times did not save",
+    "sentNoTimesDesc": "The shul was sent. Add the times from the shul's page after it is approved."
   },
   "admin": {
     "title": "Admin Dashboard",
@@ -394,6 +396,7 @@
     "suggested": "Suggested",
     "apply": "Apply",
     "dismiss": "Dismiss",
-    "updates": "Minyan times"
+    "updates": "Minyan times",
+    "loadFailed": "Could not load the minyan times. Close and open again; saving now keeps the times as they are."
   }
 }

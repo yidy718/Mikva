@@ -61,7 +61,7 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
   const [showMinyanEdit, setShowMinyanEdit] = useState(false)
   // zmanim + time zones load only when a shul with times is open (keeps the map page light)
   const [zm, setZm] = useState<typeof import('@/lib/zmanim') | null>(null)
-  const { data: minyanim = [] } = useQuery({
+  const { data: minyanim = [], isSuccess: minyanimLoaded } = useQuery({
     queryKey: ['minyanim', mikvah?.id],
     enabled: isOpen && category === 'shul' && !!mikvah?.id,
     queryFn: async (): Promise<Minyan[]> => {
@@ -332,7 +332,7 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
                               ))}
                             </dl>
                           )}
-                          <Button variant="link" size="sm" className="px-0 h-auto mt-1" onClick={() => setShowMinyanEdit(true)}>
+                          <Button variant="link" size="sm" className="px-0 h-auto mt-1" disabled={!minyanimLoaded} onClick={() => setShowMinyanEdit(true)}>
                             <Pencil className="h-3.5 w-3.5 me-1" />
                             {minyanim.length ? t('minyan.editTimes') : t('minyan.addTimes')}
                           </Button>

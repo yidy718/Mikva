@@ -32,17 +32,25 @@ export function AdminEditDialog({ mikvah, open, onOpenChange, onSave }: AdminEdi
 
   const queryClient = useQueryClient()
   // shul: the minyan schedule, loaded when the window opens, saved with the rest
-  const [minyanim, setMinyanim] = useState<MinyanDraft[] | null>(null)
+  const [minyanim, setMinyanim] = useState<MinyanDraft[] | null>(null) // null = not loaded: saving leaves times alone
+  const [minyanError, setMinyanError] = useState(false)
 
   useEffect(() => {
     if (mikvah) {
       setEditForm(mikvah)
     }
     setMinyanim(null)
+    setMinyanError(false)
+    let current = true
     if (mikvah?.category === 'shul') {
       createClient().from('minyanim').select('*').eq('place_id', mikvah.id).order('sort')
-        .then(({ data }) => setMinyanim(toDrafts((data || []) as Minyan[])))
+        .then(({ data, error }) => {
+          if (!current) return
+          if (error) setMinyanError(true)
+          else setMinyanim(toDrafts((data || []) as Minyan[]))
+        })
     }
+    return () => { current = false }
   }, [mikvah])
 
   const handleSave = async () => {
@@ -269,7 +277,8 @@ export function AdminEditDialog({ mikvah, open, onOpenChange, onSave }: AdminEdi
           {editForm.category === 'shul' && (
             <div className="space-y-2">
               <Label>{t('places.minyanim')}</Label>
-              {minyanim ? <MinyanEditor value={minyanim} onChange={setMinyanim} /> : <p className="text-sm text-muted-foreground">{t('common.loading')}</p>}
+              {minyanim ? <MinyanEditor value={minyanim} onChange={setMinyanim} />
+                : <p className="text-sm text-muted-foreground">{minyanError ? t('minyan.loadFailed') : t('common.loading')}</p>}
             </div>
           )}
 

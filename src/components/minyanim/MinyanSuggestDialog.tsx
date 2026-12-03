@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { useTranslation } from 'react-i18next'
 import { useQueryClient } from '@tanstack/react-query'
@@ -28,9 +28,11 @@ export function MinyanSuggestDialog({ place, current, open, onClose }: {
   const [note, setNote] = useState('')
   const [saving, setSaving] = useState(false)
 
+  const currentRef = useRef(current)
+  currentRef.current = current
   useEffect(() => {
-    if (open) { setDrafts(toDrafts(current)); setNote('') }
-  }, [open, current])
+    if (open) { setDrafts(toDrafts(currentRef.current)); setNote('') }
+  }, [open])
 
   const save = async () => {
     if (!draftsValid(drafts)) { toast.error(t('minyan.fixRows')); return }
