@@ -210,6 +210,11 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   OSM 'fully kosher' review 2026-12-03 (399 places no agency confirmed; data/osm-review/2026-12-03-kosher-*.json):
   100 confirmed kosher with evidence (researched source, amber box), 64 hidden (mis-tags/closed), 234 unknown = unchanged.
   Review rule: a verdict resting only on the OSM tag or a name match is 'unknown', not kosher.
+  Second pass on the 146 non-Tel-Aviv unknowns (2026-12-03, data/osm-review/2026-12-03-unknowns-*.json): 51 confirmed
+  (JSOR Jersey Shore list, OU, BC Kosher, Ottawa Vaad, NY State kosher registry, Warsaw community, Russian Rabbinate,
+  Consistoire lists, own sites with a named certifier), 23 hidden (8 closed, 15 not kosher: blanket-tagged kiosks,
+  hotel buffets, kosher-style), 72 still unknown (search budget ran out for some; Kedassia has no online list).
+  Tel Aviv's 88 unknowns not touched yet.
   Supermarket kosher sections (Yidy 2026-12-03): shown only from agency lists (supervised meat/dairy/fish counters:
   MK IGA counters, Ralphs Kosher Experience, cRc Jewel/Mariano's...). OSM-only sections: 333 hidden, and
   import-osm-places.py no longer imports diet:kosher=yes shops unless the name says kosher. Israeli chains that are

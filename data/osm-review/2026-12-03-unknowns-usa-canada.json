@@ -1,0 +1,1411 @@
+[
+ {
+  "id": "d78db370-1ad7-4887-8040-73d9e481f835",
+  "name": "Yapchik",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "restaurant",
+   "deli"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.yapchik.com/",
+    "says": "Own site: 1757 Madison Ave, Lakewood; hours Thu 12pm-1am, Fri 9am-2.5h before Shabbos; ©2026; no certifier named",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.instagram.com/yapchik1757/",
+    "says": "Bio 'The best Kosher Carving Station...'; posts Sep 2025 to Jun 23 2026; no certifier named",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE53317-yapchik-Reviews-lakewood_new_jersey.html",
+    "says": "Directory lists supervision KCL (directory only)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Open in 2026 and clearly a kosher deli, but the hechsher (KCL) comes only from directories; KCL has no public list (kclkosher.org 'launching soon')."
+ },
+ {
+  "id": "4879e97f-5553-46b2-ad95-233ec0792ccf",
+  "name": "By the Way Bakery",
+  "verdict": "unknown",
+  "hechsher": "OK (commissary)",
+  "food_types": [
+   "bakery"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.btwbakery.com/kosher-certified",
+    "says": "'OK Kosher Certification supervises all baking at the ... commissary kitchen in Pleasantville'; 'OK Kosher does not supervise our retail locations'; local rabbis make periodic inspections that only commissary goods are sold",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.btwbakery.com/our-shops",
+    "says": "Westchester shop: 574 Warburton Ave, Hastings-on-Hudson, Tue-Sat 8-6, Sun 8-3 (site (c) 2025)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Downgraded to unknown: OK certifies the Pleasantville kitchen, but the bakery says OK does not supervise its retail shops; Hastings shop open. Borderline: open, all goods baked under OK at Pleasantville, but the Hastings shop itself has no OK supervision (only periodic local-rabbi checks); downgrade to unknown if store-level supervision is required"
+ },
+ {
+  "id": "85234c06-db7a-4a31-a5d0-08efaf3fa251",
+  "name": "The Pizano",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbi B. M. Spiegel (Rav of Tiferes Pinchas, Lakewood)",
+  "food_types": [
+   "pizza",
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.thepizano.com/wp-content/uploads/2023/06/pizano-hashgacha.png",
+    "says": "Hashgacha seal on own site: 'תחת השגחת הרב ב. מ. שפיגעל, רב דק\"ק תפארת פינחס ד'לעיקוואוד'; site lists 1715 Clifton Ave, Lakewood, ©2026",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.instagram.com/thepizano/",
+    "says": "Bio 'Kosher | Cholov Yisroel'; posts Nov 2025 to Jul 6 2026",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.gokosher.com/en/f91530",
+    "says": "Directory: dairy, under Rabbi Boruch Mordechai Spiegel supervision (matches seal)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Own site shows Rabbi Spiegel's hashgacha (not KCL as some directories say); Instagram active through Jul 2026."
+ },
+ {
+  "id": "59b399a6-9ded-4c1b-8539-4029b02ff0d9",
+  "name": "Andre’s Hungarian Bakery",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "bakery"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.andresbakery.org/",
+    "says": "Says 'CERTIFIED KOSHER' with no certifier; lists 100-28 Queens Blvd Forest Hills and 1631 2nd Ave with hours",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://queensvaad.org/kashrus/certified-establishments/",
+    "says": "Vaad Harabonim of Queens certified list: Andre's not listed",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.eatorbeat.com/nyc/andres-bakery-50106782/",
+    "says": "NYC health inspection at 100-28 Queens Blvd 2026-04-20 (open)",
+    "date": "2026-04-20"
+   }
+  ],
+  "notes": "Open and claims 'certified kosher' but no certifier named anywhere; not on the Queens Vaad list or found in the state registry"
+ },
+ {
+  "id": "24548478-97f4-464e-a851-9c87e30885d6",
+  "name": "Slices",
+  "verdict": "kosher_shop",
+  "hechsher": "JSOR (Jersey Shore Orthodox Rabbinate)",
+  "food_types": [
+   "pizza"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.jsor.org/",
+    "says": "JSOR 'Where to Dine' list (Google Sheet https://docs.google.com/spreadsheets/d/14fTcMJO6tTH-ajXl6R6qHYijht-Jn-_tBv0N-WaXUvI) lists 'SLICES, 232 Norwood Avenue, Ocean, NJ 07755', dairy, Halav Yisrael, Pat Yisrael",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.jsor.org/s/SLICES-26-R1.pdf",
+    "says": "JSOR certificate (2026 file): 'SLICES, 232 Norwood Avenue, Ocean, NJ 07755', dairy, Halav Yisrael, Pat Yisrael",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE16280-slices_pizza-Reviews-oakhurst_new_jersey.html",
+    "says": "Slices Pizza, JSOR, dairy, 232 Norwood Ave (old directory, supports address)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "JSOR-certified dairy pizzeria; same phone 732-531-6811, but JSOR gives 232 Norwood Ave (OSM says 250) - pin may need moving ~140 m"
+ },
+ {
+  "id": "30f4a336-87e9-4a6e-8f32-af8213be3b2a",
+  "name": "Dougie's Bar-B-Que",
+  "verdict": "kosher_shop",
+  "hechsher": "JSOR (Jersey Shore Orthodox Rabbinate)",
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.jsor.org/",
+    "says": "JSOR 'Where to Dine' list (Google Sheet https://docs.google.com/spreadsheets/d/14fTcMJO6tTH-ajXl6R6qHYijht-Jn-_tBv0N-WaXUvI) lists \"DOUGIE'S, 256 Norwood Ave, Deal, NJ 07723\", meat is Glatt",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.jsor.org/s/DOUGIES_2026.pdf",
+    "says": "JSOR certificate (2026 file): \"DOUGIE'S, 256 Norwood Ave, Deal, NJ 07723\", meat is Glatt",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "JSOR 2026 certificate at the same address and phone (732-517-0300)"
+ },
+ {
+  "id": "881e37f0-6a09-4b8d-a5b5-2fa3e8d75512",
+  "name": "Erin McKenna’s Bakery",
+  "verdict": "closed",
+  "hechsher": null,
+  "food_types": [
+   "bakery"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.erinmckennasbakery.com/pages/locations",
+    "says": "Bakery's own locations page (site (c) 2026) lists only LA (Larchmont) and Orlando (Disney Springs); no New York store",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.erinmckennasbakery.com/pages/certificates",
+    "says": "Kosher certificates only for LA and Orlando (2026 FL certificate)",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://iwaspoisoned.com/incident/erin-mckenna-s-bakery-248-broome-street-new-york-ny-10002-usa",
+    "says": "Lists 248 Broome St as closed 2024-05-10 (per search result; page body not readable)",
+    "date": "2024-05-10"
+   }
+  ],
+  "notes": "The 248 Broome St NYC shop is no longer on the bakery's own location list; the chain continues only in LA and Orlando"
+ },
+ {
+  "id": "f98272b8-d062-4067-94f1-a31124e1436d",
+  "name": "Kosher Food Depot",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbi Usher Eckstein",
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+    "says": "NY State kosher registry: 'The Kosher Food Depot Inc., 1279 42nd Street, Brooklyn 11219', certifier Rabbi Usher Eckstein",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://ny.marketreportblog.com/search-by-neighborhood/brooklyn/borough-park",
+    "says": "kosher food depot, 1279 42nd St, kosher, closed for Shabbat, opened 2007, owner Sam Gluck",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.atly.com/location/KosherFoodDepot",
+    "says": "Kosher grocery store at 1279 42nd St, Brooklyn (undated reviews)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Registered address is 1279 42nd St, at the 42nd St/13th Ave corner where the OSM pin (4124 13th Ave) sits; no dated 2025-26 activity found, so 'open' rests on the state registry only"
+ },
+ {
+  "id": "c22edefe-c48a-4397-ba6a-87b030c26cdc",
+  "name": "Bunch o' Bagels",
+  "verdict": "kosher_shop",
+  "hechsher": "CHK (Crown Heights Beis Din)",
+  "food_types": [
+   "bakery",
+   "cafe"
+  ],
+  "evidence": [
+   {
+    "url": "https://crownheights.info/crown-heights-news/929440/bunch-o-bagels-now-under-new-ownership-and-chk-certification",
+    "says": "Bunch O' Bagels on Troy Ave now under new ownership (Eli) and full CHK kashrus supervision",
+    "date": "2025-12-08"
+   },
+   {
+    "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+    "says": "Older registry entry: 'Crown Heights - Bunch - O- Bagels & More Inc., 361 Troy Avenue', certifier OK Kosher",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://forkgrade.com/nyc/bunch-o-bagels-brooklyn/",
+    "says": "NYC health inspection grade A, last inspected 2026-03-20 (per search result)",
+    "date": "2026-03-20"
+   }
+  ],
+  "notes": "Reopened under new owner with CHK (Dec 2025); state registry still shows the earlier OK registration"
+ },
+ {
+  "id": "5bf5e4d8-fd75-497c-8a23-6ff5cfb47c5e",
+  "name": "Kava",
+  "verdict": "kosher_shop",
+  "hechsher": "KCL",
+  "food_types": [
+   "cafe"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.kavacoffeeonline.com/",
+    "says": "Own site: 'Kava Coffee + Kitchen is under the Strict Supervision of Kashrus Council of Lakewood, NJ' with KCL logo",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.instagram.com/kava_coffeehouse",
+    "says": "Bio 'KCL supervision'; posts through Nov 29 2026",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://menupages.com/kava-coffee-house/6791-us-9-howell",
+    "says": "Kava Coffee House, 6791 US 9, Howell (address match)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Kosher dairy coffee house/drive-thru on Route 9 Howell; KCL on own site and Instagram; active Nov 2026. OSM food type 'pizza' should be cafe."
+ },
+ {
+  "id": "e9dc4df4-02d2-409f-9b68-762a173b38af",
+  "name": "Olympia Pita",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://yeahthatskosher.com/2019/07/olympic-pita-is-now-olympia-pita-brand-new-location-in-manhattan",
+    "says": "2019: Olympia Pita opens at 126 MacDougal St, Kehilah Kashrus",
+    "date": "2019-07"
+   },
+   {
+    "url": "https://parkeastdayschool.org/wp-content/uploads/2020/07/Kosher-Restaurant-List.pdf",
+    "says": "2020 list: 126 MacDougal St, Kehilah Kashrus",
+    "date": "2020-07"
+   }
+  ],
+  "notes": "Kehilah Kashrus only per 2019-2020 sources; no 2025-26 sign the MacDougal branch is open (delivery pages blocked) and it's not in the state registry"
+ },
+ {
+  "id": "4a53aa3b-4641-4997-b72a-a15b5a992a7f",
+  "name": "Jerusalem Pizza",
+  "verdict": "closed",
+  "hechsher": null,
+  "food_types": [
+   "pizza"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.restaurantji.com/nj/highland-park/jerusalem-pizza-/",
+    "says": "'Jerusalem Pizza TEMPORARILY CLOSED, 231 Raritan Ave, Highland Park'; reviews: 'Can't wait for them to reopen' (Jul 2024), 'Missing this place'",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://jerusalempizzamenu.com/",
+    "says": "Own menu domain now redirects to a parked '/lander' page",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Marked temporarily closed since ~2024, customers waiting for reopening, website dead; treat as closed."
+ },
+ {
+  "id": "44af7ebd-f7c8-44b3-992e-fbde0e0341ce",
+  "name": "Myrtle Plaza Kosher Supermarket",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+    "says": "NY State kosher registry: 'Myrtle Plaza Grocery Inc., 659 Myrtle Avenue, Brooklyn 11205', certifier field just 'Joel'",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://patch.com/new-york/bed-stuy/new-kosher-supermarket-debuts",
+    "says": "2011: kosher supermarkets on Myrtle Ave mentioned (no name/certifier)",
+    "date": "2011-11-08"
+   }
+  ],
+  "notes": "Registered as a kosher store at 659 Myrtle Ave (matches the pin) but the certifier is only 'Joel' (no agency) and I found no 2025-26 sign it is open"
+ },
+ {
+  "id": "2e9e6230-e041-4340-b57d-347d2c91b7e8",
+  "name": "Prept By Ray T",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "n/a (web searches only)",
+    "says": "Searches for the name, the phone 929-552-7029 and 'kosher meal prep Avenue X' found nothing about this business",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "No web presence found at all; can't confirm it exists, what it sells or any supervision"
+ },
+ {
+  "id": "9e29c9d1-47ca-4967-829d-d444598dab00",
+  "name": "Salt Steakhouse",
+  "verdict": "kosher_shop",
+  "hechsher": "JSOR (Jersey Shore Orthodox Rabbinate)",
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.jsor.org/",
+    "says": "JSOR 'Where to Dine' list (Google Sheet https://docs.google.com/spreadsheets/d/14fTcMJO6tTH-ajXl6R6qHYijht-Jn-_tBv0N-WaXUvI) lists 'SALT STEAKHOUSE, 15 Morris Avenue, Long Branch, NJ 07740', Mashgiach Temidi, Glatt",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.jsor.org/s/SALT_STEAKHOUSE_2026.pdf",
+    "says": "JSOR certificate (2026 file): 'SALT STEAKHOUSE, 15 Morris Avenue, Long Branch, NJ 07740', Mashgiach Temidi, Glatt",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.opentable.com/r/salt-steakhouse-long-branch",
+    "says": "Salt Steakhouse, 15 Morris Ave Long Branch, kashrut JSOR, taking reservations",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "JSOR 2026 certificate; listed with saltsteakhouse.com and same phone"
+ },
+ {
+  "id": "4ce5122a-c21c-49c5-b4fe-608281b4e2e0",
+  "name": "Bravo",
+  "verdict": "unknown",
+  "hechsher": "OK",
+  "food_types": [
+   "pizza",
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://yeahthatskosher.com/?p=33783",
+    "says": "Bravo Kosher Pizza moving to 378 5th Ave, open from 2023-06-06; 'certified kosher Cholov Yisroel by the OK'",
+    "date": "2023-06-05"
+   },
+   {
+    "url": "https://slicelife.com/restaurants/ny/new-york/10018/bravo-kosher-pizza/menu",
+    "says": "Bravo Kosher Pizza, 378 5th Ave, phone 212-268-4499, live ordering, 'Open until 10:00 PM' (c) 2026",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.atly.com/location/Bravo-Pizza-K",
+    "says": "Reviews: certificate and kosher supervisor on site; closed Saturday",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Downgraded to unknown: open in 2026, but OK hechsher only from a 2023 YeahThatsKosher article; own site gone, not confirmed on OK's site. Open (2026 ordering); OK named in the 2023 move news, not confirmed on OK's own site (unreachable); braverkosherpizza.com doesn't resolve"
+ },
+ {
+  "id": "7720e06c-6603-429d-8000-8453398a16a3",
+  "name": "Rosner's",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://ny.marketreportblog.com/search-by-neighborhood/brooklyn/borough-park",
+    "says": "Rosner's Grocery, 5430 16th Ave: kosher, closed for Shabbat, opened 2011, owner Moshe Rosner (prev. Salamon's Supermarket)",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.boropark24.com/news/a-friend-to-all-rosner-s-grocery-remembers-beloved-employee-of-20-years",
+    "says": "Memorial poster in Rosner's grocery on 16th Avenue for a 20-year employee (store operating)",
+    "date": "2025-04-30"
+   }
+  ],
+  "notes": "Downgraded to unknown: kosher grocery and open (2025), but no certifier named anywhere. Kosher (Shabbat-closed) Boro Park grocery, operating in 2025; no single store-level hechsher found; it is not the OU-registered Rosner at 807 Ave U"
+ },
+ {
+  "id": "48bb015c-0c99-4360-ba47-9c221bad36a1",
+  "name": "Kaff Kafé",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "cafe",
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://kaffkafe.com",
+    "says": "Live site, 5320 16th Ave, hours Sun-Thu 9-8:30, Fri 9-2:30, closed Saturday; image uploads 2025-11; no hechsher named",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE49974-kaff_kafe-Reviews-brooklyn_new_york_city.html",
+    "says": "Directory: supervision R' Yechiel Babad (Tartikov), dairy/parve (undated)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Open (own site, Shabbat-closed) but the certifier (Tartikov) comes only from an old directory; not found in the state registry"
+ },
+ {
+  "id": "db688c15-7452-4b9b-b655-96fb34aa666d",
+  "name": "Refresh",
+  "verdict": "kosher_shop",
+  "hechsher": "Kahal Tarnipol (Rabbi Naftali Babad)",
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+    "says": "NY State kosher registry: 'Refresh Fruits & Deli, 5510 16th Avenue, Brooklyn 11204', certifier Kashrus Division of Cong. Kahal Tarnipol (Rabbi Naftali Babad)",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://refreshfruits.com",
+    "says": "Live store site, 5510 16th Ave, open hours, closed Saturday, Chanukah/Erev Shabbos Dec 4 & Dec 11 ordering (2026)",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://boropark24.com/news/boro-park-snapshot-refresh-fruit",
+    "says": "Refresh has two mashgichim washing and inspecting vegetables",
+    "date": "2020-07-23"
+   }
+  ],
+  "notes": "Fruit/produce store with juice bar and cut fruit, Tarnipol-certified per state registry, open now"
+ },
+ {
+  "id": "4a20b99b-6123-4fd4-b3ee-32e3b8a5aee3",
+  "name": "Yerushalmi",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.getsauce.com/order/site/yerushalmi-lakewood/",
+    "says": "Own ordering site: 605 E County Line Rd, Lakewood, (732) 538-6535; Google reviews dated Aug 2026; no certifier named",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.instagram.com/yerushalmi_lakewood/",
+    "says": "Bio gives 605 East County Line Road; posts Jul-Oct 28 2026; no certifier",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE67086-yerushalmi_lakewood-Reviews-lakewood_new_jersey.html",
+    "says": "Directory lists KCL, meat (directory only)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Open in Oct 2026 as a kosher Israeli meat place; hechsher (KCL) only from directories."
+ },
+ {
+  "id": "1fdc3b5c-1e94-408f-bc86-2e4c3b23f0b0",
+  "name": "Yossi's Fish Market",
+  "verdict": "kosher_shop",
+  "hechsher": "Tartikov Beth Din",
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+    "says": "NY State kosher registry: 'Yossie's Fish Market Corp., 5324 13th Avenue, Brooklyn 11219', certifier Tartikov Beth Din",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.atly.com/location/Yossi%27s-Fish-Market",
+    "says": "Yossi's Fish Market, 5324 13th Ave (undated)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Fish store registered with Tartikov supervision; no dated 2025-26 activity found beyond the registry (state food-store inspection 2022)"
+ },
+ {
+  "id": "4b35cff2-daf6-47d2-8f6f-179ddc71525a",
+  "name": "Mega 53",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://ny.marketreportblog.com/search-by-neighborhood/brooklyn/borough-park",
+    "says": "Mega 53, 5314 13th Ave: kosher, closed for Shabbat, opened 2007, owner Zef Friedman",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.atly.com/location/Mega53Supermarket",
+    "says": "Kosher grocery, 5314 13th Ave (undated, no certifier)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Described as a Shabbat-closed kosher grocery but not in the state registry, no certifier and no dated 2025-26 sign it's open"
+ },
+ {
+  "id": "3bd4c8de-4827-49af-a97d-702425481530",
+  "name": "Center of Town",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.gokosher.com/en/f91501",
+    "says": "Searches for 'Center of Town' Lakewood/Leisure Village kosher grocery return only other Lakewood grocers (Seasons, Kosher Village, Aisle 9); no business of this name found",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "No trace of a kosher grocery called Center of Town near Leisure Village; no address; can't verify (search budget ran out before more tries)."
+ },
+ {
+  "id": "9a4f8040-b24a-4f45-9112-3e1d72d84f65",
+  "name": "Arons",
+  "verdict": "kosher_shop",
+  "hechsher": "Kahal Tarnipol (Rabbi Naftali Babad)",
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+    "says": "NY State kosher registry: 'Aron's Fruit Emporium Inc., 5208 13th Avenue, Brooklyn 11219', certifier Kashrus Division of Cong. Kahal Tarnipol - Rabbi Naftali Babad",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://ny.marketreportblog.com/search-by-neighborhood/brooklyn/borough-park",
+    "says": "Aron's Fruit Emporium, 5208 13th Ave, greengrocer",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Aron's Fruit Emporium (produce store), Tarnipol-certified per state registry; no other dated activity found"
+ },
+ {
+  "id": "a97d9b02-e929-41f3-81f5-617c0d75cf4e",
+  "name": "Duddy's Corner",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [
+   {
+    "url": "https://boropark24.com/news/beyond-microwaves-duddy-s-electronics-four-decades-of-service-to-the-boro-park-community-and-beyond",
+    "says": "Only Boro Park 'Duddy's' found is Duddy's Electronics (housewares/appliances) on 14th Ave",
+    "date": "2022-03-30"
+   },
+   {
+    "url": "https://www.atly.com/location/Duddy's-Electronics",
+    "says": "Duddy's Electronics at 4415 14th Ave (not at the OSM pin near 55th St)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "No food business called Duddy's Corner found; the only Duddy's is an electronics store elsewhere, phone 718-851-7669 not found"
+ },
+ {
+  "id": "93fada42-7a62-47ca-b887-574da1a576b7",
+  "name": "Tov Meod",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.atly.com/location/Tov-Meod-Food-Center-Inc",
+    "says": "Tov Meod Food Center Inc., kosher grocery, 5520 14th Ave (undated, no certifier)",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+    "says": "Not found in the NY State kosher registry",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Only an aggregator listing; no certifier and no dated sign it's open"
+ },
+ {
+  "id": "b9133567-34d7-4765-a13e-449a535f5ae3",
+  "name": "Yidels",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbi N.E. Teitelbaum (Volove)",
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+    "says": "NY State kosher registry: 'Yidel's Fresh Food Station, 4921 12th Avenue, Brooklyn 11219', certifier Rabbi N.E. Teitelbaum - Volove",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.atly.com/location/Yidel's-Fresh-Food-Station",
+    "says": "Yidel's Fresh Food Station, 4921 12th Ave, grocery with sandwiches/salads",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Grocery with prepared food, Volove-certified per the state registry; no dated 2025-26 activity found beyond it"
+ },
+ {
+  "id": "be4d3927-16a5-4085-9297-ef687ae6f4b9",
+  "name": "Fialkoff's Kosher Pizza",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "pizza"
+  ],
+  "evidence": [
+   {
+    "url": "https://fialkoffskosherpizza.com/locations/",
+    "says": "Own site lists 'Fialkoff's Livingston, 99 W Mt. Pleasant Avenue, Livingston, NJ 07039, 973-533-1424'; ©2026, 'Post Pesach 2026' forms; no certifier named anywhere on site",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Listed as open on own 2026 site but no hechsher named; couldn't reach a MetroWest vaad list (search budget ran out)."
+ },
+ {
+  "id": "3ad42c4b-a4d1-4160-b82e-c2a9f929caf9",
+  "name": "Presto Pizza",
+  "verdict": "kosher_shop",
+  "hechsher": "KCL",
+  "food_types": [
+   "pizza"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.prestopies.com/",
+    "says": "Own site: 911 E County Line Road, Lakewood, 732-905-0955, KCL logo ('KCL BOTH White horizontal.png'), order links",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.instagram.com/presto.pizza.pies",
+    "says": "Bio 'Formerly Village Pizza', links to Toast village-pizza-cafe-911-e-county-line-rd; latest post May 26 2025",
+    "date": "2025-05-26"
+   },
+   {
+    "url": "https://www.gokosher.com/en/f91534",
+    "says": "Directory: dairy, KCL, +1-732-905-0955",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Renamed from Village Pizza Cafe at the same address; KCL logo on own site; posts into 2025."
+ },
+ {
+  "id": "af8d25e5-eab2-4d2e-b92b-8b0caadadd0b",
+  "name": "Pizzaleh",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "pizza"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.pizzalehmenu.com/",
+    "says": "Own Slice ordering site, live; no certifier named",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://kosherpo.com/id/pizzaleh",
+    "says": "Directory: KCL, 32 Clifton Ave (directory only)",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.gokosher.com/en/f91508",
+    "says": "Directory: dairy, KCL, +1-732-367-7977",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Ordering site live, directories say KCL; no first-party hechsher or dated activity found."
+ },
+ {
+  "id": "543ab126-4908-4288-b5fc-96643c738163",
+  "name": "Taquito",
+  "verdict": "unknown",
+  "hechsher": "KCL",
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://jewishlink.news/taquito-serves-authentic-mexican-food-at-its-kosher-finest/",
+    "says": "Jewish Link profile: 116 Clifton Avenue, Lakewood; supervision 'Kashrut Council of Lakewood (KCL)'",
+    "date": "2023-06-01"
+   },
+   {
+    "url": "https://eatattaquito.com/",
+    "says": "Own site: authentic kosher Mexican, 116 Clifton Ave, hours Sun-Wed 12pm-12am, Thu 12pm-1am; images uploaded 2025",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Downgraded to unknown: open (2025 site), KCL named only in a 2023 Jewish Link article; own site/agency list don't name the hechsher. KCL named in a 2023 Jewish Link article; own site live with 2025 content. Hechsher not on own site."
+ },
+ {
+  "id": "da7c5bb4-9a17-40b4-a649-d27b7df78495",
+  "name": "Grandma's Cheese Cafe",
+  "verdict": "kosher_shop",
+  "hechsher": "JSOR (Jersey Shore Orthodox Rabbinate)",
+  "food_types": [
+   "cafe"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.jsor.org/",
+    "says": "JSOR 'Where to Dine' list (Google Sheet https://docs.google.com/spreadsheets/d/14fTcMJO6tTH-ajXl6R6qHYijht-Jn-_tBv0N-WaXUvI) lists \"GRANDMA'S CHEESE CAFE, 101 Brighton Avenue, Long Branch, NJ 07740\", Halav Yisrael, dairy",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.jsor.org/s/GRANDMAS_CHEESE_CAFE_2026.pdf",
+    "says": "JSOR certificate (2026 file): \"GRANDMA'S CHEESE CAFE, 101 Brighton Avenue, Long Branch, NJ 07740\", Halav Yisrael, dairy",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "JSOR 2026 certificate at 101 Brighton Ave (older directories show earlier addresses 78 Brighton / 612 2nd Ave)"
+ },
+ {
+  "id": "6502e0e9-49f3-4e44-af72-4ab546a7a78c",
+  "name": "656 Ocean",
+  "verdict": "kosher_shop",
+  "hechsher": "JSOR (Jersey Shore Orthodox Rabbinate)",
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.jsor.org/",
+    "says": "JSOR 'Where to Dine' list (Google Sheet https://docs.google.com/spreadsheets/d/14fTcMJO6tTH-ajXl6R6qHYijht-Jn-_tBv0N-WaXUvI) lists '656 BISTRO / STINGERS, 656 Ocean Avenue, Long Branch, NJ 07740', meat Glatt Bet Yosef",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.jsor.org/s/656_BISTRO_STINGERS_2026.pdf",
+    "says": "JSOR certificate (2026 file): '656 BISTRO / STINGERS, 656 Ocean Avenue, Long Branch, NJ 07740', meat Glatt Bet Yosef",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Listed by JSOR as '656 Ocean & Stingers Bar & Grill' with 656ocean.com and same phone"
+ },
+ {
+  "id": "2a254f0b-d3de-41ec-afd7-5c60ed1f7a23",
+  "name": "BloomBar Café et Fleurs",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "cafe"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.jsor.org/",
+    "says": "Not on JSOR's 2026 'Where to Dine' list (the certifier for nearly all Deal/Long Branch eateries); no BloomBar entry",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.atly.com/location/BloomBar-Café-et-Fleurs2",
+    "says": "aggregator lists BloomBar Café et Fleurs at 85 Brighton Ave, Long Branch, tagged kosher, no certifier",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://nj1015.com/unique-new-nj-artisanal-cafebakery-already-has-a-cult-following/",
+    "says": "Oct 2023: new Bloom Bar Café et Fleurs in Allenhurst (flower market in Oakhurst); no kosher mention",
+    "date": "2023-10-10"
+   },
+   {
+    "url": "https://www.bloombar.com/",
+    "says": "OSM website now redirects to an unrelated watch shop (bloombarwatches.com)",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://jewishlink.news/?p=412621",
+    "says": "(search snippet) Manhattan BloomBar at 1226 Third Ave is VKM certified, chalav stam - says nothing about the Jersey Shore café",
+    "date": "2026-11-13"
+   }
+  ],
+  "notes": "No certifier found for the Long Branch café: not on JSOR list, own sites name no hechsher; NYC branch is VKM. Location itself uncertain (Allenhurst vs 85 Brighton Ave)"
+ },
+ {
+  "id": "12299b33-e0f8-4d47-b0f8-7842ce4029d5",
+  "name": "Sheng Mao Sakura",
+  "verdict": "kosher_shop",
+  "hechsher": "JSOR (Jersey Shore Orthodox Rabbinate)",
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.jsor.org/",
+    "says": "JSOR 'Where to Dine' list (Google Sheet https://docs.google.com/spreadsheets/d/14fTcMJO6tTH-ajXl6R6qHYijht-Jn-_tBv0N-WaXUvI) lists 'SHENG MAO - SAKURA, 214 Roosevelt Avenue, Oakhurst, NJ 07755', Mashgiach Temidi, Glatt",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.jsor.org/s/SHENG_MAO_SAKURA_2026.pdf",
+    "says": "JSOR certificate (2026 file): 'SHENG MAO - SAKURA, 214 Roosevelt Avenue, Oakhurst, NJ 07755', Mashgiach Temidi, Glatt",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "JSOR 2026 certificate; JSOR lists phone 732-531-7086 (OSM has 732-517-8889) and shengmaokosher.com"
+ },
+ {
+  "id": "a711821c-6b22-4d24-b8c0-0c5b485b64f2",
+  "name": "Abu-Laffa",
+  "verdict": "kosher_shop",
+  "hechsher": "JSOR (Jersey Shore Orthodox Rabbinate)",
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.jsor.org/",
+    "says": "JSOR 'Where to Dine' list (Google Sheet https://docs.google.com/spreadsheets/d/14fTcMJO6tTH-ajXl6R6qHYijht-Jn-_tBv0N-WaXUvI) lists 'ABU LAFFA, 116 Norwood Ave, Deal, New Jersey 07723', meat Glatt Bet Yosef",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.jsor.org/s/ABU_LAFFA_2026.pdf",
+    "says": "JSOR certificate (2026 file): 'ABU LAFFA, 116 Norwood Ave, Deal, New Jersey 07723', meat Glatt Bet Yosef",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "JSOR 2026 certificate, same address and phone 732-686-1409 (web search budget ran out before a second independent search)"
+ },
+ {
+  "id": "498fdf32-6bd4-41b3-89a7-e3dbcaa12063",
+  "name": "Yalla Grill",
+  "verdict": "kosher_shop",
+  "hechsher": "JSOR (Jersey Shore Orthodox Rabbinate)",
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.jsor.org/",
+    "says": "JSOR 'Where to Dine' list (Google Sheet https://docs.google.com/spreadsheets/d/14fTcMJO6tTH-ajXl6R6qHYijht-Jn-_tBv0N-WaXUvI) lists 'Yalla Grill, 214 Roosevelt Avenue, Ste 3, Oakhurst, NJ 07755', meat Glatt Bet Yosef",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.jsor.org/s/yalla-grill-26.pdf",
+    "says": "JSOR certificate (2026 file): 'Yalla Grill, 214 Roosevelt Avenue, Ste 3, Oakhurst, NJ 07755', meat Glatt Bet Yosef",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "JSOR 2026 certificate, same phone 732-202-5044 and yallagrillnj.com"
+ },
+ {
+  "id": "7724a02c-16b8-467b-8c4d-95c595a7d532",
+  "name": "Basta",
+  "verdict": "kosher_shop",
+  "hechsher": "JSOR (Jersey Shore Orthodox Rabbinate)",
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.jsor.org/",
+    "says": "JSOR 'Where to Dine' list (Google Sheet https://docs.google.com/spreadsheets/d/14fTcMJO6tTH-ajXl6R6qHYijht-Jn-_tBv0N-WaXUvI) lists 'BASTA, 118 Norwood Ave. Deal, NJ 07723', Halav Yisrael, dairy",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.jsor.org/s/Basta.pdf",
+    "says": "JSOR certificate (2026 file): 'BASTA, 118 Norwood Ave. Deal, NJ 07723', Halav Yisrael, dairy",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://jewishlink.news/happenings-in-the-kosher-world/",
+    "says": "(search snippet) Basta, Tel Aviv-style dairy bistro, opened at 118 Norwood Ave, Deal under JSOR supervision",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "JSOR-certified dairy bistro in the former Primavera space; same phone 732-686-1420"
+ },
+ {
+  "id": "29377e3c-cccc-40c7-bc54-30a414376bea",
+  "name": "Nahum Bakery",
+  "verdict": "kosher_shop",
+  "hechsher": "JSOR (Jersey Shore Orthodox Rabbinate)",
+  "food_types": [
+   "bakery",
+   "pizza",
+   "caterer"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.jsor.org/",
+    "says": "JSOR 'Where to Dine' list (Google Sheet https://docs.google.com/spreadsheets/d/14fTcMJO6tTH-ajXl6R6qHYijht-Jn-_tBv0N-WaXUvI) lists 'NAHUM BAKERY, 268 Norwood Ave #C, Deal, NJ 07723', Halav Yisrael / Glatt Bet Yosef, mehadrin",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.jsor.org/s/NAHUM_BAKERY_2026.pdf",
+    "says": "JSOR certificate (2026 file): 'NAHUM BAKERY, 268 Norwood Ave #C, Deal, NJ 07723', Halav Yisrael / Glatt Bet Yosef, mehadrin",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "JSOR 2026 certificate ('Nahum Bakery & Pizza': bakery, sushi, caterer), same phone"
+ },
+ {
+  "id": "5434425a-8e47-404a-8ca8-1e76666bdcd3",
+  "name": "Kosher Square Pizza",
+  "verdict": "kosher_shop",
+  "hechsher": "JSOR (Jersey Shore Orthodox Rabbinate)",
+  "food_types": [
+   "pizza"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.jsor.org/",
+    "says": "JSOR 'Where to Dine' list (Google Sheet https://docs.google.com/spreadsheets/d/14fTcMJO6tTH-ajXl6R6qHYijht-Jn-_tBv0N-WaXUvI) lists 'KOSHER SQUARE PIZZA, 56 Monmouth Rd., Oakhurst NJ 07755', Halav Yisrael, dairy",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.jsor.org/s/JSOR-Master-Certificates-2026pdf-28.pdf",
+    "says": "JSOR certificate (2026 file): 'KOSHER SQUARE PIZZA, 56 Monmouth Rd., Oakhurst NJ 07755', Halav Yisrael, dairy",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://nj1015.com/brooklyn-square-pizza-ocean-township/",
+    "says": "(search snippet) Brooklyn Square Pizza goes kosher in Ocean Township",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "JSOR 2026 certificate; kosher spin-off of Brooklyn Square Pizza, same phone 908-588-2533"
+ },
+ {
+  "id": "d7588779-5b97-43ba-8869-c80bd2fd19d1",
+  "name": "Fortune Cookie",
+  "verdict": "kosher_shop",
+  "hechsher": "JSOR (Jersey Shore Orthodox Rabbinate)",
+  "food_types": [
+   "restaurant",
+   "takeout"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.jsor.org/",
+    "says": "JSOR 'Where to Dine' list (Google Sheet https://docs.google.com/spreadsheets/d/14fTcMJO6tTH-ajXl6R6qHYijht-Jn-_tBv0N-WaXUvI) lists 'FORTUNE COOKIE, 48 Monmouth Rd., Oakhurst 07755', meat Glatt Bet Yosef",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.jsor.org/s/Fortune-cookie-26.pdf",
+    "says": "JSOR certificate (2026 file): 'FORTUNE COOKIE, 48 Monmouth Rd., Oakhurst 07755', meat Glatt Bet Yosef",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "JSOR 2026 certificate; JSOR lists same phone 732-788-1085 and fortunecookie3949.com"
+ },
+ {
+  "id": "a646453b-071d-4d5a-b6a4-04ca469cbdeb",
+  "name": "Kepshuto",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://kepshuto.com/about/",
+    "says": "Own site: 37 South Clifton Ave, Lakewood, (732) 731-9498; 'kosher Israeli cooking'; Google reviews dated Feb-Jul 2026; no certifier named",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.instagram.com/keepshuto_lakewood/",
+    "says": "Instagram last post Aug 2020; no certifier",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Open in 2026 per reviews on own site, but no hechsher named anywhere I could read."
+ },
+ {
+  "id": "f3e915e6-b53a-4a49-ac8d-be52326480fc",
+  "name": "Glatt Bite",
+  "verdict": "kosher_shop",
+  "hechsher": "KCL",
+  "food_types": [
+   "restaurant",
+   "takeout"
+  ],
+  "evidence": [
+   {
+    "url": "https://glattbite.com/",
+    "says": "Own site: 'Glatt Bite is under the Strict Supervision of KCL - Kashrus Council Of Lakewood'; 163 East Kennedy Blvd; Purim popup; ©2026",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.instagram.com/glattambiance/",
+    "says": "Sister catering account (links glattbite.com) posting into Jul 2025",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://postmates.com/store/glatt-bite-e-kennedy-blvd/CN9YIBfWTfShzs5dHbJMOA",
+    "says": "Delivery listing at E Kennedy Blvd",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "KCL on own site; site maintained (2026); address matches."
+ },
+ {
+  "id": "18c029b0-5f96-466e-9142-38f53eb56787",
+  "name": "Quick Kosher 2 Go",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "takeout"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.quickkosher2go.com/",
+    "says": "Own Squarespace page: 'Your quick kosher bite run', 1690 Madison Ave Lakewood, 732.573.7900, hours 4pm-2am; no certifier, no dates",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Site live with matching address, but no hechsher and no dated activity; searches found nothing else."
+ },
+ {
+  "id": "bdc0515a-45e3-4c63-b594-4cef8b5e9c0a",
+  "name": "J2 Pizza North",
+  "verdict": "kosher_shop",
+  "hechsher": "KCL",
+  "food_types": [
+   "pizza"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.instagram.com/j2lakewood/",
+    "says": "Bio: 'J2 North 1700 Madison ave / J2 South 945 River Ave / Kosher, Yoshon, KCL'; posts Aug 2025 to Sep 2026",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://lakewoodj2pizza.com/",
+    "says": "Own site: two Lakewood locations, hours Sun-Wed 10:30am-7:30pm",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "KCL in own Instagram bio, address matches, active 2026."
+ },
+ {
+  "id": "7e1b0886-d533-4fe2-a799-02e98465d9be",
+  "name": "Sushi Nation",
+  "verdict": "closed",
+  "hechsher": "KCL",
+  "food_types": [
+   "takeout"
+  ],
+  "evidence": [
+   {
+    "url": "https://sushi-nation.com/",
+    "says": "Own site: 'We are now conveniently located inside Gourmet Glatt north and South... Our restaurant location will be closed.' Footer ©2023",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Standalone restaurant at 1700 Madison closed per own site; now only a sushi counter inside Gourmet Glatt (same plaza)."
+ },
+ {
+  "id": "a8264002-cafe-4d4f-8582-3fcb08d80cb9",
+  "name": "Fish Grill",
+  "verdict": "kosher_shop",
+  "hechsher": "Zichron Yaakov Kashrus, Lakewood (Rabbi Doniel Neustadt)",
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://fishgrill.com/locations/",
+    "says": "Own site: Lakewood location 6834 US-9, Howell Township, (848) 261 4444, hours Mon-Thu; 'Click here for Hechsher'; ©2012-2026",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://fishgrill.com/wp-content/uploads/2025/05/fishgrill-lakewood-location.pdf",
+    "says": "Hechsher PDF (uploaded May 2025): 'כשר למהדרין, חלקת הכשרות זכרון יעקב, Lakewood NJ, Rabbi Doniel Neustadt'",
+    "date": "2025-05"
+   }
+  ],
+  "notes": "Hechsher certificate on own site, uploaded 2025; address matches."
+ },
+ {
+  "id": "f59b8f7b-582b-40f3-8d0c-3de4f1cc745f",
+  "name": "Mi Cafe",
+  "verdict": "kosher_shop",
+  "hechsher": "Passaic-Clifton Kashrus (PCK) + Tarnopol Kashrus",
+  "food_types": [
+   "restaurant",
+   "cafe"
+  ],
+  "evidence": [
+   {
+    "url": "https://micafepassaic.com/kosher-certification/",
+    "says": "Own site: 'Mi Cafe is certified by Passaic-Clifton Kashrus (PCK) and Tarnopol Kashrus'; 119 Main Ave, Passaic; Cholov Yisroel; site files dated Nov 2026",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://jewishlink.news/main-avenues-kosher-retail-destinations/",
+    "says": "Jewish Link: Main Ingredient has an upscale dairy side, Mi Cafe, and a meat side",
+    "date": "2026-06-25"
+   }
+  ],
+  "notes": "Certifiers on own site; active 2026."
+ },
+ {
+  "id": "c136b24b-029e-4007-acd3-aa671e482818",
+  "name": "King of Delancey",
+  "verdict": "kosher_shop",
+  "hechsher": "Passaic-Clifton Kashrus (PCK)",
+  "food_types": [
+   "restaurant",
+   "deli"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.kingofdelancey.com/",
+    "says": "Own site: 234 Main Avenue, Passaic; Sun-Thu 12-10:30pm; ©2025",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/638cd28e9a16181647b6301b/67bcc78499a8664d00301aa3_Tri%20Fold%20Menu_Delancey_AUG2024_.pdf",
+    "says": "Menu (Aug 2024, uploaded Feb 2025) shows Passaic-Clifton Kashrus Inc. logo and 234 Main Ave Passaic",
+    "date": "2025-02"
+   },
+   {
+    "url": "https://www.instagram.com/kingofdelancey_ny/",
+    "says": "Bio: 'Under Strict Supervision Of: Tarnopol Kashrus & Passaic Clifton Kashrus' (account last posted 2021)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "PCK on own menu; site updated 2025; address matches."
+ },
+ {
+  "id": "22ad4281-35b2-4bc9-9758-5b42131ba50f",
+  "name": "The Main Ingredient",
+  "verdict": "kosher_shop",
+  "hechsher": "Passaic-Clifton Kashrus (PCK) + Tarnopol Kashrus",
+  "food_types": [
+   "restaurant",
+   "takeout",
+   "caterer"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.mainingredientpassaic.com/",
+    "says": "Own site: 'Kosher takeout and catering, 113 Main Ave, Passaic'; shows Passaic-Clifton-Kashrus and Tarnopol Kosher logos",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.instagram.com/mainingredientpassaic/",
+    "says": "Posts Feb-Oct 29 2026; ordering link for 113 Main Ave",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://jewishlink.news/main-avenues-kosher-retail-destinations/",
+    "says": "Jewish Link: Main Ingredient restaurant with meat side and dairy Mi Cafe on Main Ave",
+    "date": "2026-06-25"
+   }
+  ],
+  "notes": "Certifier logos on own site; active Oct 2026."
+ },
+ {
+  "id": "cf0d4c63-4844-444a-a72b-f42ce413e976",
+  "name": "Panini Cafe",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "cafe"
+  ],
+  "evidence": [
+   {
+    "url": "https://paninicafenj.com/",
+    "says": "Own site: kosher dairy cafe, 503 River Ave, Lakewood, Sun-Thu 9-4; Chanukah specials; ©2026; no certifier named",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE66120-panini_cafe-Reviews-lakewood_new_jersey.html",
+    "says": "Directory lists KCL (directory only)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Clearly open (2026 site, Chanukah specials) but hechsher only from directories."
+ },
+ {
+  "id": "bea6ed72-520b-4e41-a3a1-53121db2e633",
+  "name": "Village Pizza South",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "pizza"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.atly.com/location/Village-Pizza-Cafe-South",
+    "says": "Village Pizza & Cafe South, 681 River Ave; no supervision, no dates",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.toasttab.com/local/order/pita-hut-681-river-avenue",
+    "says": "Toast also lists Pita Hut at 681 River Avenue (another business at the address?)",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.instagram.com/presto.pizza.pies",
+    "says": "Village Pizza's North branch renamed Presto Pizza",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Conflicting listings at 681 River Ave (Village Pizza South vs Pita Hut); no hechsher or current activity found."
+ },
+ {
+  "id": "95e4f0fd-6a3c-4718-b771-f3be10c2e794",
+  "name": "L'estis Desserts",
+  "verdict": "kosher_shop",
+  "hechsher": "OU",
+  "food_types": [
+   "bakery"
+  ],
+  "evidence": [
+   {
+    "url": "https://oukosher.org/pas-yisroel-list/",
+    "says": "OU Pas Yisroel List 5787 (updated 2026-09-10): \"L'Esti Desserts* | Cakes and pastries\"",
+    "date": "2026-09-10"
+   },
+   {
+    "url": "https://www.ou.org/life/food/inside-the-bakeries-that-make-chanukah-treats/",
+    "says": "L'Esti's Desserts, an OU Kosher-certified bakeshop in Brooklyn",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.lestisdesserts.com",
+    "says": "Live site, 'finest Kosher Desserts in Brooklyn', phone 718-369-7755, (c) 2026",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "OU-certified cake/pastry bakery (mostly order/caterer business at 180 27th St); not a restaurant"
+ },
+ {
+  "id": "4d4381fb-9fa9-4d36-ab78-c0c7b57c5d72",
+  "name": "Greenfresh Kosher Supermarket",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://patch.com/new-york/bed-stuy/new-kosher-supermarket-debuts",
+    "says": "Green Fresh Kosher Supermarket opens at 527 DeKalb Ave (Bedford/Skillman); no certifier named",
+    "date": "2011-11-08"
+   },
+   {
+    "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+    "says": "Only 'Greenfresh Supermarket Inc.' in the registry is in Monticello NY, not Brooklyn",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Pin is close to 527 DeKalb Ave, but the only source is a 2011 opening article; no certifier and no sign it's still open"
+ },
+ {
+  "id": "c803493f-4f1b-4698-a029-5b53e33f8a1b",
+  "name": "Strawberry Blonde Bakery",
+  "verdict": "kosher_shop",
+  "hechsher": "OVH (Ottawa Vaad HaKashrut)",
+  "food_types": [
+   "bakery"
+  ],
+  "evidence": [
+   {
+    "url": "https://ovhkosher.ca/ottawa-vaad-hakashrut-commercial/ovh-kosher-establishment-guide",
+    "says": "OVH Kosher Establishment Guide lists 'Strawberry Blonde Bakery' under Eateries (no address; linked PDF titled 2024)",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://store.strawberryblondebakery.com/",
+    "says": "'Absolutely everything we do is vegan, gluten-free, nut free, and kosher!' ... 'Our Kanata location is closed' - Westboro is the remaining store; page (c) 2026",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://613today.ca/places/strawberry-blonde-bakery",
+    "says": "Westboro address 111 Richmond Road, Ottawa K1Z 6V9; '100% vegan, gluten-free, nut-free, and kosher'",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://ottawajewishbulletin.com/jewish-ottawa/strawberry-blonde-bakery-is-now-kosher",
+    "says": "2019: bakery became OVH-certified at Westboro and Kanata",
+    "date": "2019-11"
+   }
+  ],
+  "notes": "Westboro (111 Richmond Rd) store is the open location and is on OVH's establishment guide; own site says kosher in 2026"
+ },
+ {
+  "id": "bf8f406b-30a1-4e55-a771-74403b70a87c",
+  "name": "Omnitsky Delicatessen",
+  "verdict": "kosher_shop",
+  "hechsher": "BC Kosher (Kosher Check)",
+  "food_types": [
+   "deli",
+   "butcher",
+   "grocery",
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.bckosher.org/consumer/foodservices.html",
+    "says": "BC Kosher Retail & Foodservice list: 'Omnitsky Kosher B.C (Meat and Pareve, not Pas Yisroel) 3435 Fraser street, Vancouver, BC Tel: (604) 321-1818'",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://omnitskykosher.com/",
+    "says": "Kosher store, deli and restaurant at 3435 Fraser Street, hours listed, 'Rosh Hashanah Catering 2026'",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.jewishindependent.ca/omnitskys-new-place/",
+    "says": "Omnitsky Kosher moved from Oak St to Fraser St and recently reopened; kosher butcher and deli",
+    "date": "2025-07-11"
+   }
+  ],
+  "notes": "On BC Kosher's list at 3435 Fraser St; own site active in 2026 (the 'Reuben's Deli' rebrand news concerns the same team/site)"
+ },
+ {
+  "id": "d0e324fc-487c-4cfd-9b01-79cf0cdff172",
+  "name": "Lulu's",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "restaurant",
+   "caterer"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.orbkosher.com/category/restaurants/",
+    "says": "Not on ORB's restaurant, caterer or market lists (no 'Lulu' or '11379 Palmetto')",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://phoenix.aws.mapquest.com/us/florida/lulus-kosher-grill-catering-712846895",
+    "says": "Lulu's Kosher Grill & Catering, 11379 W Palmetto Park Rd Ste G, (561) 717-4765; Yelp-sourced reviews about 1-2 years old; no supervision named",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE67013-lulus_kosher_grill_catering-Reviews-boca_raton_florida.html",
+    "says": "old directory: supervision 'Sephardic Kosher Supervision', meat and parve, not glatt",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://forkgrade.com/florida/lulus-kosher-deli-boca-raton/",
+    "says": "(search snippet; page failed to load) health inspection 2025-10-17 for Lulu's Kosher Deli at this address",
+    "date": "2025-10-17"
+   }
+  ],
+  "notes": "Apparently operating into late 2025, but no current certifier list or own page names its hechsher; ORB does not list it"
+ },
+ {
+  "id": "7feb6ff4-c52f-4eb0-858e-2fc0376698a9",
+  "name": "Strawberry Blonde Bakery",
+  "verdict": "closed",
+  "hechsher": "OVH (Ottawa Vaad HaKashrut)",
+  "food_types": [
+   "bakery"
+  ],
+  "evidence": [
+   {
+    "url": "https://store.strawberryblondebakery.com/",
+    "says": "'*Please note that our Kanata location is closed. ... unable to offer latkes or doughnuts at this time due to the closure of our Kanata location.'",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://613today.ca/places/strawberry-blonde-bakery",
+    "says": "older listing: Kanata at 767 Silver Seven Rd Unit 17",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Owner's site says the Kanata (767 Silver Seven Rd) location is closed"
+ }
+]

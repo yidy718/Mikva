@@ -1,0 +1,1152 @@
+[
+ {
+  "id": "10506a2a-5cbb-4104-8620-98d7430d00b6",
+  "name": "Baja",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [
+   "cafe"
+  ],
+  "evidence": [
+   {
+    "url": "https://warszawa.jewish.org.pl/en/kosher",
+    "says": "Warsaw Jewish Community kosher list (supervised by Chief Rabbi Schudrich): Jewish Canteen, Bekef, Kosher Shop Twarda 6, Boker Tow, Kosher Delight - no Baja / Solec 85",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/9620817117",
+    "says": "OSM tags Baja as diet:vegan=only, vegetarian=only AND halal=only AND kosher=only (all diets 'only' at once)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Vegan cafe at Solec 85 mis-tagged with every diet; not on the Warsaw community kosher list"
+ },
+ {
+  "id": "3adb4591-834a-4eb8-a12c-e3a3d74ff0c8",
+  "name": "Kosher cafe, Uschod",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [
+   "cafe"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.openstreetmap.org/node/2331612121",
+    "says": "Unnamed cafe tagged diet:vegan=only, vegetarian=only and kosher=only by user khl35861omeiecom (2023-09-25), who tagged nearby takeaways the same way",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Unnamed cafe in a Minsk housing estate; contradictory blanket diet tags, no Jewish/kosher business known there"
+ },
+ {
+  "id": "ff1ef37e-8ee8-4309-9f70-a4ff573dcc65",
+  "name": "Ierusalim",
+  "verdict": "kosher_shop",
+  "hechsher": "Kashrut Department of the Chief Rabbinate of Russia (Bolshaya Bronnaya Chabad synagogue)",
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://kosher.ru/restaurants/moskva",
+    "says": "Chief Rabbinate kashrut dept list of Moscow kosher restaurants: 'Ресторан «Иерусалим» ... на крыше синагоги на Большой Бронной ... ул. Большая Бронная, д. 6 стр 3'",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://bronnaya.ru/",
+    "says": "Bronnaya synagogue site (dated 3 Dec 2026) lists 'Ресторан Иерусалим' among its services",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Kosher meat restaurant on the roof of the Bolshaya Bronnaya synagogue (not the Choral synagogue); open, Sat closed"
+ },
+ {
+  "id": "4e0a9010-6834-4564-bc0d-0cdc9b6ac9e5",
+  "name": "La Boucherie Gourmet",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "butcher"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.openstreetmap.org/node/3140383559",
+    "says": "Only name + shop=butcher, source=survey; no address, phone or site",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.consistoire.org/getJson?f=_commerce",
+    "says": "Not in the Consistoire / Beth Din de Paris list of commerces (nearest listed: Chlew, Charles Traiteur)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "No web trace of a 'La Boucherie Gourmet' in Saint-Mandé; web search budget ran out before more checks"
+ },
+ {
+  "id": "9a06a3f0-7764-4987-becc-12c09d80958f",
+  "name": "Ришон",
+  "verdict": "kosher_shop",
+  "hechsher": "Kashrut Department of the Chief Rabbinate of Russia",
+  "food_types": [
+   "cafe"
+  ],
+  "evidence": [
+   {
+    "url": "https://kosher.ru/restaurants/moskva",
+    "says": "Kashrut dept list: 'Кафе «Ришон» в Еврейском музее ... первое в Москве кафе с кошерным меню ... ул. Образцова д.11 стр.1А'",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.jewish-museum.ru/cafe/",
+    "says": "Jewish Museum & Tolerance Center page 'Кафе РИШОН' with current menus and December 2026 notices",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Cafe in the Jewish Museum, Obraztsova 11 (matches pin); dairy/vegetarian Middle-Eastern menu"
+ },
+ {
+  "id": "ff5ba217-b5e1-4298-9dd2-a1e4f410a900",
+  "name": "Taim Café Dorotheergasse",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [
+   "cafe"
+  ],
+  "evidence": [
+   {
+    "url": "https://jmw.at/en/visit",
+    "says": "Jewish Museum Vienna: 'Taïm Café, the expansion of the popular Israeli street food stand from Schottentor' - hummus, falafel, babka; no kosher supervision mentioned",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://taim.at/",
+    "says": "Taïm's own site (© 2026) describes Middle Eastern street food; no kashrut/hechsher anywhere",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Israeli-style vegetarian museum cafe without kosher supervision"
+ },
+ {
+  "id": "0287afa4-cb40-4169-bf53-463532152728",
+  "name": "Chez David",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.sluurpy.fr/paris/restaurant/2119206/chez-david",
+    "says": "Chez David, 7 rue de Montyon 75009, tel +33 1 40 22 61 05 (same as OSM), 'Israélienne', couscous; hours: Friday closed, Saturday 11:45-15:30 open",
+    "date": "updated 2025-06-05"
+   },
+   {
+    "url": "https://www.consistoire.org/getJson?f=_commerce",
+    "says": "Not in the Consistoire/BDP list (nearby listed: Rosetta, Douieb on rue Geoffroy-Marie)",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "http://www.chez-david.com",
+    "says": "Own site is a dead Wix domain (404)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Tunisian/Israeli-style restaurant open Saturday lunch, no certifier anywhere: kosher-style, not supervised"
+ },
+ {
+  "id": "217f3caf-1b8b-4ba0-80e0-8eb4184f9e44",
+  "name": "A.Szyc & J. Lipka",
+  "verdict": "kosher_shop",
+  "hechsher": "Chief Rabbi of Poland (Rabbi Michael Schudrich) / Jewish Community of Warsaw",
+  "food_types": [
+   "grocery",
+   "deli"
+  ],
+  "evidence": [
+   {
+    "url": "https://warszawa.jewish.org.pl/en/kosher",
+    "says": "Community kosher list: 'Kosher Shop, ul. Twarda 6, 10:00-18:00 ... Phone +48 602 466 554' (same phone as OSM)",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "http://kosher.com.pl/",
+    "says": "Shop 'KOSHER' in the Nozyk Synagogue basement, Twarda 6: 'Ogólny nadzór nad sklepem sprawuje Michael Schudrich Naczelny Rabin Polski'",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "The kosher shop in the Nozyk synagogue; listed by the Warsaw Jewish Community"
+ },
+ {
+  "id": "b5e67e95-bf50-43ef-b401-2740fff7ceec",
+  "name": "Au Club Market",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.openstreetmap.org/node/5267759676",
+    "says": "Only name + shop=convenience, added 2017, never updated",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.consistoire.org/getJson?f=_commerce",
+    "says": "Not in the Consistoire/BDP list for Levallois (which lists K Market, Bekef, La Belle Kote, Maison Berdah etc.)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "No web evidence found; possibly closed or renamed"
+ },
+ {
+  "id": "0b3fb474-1277-4b5a-a216-8f12f9913f3d",
+  "name": "Golden Pizza",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "pizza",
+   "takeout"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.sluurpy.fr/vincennes/restaurant/9258327/golden-pizza",
+    "says": "Golden Pizza, 28 rue des Laitières Vincennes, tel +33 1 46 82 26 26 (same as OSM); Google reviews include one calling it a 'pizza en casher'",
+    "date": "updated 2025-06-05"
+   },
+   {
+    "url": "https://www.consistoire.org/getJson?f=_commerce",
+    "says": "Not in the Consistoire/BDP list",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "http://www.goldenpizzavincennes.fr",
+    "says": "Own site does not resolve",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Seems to be a kosher dairy pizzeria (directories say Chabad supervision) but no current certifier source found"
+ },
+ {
+  "id": "ca842f94-4029-4abc-91ee-a54a6b4134de",
+  "name": "Arni's",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.openstreetmap.org/node/6414810204",
+    "says": "Arni's: cuisine=italian, diet:vegetarian=yes, panoramax photo 2025-05",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.consistoire.org/getJson?f=_commerce",
+    "says": "Not in the Consistoire/BDP list (nearest listed: Bozen, 29 rue de Paris)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "No web page found for an Arni's in Vincennes; kosher status unconfirmed"
+ },
+ {
+  "id": "3839fd01-4d98-42cb-ad74-ed81fc62bf63",
+  "name": "Boucherie Henry",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "butcher"
+  ],
+  "evidence": [
+   {
+    "url": "https://boucherie-henry-casher.eatbu.com",
+    "says": "Own (template) site 'Boucherie Henry Casher', 12 av. Maréchal Joffre, 06160 Antibes, tel +33 4 92 96 90 67, closed Saturday, 'kosher creations' - no certifier named",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://acceslibre.beta.gouv.fr/app/06-antibes/a/boucherie/erp/boucherie-henry/",
+    "says": "Government accessibility listing, butcher at that address, last modified 30/06/2026",
+    "date": "2026-06-30"
+   },
+   {
+    "url": "https://www.consistoire.org/getJson?f=_commerce",
+    "says": "Not in the Consistoire list (nearby listed: Berbeche Azur, Epicerie LiLi Cash, Le Lev's)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Active kosher-named butcher (new company JONO, 2024) but no certifier found; directories claim Rabbinat d'Antibes"
+ },
+ {
+  "id": "a9f2d421-656d-4164-b661-e8dfc3265cac",
+  "name": "FB Espace Casher",
+  "verdict": "kosher_shop",
+  "hechsher": "Consistoire israélite du Bas-Rhin (Beth Din de Strasbourg)",
+  "food_types": [
+   "grocery",
+   "butcher"
+  ],
+  "evidence": [
+   {
+    "url": "https://cibr.fr/cacherout/ou-manger-cacher",
+    "says": "Consistoire du Bas-Rhin 'Où manger cacher': 'espace casher - Épicerie · Boucherie - Adresse 2: 20 rue Sellenick, 03 88 36 75 01'",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.consistoire.org/getJson?f=_commerce",
+    "says": "Consistoire list: 'KADIMAH BUCHINGER, 20 rue Sellénick, 67000 Strasbourg, Boucherie, 03 88 36 75 01'",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Kosher grocery/butcher listed by the Strasbourg consistoire; company FB ESPACE CASHER active"
+ },
+ {
+  "id": "0d2f1e06-decd-467d-86c3-790536aaf0a4",
+  "name": "Berbeche",
+  "verdict": "kosher_shop",
+  "hechsher": "Beth Din Chaaré Chalom Vehatsedek",
+  "food_types": [
+   "butcher"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.berbecheparis.com/",
+    "says": "Own site (© 2026): 'Toute notre viande ... sous la stricte surveillance du Beth-Din Cha'are Hashalom Vehatsedek ... notre Boucherie-Restaurant située à Paris 12ème, Chez Victor Berbeche, 53 avenue du Docteur Arnold Netter'",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://chezvictorberbeche.com/",
+    "says": "Redirects to berbecheparis.com (OSM website)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Kosher butcher with online shop and delivery, active 2026"
+ },
+ {
+  "id": "82c9580f-5382-4b07-a947-fe8828323312",
+  "name": "Chez Victor",
+  "verdict": "kosher_shop",
+  "hechsher": "Beth Din Chaaré Chalom Vehatsedek",
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.berbecheparis.com/",
+    "says": "Own site (© 2026): 'Chez Victor Berbeche, 53 avenue du Docteur Arnold Netter - Paris 12ème, Dimanche-Jeudi 8h-23h, Vendredi 8h-15h'; meat under Beth-Din Cha'are Hashalom Vehatsedek",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Butcher-restaurant, same premises as Berbeche"
+ },
+ {
+  "id": "24060a1d-e89c-4d40-b02a-b4e776caf774",
+  "name": "Kosher takeout, Uschod",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [
+   "takeout"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.openstreetmap.org/node/8018229166",
+    "says": "Unnamed burger/shawarma takeaway, tagged kosher=only by the same mapper as neighbouring halal/vegan-only stalls (2023-09-25)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Ordinary burger/shawarma kiosk in Minsk; mis-tag"
+ },
+ {
+  "id": "1e157d86-6f6c-4637-b194-da0e6244cacd",
+  "name": "Pizzeria Casher",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "pizza"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.openstreetmap.org/node/9025186017",
+    "says": "'Pizzeria Casher', rue Proudhon, no number/phone/site, added 2021, never updated",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.consistoire.org/getJson?f=_commerce",
+    "says": "Consistoire list has, 36 m away: 'TRAITEUR ET RESTAURANT PLACE DES FÊTES, 45 rue Proudhon, Montpellier' and 'COOPÉRATIVE / ÉPICERIE CASHER, 45 rue Proudhon'",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Probably the listed kosher restaurant/traiteur at 45 rue Proudhon, but no pizzeria of that name found; suggest replacing with the consistoire entry"
+ },
+ {
+  "id": "33b01c58-0b00-4602-b4ab-88fa47943e42",
+  "name": "Hamakom",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.openstreetmap.org/node/9805587429",
+    "says": "Hamakom, operator Ishay Scarcelli, Shabbat-closed hours, site hamakom.online",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.hamakom.online/",
+    "says": "Domain no longer exists (NXDOMAIN); hamakom.be now redirects to an Uber Eats order.store page",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Seems to trade online via Uber, but no certifier found"
+ },
+ {
+  "id": "a7d15b1d-fbbd-44e6-aafa-d79be5fe14c2",
+  "name": "Reichs",
+  "verdict": "kosher_shop",
+  "hechsher": "KLBD (and Kedassia)",
+  "food_types": [
+   "deli",
+   "caterer",
+   "takeout"
+  ],
+  "evidence": [
+   {
+    "url": "https://kosher.org.uk/kosher-places/caterers-party-food/",
+    "says": "KLBD guide lists 'Reich Caterers, 020 8459 2587, www.reichs.co.uk'",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "http://www.reichs.co.uk/contact-us",
+    "says": "'Delicatessen & banqueting hall, 9-10 Princes Parade, Golders Green Road, NW11 9PS' with opening times; accreditation page lists Kedassia and London Beth Din licences",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Reich's deli/takeaway of the KLBD-licensed caterer; matches the Princes Parade pin"
+ },
+ {
+  "id": "062801af-4729-466c-8ac1-d682ca779737",
+  "name": "Kosher takeout, Uschod",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [
+   "takeout"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.openstreetmap.org/node/10711804828",
+    "says": "Unnamed takeaway tagged diet:halal=only AND kosher=only by the same mapper (2023-09-25)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Halal-only kiosk also tagged kosher=only; mis-tag"
+ },
+ {
+  "id": "27cdcb5d-8eeb-4390-b924-0a38f66c2452",
+  "name": "Damyel",
+  "verdict": "kosher_shop",
+  "hechsher": "Rav Rottenberg (Adath Yereim / 'Grand Rabbinat Orthodoxe de Paris')",
+  "food_types": [
+   "bakery"
+  ],
+  "evidence": [
+   {
+    "url": "https://damyel.com/boutiques/",
+    "says": "Own site lists boutique 'VOLTAIRE, 229 BD VOLTAIRE, 75011 Paris, T. 01 43 56 79 20', Sun-Thu hours, Sat closed",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://damyel.com/kosher-vegan/",
+    "says": "'tous nos produits sont certifiés Casher Parve sous la supervision du Rav Rottenberg, Grand Rabbinat Orthodoxe de Paris' (© 2026)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Kosher parve vegan chocolatier/patisserie branch"
+ },
+ {
+  "id": "ea9cc726-c864-45db-91d0-dc9b39c7e01b",
+  "name": "André Krief",
+  "verdict": "kosher_shop",
+  "hechsher": "Beth Din de Paris",
+  "food_types": [
+   "butcher"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.andrekrief.fr/wp-admin/admin-ajax.php?action=store_search&lat=48.8741&lng=2.3460&max_results=50&search_radius=50",
+    "says": "André Krief store locator: 'Richer | 20-22 Rue Richer 75009 Paris' at 48.874031, 2.345998 (pin is 0 m away)",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.andrekrief.fr/",
+    "says": "'André KRIEF, la signature Kasher ... Nos produits sont certifiés Kasher sous le contrôle de Beth Din de Paris'",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "André Krief self-service kosher butcher, Richer branch (pin had no address)"
+ },
+ {
+  "id": "db9c4625-cb31-403f-8471-6a957ce61e50",
+  "name": "Gross Butcher",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "butcher"
+  ],
+  "evidence": [
+   {
+    "url": "https://api.ratings.food.gov.uk/Establishments?address=NW11%209NN",
+    "says": "FSA hygiene register: 'Gross Meat & Poultry, Russell Parade, Golders Green Road NW11 9NN', inspected 2025-11-17",
+    "date": "2025-11-17"
+   },
+   {
+    "url": "https://www.thejc.com/news/shoppers-win-as-new-kosher-butcher-opens-ja5vzofu",
+    "says": "JC (undated, older) says the glatt butcher Gross is licensed by Kedassia; page now rate-limited",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Open and well known as Kedassia glatt butcher, but no current Kedassia list online (kedassia.co.uk parked)"
+ },
+ {
+  "id": "348f28f5-cbeb-42f0-8935-b9e4eb7047b9",
+  "name": "Amors",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "deli",
+   "takeout"
+  ],
+  "evidence": [
+   {
+    "url": "https://api.ratings.food.gov.uk/Establishments?address=NW11%209NN",
+    "says": "FSA: 'Amors Take Away, Russell Parade, Golders Green Road NW11 9NN', takeaway, inspected 2025-11-20",
+    "date": "2025-11-20"
+   },
+   {
+    "url": "https://kosher.org.uk/kosher-places/delis-shops-pop-ups/",
+    "says": "Not in the KLBD guide (directories say Kedassia, which has no online list)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Open heimish takeaway; certifier not confirmed from a primary source"
+ },
+ {
+  "id": "fd7b8009-b197-4273-b0b4-c6575945098d",
+  "name": "Beth Hamidrach Cacherout",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://codedelacacherout.com/nous_contacter-7.html",
+    "says": "'Beth Hamidrach La Cacherout | Institut Cacherout | Directeur Rav Menahem ENGELBERG | Siège 110 rue de Montreuil - 75011 Paris' (© 2009-2026)",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/11114721156",
+    "says": "OSM: restaurant, Su-Th 12:30-14:30, vegetarian, checked 2025-05-18",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Address is a kashrut-training institute; no public restaurant or its certifier shown on the web"
+ },
+ {
+  "id": "c9d7d574-9f40-4a2e-aa88-38dc671572da",
+  "name": "Mahnaz",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [
+   "takeout"
+  ],
+  "evidence": [
+   {
+    "url": "https://jg-ffm.de/tipps-tools/koscher-essen",
+    "says": "Frankfurt Jewish Community 'Koscher essen' list (Sohar's, NANA Catering etc.) has no Mahnaz",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/11253661838",
+    "says": "OSM: Persian fast food, diet:halal=only, gluten_free=only, Mo-Sa 11-20 (open Saturday)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Persian halal eatery open on Shabbat; not a kosher business"
+ },
+ {
+  "id": "a5e55bf4-c25e-4c31-9cea-aa8501961ad0",
+  "name": "Premium Kosher",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://acceslibre.beta.gouv.fr/app/06-cannes/a/boucherie/erp/premium-kosher-epicerie-cacher/",
+    "says": "'Premium Kosher - épicerie cacher', 18 Boulevard de Lorraine 06400 Cannes, butcher/meat trade, website premium-kosher.business.site (dead Google Sites)",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.consistoire.org/getJson?f=_commerce",
+    "says": "Not in the Consistoire list for Cannes (lists Epicerie Bekef, Cannes Cacher)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Exists in a government listing, but no certifier and no recent activity found"
+ },
+ {
+  "id": "221a3cc7-5fd0-4556-996f-3461dc3cda5d",
+  "name": "Ashis",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "takeout"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.instagram.com/ashis.budapest/",
+    "says": "Instagram profile 'Ashis' Kosher restaurant in Budapest', 644 followers, 27 posts",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/11265571018",
+    "says": "OSM: Israeli fast food, check_date 2025-06-25",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Self-described kosher Israeli eatery; no certifier (EMIH/MAOIH) found"
+ },
+ {
+  "id": "2ab7da7a-2dcb-4d52-af62-8467812cf821",
+  "name": "Met Su Yan",
+  "verdict": "closed",
+  "hechsher": null,
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.metsuyan.co.uk/",
+    "says": "'After 18 great years ... Met Su Yan Edgware has now closed.'",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Edgware branch closed per its own site (Golders Green branch at 134 GGR is separate)"
+ },
+ {
+  "id": "b382746b-048d-4d5c-a683-e80fde45f34f",
+  "name": "Bagel",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "cafe"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.openstreetmap.org/node/11470173752",
+    "says": "Only 'Bagel', amenity=cafe, diet:kosher=only (2023-12-30); pin is at the Moscow Choral Synagogue, Bolshoy Spasoglinishchevsky",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://kosher.ru/restaurants/moskva",
+    "says": "Not in the Chief Rabbinate kashrut dept list of Moscow kosher restaurants",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Probably a cafe inside the Choral Synagogue (KEROOR); no web page found to confirm name, supervision or that it still runs"
+ },
+ {
+  "id": "47150bf3-cffd-460d-b5ff-2e0ca506c308",
+  "name": "Fein und Dein",
+  "verdict": "closed",
+  "hechsher": null,
+  "food_types": [
+   "deli"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.feinunddeinfeinkost.ch/",
+    "says": "'unser Restaurant und Take Away \"Hummus Tel Aviv\" sind aus gesundheitlichen Gründen seit 13.6.2025 geschlossen' - only the webshop continues; no kosher supervision mentioned",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Israeli deli/take-away closed since 13 June 2025"
+ },
+ {
+  "id": "7182e7ba-780d-40a5-a94f-4cb1910b2767",
+  "name": "Kosherie",
+  "verdict": "closed",
+  "hechsher": null,
+  "food_types": [
+   "grocery",
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://api.ratings.food.gov.uk/Establishments/1297282",
+    "says": "The Kosherie's FSA hygiene record (FHRS 1297282) no longer exists; SS0 7LP register shows other businesses only",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/11945797738",
+    "says": "OSM mapper re-tagged Kosherie as disused:shop=supermarket, check_date 2025-12-08",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Westcliff kosher shop/cafe gone; local kosher shop is now the SWHC shul shop / Blueberry Kosher Shop"
+ },
+ {
+  "id": "1a6c86ca-3be5-4ada-acc6-1e37e760704d",
+  "name": "Kosher Land",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.kosherdelibudapest.hu",
+    "says": "Own site now returns 404 (server file dated Aug 2024)",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.facebook.com/kosherdelibudapest",
+    "says": "Facebook 'Kosher Land Budapest - Kosher Restaurant', 2,997 followers",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Exists on Facebook, but no certifier or 2025-26 activity confirmed"
+ },
+ {
+  "id": "2310d07a-272c-4782-8f57-3f51d4f36db3",
+  "name": "Kosher Land",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.kosherdelibudapest.hu",
+    "says": "Own site now returns 404 (server file dated Aug 2024)",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.facebook.com/kosherdelibudapest",
+    "says": "Facebook 'Kosher Land Budapest - Kosher Restaurant', 2,997 followers",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Shop part of Kosher Land; same status as the restaurant pin"
+ },
+ {
+  "id": "679695ae-03da-47f4-bff1-fd985fa75ce5",
+  "name": "Damyel",
+  "verdict": "kosher_shop",
+  "hechsher": "Rav Rottenberg (Adath Yereim / 'Grand Rabbinat Orthodoxe de Paris')",
+  "food_types": [
+   "bakery"
+  ],
+  "evidence": [
+   {
+    "url": "https://damyel.com/boutiques/",
+    "says": "Own site lists boutique 'WAGRAM, 87 Av. de Wagram, 75017 Paris, T. 01 40 54 84 07'",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://damyel.com/kosher-vegan/",
+    "says": "'certifiés Casher Parve sous la supervision du Rav Rottenberg' (© 2026)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Kosher parve vegan chocolatier branch"
+ },
+ {
+  "id": "233d0a66-47b0-40cb-9433-b42cdccabc70",
+  "name": "Silvermans",
+  "verdict": "kosher_shop",
+  "hechsher": "London Board of Shechita (Shechita UK)",
+  "food_types": [
+   "butcher"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.shechita.org/licensees",
+    "says": "Licensees: 'Silvermans - Radlett: 257 Watling Street, Radlett, Herts, WD7 7LA, 01923 853 700'",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://api.ratings.food.gov.uk/Establishments?address=WD7",
+    "says": "FSA: 'Silvermans, Lewco-Pak Ltd, 257 Watling Street WD7 7LA', inspected 2026-10-29",
+    "date": "2026-10-29"
+   }
+  ],
+  "notes": "Licensed kosher butcher, recently inspected"
+ },
+ {
+  "id": "93cf7989-7814-4b43-9ae1-7b7778b33cfa",
+  "name": "K Shop",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://recherche-entreprises.api.gouv.fr/search?q=800423998",
+    "says": "SIRET 80042399800015 = company 'K SHOP', NAF 47.11C (superette), active, created 2014",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.consistoire.org/getJson?f=_commerce",
+    "says": "Not in the Consistoire/BDP list for Charenton",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Active superette; kosher certifier not found"
+ },
+ {
+  "id": "50e76cc8-2a7a-4acd-b700-499706319997",
+  "name": "Sulam's",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://api.ratings.food.gov.uk/Establishments?address=NW11%208HR",
+    "says": "FSA register for 121 Golders Green Road shows 'FOOD MARKET LTD' (inspected 2024-11-04); no 'Sulam's'",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://kosher.org.uk/kosher-places/delis-shops-pop-ups/",
+    "says": "Not in the KLBD shops list",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Pin added 2026-07; no web trace of Sulam's or its supervision"
+ },
+ {
+  "id": "e4d8507d-0908-48c9-ab99-e1285655d028",
+  "name": "TA Market",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://recherche-entreprises.api.gouv.fr/search?q=982926123",
+    "says": "SIRET 98292612300018 = 'T.A MARKET', NAF 47.11B, active, created 2024-01-01",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.consistoire.org/getJson?f=_commerce",
+    "says": "Not in the Consistoire/BDP list",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Active shop since 2024; nothing on the web about its kashrut"
+ },
+ {
+  "id": "cd2fa443-ceb4-4100-bbd9-b988101dd2e4",
+  "name": "Damyel",
+  "verdict": "kosher_shop",
+  "hechsher": "Rav Rottenberg (Adath Yereim / 'Grand Rabbinat Orthodoxe de Paris')",
+  "food_types": [
+   "bakery"
+  ],
+  "evidence": [
+   {
+    "url": "https://damyel.com/boutiques/",
+    "says": "Own site lists boutique 'POINCARÉ, 33 Av. Raymond Poincaré, 75016 Paris, T. 01 47 27 60 69'",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://damyel.com/kosher-vegan/",
+    "says": "'certifiés Casher Parve sous la supervision du Rav Rottenberg' (© 2026)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Kosher parve vegan chocolatier branch (also the company's main phone)"
+ },
+ {
+  "id": "32df43bb-4a53-4939-929d-e9c84d746824",
+  "name": "Koltouv Market",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://recherche-entreprises.api.gouv.fr/search?q=822224598",
+    "says": "SIRET 82222459800018 = 'KOL TOUV', NAF 47.11B, active, created 2016",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/13977700343",
+    "says": "32 rue des Cordelières, Mo-Th 08-19:30, Fr 08-15, Su 09-13 (Shabbat-closed pattern)",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.consistoire.org/getJson?f=_commerce",
+    "says": "Not in the Consistoire/BDP list",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Likely a kosher superette (Hebrew name, Shabbat hours) but certifier not found"
+ },
+ {
+  "id": "00325d73-42a7-4ff3-a65a-1592e15bc0e1",
+  "name": "Olam Grillades du lac",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "takeout"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.openstreetmap.org/node/14334055723",
+    "says": "Only name + amenity=fast_food, added 2026-10-30",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.consistoire.org/getJson?f=_commerce",
+    "says": "Not in the Consistoire/BDP list",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "New pin with no address; no web trace found (search budget exhausted)"
+ },
+ {
+  "id": "85a0f009-09c5-48a5-bd36-36f3749d62e6",
+  "name": "Kosher restaurant, Мінск",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.openstreetmap.org/node/14004259146",
+    "says": "Nikiforova 2, Minsk is 'Евроопт Market', operator ООО «Евроторг» (Euroopt supermarket chain)",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://evroopt.by/",
+    "says": "Euroopt is a mass-market Belarusian supermarket chain",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Building of a Euroopt chain supermarket (tagged halal=only and kosher=only); not a kosher restaurant"
+ },
+ {
+  "id": "55ca8088-709e-4cf9-bc70-f98eb0ca81bb",
+  "name": "DARNA",
+  "verdict": "closed",
+  "hechsher": null,
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://api.ratings.food.gov.uk/Establishments?address=NW11%208HB",
+    "says": "FSA register: 96 Golders Green Road NW11 8HB is now 'Pukush', inspected 2026-10-10",
+    "date": "2026-10-10"
+   },
+   {
+    "url": "https://www.darna.london/",
+    "says": "Darna's own site returns 404",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/115478898",
+    "says": "OSM already re-tagged DARNA as disused:amenity=restaurant (2025-08-08)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Darna (KF-supervised Moroccan grill) replaced by Pukush at 96 Golders Green Road"
+ },
+ {
+  "id": "859b6913-23b8-48cc-9a4b-0ff226b31606",
+  "name": "Grocery, Korolev Stan",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.openstreetmap.org/way/820882444",
+    "says": "Unnamed convenience store, opening 08:00-20:50 daily, tagged diet:halal=only and kosher=only",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Generic village convenience store near Minsk; contradictory halal+kosher 'only' tags"
+ },
+ {
+  "id": "09a5a83d-cc94-4f41-a074-83b3972615c9",
+  "name": "7/40",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.facebook.com/7_40_baku_kosher-1994109920892887/",
+    "says": "Facebook page '7_40_baku_kosher', Kosher Restaurant, 558 followers, 185 check-ins",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/6793965239",
+    "says": "OSM: 25 Səməd Vurğun küçəsi, edited 2026-06-20",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Calls itself kosher on Facebook; certifier and current status not found"
+ },
+ {
+  "id": "8d5738a8-9888-487c-902e-44aa7a637812",
+  "name": "Dufrapé",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [
+   "cafe"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.openstreetmap.org/node/4482106092",
+    "says": "Dufrapé, Cusco: tagged diet:halal=only plus kosher=only, opening Mo-Sa (open Saturday)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Ordinary Cusco cafe with contradictory halal+kosher 'only' tags"
+ },
+ {
+  "id": "cfd32c8e-77b4-47b9-8651-b06682f5e6d1",
+  "name": "Súper Kosher",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.openstreetmap.org/node/7137271371",
+    "says": "Only name 'Súper Kosher' + shop=convenience (2022)",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.kosher.org.ar/",
+    "says": "Ajdut Kosher (main BA certifier) site is JavaScript-only; could not read its list",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Name only; certifier list unreadable and web search budget ran out"
+ },
+ {
+  "id": "afc05e7f-3f3c-47a4-986e-c7ebd7554aaa",
+  "name": "Tu Tienda de Barrio",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.openstreetmap.org/node/7499255941",
+    "says": "Neighbourhood shop in Ciudad Satélite (El Alto), tagged diet:halal=no + kosher=only by the mapper who tagged all nearby corner shops",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Bolivian corner shop; mis-tag"
+ },
+ {
+  "id": "3863b82e-9063-4de2-b4d8-89ac7020c35e",
+  "name": "Tienda de Variedades",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.openstreetmap.org/node/7554021342",
+    "says": "'Tienda de Variedades', Ciudad Satélite (El Alto), generic corner shop, same mapper/tag pattern",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Bolivian corner shop; mis-tag"
+ },
+ {
+  "id": "f4329d2e-3994-4ff6-98de-7b46067db8a6",
+  "name": "McDonald's",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "takeout"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.openstreetmap.org/node/11776420392",
+    "says": "McDonald's branch=Kosher, level 2 (Abasto Shopping food court), edited 2025-11-29",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "The well-known kosher McDonald's in Abasto mall; could not confirm current certification (search budget exhausted)"
+ },
+ {
+  "id": "2ed6f8ac-894d-42a2-99b3-39b474c2ebb8",
+  "name": "Mosaic Restaurant",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.openstreetmap.org/node/13720608970",
+    "says": "Hotel food court in Hurghada tagged diet:halal=only, vegan=only, vegetarian=only and kosher=only at once (breakfast/lunch/dinner buffet hours)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Resort buffet with blanket diet tags; no kosher hotel kitchen in Hurghada"
+ },
+ {
+  "id": "65d8e52b-3b37-4309-a167-dd50f6a23489",
+  "name": "Turquoise Restaurant",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.openstreetmap.org/node/13720630528",
+    "says": "Same hotel, same blanket halal/vegan/vegetarian/kosher 'only' tags as Mosaic Restaurant",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Resort buffet with blanket diet tags; mis-tag"
+ },
+ {
+  "id": "23fca551-51fc-4afd-9f6f-9ae837fa559c",
+  "name": "Panadería",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "bakery"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.openstreetmap.org/node/14165016533",
+    "says": "Unnamed 'Panadería' shop=bakery, pastry=yes, kosher=only (2026-09-09)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Generic bakery pin; no evidence either way"
+ }
+]

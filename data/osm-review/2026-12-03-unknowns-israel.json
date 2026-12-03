@@ -1,0 +1,815 @@
+[
+ {
+  "id": "88a96610-5c9a-40ea-94d9-095834e8949e",
+  "name": "Pizza BaRibua",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "pizza"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.facebook.com/pizabaribua1",
+    "says": "Facebook page titled 'פיצה בריבוע | Karmi'el' exists; no kashrut text or post dates readable",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.b144.co.il/%D7%A4%D7%99%D7%A6%D7%A8%D7%99%D7%95%D7%AA/%D7%9B%D7%A8%D7%9E%D7%99%D7%90%D7%9C/",
+    "says": "B144 list of Karmiel pizzerias does not include פיצה בריבוע",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.d.co.il/41018530/39460/",
+    "says": "Only d.co.il listing for 'פיצה בריבוע' is a different business at Golomb 1, Netanya (Shabbat-observant, no kashrut named), not Karmiel",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Karmiel FB page exists, but no certifier and nothing showing it open in 2025-26; Netanya/Petah Tikva 'Pizza Baribua' is a different chain"
+ },
+ {
+  "id": "eb2bf61c-6ba1-4b85-acf2-5fa19f4e2d85",
+  "name": "Kosher deli, Shoham",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "deli"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.b144.co.il/%D7%9E%D7%A2%D7%93%D7%A0%D7%99%D7%95%D7%AA/%D7%9E%D7%A8%D7%9B%D7%96-%D7%A9%D7%95%D7%94%D7%9D/",
+    "says": "No deli named גיטא in the B144 central Shoham deli listing",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "OSM name 'גיטא' (level -1); 5 searches in Hebrew and English found no business by that name in Shoham"
+ },
+ {
+  "id": "15e5902a-495c-432e-824b-1a219c6b36df",
+  "name": "Kosher takeout, Givat Ram, Karmiel",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "takeout"
+  ],
+  "evidence": [],
+  "notes": "Unnamed OSM cafeteria (noname=yes, access=customers); can't be identified on the web, and a search for a kosher cafeteria in Givat Ram, Karmiel found nothing that matches"
+ },
+ {
+  "id": "95e5390e-3192-4b5b-8604-b2f585be4d28",
+  "name": "Rami Levi",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.d.co.il/80243474/35760/",
+    "says": "רמי לוי שיווק השקמה, היוצרים 7, כרמיאל; hours Su-Tu 8-22, We 8-23, Th 7:30-23, Fr 7:30-15:30 (winter 13:30); no kashrut mentioned",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://lifeinisrael.blogspot.com/2020/02/rami-levi-removing-rabbanut-from-some.html",
+    "says": "2020: Rami Levy dropped Rabbanut at Shchuna and Super Cofix branches; full Rami Levy supermarkets kept Rabbanut certification (chain-level, Karmiel not named)",
+    "date": "2020-02-23"
+   }
+  ],
+  "notes": "Branch exists and appears open; certifier differs by branch and local rabbinate, and the chain's site (403) and easy.co.il (403) couldn't be read, so no source names this branch's certifier. Very likely Rabbanut Karmiel"
+ },
+ {
+  "id": "e03ea39b-cc62-4724-8926-c37ab12d4624",
+  "name": "Crusaders",
+  "verdict": "kosher_shop",
+  "hechsher": "Badatz Beit Yosef Mehadrin",
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://hazalbanim.co.il/",
+    "says": "מסעדת הצל-בנים, Caesarea Old Harbor: 'כשר למהדרין' under בד\"ץ בית יוסף; Su-Th 11-23, Fr until 1.5h before Shabbat, Sa from 30 min after Shabbat; site images uploaded 2026/01 and 2026/07",
+    "date": "read 2026-12-03 (site updated ~2026-07)"
+   },
+   {
+    "url": "https://www.tiuli.com/restaurants?dests=28&features=88",
+    "says": "Tiuli lists פונדק הצלבנים at Caesarea old harbor as kosher; no seafood since the kitchen got kosher certification",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "OSM pin is at Caesarea Old Harbor (address S'dot Yam); its own 2026 site says Badatz Beit Yosef mehadrin, closed on Shabbat"
+ },
+ {
+  "id": "a88ec744-9a0a-446d-ad25-499dece3cf65",
+  "name": "Aroma",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "cafe"
+  ],
+  "evidence": [
+   {
+    "url": "https://wolt.com/en/isr/beer-sheva/restaurant/aroma-university-beer-sheva",
+    "says": "Wolt venue 'Aroma Kosher | University Beer Sheva' (ארומה כשר | אוניברסיטה באר שבע), BGU campus; search snippet shows Su-Th 08:00-18:00, Fri/Sat closed; no certifier named",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.enjoyingisrael.com/restaurants/39013/fax:972-3-6124015",
+    "says": "Aroma Ben Gurion University, Diller Building 74, marked Kosher, certifier not named",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "OSM pin is the BGU campus branch; it is active on Wolt as 'Aroma Kosher' and closed Fri-Sat, but no page names the certifier (aroma.co.il returned 403). Likely Rabbanut Beer Sheva"
+ },
+ {
+  "id": "ce54eb84-48cf-47ff-9aa0-24cffaebd40e",
+  "name": "McDonald's",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "takeout"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.d.co.il/63316800/30455/",
+    "says": "McDonald's, Tchernichovsky 4, 8 Center Mall, Kiryat Shmona; no kashrut mentioned; generic tags say open Friday, Saturday and motzei Shabbat; reviews 2012/2014",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "mcdonalds.co.il returned 403, and the web search budget ran out before a branch-level kosher list could be checked; d.co.il tags it open on Saturday (unreliable), which points away from kosher"
+ },
+ {
+  "id": "a1f479b0-7b8c-422f-b8df-714820776795",
+  "name": "Boutique HaPita",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "bakery"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.d.co.il/80164740/22620/",
+    "says": "בוטיק הפיתה, שד' מנחם בגין, מרכז כלניות, אשדוד; Su-Th 7:30-19:30, Fr 9-13; no kashrut info; reviews 2014-2016 only",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.d.co.il/80085518/22590/",
+    "says": "Parent company בוטיק הפיתות אשדוד בע\"מ, האורגים 29 (bakery chain of about 14 Ashdod branches); no kashrut info",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Local Ashdod bakery chain; closed on Shabbat per its hours, but no certifier named and nothing confirms 2025-26 operation"
+ },
+ {
+  "id": "795101ca-b4c4-4e31-8a20-9501057d826b",
+  "name": "Pizza Hut",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": [
+   "pizza"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.pizzahut.co.il/branch/%d7%97%d7%99%d7%a4%d7%94-%d7%98%d7%9b%d7%a0%d7%99%d7%95%d7%9f/",
+    "says": "Branch 'חיפה – טכניון/ נשר', טכניון, חיפה: labeled 'כשר'; Friday closed, Saturday opens after Shabbat",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.pizzahut.co.il/all-branches/צפון/חיפה-והכרמל/אזור-חיפה/",
+    "says": "Haifa list: Moriya 'כשר בד\"ץ', Technion 'כשר', German Colony 'לא כשר- פתוח בשבת'",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "The OSM pin (Ramat Alon, level 1) is at the Technion, which matches the chain's Technion branch; the chain's branch page says kosher, but the certifier isn't named (only 'כשר', unlike branches marked בד\"ץ) Hechsher left null: the page says only 'כשר'."
+ },
+ {
+  "id": "ebefdbe6-f41e-4903-a5c0-ebb1ed2db367",
+  "name": "Pizza King",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "pizza"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.d.co.il/h-c30455-e0-p0-l0-city1185/",
+    "says": "מלך הפיצה, הפלמ\"ח 12 כרמיאל listed (open, closes 23:00); no kashrut info",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.b144.co.il/b144_sip/401C04134079655A4C1D0516/",
+    "says": "B144 listing at הפלמ\"ח 12 כרמיאל; no kashrut / השגחה mentioned, no hours",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.facebook.com/MeleckHapizza",
+    "says": "Facebook page not readable (title only); no kashrut text",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Exists at the address per directories, but no page names a certificate/certifier; OSM hours (Fri till 15:00, Sat from 20:00) only suggest Shabbat-closed."
+ },
+ {
+  "id": "89017563-9ae7-439a-8003-913a5dd1b875",
+  "name": "Kosher restaurant, D, Beersheba",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "restaurant",
+   "takeout"
+  ],
+  "evidence": [
+   {
+    "url": "https://de.restaurantguru.com/Beer-Sheva/31",
+    "says": "Search snippet only: 'שיפודי אל הנגב - שווארמה בבאר שבע, מסעדת בשרים', no kosher tag (page returned 503)",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.b144.co.il/%D7%A9%D7%95%D7%95%D7%90%D7%A8%D7%9E%D7%94/%D7%91%D7%90%D7%A8-%D7%A9%D7%91%D7%A2/",
+    "says": "B144 Beersheba shawarma list has no שיפודי אל הנגב entry",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "שיפודי אל הנגב: only a restaurantguru name listing found; no address, certificate or open status."
+ },
+ {
+  "id": "a35b194e-7164-43fa-9998-d6822b4cedb2",
+  "name": "Kosher takeout, Givat Eden, Zikhron Yaakov",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "takeout"
+  ],
+  "evidence": [
+   {
+    "url": "websearch: \"מזלות וטעמים\" / \"מזלות וטעמים זכרון יעקב\" / +גבעת עדן כשר",
+    "says": "Searches for \"מזלות וטעמים\" (with/without זכרון יעקב, גבעת עדן, כשר) returned nothing about a business by this name",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "מזלות וטעמים: no web presence found at all; only the OSM tag (check_date 2026-09-12) supports it."
+ },
+ {
+  "id": "ab2aa00d-dea0-40b3-8bf5-29ec09916128",
+  "name": "Pizza Hut",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": [
+   "pizza"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.pizzahut.co.il/branch/yokneam/",
+    "says": "Branch page: קניון G, התמר 2, יקנעם; 'כשר למהדרין'; Su-Th 11:00-22:00, Fri 11:00-14:00, Sat 17:44(after Shabbat)-23:00",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.pizzahut.co.il/all-branches/צפון",
+    "says": "North branch list: Yokneam, קניון G, התמר 2 - 'כשר מהדרין'",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Chain's own current branch page lists this exact address as kosher lemehadrin and closed on Shabbat; certifying body not named. Mehadrin; certifier not named."
+ },
+ {
+  "id": "3e2361d3-dc7f-43ff-a251-c0be82839de0",
+  "name": "Roladin",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "cafe",
+   "bakery"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.roladin.co.il/branch/כרמיאל/",
+    "says": "Branch page blocked (HTTP 403, Akamai) - could not read kashrut/hours",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://easy.co.il/en/list/Roladin?c2=23398",
+    "says": "Search snippet: easy lists some Roladin branches as 'Uncertified Kosher' (מושגח ללא תעודה) - kashrut varies by branch",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.bhol.co.il/news/750043",
+    "says": "2014 Rabbinate warning about Roladin factory kashrut (chain-level, old)",
+    "date": "2014-02"
+   }
+  ],
+  "notes": "Could not confirm the Hutzot Karmiel (מעלה כמון 5) branch exists now or its certificate; Roladin kashrut is per-branch and some branches lack a certificate."
+ },
+ {
+  "id": "63873e8e-d816-4ab9-bf26-6b6765435d3d",
+  "name": "Agvania",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut Jerusalem Mehadrin",
+  "food_types": [
+   "pizza"
+  ],
+  "evidence": [
+   {
+    "url": "https://agvania.co.il/2025/01/07/%d7%a4%d7%99%d7%a6%d7%94-%d7%a2%d7%92%d7%91%d7%a0%d7%99%d7%94-%d7%a1%d7%a0%d7%99%d7%a3-%d7%91%d7%99%d7%aa-%d7%94%d7%a0%d7%a6%d7%99%d7%91-%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d/",
+    "says": "Chain's branch page 'סניף עגבניה בית הנציב ירושלים כשר למהדרין', 'כשרות: רבנות מהדרין', דרך חברון 101; Fri 11:00-14:00, מוצ\"ש 21:30-24:00",
+    "date": "2025-01-07"
+   },
+   {
+    "url": "https://www.d.co.il/80305872/39460/",
+    "says": "פיצה עגבניה, דרך חברון 101 ירושלים, בית הנציב - 'כשר למהדרין'",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://order.plweb.online/wl/600377",
+    "says": "Live ordering page for 'פיצה עגבניה דרך חברון בית הנציב' shows 'כשר מהדרין' (taking orders)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Beit HaNatziv complex, Derech Hevron 101 (Talpiot) - matches OSM point; branch listed on chain site and active ordering page."
+ },
+ {
+  "id": "85226fdb-eea9-406a-95a4-1717cca24846",
+  "name": "Haburganim",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "restaurant",
+   "takeout"
+  ],
+  "evidence": [
+   {
+    "url": "https://wolt.com/he/isr/jerusalem/restaurant/hamburganim",
+    "says": "Search snippet of Wolt listing: דרך חברון 101, 'כשרים בשרי | רבנות ירושלים'; but the page title now reads 'Haburganim - Deleted'",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.instagram.com/haburganim/",
+    "says": "Bio 'בית הנציב'; latest visible post April 2019; no kashrut text",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://haburganim.com/",
+    "says": "Own site blocked (403)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Formerly Rabbanut Jerusalem (meat) per Wolt, but the Wolt listing is now marked Deleted and no current source shows it open; OSM check_date 2026-11-08 says it exists."
+ },
+ {
+  "id": "310b7b38-25bc-4856-be8b-1b8ec37f2530",
+  "name": "McDonald's",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [
+   "takeout"
+  ],
+  "evidence": [
+   {
+    "url": "https://wanderlog.com/place/details/2622587/mcdonalds",
+    "says": "McDonald's, Shamai St 4, Jerusalem: Saturday 11AM-10:30PM, Friday 11AM-10:30PM (open on Shabbat); search snippet of a review: 'Not kosher of course. Open all night long'",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.jpost.com/Israel-News/This-week-in-Jerusalem-Peggy-Cidors-round-up-of-city-affairs-591762",
+    "says": "'The reopening of a non-kosher restaurant in the city...' (Shamai St McDonald's reopening)",
+    "date": "2019-06-06"
+   },
+   {
+    "url": "https://www.kipa.co.il/Jew/show.asp?id=34039",
+    "says": "Downtown (Orion/Shamai) Jerusalem McDonald's not kosher; Jerusalem rabbinate certifies no McDonald's in the city",
+    "date": "2009-08-05"
+   },
+   {
+    "url": "https://www.enjoyingisrael.com/restaurants/44175/mcdonalds-ben-yehuda-jerusalem",
+    "says": "Conflicting: lists 'Mcdonalds-Ben Yehuda 7' as 'Kosher' (no certifier, undated)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Downtown Shamai/Ben Yehuda branch is open Saturday daytime per Google-sourced hours and known non-kosher; one undated directory says 'Kosher' without certifier."
+ },
+ {
+  "id": "b351eebd-a1a8-4e02-8ad7-f1c308bf6a2e",
+  "name": "Kosher butcher, Yoqneam HaMoshava",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "butcher"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.b144.co.il/%D7%90%D7%98%D7%9C%D7%99%D7%96/%D7%99%D7%A7%D7%A0%D7%A2%D7%9D-%D7%A2%D7%99%D7%9C%D7%99%D7%AA/",
+    "says": "Only Yokneam butcher on B144 is מעדני הדר (no kashrut info); no מעדני בשר יקנעם",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "websearch: \"מעדני בשר יקנעם\" / אטליז יקנעם המושבה כשר",
+    "says": "No result names a business called מעדני בשר יקנעם (only generic easy/b144/d.co.il category pages)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "מעדני בשר יקנעם: no web listing found; can't confirm existence or certificate."
+ },
+ {
+  "id": "a2bb0b08-9c4e-4974-8d32-b91b5417158c",
+  "name": "Pizza Patzatz",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "pizza"
+  ],
+  "evidence": [
+   {
+    "url": "https://pazaz.co.il",
+    "says": "Branch's own ordering site is open (isOpen:1). Its branch data gives the address as 'אשדוד הגדוד העברי 5, גן העיר' (shopLat 31.7915, 34.6384) with the same phone 08-8640009. The site has no kashrut statement.",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://apps.apple.com/us/app/id1544651883",
+    "says": "App description: 'סניף אשדוד הוקם בשנת 2002'. Updated recently. No kashrut mention.",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://easy.co.il/list/Pizza?c2=23398",
+    "says": "Chain listed both under 'כשר למהדרין' and 'מושגח ללא תעודה' (chain-level, not branch-specific; snippet only, easy.co.il blocks fetching)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Branch is open, but no certificate or certifier was found for it. Its own site gives the address as HaGdud HaIvri 5 (Gan HaIr), about 1 km from the OSM pin at Tashach 11, so the pin is probably stale."
+ },
+ {
+  "id": "068fe588-afd7-4dbe-8735-13362bbf1416",
+  "name": "Hashbea Shwarma",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "takeout"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.d.co.il/80335119/30455/",
+    "says": "'השבע- שווארמה וגריל', שד' מנחם בגין 44, אשדוד, 08-6282877; Su-Th 7:30-19:30, Fr 9:00-13:00, no Saturday hours; no kashrut stated, no reviews",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.d.co.il/80122976/30457/",
+    "says": "Another 'השבע' branch at הבנאים 4, נמל אשדוד: no kashrut stated (different branch)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "The address matches (OSM pin is on Menachem Begin Blvd, Rova HaKirya) and it is closed on Shabbat, but no source names a certificate. Couldn't confirm it is open now."
+ },
+ {
+  "id": "aae5558e-c990-4ca6-8fe5-8a2a6ea208de",
+  "name": "Biga",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "cafe",
+   "bakery"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.d.co.il/80270330/8930/",
+    "says": "ביגה, Haifa, חוצות המפרץ (Hutzot HaMifratz outlet). Su-Th 8:00-22:30, Fr 8:00-14:30, Sa 'שעה אחרי צאת שבת - 23:00'. No kashrut stated.",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.d.co.il/80186066",
+    "says": "ביגה חיפה, אח\"י אילת 15 קריית חיים: tagged 'כשר למהדרין', no certifier; last review 2017 (possibly a different/older branch)",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://easy.co.il/list/Biga-Bakery?c2=26253",
+    "says": "Search snippet only: 'הסניף הכי קרוב של ביגה (בהשגחת חתם סופר)'; branch not identified",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "The OSM pin is in the Hutzot HaMifratz mall. A Biga branch is listed there and keeps Shabbat hours, but no page names its certifier."
+ },
+ {
+  "id": "e95bdddf-7231-4a06-b19e-87508edf98f5",
+  "name": "Grocery, מודיעין עילית - ברכפלד, Modi'in Illit",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://nominatim.openstreetmap.org/reverse?lat=31.9397731&lon=35.0387186&format=json",
+    "says": "OSM: 'שפע ברכת השם', רבי עקיבא, ברכפלד, מודיעין עילית (the OSM tag only)",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.d.co.il/SearchResults/?query=שפע ברכת השם&location=מודיעין עילית",
+    "says": "No Modi'in Illit listing for שפע ברכת השם (only unrelated 'ברכת השם' in Ashdod/Kiryat Malachi)",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Shefa Birkat Hashem is a Haredi supermarket chain, but no web source confirms a Brachfeld branch or names its kashrut."
+ },
+ {
+  "id": "3f35afe6-bf8a-4ea0-9cfa-cfb501d0cfb6",
+  "name": "Landwer",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "cafe",
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://wolt.com/he/isr/hasharon/restaurant/landwer-netanya",
+    "says": "Active listing 'לנדוור כשר | סוהו נתניה', מפי 5 נתניה (map 32.274704,34.861773, same spot as OSM), merchant 'Landwer Soho Group Ltd'. Hours Su-Th 08:30-22:00, Fr 09:30-14:00, Sa 20:30-22:00. No certifier named.",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.landwercafe.co.il/branch/%d7%a7%d7%a8%d7%99%d7%99%d7%aa-%d7%94%d7%a9%d7%a8%d7%95%d7%9f/",
+    "says": "Chain branch list marks kosher branches with 'סניף כשר'. The only Netanya branch listed is 'נתניה - קריית השרון', טום לנטוס 26 (כשר, שבת סגור). Soho/Mifi is not listed.",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Open; Wolt names it 'Landwer Kosher' and it keeps Shabbat hours, but the chain site doesn't list this branch and no page names the certifier."
+ },
+ {
+  "id": "93d3304b-6fdd-4e52-8aa7-6f489e94abff",
+  "name": "Atza Sushi Bar",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut",
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://order.atza.co.il/wl/3877#!/rest/3877/menu",
+    "says": "Branch ordering page (the OSM website:menu for this branch) labels it 'כשר רבנות'",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://atza.co.il/carmiel/",
+    "says": "'אצה כרמיאל - כשר'; 'הסניף פועל תחת השגחה כשרה'. Fri until an hour before Shabbat, Sat from after Shabbat. Address מרכז ביג כרמיאל. Page modified 2025-08-27.",
+    "date": "2025-08-27"
+   },
+   {
+    "url": "https://www.instagram.com/atza.sushi.karmiel/",
+    "says": "'סניף BIG כרמיאל'. Latest posts 8-22 Nov 2026.",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Own chain pages say this branch is kosher and supervised by the Rabbanut, and it keeps Shabbat hours. Active Nov 2026. Certifier city and level aren't spelled out."
+ },
+ {
+  "id": "562541bb-21a9-496c-967d-0f5f9edcdc72",
+  "name": "Coffee HOOD",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "cafe"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.instagram.com/coffee_hood_karmiel/",
+    "says": "Bio: 'הבית קפה השכונתי הראשון בכרמיאל • כשר ☕️ ... ימים א'-ה': 7:00-19:00 • יום ו':...'. Posts up to 18 Nov 2026. No certifier named.",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.facebook.com/p/Coffee-HOOD-100093385989487/",
+    "says": "Page exists ('Coffee HOOD | Karmi'el'); no content readable",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Open (posts Nov 2026). The owner says it is kosher and it is closed on Shabbat per OSM, but no certificate or certifier was found."
+ },
+ {
+  "id": "2c653e05-93db-4fe2-9414-bab74572f05d",
+  "name": "Black Sheep",
+  "verdict": "unknown",
+  "hechsher": "Rabbanut Haifa",
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://kivsashora.com/%d7%aa%d7%a2%d7%95%d7%93%d7%aa-%d7%9b%d7%a9%d7%a8%d7%95%d7%aa/",
+    "says": "Own site shows the certificate photo: הרבנות והמועצה הדתית חיפה, 'בשרי', 'בישול ישראל גם לדעת מרן הב\"י', 'בשר חלק', 'כבשה שחורה – דוניה רוסה עין הוד בע\"מ', address קריית הטכניון חיפה, בית הסטודנט. Valid until 11/04/2025; printed 10/09/2024.",
+    "date": "2025-02-10"
+   },
+   {
+    "url": "https://kivsashora.com/",
+    "says": "'ראשון עד חמישי 12:00-00:00', 'שישי שבת סגור', בית הסטודנט טכניון חיפה",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.instagram.com/kivsashora/",
+    "says": "'Studential Pub Technion, Haifa ... Sun-Thu from 12:00'. Latest own post 3 Nov 2025.",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "(downgraded on review: its certificate expired 11/04/2025, no newer one seen) Haifa Rabbinate certificate for this business at the Technion student house (OSM pin = Ramat Alon/Technion). Closed Shabbat. The certificate on the site expired 11/04/2025 (no newer one is posted) and the last activity seen is Nov 2025."
+ },
+ {
+  "id": "51054cae-5143-4e58-aa48-650fc37042c5",
+  "name": "Golda",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": [
+   "ice_cream",
+   "cafe"
+  ],
+  "evidence": [
+   {
+    "url": "https://wolt.com/he/isr/haifa/restaurant/golda-kosher-neve-shaanan",
+    "says": "Venue 'גולדה כשר | נווה שאנן', address 'א.ד גורדון 1, חיפה'; hours Sun-Thu 10:00-23:45, Fri 09:00-14:30, Sat 17:45-23:45 (closed Shabbat); live menu, rating 8.8",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.koshergo.co.il/place/%D7%92%D7%95%D7%9C%D7%93%D7%94-%D7%97%D7%99%D7%A4%D7%94-%D7%A0%D7%95%D7%95%D7%94-%D7%A9%D7%90%D7%A0%D7%9F-%D7%9E%D7%A8%D7%9B%D7%96-%D7%96%D7%99%D7%95",
+    "says": "'גולדה חיפה – נווה שאנן (מרכז זיו)' at א.ד. גורדון 1, חיפה – 'כשרות: בד\"ץ בית יוסף' (aggregator, 'לפי נתונים שנאספו מהרשת'); Sat opens 21:00",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://goldaglida.delivapp.com/he/rest/5s398lu4",
+    "says": "Golda's own delivery site lists 'גולדה חיפה - נווה שאנן (מרכז זיו)' with label 'כשר'",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Golda Kosher Neve Shaanan (Merkaz Ziv) branch at A.D. Gordon 1; open, closed on Shabbat; certifier Badatz Beit Yosef per koshergo (matches OSM tag), Wolt only says 'kosher'. (certifier only from a directory: left unnamed)"
+ },
+ {
+  "id": "9819709a-88da-4dc4-85a4-58c1a25a9a33",
+  "name": "Judith Gluten Free",
+  "verdict": "kosher_shop",
+  "hechsher": "Badatz Mehadrin",
+  "food_types": [
+   "bakery"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.instagram.com/judith.glutenfree/",
+    "says": "Owner bio: 'gluten free by Judith / כשר בד\"ץ מהדרין / לחמים, מאפים עוגות, עוגיות ללא גלוטן'; latest post 2026-11-23",
+    "date": "2026-11-23"
+   },
+   {
+    "url": "https://www.atly.com/gluten-free/location/Judith-Gluten-Free---ללא-גלוטן",
+    "says": "'Address: Agripas St 21, Jerusalem' – 'Kosher mehadrin bakery with delicious gluten-free mini loaves'",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.atly.com/top/gluten-free/israel-jerusalem",
+    "says": "Only listing at Agripas St 21 is 'Judith Gluten Free - ללא גלוטן'",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Owner's active Instagram names Badatz Mehadrin; atly places it at Agripas 21 (older listings say HaShaked 19, likely a previous/production address)."
+ },
+ {
+  "id": "fe824540-c2cc-4c81-ac9f-3c55be019364",
+  "name": "Helen Family Bakers",
+  "verdict": "kosher_shop",
+  "hechsher": "Badatz Mehadrin",
+  "food_types": [
+   "bakery",
+   "cafe"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.instagram.com/helenbakers.jr/",
+    "says": "Owner bio: 'הלן משפחת אופים … כשרות: בד״ץ מהדרין ירושלים'; hours Sun-Thu 8:30-15:30 | 17:00-23:00, Fri 8:30-14:30; posts up to 2026-12-03",
+    "date": "2026-12-03"
+   },
+   {
+    "url": "https://www.koshergo.co.il/place/%D7%94%D7%9C%D7%9F-%D7%A4%D7%9E%D7%99%D7%9C%D7%99-%D7%91%D7%99%D7%99%D7%A7%D7%A8%D7%A1",
+    "says": "'הלן פמילי בייקרס', אגריפס 6, ירושלים, 'כשרות: בד\"ץ', Sat closed, 437 Google reviews",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Owner states בד״ץ מהדרין (Jerusalem); address Agripas 6 confirmed by koshergo; open and very active Dec 2026, closed Shabbat."
+ },
+ {
+  "id": "d066884e-5fc6-4d25-a5ce-e5002d4f99c2",
+  "name": "Oak",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "takeout"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.oakberry.com/en-IL/store/jerusalem-agripas",
+    "says": "Oakberry 'Jerusalem Agripas', Agripas St 4, Jerusalem (same coordinates as the OSM node), store not disabled; no kashrut info on the page",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.oakberry.com/en-IL",
+    "says": "Global FAQ only: 'We hold Kosher certification for certain products and processes' – not a branch kashrut certificate",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Oakberry Agripas branch exists and is open, but no page names a hechsher for this branch; no Hebrew directory listing found."
+ },
+ {
+  "id": "a1ebd37b-1133-445e-ae02-207e5f197c10",
+  "name": "Besora",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.instagram.com/besora_karmiel/",
+    "says": "Owner bio: 'מסעדת בשרים כשרה' – no certifier named; posts up to 2026-11-24",
+    "date": "2026-11-24"
+   },
+   {
+    "url": "https://besora.co.il/",
+    "says": "'המסעדה שלנו מציעה תפריט כשר' – no certifier or certificate",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.koshergo.co.il/place/%D7%91%D7%A9%D7%95%D7%A8%D7%94",
+    "says": "Aggregator: 'מתחם גן העיר, החרושת 15, כרמיאל' – 'כשרות: רבנות לפי נתונים שנאספו מהרשת'; Sat closed",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Open (active Nov 2026), closed Shabbat, owner says kosher; only an aggregator names Rabbanut (likely Rabbanut Karmiel) – no certificate or owner-named certifier found."
+ },
+ {
+  "id": "b5cecaa0-a919-4e3e-be5e-7788f06f6f6e",
+  "name": "Biga",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut Karmiel",
+  "food_types": [
+   "restaurant",
+   "cafe",
+   "bakery"
+  ],
+  "evidence": [
+   {
+    "url": "https://biga-bakery.co.il/branches/",
+    "says": "Official branch list: 'כרמיאל מעלה כמון 2 כרמיאל … יום ו' 8:00-14:00 … מוצ\"ש חצי שעה אחרי צאת שבת … 046001065 … כשרות רגיל'",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.koshergo.co.il/place/%D7%91%D7%99%D7%92%D7%94-%D7%9B%D7%A8%D7%9E%D7%99%D7%90%D7%9C",
+    "says": "'ביגה כרמיאל', Ma'ale Kamon St 2 – 'כשרות: רבנות'; 1413 Google reviews",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Chain's own branch page lists Karmiel (Ma'ale Kamon 2) with regular kashrut (כשרות רגיל); Rabbanut per koshergo; open."
+ },
+ {
+  "id": "74e63c5c-6cf9-40cc-8adf-df89050ebbc9",
+  "name": "Shawarma BeRama",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "restaurant",
+   "takeout"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.koshergo.co.il/place/%D7%A9%D7%95%D7%95%D7%90%D7%A8%D7%9E%D7%94-%D7%91%D7%A8%D7%9E%D7%94",
+    "says": "Aggregator: 'שווארמה ברמה', ההגנה 35, כרמיאל, 04-655-2329 – 'כשרות: רבנות לפי נתונים שנאספו מהרשת'; Fri-Sat closed",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.facebook.com/shwarmaberama",
+    "says": "Page exists ('שווארמה ברמה- היפה שמסתובבת | Karmi'el'); content not readable, no kashrut seen",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://www.instagram.com/hchb258/",
+    "says": "Personal account 'יניב אבוטבול', no bio or kashrut info",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Only an aggregator (koshergo) says Rabbanut; no certificate/owner statement found (web search budget ran out before more Hebrew searches)."
+ },
+ {
+  "id": "88ef0c1f-a35b-45fb-9671-eba8e0906e05",
+  "name": "HaShnizelia",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "takeout",
+   "restaurant"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.instagram.com/hashnizelia.big.karmiel/",
+    "says": "Bio 'השניצליה המקורית ביג כרמיאל *כשר*' – no certifier; latest posts Feb 2023",
+    "date": "2023-02-14"
+   },
+   {
+    "url": "https://order.plweb.online/wl/625976",
+    "says": "Mishloha order page 'השניצליה ביג כרמיאל', Ma'ale Kamon 2, hours Sun-Thu 11-21, Fri 11-15; page data 'isKosher': false, no kashrut certificate",
+    "date": "read 2026-12-03"
+   },
+   {
+    "url": "https://hashnizelia.co.il/branches/",
+    "says": "Chain's official branch list (north) does not include a Karmiel/BIG branch",
+    "date": "read 2026-12-03"
+   }
+  ],
+  "notes": "Franchise at BIG Karmiel; no certifier anywhere, ordering page flags not kosher, absent from chain list, Instagram silent since 2023 – may be closed. (koshergo's Rabbanut-listed Karmiel branch is a different one, KKL 94)."
+ }
+]

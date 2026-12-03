@@ -36,7 +36,8 @@ def db(path, method="GET", body=None, prefer=None):
 
 def hechsher_id(name):
     if not name: return None
-    rows = db(f"hechshers?select=id,name,short_name&or=(name.ilike.{urllib.parse.quote(name)},short_name.ilike.{urllib.parse.quote(name)})")
+    v = urllib.parse.quote('"' + name.replace('"', '') + '"')     # quoted: names with commas or brackets break or=()
+    rows = db(f"hechshers?select=id,name,short_name&or=(name.ilike.{v},short_name.ilike.{v})")
     return rows[0]["id"] if len(rows or []) == 1 else None
 
 
