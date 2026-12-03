@@ -342,6 +342,55 @@ def fetch_klbd(cache):
     return out
 
 
+# ---------- cRc (Chicago Rabbinical Council, consumer.crckosher.org) ----------
+CRC_PAGE = "https://consumer.crckosher.org/kosher-establishments/"
+US_CHAIN = re.compile(r"jewel|mariano|walmart|costco|target\b|whole foods|trader joe|kroger|meijer|sam'?s club", re.I)
+
+
+def fetch_crc(cache):
+    """consumer.crckosher.org/kosher-establishments/: every place on one page (cards with data-id); the page's own
+    "More Info" call ?food-id=<id> gives JSON with address, lat/long, Pas/Chalav/Bishul Yisroel, Yoshon, glatt and
+    the kosher letter (certificate PDF)."""
+    page = http(CRC_PAGE).decode(errors="replace")
+    (cache / "list.html").write_text(page)
+    ids = list(dict.fromkeys(re.findall(r'data-id="(\d+)" data-bs-toggle="modal"', page)))
+    pages = cache / "pages"; pages.mkdir(exist_ok=True)
+    out = []
+    for i in ids:
+        f = pages / f"{i}.json"
+        if REFETCH or not f.exists():
+            f.write_text(http(f"{CRC_PAGE}?food-id={i}").decode(errors="replace").strip()); time.sleep(1)
+        d = {k: (html.unescape(v).strip() if isinstance(v, str) and v.strip("\x00 ") not in ("", "N/A") else "")
+             for k, v in json.loads(f.read_text()).items()}
+        name, kind = d["company_name"], d["comp_type"]
+        all_ = lambda k: bool(re.match(r"(?i)all\b", d.get(k, "")))
+        tags = [t for k, t in (("pas_yisroel", "pas_yisroel"), ("chalav_yisroel", "cholov_yisroel"),
+                               ("bishul_yisroel", "bishul_yisroel"), ("yoshon", "yoshon")) if all_(k)]
+        if re.search(r"(?i)glatt", d.get("meat", "")) and not re.search(r"(?i)not glatt|non.?glatt", d.get("meat", "")):
+            tags.append("glatt")
+        if kind == "Hotel or Caterer":
+            ft = list(dict.fromkeys([k for k in food_types("", name) if any(re.search(rx, name, re.I) for rx, _ in KINDS)] + ["caterer"]))
+            btype = "Hotel" if re.search(r"(?i)hotel|hilton|marriott|hyatt", name) else "Caterer"
+        else:
+            btype = kind
+            ft = {"Restaurant": food_types(name) if any(re.search(rx, name, re.I) for rx, _ in KINDS[:4]) else ["restaurant"],
+                  "Retail Bakery": ["bakery"], "Candy & Nut": ["bakery"], "Grocery": ["grocery"]}.get(kind, ["restaurant"])
+        section = kind == "Grocery" and bool(US_CHAIN.search(name))
+        lat, lon = (float(d["latitude"]), float(d["longitude"])) if d.get("latitude") and float(d["latitude"]) else (None, None)
+        out.append({
+            "agency_id": i, "url": CRC_PAGE, "name": name,
+            "address": ", ".join(x for x in (d.get("address"), d.get("city"), d.get("state"), d.get("zip")) if x),
+            "phone": d.get("phone", ""), "website": (d["website"] if d.get("website", "").startswith("http")
+                                                     else "https://" + d["website"]) if d.get("website") else None,
+            "lat": lat, "lon": lon, "business_type": btype, "kashrus_type": d.get("meat_or_dairy", "").replace(" or ", ", "),
+            "certificate": d.get("loc") or None, "food_types": ft, "kosher_tags": tags, "kosher_section": section,
+            "details": {k: d[k] for k in ("equipment", "pas_yisroel", "chalav_yisroel", "bishul_yisroel", "yoshon", "fish",
+                                          "meat", "vegetable_checking", "hashgachah", "facility", "updated_at") if d.get(k)},
+        })
+    print(f"  crc: {len(out)} listed businesses", flush=True)
+    return out
+
+
 # ---------- researched lists (cities without an agency list: Budapest, Vienna, Krakow, ...) ----------
 CURATED_DIR = Path(__file__).resolve().parent.parent / "data" / "curated"
 
@@ -374,6 +423,8 @@ AGENCIES = {
     # hechsher_name: name in the hechshers table. area: lat/lon box the agency covers (for "no longer listed").
     "mk": {"fetch": fetch_mk, "withdrawn": withdrawn_mk, "label": "MK (Montreal Kosher)", "hechsher_name": "Montreal Kosher (Va'ad Ha'ir)",
            "area": (45.30, 45.80, -74.10, -73.35), "geocode_hint": "Montreal, Quebec, Canada"},
+    "crc": {"fetch": fetch_crc, "label": "cRc (Chicago Rabbinical Council)", "hechsher_name": "Chicago Rabbinical Council",
+            "area": (36.0, 49.5, -97.0, -80.0), "geocode_hint": "Illinois, USA"},  # Chicago + the Midwest
     "klbd": {"fetch": fetch_klbd, "label": "KLBD (London Beth Din)", "hechsher_name": "London Beth Din",
              "area": (49.8, 58.8, -8.2, 1.8), "geocode_hint": "United Kingdom"},
     "ksr": {"fetch": fetch_ksr, "label": "KSR (Grand Rabbinat du Québec)",
@@ -390,11 +441,11 @@ AGENCIES = {
 
 # ---------- mapping ----------
 # by business type: not a place a traveler walks into to eat or shop
-SKIP = re.compile(r"^unclear evidence|^skipped heading|^factory / wholesale|hospital|nursing|rehab|\bhomes?\b|shul|synagogue|party planner|reception hall|hotel|venue|school|camp|residence|manufacturer|passover|cafeteria", re.I)
+SKIP = re.compile(r"^unclear evidence|^university|^skipped heading|^factory / wholesale|hospital|nursing|rehab|\bhomes?\b|shul|synagogue|party planner|reception hall|hotel|venue|school|camp|residence|manufacturer|passover|cafeteria", re.I)
 KINDS = [  # first hit wins for the main kind; all hits are kept
     (r"pizz", "pizza"), (r"restaurant|resto|bistro|grill|sushi bar|steakhouse|dining|cuisine", "restaurant"),
     (r"take ?-?out|takeaway|ready.?made|sushi|fast.?food|chicken|shawarma|burger|salad", "takeout"),
-    (r"cafe|café|coffee|espresso|ice cream|gelato|yogurt|scoops?\b|\bpops\b|juice|smoothie|acai|açaí", "cafe"), (r"\bdeli\b", "deli"),
+    (r"cafe|café|coffee|espresso|ice cream|gelat|italian ice|yogurt|scoops?\b|\bpops\b|juice|smoothie|acai|açaí", "cafe"), (r"\bdeli\b", "deli"),
     (r"bak|boulang|p[aâ]tiss|cake|chocolat|cand|sweets|confectio|gift|bagel", "bakery"),
     (r"butcher|boucher|meat market", "butcher"),
     (r"cater|traiteur|reception|hall|banquet|event", "caterer"),
@@ -436,7 +487,7 @@ def norm_name(s):
 
 
 GENERIC = re.compile(r"\b(kosher|koscher|koszer|kóser|cacher|glatt|orthodox|restaurant|restaurante|koscheres|"
-                     r"supermarkt|supermarket|market|markt|shop|store|the|and)\b", re.I)
+                     r"supermarkt|supermarket|market|markt|shop|store|the|and|at|inc|llc|ltd|co|dba|company|catering|caterers)\b", re.I)
 
 
 def alike(a, b):
@@ -445,7 +496,11 @@ def alike(a, b):
     ca, cb = norm_name(GENERIC.sub(" ", a or "")), norm_name(GENERIC.sub(" ", b or ""))
     if not ca and not cb: ca, cb = norm_name(a), norm_name(b)
     elif not ca or not cb: return 0.0          # only one is all generic words
-    return SequenceMatcher(None, ca, cb).ratio()
+    # same words in another order ("Chalavi at Main Pizza" / "Main Pizza Chalavi") or one name inside the other
+    # ("Great Chicago Catering" / "Great Chicago Food & Beverage Company"): share of the shorter name's words
+    wa, wb = ({w for w in re.findall(r"[a-z0-9א-ת]+", GENERIC.sub(" ", n.lower())) if len(w) > 1} for n in (a, b))
+    overlap = len(wa & wb) / min(len(wa), len(wb)) if min(len(wa), len(wb)) >= 2 else 0
+    return max(SequenceMatcher(None, ca, cb).ratio(), overlap)
 
 
 def meters(a, b, c, d):
@@ -567,7 +622,8 @@ def main():
             near = [(alike(p["name_en"], x["name"]), p) for p in ours
                     if meters(x["lat"], x["lon"], p["latitude"], p["longitude"]) < 150]
             near.sort(key=lambda t: -t[0])
-            if near and near[0][0] >= 0.75:
+            close = near and meters(x["lat"], x["lon"], near[0][1]["latitude"], near[0][1]["longitude"]) < 40
+            if near and (near[0][0] >= 0.75 or close and near[0][0] >= 0.6):
                 match, why = near[0][1], f"same spot, name {near[0][0]:.0%} alike"
             elif near and near[0][0] >= 0.45:
                 report["unsure"].append({"listed": x, "ours": near[0][1], "score": near[0][0]})
@@ -589,6 +645,10 @@ def main():
                      "status": "approved", "is_operational": True}
             if verified: patch["last_verified_at"] = NOW
             if md and not match["meat_dairy"]: patch["meat_dairy"] = md
+            # same phone + same spot + not one word in common: the business was renamed, take the agency's name
+            words = lambda n: {w for w in re.findall(r"[a-z0-9א-ת]{2,}", GENERIC.sub(" ", n.lower()))}
+            if why == "same phone" and not words(match["name_en"]) & words(x["name"]) and alike(match["name_en"], x["name"]) < 0.5:
+                patch["name_en"] = x["name"]
             if not match["phone"] and x["phone"]: patch["phone"] = x["phone"]
             have = match["kosher_tags"] or []
             new_tags = have + [t for t in tags if t not in have]

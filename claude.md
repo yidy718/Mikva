@@ -122,6 +122,12 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   with no address (most caterers) are left out; geocoded, UK postcodes put a pin within ~150 m). London's other
   agencies: KF (kfkosher.org) answers 403 to the importer, Kedassia and the Sephardi Kashrut Authority have no list
   online (checked 2026-12-03). Chain branches share one phone, so a phone match must also be within 1 km.
+  `crc` (cRc Chicago, consumer.crckosher.org/kosher-establishments/: all places on one page; `?food-id=<id>` - the
+  page's own "More Info" call - gives JSON with lat/long, the kosher letter PDF and Pas/Chalav/Bishul Yisroel, Yoshon,
+  glatt: "All ..." = tag). Hotels and universities left out.
+  Matching (all agencies): names compared without generic words (kosher, market, inc, llc, catering...), and also by
+  the share of the shorter name's words ("Chalavi at Main Pizza" = "Main Pizza Chalavi"); within 40 m 60% is enough.
+  Same phone + same spot + no word in common = the place was renamed: the agency's name replaces ours.
   Montreal checked 2026-12-03: no other agency publishes a list. Adapters may set `food_types`, `kosher_tags` and
   `kosher_section` themselves (COR: chain supermarkets with a COR department = kosher section).
   Run monthly with `--refetch`; always `--dry-run` first after code changes. A new agency also needs its hechsher in
