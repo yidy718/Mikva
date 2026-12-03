@@ -6,6 +6,9 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
 import { usePendingSuggestions, useResolveSuggestion } from '@/lib/hooks/useSuggestions'
 
+const BUCKET = `${process.env.NEXT_PUBLIC_SUPABASE_URL}/storage/v1/object/public/mikvah-photos/`
+const isOurPhoto = (u: unknown): u is string => typeof u === 'string' && u.startsWith(BUCKET) && !u.includes('..')
+
 export function AdminSuggestions() {
   const { t } = useTranslation()
   const { data, isLoading, error } = usePendingSuggestions()
@@ -29,7 +32,8 @@ export function AdminSuggestions() {
       {items.map(item => {
         const place = item.kind === 'correction' ? item.c.places : item.r.places
         const id = item.kind === 'correction' ? item.c.id : item.r.id
-        const photos = item.kind === 'correction' ? item.c.photo_urls || [] : []
+        // only photos uploaded to our bucket (a row written around the API could hold any link)
+        const photos = item.kind === 'correction' ? (item.c.photo_urls || []).filter(isOurPhoto) : []
         return (
           <Card key={id}>
             <CardHeader className="pb-2">
@@ -73,7 +77,7 @@ export function AdminSuggestions() {
               <div className="flex flex-wrap gap-2">
                 {photos.length > 0 && place && (
                   <Button size="sm" disabled={resolve.isPending}
-                    onClick={() => resolve.mutate({ kind: 'correction', id, status: 'resolved', addPhotos: { placeId: place.id, current: place.photos || [], urls: photos } })}>
+                    onClick={() => resolve.mutate({ kind: 'correction', id, status: 'resolved', addPhotos: { placeId: place.id, urls: photos } })}>
                     <ImagePlus className="h-4 w-4 me-1" /> {t('suggestions.addPhotos')}
                   </Button>
                 )}

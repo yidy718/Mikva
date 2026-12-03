@@ -35,11 +35,16 @@ export function usePendingSuggestions() {
 export function useResolveSuggestion() {
   const queryClient = useQueryClient()
   return useMutation({
-    mutationFn: async (v: { kind: 'correction' | 'report'; id: string; status: 'resolved' | 'rejected'; addPhotos?: { placeId: string; current: string[]; urls: string[] } }) => {
+    mutationFn: async (v: { kind: 'correction' | 'report'; id: string; status: 'resolved' | 'rejected'; addPhotos?: { placeId: string; urls: string[] } }) => {
       const supabase = createClient()
       const { data: { user } } = await supabase.auth.getUser()
       if (v.addPhotos) {
-        const photos = [...v.addPhotos.current, ...v.addPhotos.urls.filter(u => !v.addPhotos!.current.includes(u))].slice(0, 10)
+        // read the place's photos now (not the cached list), so nothing added meanwhile is lost
+        const { data: place, error: readErr } = await supabase.from('places').select('photos').eq('id', v.addPhotos.placeId).single()
+        if (readErr) throw new Error(readErr.message)
+        const current: string[] = place?.photos || []
+        const photos = [...current, ...v.addPhotos.urls.filter(u => !current.includes(u))]
+        if (photos.length > 10) throw new Error(`This place would have ${photos.length} photos (max 10). Remove some in Edit first.`)
         const { error } = await supabase.from('places').update({ photos }).eq('id', v.addPhotos.placeId)
         if (error) throw new Error(error.message)
       }

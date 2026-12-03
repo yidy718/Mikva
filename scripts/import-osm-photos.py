@@ -27,12 +27,11 @@ def from_image_tag(v):
     m = re.search(r"commons\.wikimedia\.org/wiki/(File:[^?#]+)", v) or re.match(r"^(File:.+)$", v)
     if m:
         return commons(m.group(1))
-    m = re.search(r"upload\.wikimedia\.org/.+/([^/]+\.(?:jpe?g|png|webp))$", v, re.I)
+    # upload.wikimedia.org/wikipedia/commons/a/ab/File.jpg  or  .../commons/thumb/a/ab/File.jpg/800px-File.jpg
+    m = re.search(r"upload\.wikimedia\.org/wikipedia/commons/(?:thumb/)?[0-9a-f]/[0-9a-f]{2}/([^/?#]+\.(?:jpe?g|png|webp))", v, re.I)
     if m:
         return commons(m.group(1))
-    if re.match(r"^https://\S+\.(jpe?g|png|webp)$", v, re.I):
-        return {"url": v, "credit": urllib.parse.urlparse(v).netloc, "link": v}
-    return None
+    return None  # other sites: not used (we only show Wikimedia Commons photos)
 
 def wikidata_images(qids):
     out = {}
@@ -85,7 +84,7 @@ def main():
     have = {}
     off = 0
     while True:
-        req = urllib.request.Request(f"{SB}/rest/v1/places?select=id,external_id,external_photo&source=eq.osm&offset={off}&limit=1000",
+        req = urllib.request.Request(f"{SB}/rest/v1/places?select=id,external_id,external_photo&source=eq.osm&order=id&offset={off}&limit=1000",
                                      headers={"apikey": KEY, "Authorization": f"Bearer {KEY}"})
         rows = json.load(urllib.request.urlopen(req, timeout=120))
         for r in rows: have[r["external_id"]] = r
@@ -101,6 +100,15 @@ def main():
                                      headers={"apikey": KEY, "Authorization": f"Bearer {KEY}", "Content-Type": "application/json",
                                               "Prefer": "return=minimal"})
         urllib.request.urlopen(req, timeout=60); n += 1
-    print(f"updated {n} places")
+    # photos from an earlier run that this run no longer gives (bad link, non-Commons site): remove
+    cleared = 0
+    for ext, r in have.items():
+        if r.get("external_photo") and ext not in photos:
+            req = urllib.request.Request(f"{SB}/rest/v1/places?id=eq.{r['id']}", method="PATCH",
+                                         data=json.dumps({"external_photo": None}).encode(),
+                                         headers={"apikey": KEY, "Authorization": f"Bearer {KEY}", "Content-Type": "application/json",
+                                                  "Prefer": "return=minimal"})
+            urllib.request.urlopen(req, timeout=60); cleared += 1
+    print(f"updated {n} places, cleared {cleared}")
 
 main()

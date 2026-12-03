@@ -174,7 +174,7 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
           </TabsList>
 
           <TabsContent value="details" className="space-y-6 mt-4">
-          {full ? <BuildingPhoto place={full} onAddPhoto={() => setShowAddPhoto(true)} />
+          {full ? <BuildingPhoto key={full.id} place={full} onAddPhoto={() => setShowAddPhoto(true)} />
             : <div className="h-44 sm:h-52 rounded-xl bg-muted animate-pulse" />}
           {/* Basic Information */}
           <Card>
@@ -380,7 +380,7 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
                 <h4 className="font-medium mb-3">{t('mikvah.photos')}</h4>
                 <div className="grid grid-cols-2 gap-2">
                   {mikvah.photos.map((photo, index) => (
-                    <div key={index} className="aspect-square rounded-lg overflow-hidden">
+                    <div key={index} className="relative aspect-square rounded-lg overflow-hidden">
                       <Image
                         src={photo}
                         alt={`${mikvah.name_en} photo ${index + 1}`}
