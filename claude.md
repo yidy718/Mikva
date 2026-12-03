@@ -185,6 +185,9 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   Kashrus Type, Cholov/Pas Yisrael, Yoshon, Exceptions, address, phone, site. Nursing/event/party/delivery skipped.
   Matching: a place matched once in a run is not matched again (two businesses sharing a phone), and the best
   name match goes first. US address with its state: Photon is asked without the region hint.
+  Dallas: dallaskosher.org (Squarespace; ?format=json gives the page) is free text, so data/curated/dallas.json is
+  built from it by hand (confirmed, agency). OSM around Dallas/Plano had 24 mainstream chains tagged kosher
+  (Subway, Chick-fil-A, IHOP...): all hidden. Watch for this elsewhere: OSM diet:kosher=only is not reliable.
   Sources used 2026-12-03: Budapest = Chabad Hungary directory (chabadhungary.com/en/food/<id>/, names the supervisor);
   Vienna = IKG Wien Drink & Dine map (place list with lat/lng in the page's `:initial-places`, no supervisor per
   place: hechsher "IKG Wien list") + kosherwien.com (Komitee Kosher Wien); Krakow = kosherkrakow.com only

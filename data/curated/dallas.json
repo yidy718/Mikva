@@ -1,0 +1,506 @@
+{
+ "city": "Dallas",
+ "country": "USA",
+ "checked": "2026-12-03",
+ "area": [
+  29.0,
+  34.5,
+  -100.0,
+  -94.0
+ ],
+ "hechshers": [
+  {
+   "name": "Dallas Kosher (Vaad Hakashrus of Dallas)",
+   "short_name": "Dallas Kosher",
+   "website": "https://www.dallaskosher.org/"
+  }
+ ],
+ "places": [
+  {
+   "name": "Aderet",
+   "address": "13410 Preston Rd, Dallas, TX 75240",
+   "phone": "972-726-9800",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "caterer"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Dallas Kosher (Vaad Hakashrus of Dallas)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.dallaskosher.org/restaurants",
+     "kind": "agency",
+     "says": "Meat restaurant, full time DK mashgiach",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Milk & Honey",
+   "address": "420 N Coit Rd #2023, Richardson, TX 75080",
+   "phone": "972-404-0704",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "grocery"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Dallas Kosher (Vaad Hakashrus of Dallas)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.dallaskosher.org/restaurants",
+     "kind": "agency",
+     "says": "Meat restaurant with an Israeli grocery (also listed under Kosher Markets)",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Meat Point",
+   "address": "7114 Campbell Rd, Dallas, TX 75248",
+   "phone": "972-380-1010",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "caterer"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Dallas Kosher (Vaad Hakashrus of Dallas)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.dallaskosher.org/restaurants",
+     "kind": "agency",
+     "says": "Steakhouse, full time DK mashgiach; SHI-YA (Asian fusion) listed in the same entry",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": "SHI-YA is listed with Meat Point"
+  },
+  {
+   "name": "Krispy Kreme (Greenville Ave)",
+   "address": "5118 Greenville Ave, Dallas, TX 75206",
+   "phone": "214-750-5118",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe",
+    "bakery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Dallas Kosher (Vaad Hakashrus of Dallas)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.dallaskosher.org/restaurants",
+     "kind": "agency",
+     "says": "Listed on Dallas Kosher's own list with a kosher certificate",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": "Drive-through and walk-up window only"
+  },
+  {
+   "name": "Olive & Fig",
+   "address": "2909 W 15th St, Plano, TX 75075",
+   "phone": "214-440-2739",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Dallas Kosher (Vaad Hakashrus of Dallas)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.dallaskosher.org/restaurants",
+     "kind": "agency",
+     "says": "Listed on Dallas Kosher's own list with a kosher certificate",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Benny's Bagels",
+   "address": "6911 Frankford Rd, Dallas, TX 75252",
+   "phone": "469-444-5434",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery",
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Dallas Kosher (Vaad Hakashrus of Dallas)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.dallaskosher.org/restaurants",
+     "kind": "agency",
+     "says": "Listed on Dallas Kosher's own list with a kosher certificate",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Monster Yogurt",
+   "address": "1360 W Campbell Rd #101, Richardson, TX 75080",
+   "phone": "972-234-4966",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Dallas Kosher (Vaad Hakashrus of Dallas)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.dallaskosher.org/restaurants",
+     "kind": "agency",
+     "says": "Listed on Dallas Kosher's own list with a kosher certificate",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Pizza Ella",
+   "address": "7134 Campbell Rd Ste A, Dallas, TX 75248",
+   "phone": "972-805-4888",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "pizza"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Dallas Kosher (Vaad Hakashrus of Dallas)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.dallaskosher.org/restaurants",
+     "kind": "agency",
+     "says": "Listed on Dallas Kosher's own list with a kosher certificate",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Nothing Bundt Cakes (Dallas)",
+   "address": "10720 Preston Rd #1101B, Dallas, TX 75230",
+   "phone": "214-691-2253",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Dallas Kosher (Vaad Hakashrus of Dallas)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.dallaskosher.org/restaurants",
+     "kind": "agency",
+     "says": "Listed on Dallas Kosher's own list with a kosher certificate",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Nothing Bundt Cakes (Plano)",
+   "address": "2100 Preston Rd Suite 600, Plano, TX 75093",
+   "phone": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Dallas Kosher (Vaad Hakashrus of Dallas)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.dallaskosher.org/restaurants",
+     "kind": "agency",
+     "says": "Listed on Dallas Kosher's own list with a kosher certificate",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Nothing Bundt Cakes (Frisco)",
+   "address": "8837 Lebanon Rd #650, Frisco, TX 75034",
+   "phone": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Dallas Kosher (Vaad Hakashrus of Dallas)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.dallaskosher.org/restaurants",
+     "kind": "agency",
+     "says": "Listed on Dallas Kosher's own list with a kosher certificate",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "J-Gourmet (JCC)",
+   "address": "7900 Northaven Rd, Dallas, TX 75230",
+   "phone": "214-739-2737",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Dallas Kosher (Vaad Hakashrus of Dallas)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.dallaskosher.org/restaurants",
+     "kind": "agency",
+     "says": "Kosher dairy kitchen and cafe inside the JCC",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Pure Green (Plano)",
+   "address": "1900 Preston Rd Suite 132, Plano, TX 75093",
+   "phone": "945-867-4506",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Dallas Kosher (Vaad Hakashrus of Dallas)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.dallaskosher.org/restaurants",
+     "kind": "agency",
+     "says": "Listed on Dallas Kosher's own list with a kosher certificate",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "K-Market Grocery & Deli",
+   "address": "6911 Frankford Rd #600, Dallas, TX 75252",
+   "phone": "469-615-1966",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery",
+    "deli",
+    "butcher"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Dallas Kosher (Vaad Hakashrus of Dallas)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.dallaskosher.org/new-page",
+     "kind": "agency",
+     "says": "Kosher grocery & deli, mashgiach temidi; butcher, Cholov Yisroel dairy section, parve bakery",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Midtown Pizza",
+   "address": "5782 Alpha Rd, Dallas, TX 75240",
+   "phone": "972-980-8707",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "pizza"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel"
+   ],
+   "hechsher": "Dallas Kosher (Vaad Hakashrus of Dallas)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.dallaskosher.org/restaurants",
+     "kind": "agency",
+     "says": "Pizza; all dairy products are Chalav Yisroel",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Shevet Cafe (Dell JCC)",
+   "address": "7300 Hart Ln, Austin, TX 78731",
+   "phone": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Dallas Kosher (Vaad Hakashrus of Dallas)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.dallaskosher.org/restaurants",
+     "kind": "agency",
+     "says": "Cafe inside the Dell JCC, Austin",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "The Gourmet Palate",
+   "address": "7989 Belt Line Rd Suite 154, Dallas, TX 75248",
+   "phone": "972-945-2345",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "caterer",
+    "deli"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Dallas Kosher (Vaad Hakashrus of Dallas)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.dallaskosher.org/new-page-1",
+     "kind": "agency",
+     "says": "Listed on Dallas Kosher's own list with a kosher certificate",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Simcha Kosher Catering",
+   "address": "6324 Churchill Way, Dallas, TX 75230",
+   "phone": "972-620-7293",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "caterer"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Dallas Kosher (Vaad Hakashrus of Dallas)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.dallaskosher.org/new-page-1",
+     "kind": "agency",
+     "says": "Listed on Dallas Kosher's own list with a kosher certificate",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": null
+  }
+ ],
+ "not_kosher_or_closed": [
+  {
+   "name": "Tom Thumb (Preston Forest / Campbell Rd)",
+   "address": "11920 Preston Rd / 1380 W Campbell Rd",
+   "reason": "DK-supervised kosher bakery, deli and meat market inside a regular supermarket; left out (supermarket kosher sections are not shown where kosher shops exist)",
+   "url": "https://www.dallaskosher.org/new-page"
+  },
+  {
+   "name": "Whole Foods Preston Rd",
+   "address": "11700 Preston Rd, Dallas",
+   "reason": "Kosher section in a regular supermarket; left out",
+   "url": "https://www.dallaskosher.org/new-page"
+  },
+  {
+   "name": "The Dessert Fairy / Gifts on Fire / The Hungry Rooster / A Kosher Catering / A Taste of the World",
+   "address": "",
+   "reason": "On the DK list but no public address (home bakers, caterers)",
+   "url": "https://www.dallaskosher.org/restaurants"
+  },
+  {
+   "name": "Hillel's Kitchen, UT Austin",
+   "address": "2105 San Antonio St, Austin",
+   "reason": "University kitchen; left out",
+   "url": "https://www.dallaskosher.org/new-page-1"
+  }
+ ]
+}
