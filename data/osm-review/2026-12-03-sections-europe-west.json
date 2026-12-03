@@ -1,0 +1,480 @@
+[
+ {
+  "id": "391a2cf6-678d-44b9-b806-811a8b6bd1fe",
+  "name": "Globus",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "94d5a353-b09e-40ba-ab65-0d61e7e2d8c2",
+  "name": "Denner",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "84c06bc9-056c-448e-8407-0c7e6602135a",
+  "name": "Konsum",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "c4dc0a2d-c946-4427-b6af-23dd2f2294ca",
+  "name": "VG Bio-Markt",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "4700f19a-342f-4d61-b297-02e1a4431c66",
+  "name": "Extra Karmsundgata",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "bae3b06d-e66c-4e86-8c28-c978feedd195",
+  "name": "Vorwerk Podemus",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "b1655016-8219-4d1f-a59a-68b1b28fab3b",
+  "name": "Mercator",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "4adb3aa6-6523-4736-93e0-6f3d1cc9c40d",
+  "name": "miniM",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "f44a7eb1-f769-4806-88ff-b17a15c5935d",
+  "name": "Escher Reformhaus",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "20de8f49-5115-428d-90ef-c5a55405bf5f",
+  "name": "tegut",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "326424d9-bf14-4413-92b5-b6f9205b8e00",
+  "name": "Extra Kaupanger",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "403cd996-3465-425d-b21e-d3ff52439457",
+  "name": "Konsum",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "cf9d4180-359e-4c39-bb7d-7448a21e2c0f",
+  "name": "Le Chaim",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [
+   {
+    "url": "https://www.juedische-allgemeine.de/gemeinden/alles-koscher-5/",
+    "says": "Lechaim shop family runs kosher wholesale/shop in Dortmund (indirect)",
+    "date": null
+   }
+  ],
+  "notes": "Probably kosher but no direct confirmation"
+ },
+ {
+  "id": "224bea79-d5d6-4fa4-916e-489835f173f0",
+  "name": "NORMA",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "adc03fe2-8f61-4ccf-9fd0-547210ea9c00",
+  "name": "Betül Feinkost",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Turkish/Asian ethnic shop; no kosher indication"
+ },
+ {
+  "id": "95a3fd0d-61f4-4009-94fc-f919c71947f6",
+  "name": "ebl-Naturkost",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "4652eef6-689d-4549-acfe-bbdb45f2c361",
+  "name": "Lillymarket",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "58a7ec8a-06f8-4946-93f2-47a8452fec3b",
+  "name": "K-Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "8d4e3f8e-57a3-4d8a-988a-e26e083221e3",
+  "name": "Norma",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "cf5ce1a0-a076-4fb2-becc-743d5c6ceb3d",
+  "name": "Pam",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "e3e9447e-45de-4338-9458-e3035321a890",
+  "name": "PLUS",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "4b064c22-799e-4fba-93cf-7c039c658a78",
+  "name": "Naturalia",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "b508c1c1-816f-4b9a-9af3-e2b16b972d9d",
+  "name": "tegut",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "daf83d9e-8f5c-4c2c-a13d-8b9ed46a1b1b",
+  "name": "Iperpoli",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "e31f076d-8dad-4f16-9264-6c0871f80dce",
+  "name": "Frankash",
+  "verdict": "kosher_shop",
+  "hechsher": "Beth Din de Paris",
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE63401-shop_frankash-Reviews-charenton_le_pont_ile_de_france.html",
+    "says": "Listed as kosher shop under Beth Din de Paris, Charenton-le-Pont",
+    "date": null
+   }
+  ],
+  "notes": "Directory listing only; current status unverified"
+ },
+ {
+  "id": "4ebfff00-1b7a-459d-ad0b-ea604f065c68",
+  "name": "NORMA",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "5f389f9e-3e3f-4b9b-8859-32ef75e92f98",
+  "name": "Landsmann's Biomarkt",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "945e290e-3867-4010-b7e2-f4a43f88212f",
+  "name": "Proxi",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "5c5c9e16-781a-4473-b97a-567c15d90e08",
+  "name": "CITTI Markt",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "d9bcae6c-6939-425e-a7ee-1d6de18bb967",
+  "name": "Le Petit Ravito",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "2e7322ef-6e1a-431e-b970-b924ca3f231b",
+  "name": "Vival Brenier Grenoble",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "b69e1223-c47d-4701-a995-c84b964d02b9",
+  "name": "Scheck-In Center",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "15198e31-f6fe-4e46-a825-73c394d71677",
+  "name": "Super Op Vakantie",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "810d880e-7c55-4028-89df-2fadbb2e13b2",
+  "name": "Supercash",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Nothing found for this address; Levallois has many kosher shops"
+ },
+ {
+  "id": "c1b5cdad-24c9-4e43-9bd8-105b8e75e910",
+  "name": "Konsum Halle",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "0075960d-55ee-486c-92f3-bdb3fbdfcd9e",
+  "name": "Extra Ime",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "4cb79892-ee74-49a0-8e95-7c6d1943f7dd",
+  "name": "famila",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "ce353972-c80d-4eaa-83a2-a721b1319232",
+  "name": "G20",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "c4b54920-47ee-4697-8081-953b876edaad",
+  "name": "Épicerie Kadeles",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE55083-shop_epicerie_kadeles-Reviews-juan_les_pins_france.html",
+    "says": "Listed as shop in kosher directory, no details or supervisor",
+    "date": null
+   }
+  ],
+  "notes": "Listed in kosher directory but no hechsher; unverified"
+ },
+ {
+  "id": "2d80544b-0a90-43b0-a5b4-883d3de3aeb5",
+  "name": "E-Center Sigel",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "93a777df-2ba5-4611-9a76-0f4efccba6c7",
+  "name": "Andre Krief",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "butcher"
+  ],
+  "evidence": [
+   {
+    "url": "https://businesscoot.com/en/company/andre-kacher-andre-krief",
+    "says": "André Krief is a brand of kosher meat processing/distribution network in France",
+    "date": "2022"
+   }
+  ],
+  "notes": "(downgraded on review: name match only) Kosher butcher brand; no local listing found, supervisor unnamed"
+ },
+ {
+  "id": "c207c7e4-9858-48a2-96cd-4a2e6d1917cc",
+  "name": "Asia Laden",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Turkish/Asian ethnic shop; no kosher indication"
+ },
+ {
+  "id": "1f32bb09-0699-4510-ac22-d8f10e5411fd",
+  "name": "Dimeglio",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "b37e113c-2373-41f1-a1b3-1fd2f0d2e355",
+  "name": "Norma",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "536e9834-739d-45ff-9b32-0fdb7091879e",
+  "name": "Eray Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Turkish/Asian ethnic shop; no kosher indication"
+ },
+ {
+  "id": "3ceb2ec6-495c-4325-925f-263c13ebc7b5",
+  "name": "MPREIS",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "9c997732-eb84-4846-b62e-0516faed7cf3",
+  "name": "Sonnenmichel",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "93347971-ceb5-49d0-b9b2-25303f56a096",
+  "name": "Plodine",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "5a9da944-b700-4b8c-85cd-7937f59213c8",
+  "name": "Alnatura Super Natur Markt",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ },
+ {
+  "id": "ba71a66d-51aa-4c18-be4c-de04df92db23",
+  "name": "Iper",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department found"
+ }
+]

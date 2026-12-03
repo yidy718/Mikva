@@ -1,0 +1,515 @@
+[
+ {
+  "id": "726cf972-e4cf-4774-9777-05f5c93a4448",
+  "name": "Krónan",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "141b902a-cfd8-44bd-9e88-80b0768541bb",
+  "name": "Bónus",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "1ae9803c-b38f-4199-8bbd-59f3c267ff73",
+  "name": "سوپرمارکت سلطانی",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "3894780d-c502-4223-bdfc-37efaaf56e26",
+  "name": "Ration Shop",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "cb848b37-4952-41f5-894d-656f9aa2968b",
+  "name": "Nar",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "7dc3d14a-1295-4828-8811-54f50644c43f",
+  "name": "Rubis Station Supermarket",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "579c515a-3b1c-4b6a-ae51-1cedf6f596c0",
+  "name": "Harris Farm Markets",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Harris Farm ordinary supermarket; no specific kosher dept found"
+ },
+ {
+  "id": "cbe8a324-dc11-43ee-b605-fb301a09d670",
+  "name": "Grocery, Khundab",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "14f19c32-5ab5-4db5-8f31-859767b0d084",
+  "name": "شرکت تعاونی روستایی شهر دهق",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "2ba88515-08fd-44f2-a937-46c15214430f",
+  "name": "سوپرمارکت نجفی",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "99c19a08-692d-4606-8d79-e3ef63463d02",
+  "name": "سوپرمارکت حیدری",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "7a93d9a6-8a28-447f-bbf5-7ed16fb1abd9",
+  "name": "سوپرمارکت ایزدی  راد",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "acabf3bc-479d-473c-836e-3048dc840806",
+  "name": "سوپرمارکت عبدی",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "d191c579-30d5-4498-9ebe-d246d5796903",
+  "name": "سوپرمارکت محرابی",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "a8068f67-339a-494e-a351-118201f0da35",
+  "name": "قنبری",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "125515b2-b243-4969-a686-f78c41d793f8",
+  "name": "هاشمی",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "bcb055b5-4717-4926-90f9-eaf2c3eff7ba",
+  "name": "سوپرمارکت حیدرپور",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "e59e58c5-f01d-4b6a-bfca-2db575a911ae",
+  "name": "Milk & Ghods molasani",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "7963fe60-babe-4a8f-9c30-5de5731a6027",
+  "name": "Минимаркет",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "89a9671f-9f4a-4f3d-82e4-25db15fede7d",
+  "name": "Grocery, Hurghada",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "de1787f5-e92b-4942-90c2-c8583c416012",
+  "name": "Pxmart",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "58d71066-e681-4832-8b89-149b9899b226",
+  "name": "New World",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "7e3295e0-ccfc-417b-983f-5574ae47ab75",
+  "name": "FamilyMart",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "de2698dc-847c-420d-b135-f0c24c52b2db",
+  "name": "Lenta",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "fece85b5-1f5c-4037-aedb-13bdb2b6b81f",
+  "name": "Агро-компания",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "4571200e-752a-42d1-9d12-6ac0fc1b9365",
+  "name": "Lenta",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "d4f5a497-c80c-4447-bf94-2f0b856e9c45",
+  "name": "FamilyMart",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "cab4bbc8-4234-4225-a187-54427e4fa2fd",
+  "name": "فروشگاه کوثر مهردشت",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "0a1686d5-aae9-49a1-bc09-931d77bd454d",
+  "name": "QE Foodstores",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [
+   {
+    "url": "https://www.qefoodstores.com.au",
+    "says": "No kosher mention on site; search found no kosher section at Randwick",
+    "date": null
+   }
+  ],
+  "notes": "Ordinary gourmet grocer"
+ },
+ {
+  "id": "978299fd-5f5b-4a41-9697-faf3b6990c5c",
+  "name": "Roto Street Dairy",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "b8dc02b0-566a-4fb5-b3fd-5aaecbeb301f",
+  "name": "Saranya stores",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "6a0dcac2-9843-4b3b-ab91-dde1ea1dceda",
+  "name": "Lawson",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "c282ca8f-5e38-4850-9579-3f42e7f34c59",
+  "name": "Belc",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "ccef5146-2c69-441a-8526-d9c4bf531276",
+  "name": "PAK'nSAVE",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "e4a1503c-923d-4675-b576-35fcdb681325",
+  "name": "Ketal",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "No info found for Ketal in Cusco"
+ },
+ {
+  "id": "2e5b0d4e-f00c-491d-a686-d4f2aca7cd20",
+  "name": "Leños al carbon",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "64693572-ed4a-4fb3-84b7-96442d229509",
+  "name": "Tottus",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "08f30ab4-d3f4-4b26-97fc-f926e10d6639",
+  "name": "Supermercado ‘Orion’",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "46716619-6f6b-42bd-b187-3ad6ba99be68",
+  "name": "Green Point",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "197ac289-3a71-4bd7-9f58-af6019a0aedf",
+  "name": "Supermarket Canasta",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "2e92d3f2-cef1-4970-b8df-b1fb94515d88",
+  "name": "Grandiet",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "No info found for Grandiet Corrientes (diet shop?)"
+ },
+ {
+  "id": "4d09a7d4-a4a1-4062-81cb-97d7518ac928",
+  "name": "Super Sol",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "4b433e94-8d51-403f-9126-7062173e196a",
+  "name": "Tejelet",
+  "verdict": "kosher_shop",
+  "hechsher": "Ajdut Kosher",
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE63571-shop_tejelet-Reviews-buenos_aires_city_argentina.html",
+    "says": "Listed as kosher shop Tejelet, Cabello 3993, supervised by Ajdut Kosher",
+    "date": null
+   }
+  ],
+  "notes": "Directory listing; current status not confirmed"
+ },
+ {
+  "id": "99e2e6b0-3977-4594-8e98-b8dabbf583cf",
+  "name": "Plaza Vea",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "09f91986-f305-4ecd-9288-bf549a5d4af3",
+  "name": "Catalina Avelino Calderón",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "f26f1978-5867-49cf-bab0-724c95e21b80",
+  "name": "Supermercado Marino",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "46895b08-114f-44d8-aa97-567627acdc18",
+  "name": "La Canasta",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "5571637f-5e1d-495a-94e9-8730d6ac1f7a",
+  "name": "Super Raimudinho",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "32cd9b32-2416-4d4a-a77b-22344864de61",
+  "name": "Orion Supermercados",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "f50730f6-778e-4e6f-8bce-4484d57e8802",
+  "name": "Bistrot Pop",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "34cec701-9507-4e66-8f2c-3b73dcb468d2",
+  "name": "Boston Supermarket",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary/mis-tagged shop; no kosher indication"
+ },
+ {
+  "id": "95ddbd43-b0b5-4d73-8dbc-f6afbe7e38ed",
+  "name": "Grocery, Westcliff-on-Sea",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.gokosher.com/en/f90283",
+    "says": "Southend & Westcliff Hebrew Congregation kosher shop, full-range kosher grocery, Finchley Rd SS0 8AD",
+    "date": null
+   },
+   {
+    "url": "https://swhc.org.uk/?p=599",
+    "says": "Shul Shop is local source of kosher produce",
+    "date": null
+   }
+  ],
+  "notes": "Coordinates match synagogue shop; open only some days"
+ },
+ {
+  "id": "533a0656-a236-4705-a19a-2889392b2e8a",
+  "name": "Wholefoods Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary Whole Foods store; no specific kosher dept found"
+ },
+ {
+  "id": "eaf3e218-71b0-436c-bd08-d7af508b9fbc",
+  "name": "Mamma's International Food Store",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "International food store Basildon; not checked in detail"
+ }
+]

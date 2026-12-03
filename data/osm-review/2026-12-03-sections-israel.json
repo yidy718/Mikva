@@ -1,0 +1,507 @@
+[
+ {
+  "id": "42fa864c-fe2d-4dce-9382-f51b2abb3b18",
+  "name": "AM:PM",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "AM:PM: open on Shabbat, sells non-kosher products (per task brief; web search found no certificate)"
+ },
+ {
+  "id": "0a49de47-f9f4-41a1-ad53-7c18306cd135",
+  "name": "Super Super",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "99ca226d-c18e-499e-bf6f-44f7426aafd7",
+  "name": "Grocery, Rehovot",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "d1339fba-013e-475d-b6b4-505b6dc35366",
+  "name": "AM:PM",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "AM:PM: open on Shabbat, sells non-kosher products (per task brief; web search found no certificate)"
+ },
+ {
+  "id": "8f7e8013-85d7-41f3-befb-89a672e98f94",
+  "name": "Samy Market",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "2ee69362-15c5-4da3-9704-c92e0b70ffc3",
+  "name": "SoGood",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Gas-station shop (Yellow/Sonol); certificate not found online"
+ },
+ {
+  "id": "56204f22-ef81-43eb-b802-ea210d1785d0",
+  "name": "Yellow",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Gas-station shop (Yellow/Sonol); certificate not found online"
+ },
+ {
+  "id": "9f08d112-9db0-40a5-aaba-4f12423aa26c",
+  "name": "AM:PM",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "AM:PM: open on Shabbat, sells non-kosher products (per task brief; web search found no certificate)"
+ },
+ {
+  "id": "4ac7a94e-02a8-4337-9d92-05b7279fe2a6",
+  "name": "Yellow",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Gas-station shop (Yellow/Sonol); certificate not found online"
+ },
+ {
+  "id": "943789ff-dad7-427e-8407-b07ab1f19abc",
+  "name": "Tiv Taam",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Tiv Taam: open Shabbat, sells non-kosher products (per task brief; no certificate found)"
+ },
+ {
+  "id": "0fcd05c1-b91b-415f-a48b-efdad7c6c52f",
+  "name": "Tiv Taam",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Tiv Taam: open Shabbat, sells non-kosher products (per task brief; no certificate found)"
+ },
+ {
+  "id": "286f1c7d-b580-495d-803b-325c266711cd",
+  "name": "AM:PM",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "AM:PM: open on Shabbat, sells non-kosher products (per task brief; web search found no certificate)"
+ },
+ {
+  "id": "ee305daf-477a-4171-bb79-2553b09c3ac7",
+  "name": "AM:PM",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "AM:PM: open on Shabbat, sells non-kosher products (per task brief; web search found no certificate)"
+ },
+ {
+  "id": "85400271-5723-4b68-9500-187a9321476e",
+  "name": "Keshet Te'amim",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut",
+  "evidence": [],
+  "notes": "Keshet Teamim chain is kosher (task brief chain-level policy; not independently verified by web search)",
+  "food_types": [
+   "grocery"
+  ]
+ },
+ {
+  "id": "49597c6b-991b-432b-b122-8bf4a0be8e8c",
+  "name": "Afula gain",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "c90b0116-0c7c-40a1-9cd2-270f75269782",
+  "name": "Grocery, Yigal Alon, Kiryat Shmona",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "8cba9c5f-3cd9-41a4-bffc-ec4aa4f588dd",
+  "name": "Grocery, Arnona, Jerusalem",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "073f4133-c8b6-45e5-8d3e-e086ca8a3ec7",
+  "name": "SoGood",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Gas-station shop (Yellow/Sonol); certificate not found online"
+ },
+ {
+  "id": "156c984c-1032-462d-a4b6-9553c1cfe3bd",
+  "name": "New Market",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "96a30486-9b5c-41c6-b385-5f5b4032e703",
+  "name": "Grocery, Hatzor HaGlilit",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "4b37a935-4cf8-480c-a8a2-cc66f5e3725b",
+  "name": "Grocery, כרמיאל",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "3adc5d1e-0a24-4144-adbf-e150d3ca82bc",
+  "name": "Shefa Te'amim",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "46e667ba-ca20-4d5c-bb4e-277ccc61acff",
+  "name": "Zol Uvegadol",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "042e213b-e4f9-413a-a5e2-2a16287d42f3",
+  "name": "Melech Hapina",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "bca4442e-f39e-455e-a2cb-76058683ef26",
+  "name": "ampm",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "AM:PM: open on Shabbat, sells non-kosher products (per task brief; web search found no certificate)"
+ },
+ {
+  "id": "958abea6-8933-4032-a02c-4ebdf96fc2a3",
+  "name": "Grocery, באר שבע",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "4193f14b-2c7f-47c5-b1e6-91003c466580",
+  "name": "AM:PM",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "AM:PM: open on Shabbat, sells non-kosher products (per task brief; web search found no certificate)"
+ },
+ {
+  "id": "59b89e62-bfce-47ef-b8be-6cd9d6a4e55d",
+  "name": "Supermarket",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "2102cc71-cfc7-4082-9413-9f0922ef8979",
+  "name": "Rami Levi",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut",
+  "evidence": [],
+  "notes": "Rami Levy chain-wide kosher (task brief chain-level policy; not independently verified by web search)",
+  "food_types": [
+   "grocery"
+  ]
+ },
+ {
+  "id": "b664a54d-cfd6-4d5a-a825-50cae1a0f448",
+  "name": "Alonit",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "85b1e2d1-0d68-4ad3-b8e7-321ae8c210d1",
+  "name": "City Market",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "7b1378a9-8bc0-487c-97b2-56b010ae230b",
+  "name": "Grocery, Ephraim, Rehovot",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "735d42cf-b9cd-47ca-8704-24492ce8053a",
+  "name": "Amir Ba'Ir",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "871ae1d7-af78-47ee-9646-479ee1a3bdcf",
+  "name": "Super Zol",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "3637a027-dca6-4a07-ae36-4bf75aecf615",
+  "name": "Tiv Taam in The City",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Tiv Taam: open Shabbat, sells non-kosher products (per task brief; no certificate found)"
+ },
+ {
+  "id": "81ce605f-c682-434f-9701-4713125672a0",
+  "name": "Grocery, מודיעין עילית",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "978c567d-4498-469c-85fa-bf6b7666dd8c",
+  "name": "Grocery, Matityahu",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "7da1eeaa-1b9f-4b5f-b376-741c70c825b6",
+  "name": "Ten+",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "707b31bf-0945-4505-b008-5d9f9d68e4e7",
+  "name": "Tiv Taam in The City",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Tiv Taam: open Shabbat, sells non-kosher products (per task brief; no certificate found)"
+ },
+ {
+  "id": "1a2a6ae2-c5b4-445c-9b50-7b5ddfd61178",
+  "name": "AM:PM",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "AM:PM: open on Shabbat, sells non-kosher products (per task brief; web search found no certificate)"
+ },
+ {
+  "id": "5c4e0eb5-2d5c-4d92-9a7a-e6d0a0a43752",
+  "name": "Grocery, Rehovot",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "d9ba06d7-04bf-456e-9a3a-10a1e049ee80",
+  "name": "Nipagesh BaSivuv",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "92efc226-92d0-449d-8acc-d89c1b8804a1",
+  "name": "Super Yuda",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "e2d95e89-d746-417b-94e5-ff9744415626",
+  "name": "Shefa Teamim",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "888f7a2e-1604-45e4-9c49-05b2a85e8413",
+  "name": "Super Maimon",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "14e98748-29e2-44cc-810e-74aa936ee963",
+  "name": "The Aunts",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "fc0f52c1-0c67-49ef-ba7e-1332c3c7e7a3",
+  "name": "Rami Levi",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut",
+  "evidence": [],
+  "notes": "Rami Levy chain-wide kosher (task brief chain-level policy; not independently verified by web search)",
+  "food_types": [
+   "grocery"
+  ]
+ },
+ {
+  "id": "cd944d61-562e-45aa-93ed-62820bf081bf",
+  "name": "AM:PM",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "AM:PM: open on Shabbat, sells non-kosher products (per task brief; web search found no certificate)"
+ },
+ {
+  "id": "02754f48-87b3-4742-a3dc-3856a442f55c",
+  "name": "Grocery, Shoham",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "57c7be55-80a8-475b-9885-ce93215e87d8",
+  "name": "Rabin Supermarket",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "c70f3ca9-600b-4d0c-91d3-5e229f243a6d",
+  "name": "Shefa Deal",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "39f8c08b-91a9-4d9d-aa74-477c9c2c5fac",
+  "name": "Grocery, Ramat Eshkol, Jerusalem",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "cc409675-622f-4cac-a7d9-6b48f2a99782",
+  "name": "Grocery, Beit Yisroel, Jerusalem",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "3eee6cb2-97b4-4aa5-82ca-656ae6f2a52e",
+  "name": "Grocery, נתניה",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "170a7dfa-2610-42c4-af79-b7c53f868530",
+  "name": "7SevenMarket",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "5ba17128-d294-4f0b-a1ba-92c32fa36719",
+  "name": "Rabin Grocery",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "236e6bc3-1511-41ef-b515-b0aac2877cae",
+  "name": "Maxim",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "321b81a0-c5b0-47d8-b5f4-10b2c44583a8",
+  "name": "Alonit",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "5814de46-fb1a-45cc-9969-81ac577f609f",
+  "name": "Yellow",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Gas-station shop (Yellow/Sonol); certificate not found online"
+ },
+ {
+  "id": "b4838875-199e-4b14-b141-8af1ec2246dd",
+  "name": "Grocery, יסודות",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "57e0c26b-8411-4d0d-a259-bd715f27da44",
+  "name": "Grocery, יסודות",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No source found; left unknown"
+ },
+ {
+  "id": "772157d3-81f0-4a57-9861-6072243d4c39",
+  "name": "Yellow",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Gas-station shop (Yellow/Sonol); certificate not found online"
+ }
+]

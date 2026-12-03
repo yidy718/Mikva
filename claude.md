@@ -177,6 +177,10 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   OSM (import-osm-places.py): diet:kosher=yes on a shop -> 'kosher_section', unless the name says kosher/cacher/glatt.
   A re-import skips OSM places that an agency/researched list matched (place_sources row other than osm) or that
   users checked (verification_count > 0), so their hechsher/kind/tags are not wiped. Hidden (rejected) stay hidden.
+  OSM review (scripts/apply-osm-review.py, files in data/osm-review/): 2026-12-03 the 290 OSM 'kosher section' shops
+  that were neither chains nor kosher-named: 218 hidden (not kosher / mis-tagged), 13 made kosher shops (with a
+  researched source = amber box), rest unknown and left as is. cRc's own lat/long is wrong for some Skokie
+  addresses (~4.4 km west): fixed Sarah's Tent, Ken's Diner, Sandwich Club by hand (updates never move pins).
   Sources used 2026-12-03: Budapest = Chabad Hungary directory (chabadhungary.com/en/food/<id>/, names the supervisor);
   Vienna = IKG Wien Drink & Dine map (place list with lat/lng in the page's `:initial-places`, no supervisor per
   place: hechsher "IKG Wien list") + kosherwien.com (Komitee Kosher Wien); Krakow = kosherkrakow.com only

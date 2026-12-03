@@ -1,0 +1,718 @@
+[
+ {
+  "id": "89257637-84fc-4f5d-9321-86552decb6f9",
+  "name": "Milam's Market",
+  "verdict": "kosher_section",
+  "hechsher": null,
+  "evidence": [
+   {
+    "url": "https://www.miaminewtimes.com/restaurants/beloved-miami-grocery-milam-s-celebrates-40-years-22664916",
+    "says": "Milam's stores have a robust kosher section; Pinecrest store has larger kosher offering (wine, dairy)",
+    "date": null
+   }
+  ],
+  "notes": "Ordinary Miami grocer with kosher section; supervision not named"
+ },
+ {
+  "id": "fb41874c-a3bc-4645-a1dc-b5021bcee6f7",
+  "name": "KD Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [
+   {
+    "url": "https://local.dailyherald.com/schiller-park-us-il/kd-market-847-233-0770",
+    "says": "KD Market is a Polish grocery chain",
+    "date": null
+   }
+  ],
+  "notes": "Polish grocery, no kosher found"
+ },
+ {
+  "id": "61088930-3d55-48c4-93d1-174585ea4d38",
+  "name": "Moti's Market",
+  "verdict": "kosher_shop",
+  "hechsher": "Vaad / Rabbinical Council of Greater Washington",
+  "evidence": [
+   {
+    "url": "https://www.gokosher.com/en/f91211",
+    "says": "Moti's Market kosher grocery (dairy, fish, meat, pareve), Vaad of Greater Washington",
+    "date": null
+   },
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE26068-shop_motis_kosher_market-Reviews-rockville_maryland.html",
+    "says": "Under Rabbinical Council of Greater Washington",
+    "date": null
+   }
+  ],
+  "notes": "Fully kosher",
+  "food_types": [
+   "grocery",
+   "butcher"
+  ]
+ },
+ {
+  "id": "eb26f31c-d9c4-4faa-bd30-736c126f5553",
+  "name": "WinCo Foods",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "1f7245a8-ae30-4ce2-8ec4-4facf569c281",
+  "name": "Lowes Foods",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "31af842f-c281-49fc-85c7-0c344bcc1c8f",
+  "name": "QFC",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "261acb26-e496-4558-9d7e-6325f22f4c1b",
+  "name": "Green-Ville Garden",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Not searched in detail"
+ },
+ {
+  "id": "0e25bcfe-3a65-4582-a759-1402ff18b5ff",
+  "name": "Uncle Edik's Pickles",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Unverified"
+ },
+ {
+  "id": "38b8c804-cbbf-492d-b1eb-a203770a4d59",
+  "name": "Chestnut",
+  "verdict": "kosher_shop",
+  "hechsher": null,
+  "evidence": [
+   {
+    "url": "https://www.brownstoner.com/brooklyn-life/new-supermarket/",
+    "says": "Chestnut Supermarket described as a kosher grocery store; closed Shabbat",
+    "date": null
+   }
+  ],
+  "notes": "Kosher grocery per Brownstoner; supervisor not found",
+  "food_types": [
+   "grocery"
+  ]
+ },
+ {
+  "id": "0ab70c4a-8f09-4303-8f01-f1014bbfb3ac",
+  "name": "Savours Fresh Market",
+  "verdict": "kosher_shop",
+  "hechsher": "COR (Kashruth Council of Canada)",
+  "evidence": [
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE17065-shop_savours_fresh_market-Reviews-toronto_ontario.html",
+    "says": "Savours Fresh Market under COR",
+    "date": null
+   }
+  ],
+  "notes": "Listings put it at 3011 Bathurst; 3500 Bathurst is Hartman's - check address",
+  "food_types": [
+   "grocery"
+  ]
+ },
+ {
+  "id": "7226529d-5aba-4469-b739-08a0d5845fe8",
+  "name": "COOK 2GO",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No kosher info found"
+ },
+ {
+  "id": "843db00b-a093-440a-a568-5661005d5a2c",
+  "name": "Markus Foods",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "7290b621-4b2c-4e1c-b1ab-35840f6113ce",
+  "name": "The Butcherie",
+  "verdict": "kosher_shop",
+  "hechsher": "KVH (Rabbinical Council of New England)",
+  "evidence": [
+   {
+    "url": "https://www.kashrut.com/travel/Boston/",
+    "says": "Butcherie under KVH",
+    "date": null
+   }
+  ],
+  "notes": "Fully kosher; a fire closed the store at some past date, reopened",
+  "food_types": [
+   "grocery",
+   "butcher",
+   "deli",
+   "bakery"
+  ]
+ },
+ {
+  "id": "0401548d-4180-4323-8872-02492d0b8fef",
+  "name": "Country Grocer",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "59924168-01f6-4d73-9961-0e0157977e4d",
+  "name": "Lipa's",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No listing found for Lipa's on Av. du Parc; likely kosher by name but unverified"
+ },
+ {
+  "id": "6ba1464e-de2e-485b-b986-40f1df3ce9ee",
+  "name": "Duty Free Store",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "cb7138c3-cc2d-4393-97e4-39e014098175",
+  "name": "Netcost Supermarket",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "9abf692b-3773-4372-9ba8-77abf90a141f",
+  "name": "Euroland",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "0c3b8d8f-d202-4c7f-a787-1df3c02f5fb1",
+  "name": "Aladdin’s Market (Halal Grocer)",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "272b5d62-c247-49d8-882e-136a65531dbe",
+  "name": "Fleischmanns Supermarket",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Catskills; unverified"
+ },
+ {
+  "id": "a8bd6e4f-cbeb-4614-963d-1897462aa67b",
+  "name": "NetCost Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "361b1067-6c74-42b0-8c7a-619d0d6b412b",
+  "name": "Ocean Fruit",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Flatlands produce store; unverified"
+ },
+ {
+  "id": "48055c35-b497-49fa-b62a-a1a91da3a779",
+  "name": "Vendor Bender",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "9f1d3fc7-61f6-4729-897b-6ca43ccc9394",
+  "name": "Berry Goods Supermarket",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [
+   {
+    "url": "https://www.atly.com/location/BerryGoodsSupermarket",
+    "says": "Sells kosher and non-kosher products",
+    "date": null
+   }
+  ],
+  "notes": "Flatbush grocery; not confirmed all kosher"
+ },
+ {
+  "id": "9649a543-8f95-45f5-9a91-c316633cdab7",
+  "name": "Refresh Supermarket",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "(downgraded on review: no evidence) Kiryas Joel Hasidic supermarket; no source found online, based on location, unverified",
+  "food_types": [
+   "grocery"
+  ]
+ },
+ {
+  "id": "b8c7a650-1d34-490f-b21a-b65c94f52600",
+  "name": "Snaxit",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Unverified"
+ },
+ {
+  "id": "8f3da543-f4a5-4bde-9365-37d0e8b0601b",
+  "name": "Koshco Superstore",
+  "verdict": "kosher_shop",
+  "hechsher": "OK Kosher",
+  "evidence": [
+   {
+    "url": "https://www.ok.org/ctax_restaurant_type/kosher-supermarket",
+    "says": "Koshco Superstore, 8800 W Pico, OK Kosher",
+    "date": null
+   }
+  ],
+  "notes": "All-kosher bulk supermarket",
+  "food_types": [
+   "grocery",
+   "deli",
+   "bakery",
+   "butcher"
+  ]
+ },
+ {
+  "id": "94a4217b-4b2c-4f3a-8a59-048b5d398d46",
+  "name": "Crosby's Marketplace",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "3b3dbc55-263f-4de0-b7d6-ecca17128676",
+  "name": "Music Row Supply",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "bd39a03b-4b48-4d52-a39e-449f6c4d1629",
+  "name": "Brookhaven Marketplace",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "a0021293-3830-4f59-8ff5-7ae167d1283e",
+  "name": "Oriental Store of Raleigh",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "729c737a-8145-4fde-9745-a33b2b12f314",
+  "name": "Country K Supermarket and Restaurant",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "No kosher info found"
+ },
+ {
+  "id": "1cb3a7b1-3abf-4f78-a2c2-0c200d33f8c5",
+  "name": "Freddy's Market",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Avenue M Brooklyn; no source confirming kosher"
+ },
+ {
+  "id": "546178d1-4c82-41a3-81bb-d31464dbcb33",
+  "name": "Ridgefield Organics And Specialty Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "d4a8dbb6-eefb-4015-9026-97c5fa079357",
+  "name": "Épicerie Mile-End",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Unverified"
+ },
+ {
+  "id": "5f9e3c4a-94fd-4636-9c3b-b7c70f3fbafb",
+  "name": "SMP Mini Mart",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "dfafb29d-6109-45dc-8c3f-87dfa2d96d78",
+  "name": "Berkeley Bowl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "4316f52b-afe0-4358-b849-7d756726dcaf",
+  "name": "Wawa",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "d4516051-8712-46ab-85bd-023bb7a9df8c",
+  "name": "Berkeley Bowl West",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "38e5a0a8-870a-4ac5-aba2-85f93ba47046",
+  "name": "Lotte Plaza Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "82351e14-4171-4550-9298-722b4a81bbec",
+  "name": "WinCo Foods",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "20987ca3-0196-4096-b638-587f960074e0",
+  "name": "Mitsuwa Marketplace",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "aef39aaf-1a3a-449c-b4d3-0009c6516e0d",
+  "name": "Tom Thumb",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "d3f00813-d513-43cd-9433-0406d281e473",
+  "name": "Sarah's Tent",
+  "verdict": "kosher_shop",
+  "hechsher": "CRC (Chicago Rabbinical Council)",
+  "evidence": [
+   {
+    "url": "https://consumer.crckosher.org/kosher-establishments",
+    "says": "Sarah's Tent, 4020 Oakton, Skokie listed",
+    "date": null
+   },
+   {
+    "url": "https://www.timesofisrael.com/its-the-end-of-an-era-for-americas-first-all-kosher-supermarket/",
+    "says": "Former Hungarian Kosher Foods, all kosher under CRC",
+    "date": null
+   }
+  ],
+  "notes": "All-kosher supermarket",
+  "food_types": [
+   "grocery",
+   "butcher"
+  ]
+ },
+ {
+  "id": "92d3e837-7753-416e-94ff-ae6ad179cb13",
+  "name": "Crown Super Market",
+  "verdict": "kosher_shop",
+  "hechsher": "Star-K / Kashruth Commission of Greater Hartford",
+  "evidence": [
+   {
+    "url": "https://apiservice.star-k.org/api/Loc/LoadLoc/Q8GEA7KY",
+    "says": "Star-K certificate Nov 2024 for 2471 Albany Ave",
+    "date": "2024-11-12"
+   }
+  ],
+  "notes": "Kosher supermarket, new owners 2023",
+  "food_types": [
+   "grocery",
+   "butcher",
+   "bakery"
+  ]
+ },
+ {
+  "id": "0f65e0f7-9a29-461e-8e08-105aa00fcf9e",
+  "name": "Wawa",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "ee1ef60c-c136-4731-9490-532489e18c0f",
+  "name": "NetCost Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "b578e5b2-ce68-411c-802d-ec03025a7674",
+  "name": "GSA King Tomato Farm",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Borough Park; unverified"
+ },
+ {
+  "id": "78992444-aa35-4a36-b0f4-c3b25b6de9d9",
+  "name": "Schnucks",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "73a7d92f-c7d0-4356-961c-51bfda0908cf",
+  "name": "Fiesta",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "4520bb9c-16a7-4299-bc1b-bff06fd1b09b",
+  "name": "Market 32",
+  "verdict": "kosher_section",
+  "hechsher": null,
+  "evidence": [
+   {
+    "url": "https://www.pricechopper.com/kosher-store/",
+    "says": "Price Chopper Colonie has a dedicated Kosher Store",
+    "date": null
+   }
+  ],
+  "notes": "Dedicated kosher store inside Price Chopper; supervision not checked"
+ },
+ {
+  "id": "c87889cd-f91b-4a02-984d-b3621eafdde6",
+  "name": "Wawa",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "f766a59d-64ee-4b24-b730-b97963438ab2",
+  "name": "Sheetz",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "d5496d17-417d-4a1f-9604-95bf7f3a9c1a",
+  "name": "WinCo Foods",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "ba8993a4-7fe3-4f22-8d0e-cf1d77ad1dd5",
+  "name": "WinCo Foods",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "d3f2c016-0606-4180-9dae-2785b0fe4672",
+  "name": "Wawa",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "723ee18e-e7f1-4e44-bc55-7fc589cf83a9",
+  "name": "GOmarket",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "ce754cd6-c04a-4de3-817f-074bdc2813f7",
+  "name": "Wawa",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "dd8e066b-a5da-4034-91fa-00d86ed0669c",
+  "name": "Holiday Market",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [
+   {
+    "url": "https://digital.bentley.umich.edu/djnews/djn.2015.08.13.001/16",
+    "says": "Holiday Market has kosher section/wine, turkeys; no supervised dept confirmed",
+    "date": "2015"
+   }
+  ],
+  "notes": "Generic kosher stock only"
+ },
+ {
+  "id": "6e858d75-b2d0-4817-9293-f3d5319cb2f0",
+  "name": "Wawa",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "90cad794-7e80-4e1c-bae6-4dedabb9e153",
+  "name": "Wawa",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "fb724178-44d0-4994-a2aa-ecad6b92d61d",
+  "name": "Wawa",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "ef802110-5f63-4f97-81e5-478ad43bf6a2",
+  "name": "Fresh Approach",
+  "verdict": "unknown",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Unverified"
+ },
+ {
+  "id": "dbac1ee7-9961-4d84-a021-48bf3f777aff",
+  "name": "Wawa",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "311fee78-f163-4e43-9940-fcbfedfa5034",
+  "name": "Wawa",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "8cf4b972-2bad-4b7d-81fc-d788a34b7a98",
+  "name": "Wawa",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "1004ffa0-61d3-4671-8b9c-b0f52e4fb7ec",
+  "name": "Wawa",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "12c58630-cfc7-4fe1-8391-c926f5df8e3f",
+  "name": "Wawa",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "2aec1fbc-9c73-4cc4-b82b-7fb830d31199",
+  "name": "Wawa",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "d08628e3-3389-405b-84de-447a08196985",
+  "name": "Sheetz",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "f819ea3f-d509-430f-bb66-568c3ea3ed6b",
+  "name": "Wawa",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "275c72b0-18c2-46a8-a080-c70af4c365a6",
+  "name": "Wawa",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "849b5150-5cd3-46d3-8604-3d9a39bcf6c3",
+  "name": "BP Shop",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "4a103b94-04c8-4541-bf58-3c67858487cc",
+  "name": "Real Canadian Superstore",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ },
+ {
+  "id": "f95bff34-97ac-4a6e-8957-3e6114b5cf18",
+  "name": "Real Canadian Superstore",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "evidence": [],
+  "notes": "Ordinary chain/convenience/ethnic shop; no specific kosher dept found"
+ }
+]

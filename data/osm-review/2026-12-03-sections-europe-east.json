@@ -1,0 +1,622 @@
+[
+ {
+  "id": "40036e41-7893-40e3-8c6f-829dee40f38a",
+  "name": "Sosedi",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "33cdc54f-63ed-4f48-983b-8c6497f3f7f3",
+  "name": "Счастье",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "19dfa30b-4587-4068-9acc-5b440a57215e",
+  "name": "Euroopt Super",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "2cd4fa4e-8f10-4074-bddd-e4e4feda2d7e",
+  "name": "Копеечка",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "6520c578-0e23-4aaa-9df1-c268345da4a9",
+  "name": "Соседи",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "9e2ff7f8-acc2-476d-882d-6e0b0a80708f",
+  "name": "Уручье-Люкс",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "bc9251a2-71e6-4746-94e6-eee6906f5cac",
+  "name": "Ваш выбор",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "038f0ff3-4f4a-4caa-a3a1-0211c10c5c8d",
+  "name": "Sena bode",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Small Latvian shop, no kosher info found"
+ },
+ {
+  "id": "5154d084-57ec-4ba3-a96f-78e7bcb36764",
+  "name": "Maxima X",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "620e8500-e00e-480f-a303-67afef640c16",
+  "name": "Крепкий орешек",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "95316df4-7ee6-4c5b-a3f5-85a4f2bb1fb6",
+  "name": "Top Market",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Chain store; no kosher info found"
+ },
+ {
+  "id": "290b8994-0f60-452d-924f-63e9144dba8c",
+  "name": "Maxima X",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "e315635a-6e86-4a9d-8cae-9dfe09903f5b",
+  "name": "Prisma",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "35ebeca9-ae79-478a-8ff0-56096043dcf0",
+  "name": "Соседи",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "84b5dccc-6c11-4f55-8d92-b69421b422af",
+  "name": "Pyaterochka",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "bfa4ccb4-9d5b-4c4c-b3e5-1e540154c2ce",
+  "name": "Море чая",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "8bf60baa-3c38-4e50-92e8-1fe2c4c362d9",
+  "name": "Grocery, Uschod",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "60829e0a-a48f-4e2b-9a47-d09a547c0724",
+  "name": "Magnit",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "ebdf44f0-aea0-4e82-9d5c-18900f7da7ed",
+  "name": "Кулинария",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "60aeab9e-dbcd-4044-836c-33b6540667af",
+  "name": "Pardes",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [
+   "grocery",
+   "deli"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE50758-shop_pardes-Reviews-moscow_russia.html",
+    "says": "Kosher shop Pardes, Moscow; Israeli store with kosher products and dairy/meat cafes",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: name match only) Israeli store in Moscow with kosher products and cafes; supervisor not found, moderate confidence"
+ },
+ {
+  "id": "d61d95cc-9bee-4c51-bf92-ea04f43f35a2",
+  "name": "Денник",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "8450e5b4-aa49-475b-839e-d7e59063400f",
+  "name": "Недень",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "27b1d0d1-964c-402b-8b6a-436a67409d5f",
+  "name": "Ниори",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "e8f07735-e627-4650-8f9d-148ec771e03e",
+  "name": "Eljon",
+  "verdict": "unknown",
+  "hechsher": "Chabad",
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE50756-shop_elyon-Reviews-moscow_russia.html",
+    "says": "Shop: Elyon, Moscow, supervision Chabad",
+    "date": null
+   }
+  ],
+  "notes": "(downgraded on review: name match only) Matches Elyon kosher shop listing, Oktoberskaya 18 Moscow; name match only, address unverified"
+ },
+ {
+  "id": "860ffb80-7619-4db6-aa9e-310e97e99ebc",
+  "name": "Продукты",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "ffb2c246-cc6b-4e45-9568-d39fa6f52e1f",
+  "name": "Продукты",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "1a200d73-2413-471a-988b-c7c6a6a0aea1",
+  "name": "A101",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "a3346b67-8e5a-48ad-97c1-bc35b77ce0c8",
+  "name": "Копеечка",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "d3fffabd-c2d8-45d7-8d5d-ad963abba508",
+  "name": "Perekryostok",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "12a6839e-b4ea-46af-8b08-87f039622d10",
+  "name": "Копеечка",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "5bce1ebb-5366-43b1-8985-d1ab1905a01e",
+  "name": "Магазин агрокомбинат Мачулищи",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "7dd2a24f-79ab-4d48-b7ea-9ad56a49edf9",
+  "name": "Торговый дом Азербайджана",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "947beb5e-a11c-4259-a445-4a3df51b4b21",
+  "name": "Maxima",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "bc7543d9-f943-4f9a-ad45-bfe6da6eef58",
+  "name": "Сухофрукты и печенье Ласунки",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "4e31dd12-e2cd-4eea-b095-1616e0b25571",
+  "name": "Солнышко",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "64e40a6c-2ac5-4617-850c-aabf273935d9",
+  "name": "Maxima X",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "d55d64a4-9860-464a-9611-dfe51976d28a",
+  "name": "Korona",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "efafc1ef-35cc-4f9f-ac65-55fd214124e1",
+  "name": "HYPERMARKET HALO GROUP",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Albanian hypermarket, no info"
+ },
+ {
+  "id": "caedbdc2-1dac-41fd-a4c6-e1f0c1bade0e",
+  "name": "Sosedi",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "b61aaf4f-d485-4588-a704-d8a36e1ac20d",
+  "name": "Çağlayan Mini Market",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Small Turkish mini market, no info"
+ },
+ {
+  "id": "6342c539-66ad-431e-8f6f-03d99f7bb9e5",
+  "name": "Евроопт Super",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "b83fd8d2-038a-4fde-be41-56a47baaa06c",
+  "name": "Санта",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "0a33c874-9aeb-4295-a91c-7bb8d2d9f7c6",
+  "name": "Żabka",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "20ad95b4-88a5-4f9e-a435-b9aa19404104",
+  "name": "Dionis",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "39a05855-8d0b-465d-9bcf-85a0cbc93f75",
+  "name": "Sosedi Express",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "b692eec7-3f2b-488a-85b7-e5a399c13b9f",
+  "name": "ATB-Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "79ee6dbe-f6e1-470f-a826-3cfa4cd86fa6",
+  "name": "Соседи Экспресс",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "bfe1e11f-8c7e-4b78-80f7-e80a1e3a55bb",
+  "name": "Sosedi Express",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "b2fb9bbb-0cd7-466b-84e9-42667f8ae761",
+  "name": "Pyaterochka",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "d617e371-2c9f-469b-a9ed-f756d83946f8",
+  "name": "Asya Süpermarket",
+  "verdict": "unknown",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Small Turkish supermarket, no info"
+ },
+ {
+  "id": "78acab47-69e7-490d-9245-ad6a25687fa2",
+  "name": "grocery",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "65a8f1e1-fd51-4539-a566-0737810182f3",
+  "name": "Grocery, Fashchivka",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "3deeae51-d490-4a28-8ece-245a13548f42",
+  "name": "Веста № 79",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "e9979f09-cac0-4650-a602-4caaff24a0be",
+  "name": "Веста №76",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "7f532bb2-4c15-45c1-ace6-4b93df1aedde",
+  "name": "IKI Žaliakalnis",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "6cb95a14-43ba-485e-b253-25d8bf60704a",
+  "name": "Дионис",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "2995cfb1-2248-4004-9d39-00cf81c272ee",
+  "name": "Первомайский",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "246c7b49-f1dd-4137-ae1e-8239a7ad74ec",
+  "name": "Радзивилловский",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "b5e29c32-03b6-4bf8-8621-daa930ed2d4b",
+  "name": "Sosedi",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "02a26eda-f17f-4b76-90d9-3d501050d707",
+  "name": "Копеечка",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "f1e2bae0-22e9-4595-9318-d1ba9554e9bc",
+  "name": "Hofer",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "2e1f8e2c-e499-4fbd-a69a-e0668c7c50cf",
+  "name": "Evroopt Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "d0c07a5f-35c8-46d9-9ff7-0b4ff921b5cf",
+  "name": "Pyaterochka",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "8a411697-d858-4efa-b8ee-f7f573816b73",
+  "name": "Shell Select",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "60ce7133-5d0a-41e8-8066-a1f4fe5709cd",
+  "name": "ATB-Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "9c626a93-9130-4446-b5f4-cbf3033d42b9",
+  "name": "IDEA Super",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ },
+ {
+  "id": "7a289487-9f18-4572-a5c9-dc6da64f2425",
+  "name": "Silpo",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": [],
+  "evidence": [],
+  "notes": "Ordinary shop/chain; no kosher department or certification found (quick check)"
+ }
+]
