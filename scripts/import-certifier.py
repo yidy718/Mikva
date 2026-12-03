@@ -391,6 +391,47 @@ def fetch_crc(cache):
     return out
 
 
+# ---------- MBD (Manchester Beth Din, "MK") ----------
+MBD_DATA = "https://mbd-eats.mbd-uk.workers.dev/data/places.js"   # MK Eats app, linked from mbd.org.uk/mkeats
+MBD_LIST = "https://www.mbd.org.uk/licensees"
+MBD_KIND = {"Restaurant": "restaurant", "Bakery": "bakery", "Coffee shop": "cafe", "Caterer": "caterer",
+            "Butcher": "butcher", "Fishmonger": "grocery", "Grocery": "grocery", "Confectionery": "bakery", "Milk": "grocery"}
+
+
+def fetch_mbd(cache):
+    """mbd.org.uk/licensees is a Wix page whose text comes out in scrambled order; the Beth Din's own MK Eats app
+    (mbd.org.uk/mkeats) serves the same list, synced from that page, as data/places.js with lat/lng and categories.
+    MBD's statement: in its restaurants and bakeries all bread is Pas Yisroel + Yoshon, all meat Glatt, all milk Cholov Yisroel."""
+    raw = http(MBD_DATA).decode(errors="replace")
+    (cache / "places.js").write_text(raw)
+    d = json.loads(raw[raw.index("{"):raw.rstrip().rstrip(";").rindex("}") + 1])
+    out = []
+    for x in d["places"]:
+        cats = x.get("categories") or []
+        ft = list(dict.fromkeys(MBD_KIND.get(c, "restaurant") for c in cats)) or ["restaurant"]
+        kt = (x.get("kosher_type") or "").replace("Parev", "Pareve")
+        if "Fishmonger" in cats and not kt: kt = "fish"
+        # MK Eats rarely gives meat/dairy: take it from the cuisine (pizza / Italian / gelato = dairy, grill = meat)
+        food = f"{x.get('cuisine') or ''} {x.get('keywords') or ''}".lower()
+        if not kt and re.search(r"pizza|italian|gelato|ice cream", food): kt = "Dairy"
+        elif not kt and re.search(r"grill|shawarma|shipudim|chinese", food): kt = "Meat"
+        if "Restaurant" in cats and food.strip():
+            ft = list(dict.fromkeys([k for k in food_types(food) if any(re.search(rx, food) for rx, _ in KINDS)] + ft))
+        tags = []
+        if {"Restaurant", "Bakery", "Coffee shop"} & set(cats): tags += ["pas_yisroel", "yoshon"]
+        if kt == "Dairy" or "Coffee shop" in cats: tags.append("cholov_yisroel")
+        if kt == "Meat" or "Butcher" in cats: tags.append("glatt")
+        out.append({
+            "agency_id": x["id"], "url": MBD_LIST, "name": x["name"], "address": x.get("address") or "",
+            "phone": x.get("phone") or "", "website": x.get("website"), "lat": x.get("lat"), "lon": x.get("lng"),
+            "business_type": ", ".join(cats), "kashrus_type": kt, "certificate": None, "food_types": ft,
+            "kosher_tags": tags, "kosher_section": False,
+            "details": {k: x[k] for k in ("area", "cuisine", "notes", "hours_note") if x.get(k)} | {"list_checked": x.get("checked")},
+        })
+    print(f"  mbd: {len(out)} listed businesses (list synced {d['meta'].get('live', {}).get('fetched', '?')})", flush=True)
+    return out
+
+
 # ---------- researched lists (cities without an agency list: Budapest, Vienna, Krakow, ...) ----------
 CURATED_DIR = Path(__file__).resolve().parent.parent / "data" / "curated"
 
@@ -425,6 +466,8 @@ AGENCIES = {
            "area": (45.30, 45.80, -74.10, -73.35), "geocode_hint": "Montreal, Quebec, Canada"},
     "crc": {"fetch": fetch_crc, "label": "cRc (Chicago Rabbinical Council)", "hechsher_name": "Chicago Rabbinical Council",
             "area": (36.0, 49.5, -97.0, -80.0), "geocode_hint": "Illinois, USA"},  # Chicago + the Midwest
+    "mbd": {"fetch": fetch_mbd, "label": "MBD (Manchester Beth Din)", "hechsher_name": "Manchester Beth Din",
+            "area": (49.8, 58.8, -8.2, 1.8), "geocode_hint": "Manchester, United Kingdom"},
     "klbd": {"fetch": fetch_klbd, "label": "KLBD (London Beth Din)", "hechsher_name": "London Beth Din",
              "area": (49.8, 58.8, -8.2, 1.8), "geocode_hint": "United Kingdom"},
     "ksr": {"fetch": fetch_ksr, "label": "KSR (Grand Rabbinat du Québec)",

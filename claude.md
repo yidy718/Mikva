@@ -128,6 +128,10 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   Matching (all agencies): names compared without generic words (kosher, market, inc, llc, catering...), and also by
   the share of the shorter name's words ("Chalavi at Main Pizza" = "Main Pizza Chalavi"); within 40 m 60% is enough.
   Same phone + same spot + no word in common = the place was renamed: the agency's name replaces ours.
+  `mbd` (Manchester Beth Din "MK": mbd.org.uk/licensees is Wix with scrambled text order, so we read the Beth Din's
+  own MK Eats app data, mbd-eats.mbd-uk.workers.dev/data/places.js (linked from mbd.org.uk/mkeats, synced from the
+  licensee page, lat/lng + categories). MBD states its restaurants/bakeries use Pas Yisroel + Yoshon bread, Glatt meat
+  and Cholov Yisroel milk: tagged per place by cuisine (pizza/Italian/gelato = dairy + CY, grill/Chinese = meat + glatt).
   Montreal checked 2026-12-03: no other agency publishes a list. Adapters may set `food_types`, `kosher_tags` and
   `kosher_section` themselves (COR: chain supermarkets with a COR department = kosher section).
   Run monthly with `--refetch`; always `--dry-run` first after code changes. A new agency also needs its hechsher in
