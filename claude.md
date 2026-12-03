@@ -215,6 +215,12 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   Consistoire lists, own sites with a named certifier), 23 hidden (8 closed, 15 not kosher: blanket-tagged kiosks,
   hotel buffets, kosher-style), 72 still unknown (search budget ran out for some; Kedassia has no online list).
   Tel Aviv's 88 unknowns not touched yet.
+  Mikvah "who is it for" research 2026-12-03 (scripts/apply-mikvah-for.py, data/mikvah-review/): the 82 OSM mikvahs
+  with type 'unknown' -> 36 women, 13 both, 1 men, 6 historic + 1 synagogue hidden, 26 still unknown; 40 phones, 6 sites.
+  Before-values in 2026-12-03-mikvah-for.applied.json. Israel source: Religious Services Ministry list on data.gov.il
+  (dataset 'mikve', ~640 mikvaot, yes/no for women and men per row) - not imported yet. Its 'both' rows give no men's
+  hours. ~15 addresses in the research notes look wrong (e.g. Stamford Hill = 25 Margaret Road) - not fixed yet.
+  Men / Women switch (map): unclassified mikvahs show under Women, never under Men (Yidy 2026-12-03).
   Supermarket kosher sections (Yidy 2026-12-03): shown only from agency lists (supervised meat/dairy/fish counters:
   MK IGA counters, Ralphs Kosher Experience, cRc Jewel/Mariano's...). OSM-only sections: 333 hidden, and
   import-osm-places.py no longer imports diet:kosher=yes shops unless the name says kosher. Israeli chains that are

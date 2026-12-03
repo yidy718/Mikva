@@ -1,0 +1,680 @@
+[
+ {
+  "id": "1228c240-e5ee-4a64-a1b3-be9c910d4747",
+  "name": "Lower Merion Community Mikvah",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null,
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "phone": "+1 484-808-5626",
+   "website": "https://lmcmikvah.org"
+  }
+ },
+ {
+  "id": "79957e61-1b28-4437-b045-cc97b9469a96",
+  "name": "Mikveh Nachman v’Raizel",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null,
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "+1 401-621-9119",
+   "website": "https://www.providencemikveh.org"
+  }
+ },
+ {
+  "id": "6bfadbeb-02ce-4f9a-a202-16580f20033d",
+  "name": "House of Jacob Mikveh Israel",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "+1 403-890-8770"
+  }
+ },
+ {
+  "id": "f5345d84-0239-40a5-93f6-8ec2fec011f2",
+  "name": "Pittsburgh Mikvah",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null,
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "+1 412-422-7110",
+   "website": "https://www.pittsburghmikvah.org"
+  }
+ },
+ {
+  "id": "250091d5-abb3-4d9b-86e5-8878e7f02f3d",
+  "name": "Mikvah, Ariel",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "03-5336312"
+  }
+ },
+ {
+  "id": "ed6bee41-c193-4b33-8acc-de7a49c118e5",
+  "name": "Mikvah, Ashkelon",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "053-6722257"
+  }
+ },
+ {
+  "id": "c72c821a-fccf-4b82-9e13-9d4be7355b50",
+  "name": "Mikvah of Rockland County",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "+1 845-371-0211"
+  }
+ },
+ {
+  "id": "c8ce5076-1914-445d-ac4f-3994f03447f4",
+  "name": "Stamford Hill & District Mikvah",
+  "before": {
+   "phone": null
+  },
+  "after": {
+   "phone": "+44 20 8806 3880"
+  }
+ },
+ {
+  "id": "6d705873-9eff-4fd4-bef0-9dc1d113f070",
+  "name": "Mikvah, Hayim Weizmann",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "02-9925213"
+  }
+ },
+ {
+  "id": "9d8b1395-fc7c-424e-b7a0-468b0f69410a",
+  "name": "Mikvah",
+  "before": {
+   "status": "approved"
+  },
+  "after": {
+   "status": "rejected"
+  }
+ },
+ {
+  "id": "432b2295-58a0-4032-93b2-093577211780",
+  "name": "Chicago Mikvah Association",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "9ed39fc0-1ac9-414e-be10-ede8d5984e32",
+  "name": "Bains rituels juifs ou Mikve",
+  "before": {
+   "status": "approved"
+  },
+  "after": {
+   "status": "rejected"
+  }
+ },
+ {
+  "id": "51e24f8e-1d8f-46de-96e5-142b0e60c594",
+  "name": "Mikvah, Ariel",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "6c4e1974-5b83-490f-bc1f-92c091e6f28d",
+  "name": "Glenbrook Mikvah",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null,
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "+1 847-278-2939",
+   "website": "http://www.glenbrookmikvah.org"
+  }
+ },
+ {
+  "id": "b22d1b49-7f7f-4235-b525-305b5b88e64a",
+  "name": "Mikvah Association of Worcester",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null,
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "+1 508-756-6483",
+   "website": "https://centralmasschabad.com"
+  }
+ },
+ {
+  "id": "801d8883-98be-4de0-9ff2-3efbbe3cb900",
+  "name": "Mikvah, Giv'at Shmuel",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "phone": "050-4711338"
+  }
+ },
+ {
+  "id": "bc3643fb-e8cf-4fa9-ab12-3d06cb60a7fe",
+  "name": "Chabad Mikvah Tahara",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "website": "https://chabadisraelsi.com/mikvahtahara"
+  }
+ },
+ {
+  "id": "e9fc8bf9-20dd-4731-bb2d-6f44c67e6014",
+  "name": "Congregation Mikveh Israel",
+  "before": {
+   "status": "approved"
+  },
+  "after": {
+   "status": "rejected"
+  }
+ },
+ {
+  "id": "87649069-42b6-47e7-a980-cd6179395658",
+  "name": "Mikvah, El'ad",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "41afc46b-a18b-49bc-a99b-0701ac3b192e",
+  "name": "Rachel's Well Portland Mikvah",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "phone": "+1 971-220-5580"
+  }
+ },
+ {
+  "id": "e5490527-717a-466d-8d3d-4a5ed3dc11ca",
+  "name": "Mikvah",
+  "before": {
+   "status": "approved"
+  },
+  "after": {
+   "status": "rejected"
+  }
+ },
+ {
+  "id": "f4497c3b-28aa-41b9-94cd-f740dcbe3ff5",
+  "name": "Mikvah, Margaliyot",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "050-7665765"
+  }
+ },
+ {
+  "id": "44969324-d2c8-412f-802d-ee1fa925632e",
+  "name": "Mikvah, Beit Yosef",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "058-6084200"
+  }
+ },
+ {
+  "id": "596861e6-913e-497d-8219-e7199e19c1c9",
+  "name": "Mikvah Yisroel of Scranton",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "phone": "+1 570-344-5138"
+  }
+ },
+ {
+  "id": "e8a1b13f-4479-4aa1-9c43-0c1e68964afd",
+  "name": "Mikvah, Herzliya",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "phone": "09-9567917"
+  }
+ },
+ {
+  "id": "5e525766-bbc5-406e-9dc8-53d42dea6a90",
+  "name": "Mikvah, Haifa",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "88e43d8e-6b00-447b-8071-15d318b22cd4",
+  "name": "Mikvah, Reshit",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "058-4561826"
+  }
+ },
+ {
+  "id": "1024ee9b-b387-4bcf-9c3b-5396e9a5a4ec",
+  "name": "Mikvah, Bnei Brak",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "phone": "03-5744868"
+  }
+ },
+ {
+  "id": "17d887dc-2094-4b8d-8de5-e0a4bb0e77b6",
+  "name": "Mikvah, Horesh Yaron",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "054-8110908"
+  }
+ },
+ {
+  "id": "1cdb987a-4b05-4b93-9ee8-51d8c94d4f51",
+  "name": "Mikvah, Nesher",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "a2e8d824-ed83-4303-884d-31959fc3d84b",
+  "name": "Mikvah, Safed",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "men_only"
+  }
+ },
+ {
+  "id": "178625dd-8010-498b-89df-08a71aa13ba7",
+  "name": "Mikvah, HaNeviim",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "053-4831585"
+  }
+ },
+ {
+  "id": "e17c220f-53ba-4e43-a3a3-7f254d74bbf4",
+  "name": "Mikvah, Bad Sobernheim",
+  "before": {
+   "status": "approved"
+  },
+  "after": {
+   "status": "rejected"
+  }
+ },
+ {
+  "id": "a3133357-355d-4fd2-938d-94d61c0129f1",
+  "name": "Mikvah, Ma'alot-Tarshiha",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "052-3811327"
+  }
+ },
+ {
+  "id": "0ae3f1ed-cb0a-40be-8e49-5fddebdc7a5f",
+  "name": "Mikvah, Sderot",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "053-3106957"
+  }
+ },
+ {
+  "id": "b08dd119-1cbd-41f7-b1ae-3ef5a4f7aed1",
+  "name": "Mikvah, Zichron Yaakov",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "0af25124-2b39-4ec1-9234-2afae048fe23",
+  "name": "Mikvah, Neve Daniel",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "de4e80b4-dcd4-4c6d-90df-eb9323954101",
+  "name": "Mikvah, Nahlaot",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "c5917769-6147-483d-a3b3-cc77a43b5db3",
+  "name": "Mikvah, Safed",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "phone": "052-4785899"
+  }
+ },
+ {
+  "id": "39f7d6e3-a781-495a-82e2-4c1b48800668",
+  "name": "Givat Sharet Mikva",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "02-9925536"
+  }
+ },
+ {
+  "id": "bfabaae1-dd2e-4c82-a09e-531124a4e6d5",
+  "name": "Mikvah, Holon",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "052-2954916"
+  }
+ },
+ {
+  "id": "d901b952-9ff6-4a67-952e-251fc62eaf72",
+  "name": "Mikvah, Har Nof",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "02-5363830"
+  }
+ },
+ {
+  "id": "d0ecdc40-31f5-4bc3-ab5b-76090cee240e",
+  "name": "Ritual bath",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "phone": "053-2464845"
+  }
+ },
+ {
+  "id": "13e2702a-1267-4d70-bef6-29f22aa51543",
+  "name": "Mikvah, Mitzpe Netofa",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "50680b7f-7831-48c3-ba55-7d37531a19d7",
+  "name": "Mikvah, Safed",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "phone": "054-9303146"
+  }
+ },
+ {
+  "id": "0360caf6-b49a-4ce9-841b-32fa413c2d35",
+  "name": "Mikvah, Mevo'ot Yeriho",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "052-7203054"
+  }
+ },
+ {
+  "id": "7e73d197-c598-4be1-876d-66a09438546e",
+  "name": "Mikvah, שלב א",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "052-2216914"
+  }
+ },
+ {
+  "id": "028e3b5d-f88b-48d6-aa89-53b38fda2316",
+  "name": "Mikvah, Zur Yigal",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "phone": "052-8119829"
+  }
+ },
+ {
+  "id": "9523c745-bd15-462d-936b-310a11703001",
+  "name": "Mikvah, Laudenbach",
+  "before": {
+   "status": "approved"
+  },
+  "after": {
+   "status": "rejected"
+  }
+ },
+ {
+  "id": "bda66b30-eb64-4774-bff4-cfb7c0fac821",
+  "name": "Mikvah, Bayreuth",
+  "before": {
+   "phone": null
+  },
+  "after": {
+   "phone": "+49 921 64389"
+  }
+ },
+ {
+  "id": "eb7fb6a2-de11-4f44-ad6b-6dcece261b95",
+  "name": "Reuven Mikva",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "02-9952016"
+  }
+ },
+ {
+  "id": "dddd511f-9cfe-4422-a9ef-706b0da4e69e",
+  "name": "Mikvah, Nitzanei Beit El",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "phone": "052-3114937"
+  }
+ },
+ {
+  "id": "2da2d2aa-57ee-48a0-86fe-d98af151946c",
+  "name": "Mikvah, Boskovice",
+  "before": {
+   "status": "approved"
+  },
+  "after": {
+   "status": "rejected"
+  }
+ },
+ {
+  "id": "510d21d8-ac2c-4a8c-81da-189126c86545",
+  "name": "Mikvah, Ramla",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "phone": "054-7587246"
+  }
+ },
+ {
+  "id": "a81d2061-3d3f-40c8-9643-e752972a1e09",
+  "name": "Mikvah, Yokneam Illit",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "052-3134856"
+  }
+ },
+ {
+  "id": "c3761c38-9376-402b-94fa-3520146b767c",
+  "name": "Mikvah, Rishon LeZion",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "050-5226400"
+  }
+ },
+ {
+  "id": "84ee5452-adbb-478d-bfeb-91e9ce3ed32e",
+  "name": "Mikvah, Givat HaUlpena",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "054-2040699"
+  }
+ },
+ {
+  "id": "da11664b-5336-48b1-bf05-ff4d402cd6dc",
+  "name": "Mikvah, שכונת הקראוונים",
+  "before": {
+   "mikvah_type": "unknown",
+   "phone": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "phone": "052-7203607"
+  }
+ },
+ {
+  "id": "2da1ee35-1f42-4b24-ad06-056d9718f6a0",
+  "name": "Mikvah, Tzur Hadassah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ }
+]
