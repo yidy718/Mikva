@@ -12,7 +12,8 @@ import { MapMarkers } from './MapMarkers'
 import { FilterPanel, MEAT_DAIRY_FILTERS, type FilterOptions, type MeatDairyFilter } from './FilterPanel'
 import { useMapClustering } from '@/lib/hooks/useMapClustering'
 import { useMapFiltering } from '@/lib/hooks/useMapFiltering'
-import { useHechshers } from '@/lib/hooks/useHechshers'
+import { useMyHechshers } from '@/lib/hooks/useMyHechshers'
+import { MyHechshersButton } from '@/components/food/MyHechshersButton'
 import { CATEGORY_LABEL_KEY, kindColor, kindLabelKey, kindsFor, placeKind } from '@/lib/place-categories'
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select'
 import type { Mikvah } from '@/lib/types'
@@ -33,9 +34,11 @@ interface MapViewProps {
   embedded?: boolean
   onLocationSelect?: (result: GeocodingResult) => void
   isLoading?: boolean
+  /** open this place's window once it has loaded (links like /map?place=<id>) */
+  openPlaceId?: string | null
 }
 
-const emptyFilters: FilterOptions = { types: [], searchQuery: '', sortBy: 'nearest', hechsherId: null, meatDairy: null }
+const emptyFilters: FilterOptions = { types: [], searchQuery: '', sortBy: 'nearest', meatDairy: null }
 
 export function MapView({
   mikvahs,
@@ -49,6 +52,7 @@ export function MapView({
   onLocationSelect,
   isLoading = false,
   embedded = false,
+  openPlaceId = null,
 }: MapViewProps) {
   const { t } = useTranslation()
   const mapRef = useRef<MapRef>(null)
@@ -78,10 +82,15 @@ export function MapView({
   // each tab has its own kinds: start clean when the tab changes
   useEffect(() => { setFilters(emptyFilters) }, [category])
 
-  const { data: hechshers = [] } = useHechshers()
   const mapboxToken = process.env.NEXT_PUBLIC_MAPBOX_TOKEN || ''
 
-  const { filteredMikvahs } = useMapFiltering({ mikvahs, filters })
+  // "My hechsherim" is a saved setting, not a filter that resets with the tab
+  const { ids: myHechshers } = useMyHechshers()
+  const activeFilters = useMemo(
+    () => ({ ...filters, acceptedHechshers: category === 'food' ? myHechshers : [] }),
+    [filters, category, myHechshers]
+  )
+  const { filteredMikvahs } = useMapFiltering({ mikvahs, filters: activeFilters })
   const { clusters, handleClusterClick, refreshClusters } = useMapClustering({
     mikvahs: filteredMikvahs,
     viewState,
@@ -164,6 +173,19 @@ export function MapView({
     }
   }
 
+  // a link to one place: go to it and open its window (once, when the places have loaded)
+  const openedRef = useRef<string | null>(null)
+  useEffect(() => {
+    if (!openPlaceId || openedRef.current === openPlaceId) return
+    const m = (searchPlaces || mikvahs).find(x => x.id === openPlaceId)
+    if (!m) return
+    openedRef.current = openPlaceId
+    if (m.category && m.category !== category) onCategoryChange?.(m.category)
+    setViewState({ longitude: Number(m.longitude), latitude: Number(m.latitude), zoom: 15 })
+    handleMikvahClick(m)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [openPlaceId, searchPlaces, mikvahs])
+
   const handleMikvahSelect = (mikvah: Mikvah) => {
     setSelectedMikvah(mikvah)
     setViewState({
@@ -193,13 +215,6 @@ export function MapView({
     }
     return c
   }, [mikvahs])
-  // hechshers that at least one place in this tab has
-  const hechsherOptions = useMemo(() => {
-    if (category !== 'food') return []
-    const used = new Set(mikvahs.flatMap(m => m.hechsher_ids || []))
-    return hechshers.filter(h => used.has(h.id))
-  }, [category, mikvahs, hechshers])
-
   // meat / dairy choices that at least one place in this tab has
   const meatDairyOptions = useMemo(() => {
     if (category !== 'food') return []
@@ -234,6 +249,7 @@ export function MapView({
           <div className="h-full flex flex-col">
             <div className="p-3 sm:p-4 border-b">
               <h2 className="text-lg sm:text-xl font-semibold">{t(`places.count.${category}`, { count: listTotal })}</h2>
+              {category === 'food' && <div className="mt-2"><MyHechshersButton /></div>}
               {listTotal > LIST_MAX && (
                 <p className="text-xs text-muted-foreground mt-0.5">{t('places.showingNearest', { count: LIST_MAX })}</p>
               )}
@@ -258,25 +274,7 @@ export function MapView({
       {/* Kind legend / quick filter (map mode) */}
       {viewMode === 'map' && (
         <div className="absolute bottom-8 left-2 right-2 sm:left-4 sm:right-auto z-10 flex gap-1.5 overflow-x-auto pb-1" aria-label={t('map.legend')}>
-          {hechsherOptions.length > 0 && (
-            <Select
-              value={filters.hechsherId || 'any'}
-              onValueChange={v => setFilters(prev => ({ ...prev, hechsherId: v === 'any' ? null : v }))}
-            >
-              <SelectTrigger
-                aria-label={t('places.hechsher')}
-                className={`shrink-0 h-auto w-auto gap-1.5 rounded-full border bg-card/95 backdrop-blur px-3 py-1.5 text-xs font-medium shadow-sm ${filters.hechsherId ? 'ring-2 ring-primary' : ''}`}
-              >
-                <SelectValue placeholder={t('places.anyHechsher')} />
-              </SelectTrigger>
-              <SelectContent>
-                <SelectItem value="any">{t('places.anyHechsher')}</SelectItem>
-                {hechsherOptions.map(h => (
-                  <SelectItem key={h.id} value={h.id}>{h.short_name || h.name}</SelectItem>
-                ))}
-              </SelectContent>
-            </Select>
-          )}
+          {category === 'food' && <MyHechshersButton />}
           {meatDairyOptions.length > 0 && (
             <Select
               value={filters.meatDairy || 'any'}

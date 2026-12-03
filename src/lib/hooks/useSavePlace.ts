@@ -15,7 +15,9 @@ export function useSavePlace() {
       location: _l, averageRating: _r, reviewCount: _n, distance: _d,
       ...editable
     } = updates as Partial<Mikvah> & Record<string, unknown>
-    const { error } = await createClient().from('places').update(editable).eq('id', placeId)
+    // an admin going over the details counts as a check ("Last checked" in the place window)
+    const { error } = await createClient().from('places')
+      .update({ ...editable, last_verified_at: new Date().toISOString() }).eq('id', placeId)
     if (error) {
       console.error('Update failed:', error)
       toast.error(`Could not save: ${error.message}`)

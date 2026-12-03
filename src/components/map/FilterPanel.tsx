@@ -15,7 +15,7 @@ export type MeatDairyFilter = (typeof MEAT_DAIRY_FILTERS)[number]
 
 export interface FilterOptions {
   types: string[]
-  hechsherId?: string | null
+  acceptedHechshers?: string[] // food: only these hechsherim (empty = all)
   meatDairy?: MeatDairyFilter | null
   searchQuery: string
   sortBy: 'nearest' | 'name' | 'newest'

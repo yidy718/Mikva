@@ -26,9 +26,13 @@ export default function MapPage() {
     return () => { [el.style.overflow, el.style.overscrollBehavior] = before }
   }, [])
 
+  // /map?place=<id> opens that place (e.g. from Recently checked)
+  const [openPlaceId, setOpenPlaceId] = useState<string | null>(null)
   useEffect(() => {
-    const tab = new URLSearchParams(window.location.search).get('tab')
+    const q = new URLSearchParams(window.location.search)
+    const tab = q.get('tab')
     if (isCategory(tab)) setCategory(tab)
+    setOpenPlaceId(q.get('place'))
   }, [])
   const changeCategory = (c: PlaceCategory) => {
     setCategory(c)
@@ -69,6 +73,7 @@ export default function MapPage() {
         searchPlaces={all}
         showSearch={true}
         isLoading={active.isLoading}
+        openPlaceId={openPlaceId}
       />
     </div>
   )

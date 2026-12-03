@@ -21,8 +21,9 @@ export function useMapFiltering({ mikvahs, filters }: UseMapFilteringProps) {
       result = result.filter(m => filters.types.includes(placeKind(m)))
     }
 
-    if (filters.hechsherId) {
-      result = result.filter(m => m.hechsher_ids?.includes(filters.hechsherId as string))
+    if (filters.acceptedHechshers?.length) {
+      const ok = new Set(filters.acceptedHechshers)
+      result = result.filter(m => m.hechsher_ids?.some(id => ok.has(id)))
     }
 
     if (filters.meatDairy) {

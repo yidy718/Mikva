@@ -14,7 +14,6 @@ import {
   Phone,
   Clock,
   Users,
-  Navigation,
   MessageSquare,
   Star,
   PenSquare
@@ -30,7 +29,7 @@ import { FavoriteButton } from '@/components/ui/favorite-button'
 import { ReportMikvahForm } from '@/components/community/ReportMikvahForm'
 import { VerifyButton } from '@/components/community/VerifyButton'
 import { QASection } from '@/components/community/QASection'
-import { useQuery } from '@tanstack/react-query'
+import { useQuery, useQueryClient } from '@tanstack/react-query'
 import { useMikvah } from '@/lib/hooks/useMikvahs'
 import { useHechshers } from '@/lib/hooks/useHechshers'
 import { CertifiedBy } from '@/components/food/CertifiedBy'
@@ -45,6 +44,9 @@ import { Pencil, CalendarClock } from 'lucide-react'
 import { useAuth } from '@/lib/hooks/useAuth'
 import { useSavePlace } from '@/lib/hooks/useSavePlace'
 import { AdminEditDialog } from '@/components/admin/AdminEditDialog'
+import { LastChecked } from '@/components/places/LastChecked'
+import { PlaceActions } from '@/components/places/PlaceActions'
+import { useMyHechshers } from '@/lib/hooks/useMyHechshers'
 
 // Extended type for mikvahs with distance
 type MikvahWithDistance = Mikvah & { distance?: number }
@@ -82,6 +84,8 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
   const { isAdmin } = useAuth()
   const savePlace = useSavePlace()
   const [showAdminEdit, setShowAdminEdit] = useState(false)
+  const queryClient = useQueryClient()
+  const { ids: myHechshers } = useMyHechshers()
   const [showReviewForm, setShowReviewForm] = useState(false)
   const [showReportForm, setShowReportForm] = useState(false)
   const [averageRating, setAverageRating] = useState<number | null>(null)
@@ -132,13 +136,6 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
     return `${distance.toFixed(1)}km`
   }
 
-  const handleNavigate = () => {
-    if (onNavigate) {
-      onNavigate(mikvah)
-    }
-    onClose()
-  }
-
   return (
     <Dialog open={isOpen} onOpenChange={onClose}>
       <DialogContent className="max-w-2xl max-h-[90vh] overflow-y-auto">
@@ -183,6 +180,7 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
           <TabsContent value="details" className="space-y-6 mt-4">
           {full ? <BuildingPhoto key={full.id} place={full} onAddPhoto={() => setShowAddPhoto(true)} />
             : <div className="h-44 sm:h-52 rounded-xl bg-muted animate-pulse" />}
+          <PlaceActions place={mikvah} />
           {/* Basic Information */}
           <Card>
             <CardContent className="pt-6">
@@ -204,15 +202,7 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
                 {mikvah.phone && (
                   <div className="flex items-center gap-3">
                     <Phone className="h-5 w-5 text-muted-foreground" />
-                    <div>
-                      <p className="font-medium">{mikvah.phone}</p>
-                      <a 
-                        href={`tel:${mikvah.phone}`}
-                        className="text-sm text-primary hover:underline"
-                      >
-                        {t('mikvah.call')}
-                      </a>
-                    </div>
+                    <p dir="ltr" className="font-medium">{mikvah.phone}</p>
                   </div>
                 )}
 
@@ -276,7 +266,14 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
                       <div className="flex items-start gap-3">
                         <BadgeCheck className="h-5 w-5 text-muted-foreground mt-0.5" />
                         <div>
-                          <p className="font-medium">{t('places.hechsher')}</p>
+                          <p className="font-medium flex flex-wrap items-center gap-x-2">
+                            {t('places.hechsher')}
+                            {(mikvah.hechsher_ids || []).some(id => myHechshers.includes(id)) && (
+                              <span className="inline-flex items-center gap-1 text-xs font-normal text-green-700 dark:text-green-400">
+                                <BadgeCheck className="h-3.5 w-3.5" /> {t('places.myHechshers.yours')}
+                              </span>
+                            )}
+                          </p>
                           {names.length > 0 || other ? (
                             <p dir="auto" className="text-sm">{[...names, ...(other ? [other] : [])].join(', ')}</p>
                           ) : (
@@ -356,9 +353,7 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
                   )
                 })()}
 
-                {mikvah.source === 'osm' && (
-                  <p className="text-xs text-muted-foreground">{t('places.fromOsm')}</p>
-                )}
+                {full && <LastChecked place={full} />}
               </div>
             </CardContent>
           </Card>
@@ -405,13 +400,6 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
           {/* Action Buttons */}
           <div className="space-y-3">
             <div className="flex gap-3">
-              {onNavigate && (
-                <Button onClick={handleNavigate} className="flex-1">
-                  <Navigation className="h-4 w-4 mr-2" />
-                  {t('mikvah.navigate')}
-                </Button>
-              )}
-
               {isAdmin ? (
                 <Button
                   variant="outline"
@@ -439,7 +427,10 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
               <VerifyButton
                 mikvahId={mikvah.id}
                 verificationCount={(mikvah as any).verification_count || 0}
-                onVerified={loadRatings}
+                onVerified={() => {
+                  loadRatings()
+                  queryClient.invalidateQueries({ queryKey: ['mikvah', mikvah.id] })
+                }}
               />
               <Button
                 variant="outline"

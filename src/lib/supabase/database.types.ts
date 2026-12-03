@@ -242,8 +242,35 @@ export interface Database {
           created_at?: string
         }
       }
+      user_preferences: {
+        Row: {
+          user_id: string
+          accepted_hechshers: string[]
+          updated_at: string
+        }
+        Insert: {
+          user_id: string
+          accepted_hechshers?: string[]
+          updated_at?: string
+        }
+        Update: {
+          user_id?: string
+          accepted_hechshers?: string[]
+          updated_at?: string
+        }
+      }
     }
     Functions: {
+      recent_checks: {
+        Args: { max_groups?: number }
+        Returns: {
+          checked_at: string
+          n: number
+          source: string | null
+          category: string
+          places: { id: string; name: string | null; address: string; category: string }[]
+        }[]
+      }
       search_mikvahs_nearby: {
         Args: {
           user_lat: number

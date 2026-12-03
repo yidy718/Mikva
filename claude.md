@@ -221,11 +221,18 @@ Supports Hebrew (RTL) and English with:
 - Bilingual interface
 - Mobile-responsive design
 - Worldwide address search
+- Place window: Google Maps / Waze / Call / WhatsApp / Website buttons (`components/places/PlaceActions.tsx`;
+  WhatsApp only for numbers with a country code) and "Last checked" (`places.last_verified_at`: set by agency
+  imports, by an admin Save, and by a visitor's Verify via the verification trigger)
+- Recently checked page (`/recent`, SQL `recent_checks()`): places stamped at the same moment come back as one group,
+  so an agency import is one line. Links open the place: `/map?tab=<tab>&place=<id>`
+- My hechsherim (Food tab): kept in localStorage, and in `user_preferences.accepted_hechshers` when logged in
+  (`useMyHechshers`); filters places whose `hechsher_ids` include none of them
 
 ### Admin Features
 - Review pending submissions
 - Approve/reject mikvahs
-- Edit approved mikvahs
+- Edit approved mikvahs (also from the place window: Edit replaces Suggest Edit for admins)
 - Manage user roles
 - User management dashboard
 

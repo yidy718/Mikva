@@ -9,7 +9,8 @@
     "profile": "Profile",
     "favorites": "Favorites",
     "home": "Home - Mikvah Locator",
-    "menu": "Menu"
+    "menu": "Menu",
+    "recent": "Recently checked"
   },
   "map": {
     "title": "Mikvah Locator",
@@ -358,7 +359,33 @@
     "kosherSectionOnly": "Regular store with a kosher section",
     "hechsherOther": "Other hechsher (not in the list)",
     "findHechsher": "Find a hechsher...",
-    "editHint": "Change the details and press Save."
+    "editHint": "Change the details and press Save.",
+    "checked": {
+      "on": "Last checked {{date}}",
+      "visitors_one": "{{count}} visitor confirmed it",
+      "visitors_other": "{{count}} visitors confirmed it",
+      "never": "Not checked yet",
+      "old": "Over a year ago - may be out of date",
+      "confirm": "Been here? Tap Verify if it is right, or Suggest Edit if not."
+    },
+    "actions": {
+      "googleMaps": "Google Maps",
+      "waze": "Waze",
+      "call": "Call",
+      "whatsapp": "WhatsApp",
+      "website": "Website"
+    },
+    "myHechshers": {
+      "button": "My hechsherim",
+      "buttonCount": "My hechsherim ({{count}})",
+      "title": "Hechsherim I accept",
+      "intro": "Only places under the hechsherim you tick will show on the Food map and list.",
+      "savedDevice": "Saved on this phone. Log in to keep it on every device.",
+      "savedAccount": "Saved to your account.",
+      "showAll": "Show all",
+      "done": "Done",
+      "yours": "One of your hechsherim"
+    }
   },
   "minyan": {
     "tefillah": "Tefillah",
@@ -435,5 +462,16 @@
     "suggested": "Suggested",
     "addPhotos": "Add photos to the place",
     "done": "Done"
+  },
+  "recent": {
+    "title": "Recently checked",
+    "intro": "Places whose details were confirmed recently: from the kashrus agencies' own lists, our own research, and visitors.",
+    "checked": "Checked",
+    "andMore": "and {{count}} more",
+    "empty": "Nothing checked yet.",
+    "agencyList_one": "{{agency}} list: 1 place checked",
+    "agencyList_other": "{{agency}} list: {{count}} places checked",
+    "researched_one": "Our research: 1 place checked",
+    "researched_other": "Our research: {{count}} places checked"
   }
 }
