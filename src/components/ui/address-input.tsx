@@ -211,7 +211,7 @@ export function AddressInput({
 
       <div className="relative">
         <div className="relative">
-          <Search className="absolute left-2.5 sm:left-3 top-1/2 transform -translate-y-1/2 h-4 w-4 text-muted-foreground pointer-events-none" />
+          <Search className="absolute start-2.5 sm:start-3 top-1/2 transform -translate-y-1/2 h-4 w-4 text-muted-foreground pointer-events-none" />
           <Input
             ref={inputRef}
             id="address-input"
@@ -224,11 +224,11 @@ export function AddressInput({
             placeholder={placeholder}
             disabled={disabled}
             enterKeyHint="search"
-            className="pl-9 sm:pl-10 pr-10 h-10 sm:h-11 text-sm border-none bg-transparent focus-visible:ring-0 focus-visible:ring-offset-0"
+            className="ps-9 sm:ps-10 pe-10 h-10 sm:h-11 text-base md:text-sm placeholder:text-sm border-none bg-transparent focus-visible:ring-0 focus-visible:ring-offset-0"
             autoComplete="off"
           />
           {isLoading && (
-            <Loader2 className="absolute right-2.5 sm:right-3 top-1/2 transform -translate-y-1/2 h-4 w-4 animate-spin text-muted-foreground" />
+            <Loader2 className="absolute end-2.5 sm:end-3 top-1/2 transform -translate-y-1/2 h-4 w-4 animate-spin text-muted-foreground" />
           )}
         </div>
 

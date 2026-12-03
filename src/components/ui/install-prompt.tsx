@@ -2,8 +2,7 @@
 
 import { useState, useEffect } from 'react'
 import { Button } from '@/components/ui/button'
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
-import { X, Download, Smartphone } from 'lucide-react'
+import { X, Download, Share } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 
 interface BeforeInstallPromptEvent extends Event {
@@ -15,139 +14,128 @@ interface BeforeInstallPromptEvent extends Event {
   prompt(): Promise<void>
 }
 
+const VISITS_KEY = 'mk-visits'
+const VISIT_COUNTED_KEY = 'mk-visit-counted'
+const DISMISSED_KEY = 'install-prompt-dismissed'
+// Never on a first visit: people first need to see what the app does.
+const MIN_VISITS = 2
+const SHOW_AFTER_MS = 15000
+
+/** Counts one visit per browser session and returns the total. */
+function countVisit(): number {
+  try {
+    let visits = Number(localStorage.getItem(VISITS_KEY) || '0')
+    if (!sessionStorage.getItem(VISIT_COUNTED_KEY)) {
+      visits += 1
+      localStorage.setItem(VISITS_KEY, String(visits))
+      sessionStorage.setItem(VISIT_COUNTED_KEY, '1')
+    }
+    return visits
+  } catch {
+    return 0
+  }
+}
+
 export function InstallPrompt() {
   const { t } = useTranslation()
   const [deferredPrompt, setDeferredPrompt] = useState<BeforeInstallPromptEvent | null>(null)
   const [showPrompt, setShowPrompt] = useState(false)
   const [isIOS, setIsIOS] = useState(false)
-  const [isStandalone, setIsStandalone] = useState(false)
 
   useEffect(() => {
-    // Check if already installed
-    const isStandalone = window.matchMedia('(display-mode: standalone)').matches
-    const isInWebAppiOS = (window.navigator as any).standalone === true
-    setIsStandalone(isStandalone || isInWebAppiOS)
+    const standalone =
+      window.matchMedia('(display-mode: standalone)').matches ||
+      (window.navigator as any).standalone === true
+    const visits = countVisit()
+    const dismissed = (() => {
+      try {
+        return !!localStorage.getItem(DISMISSED_KEY) || !!localStorage.getItem('ios-install-shown')
+      } catch {
+        return true
+      }
+    })()
+    const eligible = !standalone && !dismissed && visits >= MIN_VISITS
 
-    // Check if iOS
     const iOS = /iPad|iPhone|iPod/.test(navigator.userAgent)
     setIsIOS(iOS)
 
-    // Listen for install prompt
+    let timer: ReturnType<typeof setTimeout> | undefined
     const handleBeforeInstallPrompt = (e: Event) => {
       e.preventDefault()
       setDeferredPrompt(e as BeforeInstallPromptEvent)
-
-      // Show prompt after a delay to not be too intrusive
-      setTimeout(() => {
-        if (!localStorage.getItem('install-prompt-dismissed')) {
-          setShowPrompt(true)
-        }
-      }, 3000)
+      if (eligible) timer = setTimeout(() => setShowPrompt(true), SHOW_AFTER_MS)
     }
-
     window.addEventListener('beforeinstallprompt', handleBeforeInstallPrompt)
 
-    // Show iOS install instructions if not standalone
-    if (iOS && !isInWebAppiOS && !localStorage.getItem('ios-install-shown')) {
-      setTimeout(() => setShowPrompt(true), 5000)
+    if (iOS && eligible) {
+      timer = setTimeout(() => setShowPrompt(true), SHOW_AFTER_MS)
     }
 
     return () => {
       window.removeEventListener('beforeinstallprompt', handleBeforeInstallPrompt)
+      if (timer) clearTimeout(timer)
     }
   }, [])
 
   const handleInstallClick = async () => {
     if (!deferredPrompt) return
-
     try {
       await deferredPrompt.prompt()
-      const { outcome } = await deferredPrompt.userChoice
-
-      if (outcome === 'accepted') {
-        setShowPrompt(false)
-      }
-
-      setDeferredPrompt(null)
+      await deferredPrompt.userChoice
     } catch (error) {
       if (process.env.NODE_ENV === 'development') {
         console.error('Install prompt failed:', error)
       }
     }
+    setDeferredPrompt(null)
+    handleDismiss()
   }
 
   const handleDismiss = () => {
     setShowPrompt(false)
-    localStorage.setItem('install-prompt-dismissed', 'true')
-    if (isIOS) {
-      localStorage.setItem('ios-install-shown', 'true')
+    try {
+      localStorage.setItem(DISMISSED_KEY, 'true')
+    } catch {
+      // private mode: it just shows again next visit
     }
   }
 
-  // Don't show if already installed or dismissed
-  if (isStandalone || !showPrompt) {
-    return null
-  }
+  if (!showPrompt || (!isIOS && !deferredPrompt)) return null
 
-  if (isIOS) {
-    return (
-      <Card className="fixed bottom-4 left-4 right-4 z-50 shadow-lg border-primary/20 bg-gradient-to-r from-blue-50 to-indigo-50 dark:from-blue-950 dark:to-indigo-950">
-        <CardHeader className="pb-3">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center gap-2">
-              <Smartphone className="h-5 w-5 text-primary" />
-              <CardTitle className="text-lg">Install Mikvah Locator</CardTitle>
-            </div>
-            <Button variant="ghost" size="sm" onClick={handleDismiss}>
-              <X className="h-4 w-4" />
-            </Button>
-          </div>
-        </CardHeader>
-        <CardContent>
-          <CardDescription className="mb-4">
-            Install this app on your iPhone for the best experience with offline access and quick launch.
-          </CardDescription>
-          <div className="space-y-2 text-sm">
-            <p>1. Tap the share button <span className="inline-block w-6 h-6 bg-gray-200 rounded mx-1 align-middle">⬆️</span></p>
-            <p>2. Scroll down and tap &ldquo;Add to Home Screen&rdquo;</p>
-            <p>3. Tap &ldquo;Add&rdquo; to install</p>
-          </div>
-          <Button onClick={handleDismiss} className="w-full mt-4" variant="outline">
-            Got it!
-          </Button>
-        </CardContent>
-      </Card>
-    )
-  }
-
-  // Standard install prompt for other devices
+  // A compact bar that sits above the map's bottom chips and the iPhone home indicator.
   return (
-    <Card className="fixed bottom-4 left-4 right-4 z-50 shadow-lg border-primary/20 bg-gradient-to-r from-blue-50 to-indigo-50 dark:from-blue-950 dark:to-indigo-950">
-      <CardHeader className="pb-3">
-        <div className="flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <Download className="h-5 w-5 text-primary" />
-            <CardTitle className="text-lg">Install Mikvah Locator</CardTitle>
-          </div>
-          <Button variant="ghost" size="sm" onClick={handleDismiss}>
-            <X className="h-4 w-4" />
-          </Button>
-        </div>
-      </CardHeader>
-      <CardContent>
-        <CardDescription className="mb-4">
-          Install this app for offline access, quick launch, and a native app experience.
-        </CardDescription>
-        <div className="flex gap-2">
-          <Button onClick={handleInstallClick} className="flex-1">
-            <Download className="h-4 w-4 mr-2" />
-            Install App
-          </Button>
-          <Button onClick={handleDismiss} variant="outline">
-            Not Now
-          </Button>
-        </div>
-      </CardContent>
-    </Card>
+    <div
+      role="dialog"
+      aria-label={t('install.title')}
+      className="fixed inset-x-3 z-50 mx-auto max-w-md rounded-2xl border border-primary/20 bg-card/95 backdrop-blur shadow-lg p-3 flex items-center gap-3 animate-slide-up"
+      style={{ bottom: 'calc(env(safe-area-inset-bottom, 0px) + 5.5rem)' }}
+    >
+      <div className="min-w-0 flex-1">
+        <p className="text-sm font-semibold">{t('install.title')}</p>
+        {isIOS ? (
+          <p className="text-xs text-muted-foreground leading-snug">
+            <Share className="inline h-3.5 w-3.5 align-text-bottom me-1" aria-hidden="true" />
+            {t('install.iosHow')}
+          </p>
+        ) : (
+          <p className="text-xs text-muted-foreground leading-snug">{t('install.body')}</p>
+        )}
+      </div>
+      {!isIOS && (
+        <Button size="sm" onClick={handleInstallClick} className="shrink-0 min-h-[44px]">
+          <Download className="h-4 w-4 me-1.5" aria-hidden="true" />
+          {t('install.install')}
+        </Button>
+      )}
+      <Button
+        variant="ghost"
+        size="icon"
+        onClick={handleDismiss}
+        aria-label={t('install.notNow')}
+        className="shrink-0 min-h-[44px] min-w-[44px]"
+      >
+        <X className="h-4 w-4" aria-hidden="true" />
+      </Button>
+    </div>
   )
 }

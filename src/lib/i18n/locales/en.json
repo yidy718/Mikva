@@ -254,11 +254,17 @@
   },
   "favorites": {
     "title": "My Favorites",
-    "description": "Your saved mikvahs for quick access",
+    "description": "Places you saved, for quick access",
     "empty": {
       "title": "No favorites yet",
-      "description": "Start exploring and save your favorite mikvahs for easy access"
-    }
+      "description": "Tap the heart on any place to save it here."
+    },
+    "loginTitle": "Log in to save places",
+    "loginBody": "Favorites are kept in your account, so they are on every device you use.",
+    "explore": "Open the map",
+    "count_one": "{{count}} saved place",
+    "count_other": "{{count}} saved places",
+    "remove": "Remove {{name}} from favorites"
   },
   "places": {
     "what": "What to show",
@@ -411,7 +417,16 @@
       "km": "{{km}} km",
       "none": "Nothing else on our map nearby.",
       "shabbat": "Shabbat around here"
-    }
+    },
+    "noneHere": {
+      "mikvah": "No mikvahs on this part of the map",
+      "food": "No kosher food on this part of the map",
+      "shul": "No shuls on this part of the map"
+    },
+    "nearestIs": "Nearest: {{name}}, {{dist}} away",
+    "showNearest": "Show it",
+    "distM": "{{n}} m",
+    "distKm": "{{n}} km"
   },
   "minyan": {
     "tefillah": "Tefillah",
@@ -620,5 +635,12 @@
     "none": "No hotels found on the map near here.",
     "error": "Could not load hotels.",
     "tapHint": "Tap a hotel to see shuls, food and Shabbat times from there."
+  },
+  "install": {
+    "title": "Add Mikvah Locator to your home screen",
+    "body": "Open it in one tap, like an app.",
+    "iosHow": "In Safari, tap Share, then “Add to Home Screen”.",
+    "install": "Install",
+    "notNow": "Not now"
   }
 }

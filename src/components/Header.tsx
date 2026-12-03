@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useTranslation } from 'react-i18next'
@@ -17,6 +17,13 @@ export function Header() {
   const pathname = usePathname()
   const { user, isAdmin } = useAuth()
   const logout = useLogout()
+  const [menuOpen, setMenuOpen] = useState(false)
+  const isRtl = i18n.language === 'he'
+
+  // Close the mobile menu after navigating
+  useEffect(() => {
+    setMenuOpen(false)
+  }, [pathname])
 
   const toggleLanguage = () => {
     const newLang = i18n.language === 'en' ? 'he' : 'en'
@@ -221,28 +228,22 @@ export function Header() {
             </TooltipContent>
           </Tooltip>
 
-          <Sheet>
-                <SheetTrigger asChild>
-                  <Tooltip>
-                    <TooltipTrigger asChild>
-                      <Button
-                        variant="ghost"
-                        size="icon"
-                        aria-label={t('nav.menu') || 'Open navigation menu'}
-                        className="min-h-[44px] min-w-[44px]"
-                      >
-                        <Menu className="h-5 w-5" aria-hidden="true" />
-                        <span className="sr-only">{t('nav.menu') || 'Open navigation menu'}</span>
-                      </Button>
-                    </TooltipTrigger>
-                    <TooltipContent>
-                      <p>{t('nav.menu') || 'Menu'}</p>
-                    </TooltipContent>
-                  </Tooltip>
-                </SheetTrigger>
-            <SheetContent side="right" className="w-full sm:w-80">
+          {/* No Tooltip around the trigger: Tooltip's root renders no element, so it
+              swallowed SheetTrigger's click and the menu never opened. */}
+          <Sheet open={menuOpen} onOpenChange={setMenuOpen}>
+            <SheetTrigger asChild>
+              <Button
+                variant="ghost"
+                size="icon"
+                aria-label={t('nav.menu') || 'Open navigation menu'}
+                className="min-h-[44px] min-w-[44px]"
+              >
+                <Menu className="h-5 w-5" aria-hidden="true" />
+              </Button>
+            </SheetTrigger>
+            <SheetContent side={isRtl ? 'left' : 'right'} className="w-[85vw] max-w-80">
               <SheetHeader className="pb-4">
-                <SheetTitle className="text-left">{t('map.title')}</SheetTitle>
+                <SheetTitle className="text-start">{t('map.title')}</SheetTitle>
               </SheetHeader>
               <nav className="flex flex-col gap-2 mt-4" role="navigation" aria-label="Main navigation">
                 <Link
@@ -263,7 +264,7 @@ export function Header() {
                   )}
                   aria-current={pathname === '/recent' ? 'page' : undefined}
                 >
-                  <CalendarCheck className="h-5 w-5 mr-3" aria-hidden="true" />
+                  <CalendarCheck className="h-5 w-5 me-3" aria-hidden="true" />
                   {t('nav.recent')}
                 </Link>
 
@@ -287,7 +288,7 @@ export function Header() {
                       )}
                       aria-current={pathname === '/favorites' ? 'page' : undefined}
                     >
-                      <Heart className="h-5 w-5 mr-3" aria-hidden="true" />
+                      <Heart className="h-5 w-5 me-3" aria-hidden="true" />
                       {t('nav.favorites', 'Favorites')}
                     </Link>
                   </>

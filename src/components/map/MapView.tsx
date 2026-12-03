@@ -16,7 +16,8 @@ import { useMyHechshers } from '@/lib/hooks/useMyHechshers'
 import { MyHechshersButton } from '@/components/food/MyHechshersButton'
 import { useRouter } from 'next/navigation'
 import { toast } from 'sonner'
-import { Flame, MapPin } from 'lucide-react'
+import { Flame, MapPin, SearchX } from 'lucide-react'
+import { calculateDistance } from '@/lib/utils'
 import { CATEGORY_LABEL_KEY, kindColor, kindLabelKey, kindsFor, placeKind } from '@/lib/place-categories'
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select'
 import type { Mikvah } from '@/lib/types'
@@ -60,7 +61,7 @@ export function MapView({
   openPlaceId = null,
   initialView = null,
 }: MapViewProps) {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const router = useRouter()
   const mapRef = useRef<MapRef>(null)
   // Start over Europe / Middle East (most listings); jump to the user if location is already allowed.
@@ -86,6 +87,8 @@ export function MapView({
   const [viewMode, setViewMode] = useState<'map' | 'list'>('map')
   const [hoveredMarkerId, setHoveredMarkerId] = useState<string | null>(null)
   const [filters, setFilters] = useState<FilterOptions>(emptyFilters)
+  // bumps when the map stops moving, so lists that read the map's bounds see the final ones
+  const [moveTick, setMoveTick] = useState(0)
 
   // each tab has its own kinds: start clean when the tab changes
   useEffect(() => { setFilters(emptyFilters) }, [category])
@@ -116,7 +119,64 @@ export function MapView({
     const d = (p: Mikvah) => (p.longitude - cx) ** 2 + (p.latitude - cy) ** 2
     return { listPlaces: [...inArea].sort((a, z) => d(a) - d(z)).slice(0, LIST_MAX), listTotal: inArea.length }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [viewMode, filteredMikvahs, Math.round(viewState.longitude * 100), Math.round(viewState.latitude * 100), Math.round(viewState.zoom)])
+  }, [viewMode, filteredMikvahs, moveTick, Math.round(viewState.longitude * 100), Math.round(viewState.latitude * 100), Math.round(viewState.zoom)])
+
+  // Nothing of this tab in the area on screen: find the nearest one so we can point to it
+  // (instead of an empty map or "0 mikvahs" with no way forward)
+  const emptyArea = useMemo(() => {
+    if (embedded || isLoading || viewState.zoom < 4 || filteredMikvahs.length === 0) return null
+    const b = mapRef.current?.getMap().getBounds()
+    if (!b) return null
+    if (filteredMikvahs.some(p => b.contains([Number(p.longitude), Number(p.latitude)]))) return null
+    const { longitude: cx, latitude: cy } = viewState
+    let place: Mikvah | null = null
+    let meters = Infinity
+    for (const p of filteredMikvahs) {
+      const d = calculateDistance(cy, cx, Number(p.latitude), Number(p.longitude))
+      if (d < meters) { meters = d; place = p }
+    }
+    return place ? { place, meters } : null
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [embedded, isLoading, filteredMikvahs, moveTick, Math.round(viewState.longitude * 100), Math.round(viewState.latitude * 100), Math.round(viewState.zoom)])
+
+  const placeName = (p: Mikvah) =>
+    (i18n.language === 'he' ? p.name_he || p.name_en : p.name_en || p.name_he) || ''
+  const distanceText = (meters: number) => {
+    if (meters < 1000) return t('places.distM', { n: Math.round(meters / 10) * 10 })
+    const km = meters / 1000
+    return t('places.distKm', { n: km < 10 ? km.toFixed(1) : Math.round(km).toLocaleString() })
+  }
+  // Fit both where you are looking and the nearest place, so you see how far it is
+  const showNearest = (p: Mikvah) => {
+    setViewMode('map')
+    const { longitude: cx, latitude: cy } = viewState
+    const lng = Number(p.longitude)
+    const lat = Number(p.latitude)
+    fitArea(
+      [[Math.min(cx, lng), Math.min(cy, lat)], [Math.max(cx, lng), Math.max(cy, lat)]],
+      { top: 150, bottom: 130, left: 40, right: 70 },
+      15
+    )
+    setSelectedMikvah(p)
+  }
+  const emptyAreaCard = emptyArea && (
+    <div className="flex items-center gap-3">
+      <SearchX className="h-5 w-5 text-muted-foreground shrink-0" aria-hidden="true" />
+      <div className="min-w-0 flex-1">
+        <p className="text-sm font-medium">{t(`places.noneHere.${category}`)}</p>
+        <p className="text-xs text-muted-foreground truncate">
+          {t('places.nearestIs', { name: placeName(emptyArea.place), dist: distanceText(emptyArea.meters) })}
+        </p>
+      </div>
+      <button
+        type="button"
+        onClick={() => showNearest(emptyArea.place)}
+        className="shrink-0 rounded-lg bg-primary text-primary-foreground px-3 min-h-[44px] text-sm font-medium"
+      >
+        {t('places.showNearest')}
+      </button>
+    </div>
+  )
 
   // Our own places in the search box (all tabs): name, Hebrew name, address
   const localSearch = (query: string): GeocodingResult[] => {
@@ -140,6 +200,18 @@ export function MapView({
       .sort((a, b) => (a.properties.accuracy === 'name' ? 0 : 1) - (b.properties.accuracy === 'name' ? 0 : 1))
   }
 
+  // Like fitBounds, but the padding is not left on the map afterwards: mapbox keeps
+  // fitBounds' padding, and getBounds() then reports only the inner box, so the
+  // list and the "nothing here" check would miss places near the screen edges.
+  type Padding = number | { top: number; bottom: number; left: number; right: number }
+  const fitArea = (bounds: [[number, number], [number, number]], padding: Padding, maxZoom: number) => {
+    const map = mapRef.current?.getMap()
+    if (!map) return
+    const cam = map.cameraForBounds(bounds, { padding, maxZoom })
+    if (!cam?.center) return
+    map.easeTo({ center: cam.center, zoom: cam.zoom, duration: 900 })
+  }
+
   const handleLocationSelect = (result: GeocodingResult) => {
     const [lng, lat] = result.center
 
@@ -161,7 +233,7 @@ export function MapView({
       const [w, s, e, n] = result.bbox
       const pt = result.place_type || []
       const maxZoom = pt.includes('country') ? 5 : pt.includes('region') ? 7 : 12
-      mapRef.current.fitBounds([[w, s], [e, n]], { padding: 40, maxZoom, duration: 900 })
+      fitArea([[w, s], [e, n]], 40, maxZoom)
       if (onLocationSelect) onLocationSelect(result)
       return
     }
@@ -268,6 +340,13 @@ export function MapView({
                 <FilterPanel filters={filters} onFiltersChange={setFilters} />
               </div>
             )}
+            {!isLoading && listPlaces.length === 0 && (
+              <div className="p-4">
+                {emptyAreaCard || (
+                  <p className="text-sm text-muted-foreground text-center py-6">{t(`places.noneHere.${category}`)}</p>
+                )}
+              </div>
+            )}
             <div className="flex-1 overflow-hidden px-3 sm:px-4">
               <MikvahListView
                 mikvahs={listPlaces}
@@ -338,6 +417,7 @@ export function MapView({
           ref={mapRef}
           {...viewState}
           onMove={(evt) => setViewState(evt.viewState)}
+          onMoveEnd={() => setMoveTick(n => n + 1)}
           onLoad={refreshClusters}
           cooperativeGestures={embedded}
           locale={embedded ? {
@@ -400,6 +480,16 @@ export function MapView({
               </div>
             </div>
           </>
+        )}
+
+        {/* Nothing here: say so and point to the nearest place */}
+        {viewMode === 'map' && !shabbatPick && emptyArea && viewState.zoom >= 6 && (
+          <div
+            role="status"
+            className="absolute left-2 right-2 bottom-[5.5rem] sm:left-1/2 sm:right-auto sm:-translate-x-1/2 sm:w-96 z-10 rounded-xl border bg-card/95 backdrop-blur shadow-lg p-3 animate-slide-up"
+          >
+            {emptyAreaCard}
+          </div>
         )}
 
         {/* Loading Overlay */}
