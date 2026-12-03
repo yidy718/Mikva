@@ -1,32 +1,42 @@
 import { useQuery } from '@tanstack/react-query'
 import { createClient } from '@/lib/supabase/client'
 import type { Mikvah } from '@/lib/types'
+import type { PlaceCategory } from '@/lib/supabase/database.types'
 
-export const useMikvahs = () => {
+// Map / list fields only; the details window loads the whole row (useMikvah).
+const MAP_FIELDS = 'id,category,name_en,name_he,address,latitude,longitude,phone,mikvah_type,food_types,' +
+  'meat_dairy,kosher_tags,hechsher_ids,hechsher_other,nusach,status,source,created_at,verification_count'
+const PAGE = 1000 // the API returns at most 1000 rows per request
+
+/** Approved places of one map tab (a few thousand shuls: loaded in parallel pages). */
+export const usePlaces = (category: PlaceCategory, enabled = true) => {
   const supabase = createClient()
 
   return useQuery({
-    queryKey: ['mikvahs'],
+    queryKey: ['places', category],
     queryFn: async (): Promise<Mikvah[]> => {
-      const { data, error } = await supabase
-        .from('places')
-        .select('*')
-        .eq('status', 'approved')
-        .eq('category', 'mikvah') // map is mikvah-only until the 3 tabs land
-        .order('created_at', { ascending: false })
-
-      if (error) {
-        throw new Error(`Failed to fetch mikvahs: ${error.message}`)
-      }
-
-      return data || []
+      const base = () => supabase.from('places').select(MAP_FIELDS, { count: 'exact' })
+        .eq('status', 'approved').eq('category', category).order('id')
+      const first = await base().range(0, PAGE - 1)
+      if (first.error) throw new Error(`Failed to load places: ${first.error.message}`)
+      const total = first.count ?? first.data.length
+      const rest = await Promise.all(
+        Array.from({ length: Math.max(0, Math.ceil(total / PAGE) - 1) }, (_, i) =>
+          base().range((i + 1) * PAGE, (i + 2) * PAGE - 1))
+      )
+      const bad = rest.find(r => r.error)
+      if (bad?.error) throw new Error(`Failed to load places: ${bad.error.message}`)
+      return [first.data, ...rest.map(r => r.data || [])].flat() as unknown as Mikvah[]
     },
-    staleTime: 2 * 60 * 1000, // 2 minutes - mikvahs don't change often
-    gcTime: 5 * 60 * 1000, // 5 minutes
+    enabled,
+    staleTime: 10 * 60 * 1000,
+    gcTime: 30 * 60 * 1000,
   })
 }
 
-export const useMikvah = (id: string) => {
+export const useMikvahs = () => usePlaces('mikvah')
+
+export const useMikvah = (id: string | undefined) => {
   const supabase = createClient()
 
   return useQuery({
@@ -35,7 +45,7 @@ export const useMikvah = (id: string) => {
       const { data, error } = await supabase
         .from('places')
         .select('*')
-        .eq('id', id)
+        .eq('id', id as string)
         .eq('status', 'approved')
         .single()
 

@@ -30,6 +30,13 @@ import { FavoriteButton } from '@/components/ui/favorite-button'
 import { ReportMikvahForm } from '@/components/community/ReportMikvahForm'
 import { VerifyButton } from '@/components/community/VerifyButton'
 import { QASection } from '@/components/community/QASection'
+import { useQuery } from '@tanstack/react-query'
+import { useMikvah } from '@/lib/hooks/useMikvahs'
+import { useHechshers } from '@/lib/hooks/useHechshers'
+import { CATEGORY_ICON, kindLabelKey } from '@/lib/place-categories'
+import { groupMinyanim } from '@/lib/minyanim'
+import { AlertTriangle, BadgeCheck } from 'lucide-react'
+import type { Minyan } from '@/lib/supabase/database.types'
 
 // Extended type for mikvahs with distance
 type MikvahWithDistance = Mikvah & { distance?: number }
@@ -41,8 +48,23 @@ interface MikvahDetailsModalProps {
   onNavigate?: (mikvah: Mikvah) => void
 }
 
-export function MikvahDetailsModal({ mikvah, isOpen, onClose, onNavigate }: MikvahDetailsModalProps) {
-  const { t } = useTranslation()
+export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate }: MikvahDetailsModalProps) {
+  const { t, i18n } = useTranslation()
+  // the map holds a short version of each place; load the whole row for the window
+  const { data: full } = useMikvah(light?.id)
+  const mikvah = full ?? light
+  const category = mikvah?.category || 'mikvah'
+  const { data: hechshers = [] } = useHechshers(true)
+  const supabaseForMinyanim = createClient()
+  const { data: minyanim = [] } = useQuery({
+    queryKey: ['minyanim', mikvah?.id],
+    enabled: isOpen && category === 'shul' && !!mikvah?.id,
+    queryFn: async (): Promise<Minyan[]> => {
+      const { data, error } = await supabaseForMinyanim.from('minyanim').select('*').eq('place_id', mikvah!.id)
+      if (error) throw error
+      return (data || []) as Minyan[]
+    },
+  })
   const [showCorrectionForm, setShowCorrectionForm] = useState(false)
   const [showReviewForm, setShowReviewForm] = useState(false)
   const [showReportForm, setShowReportForm] = useState(false)
@@ -131,7 +153,7 @@ export function MikvahDetailsModal({ mikvah, isOpen, onClose, onNavigate }: Mikv
 
         <Tabs defaultValue="details" className="w-full">
           <TabsList className="grid w-full grid-cols-3">
-            <TabsTrigger value="details">{t('mikvah.details') || 'Details'}</TabsTrigger>
+            <TabsTrigger value="details">{t('places.details')}</TabsTrigger>
             <TabsTrigger value="reviews">
               {t('reviews.title') || 'Reviews'} {reviewCount > 0 && `(${reviewCount})`}
             </TabsTrigger>
@@ -194,16 +216,98 @@ export function MikvahDetailsModal({ mikvah, isOpen, onClose, onNavigate }: Mikv
                   </div>
                 )}
 
-                {/* Type */}
+                {/* Type (mikvah) */}
+                {category === 'mikvah' && (
                 <div className="flex items-center gap-3">
                   <Users className="h-5 w-5 text-muted-foreground" />
                   <div>
                     <p className="font-medium">{t('mikvah.type')}</p>
                     <Badge variant="outline">
-                      {getMikvahTypeLabel(mikvah.mikvah_type)}
+                      {getMikvahTypeLabel(mikvah.mikvah_type || 'unknown')}
                     </Badge>
                   </div>
                 </div>
+                )}
+
+                {/* Kosher food: kind, meat/dairy, hechsher */}
+                {category === 'food' && (() => {
+                  const FoodIcon = CATEGORY_ICON.food
+                  const names = (mikvah.hechsher_ids || [])
+                    .map(id => hechshers.find(h => h.id === id))
+                    .filter(Boolean)
+                    .map(h => h!.short_name ? `${h!.short_name} - ${h!.name}` : h!.name)
+                  const other = mikvah.hechsher_other && !names.length ? mikvah.hechsher_other : null
+                  return (
+                    <>
+                      <div className="flex items-start gap-3">
+                        <FoodIcon className="h-5 w-5 text-muted-foreground mt-0.5" />
+                        <div className="flex flex-wrap gap-1.5">
+                          {(mikvah.food_types?.length ? mikvah.food_types : ['restaurant']).map(k => (
+                            <Badge key={k} variant="outline">{t(kindLabelKey('food', k))}</Badge>
+                          ))}
+                          {mikvah.meat_dairy && <Badge variant="secondary">{t(`places.meatDairy.${mikvah.meat_dairy}`)}</Badge>}
+                          {(mikvah.kosher_tags || []).filter(x => x !== 'kosher_section').map(x => (
+                            <Badge key={x} variant="secondary">{t(`places.tags.${x}`)}</Badge>
+                          ))}
+                        </div>
+                      </div>
+                      <div className="flex items-start gap-3">
+                        <BadgeCheck className="h-5 w-5 text-muted-foreground mt-0.5" />
+                        <div>
+                          <p className="font-medium">{t('places.hechsher')}</p>
+                          {names.length > 0 || other ? (
+                            <p dir="auto" className="text-sm">{[...names, ...(other ? [other] : [])].join(', ')}</p>
+                          ) : (
+                            <p className="text-sm text-amber-700 dark:text-amber-400 flex items-center gap-1">
+                              <AlertTriangle className="h-4 w-4 shrink-0" /> {t('places.noHechsher')}
+                            </p>
+                          )}
+                        </div>
+                      </div>
+                      {mikvah.kosher_tags?.includes('kosher_section') && (
+                        <p className="text-sm text-amber-700 dark:text-amber-400 flex items-start gap-1">
+                          <AlertTriangle className="h-4 w-4 shrink-0 mt-0.5" /> {t('places.kosherSection')}
+                        </p>
+                      )}
+                    </>
+                  )
+                })()}
+
+                {/* Shul: nusach + minyanim */}
+                {category === 'shul' && (() => {
+                  const ShulIcon = CATEGORY_ICON.shul
+                  const groups = groupMinyanim(minyanim, t, i18n.language === 'he' ? 'he-IL' : 'en-US')
+                  return (
+                    <div className="flex items-start gap-3">
+                      <ShulIcon className="h-5 w-5 text-muted-foreground mt-0.5" />
+                      <div className="space-y-2 min-w-0">
+                        <p className="text-sm">
+                          <span className="font-medium">{t('places.nusachLabel')}:</span>{' '}
+                          {t(kindLabelKey('shul', mikvah.nusach || 'unknown'))}
+                        </p>
+                        <div>
+                          <p className="font-medium">{t('places.minyanim')}</p>
+                          {groups.length === 0 ? (
+                            <p className="text-sm text-muted-foreground">{t('places.noMinyanim')}</p>
+                          ) : (
+                            <dl className="text-sm grid grid-cols-[auto_1fr] gap-x-3 gap-y-1">
+                              {groups.map(g => (
+                                <div key={g.prayer} className="contents">
+                                  <dt className="font-medium">{t(`places.prayer.${g.prayer}`)}</dt>
+                                  <dd className="text-muted-foreground">{g.lines.map(l => <div key={l}>{l}</div>)}</dd>
+                                </div>
+                              ))}
+                            </dl>
+                          )}
+                        </div>
+                      </div>
+                    </div>
+                  )
+                })()}
+
+                {mikvah.source === 'osm' && (
+                  <p className="text-xs text-muted-foreground">{t('places.fromOsm')}</p>
+                )}
               </div>
             </CardContent>
           </Card>

@@ -9,6 +9,9 @@ import type { Mikvah } from '@/lib/types'
 import { useTranslation } from 'react-i18next'
 import { MIKVAH_TYPES, MIKVAH_TYPE_LABEL_KEY } from '@/lib/mikvah-types'
 import { AdminPhotoEditor } from './AdminPhotoEditor'
+import { FOOD_KINDS, NUSACHS } from '@/lib/place-categories'
+import { useHechshers } from '@/lib/hooks/useHechshers'
+import type { MeatDairy } from '@/lib/supabase/database.types'
 
 interface AdminEditDialogProps {
   mikvah: Mikvah | null
@@ -19,6 +22,7 @@ interface AdminEditDialogProps {
 
 export function AdminEditDialog({ mikvah, open, onOpenChange, onSave }: AdminEditDialogProps) {
   const { t } = useTranslation()
+  const { data: hechshers = [] } = useHechshers(true)
   const [editForm, setEditForm] = useState<Partial<Mikvah>>({})
   const [isLoading, setIsLoading] = useState(false)
 
@@ -51,7 +55,7 @@ export function AdminEditDialog({ mikvah, open, onOpenChange, onSave }: AdminEdi
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="max-w-2xl max-h-[90vh] overflow-y-auto">
         <DialogHeader>
-          <DialogTitle>Edit Mikvah</DialogTitle>
+          <DialogTitle>Edit {mikvah?.name_en || "place"}</DialogTitle>
           <DialogDescription>
             Make changes to the mikvah information
           </DialogDescription>
@@ -121,10 +125,11 @@ export function AdminEditDialog({ mikvah, open, onOpenChange, onSave }: AdminEdi
                 onChange={(e) => setEditForm({ ...editForm, phone: e.target.value })}
               />
             </div>
+            {(editForm.category || 'mikvah') === 'mikvah' && (
             <div>
               <Label htmlFor="type">Type *</Label>
               <Select
-                value={editForm.mikvah_type}
+                value={editForm.mikvah_type || 'unknown'}
                 onValueChange={(value: any) => setEditForm({ ...editForm, mikvah_type: value })}
               >
                 <SelectTrigger>
@@ -137,6 +142,39 @@ export function AdminEditDialog({ mikvah, open, onOpenChange, onSave }: AdminEdi
                 </SelectContent>
               </Select>
             </div>
+            )}
+            {editForm.category === 'shul' && (
+            <div>
+              <Label>{t('places.nusachLabel')}</Label>
+              <Select
+                value={editForm.nusach || 'unknown'}
+                onValueChange={v => setEditForm({ ...editForm, nusach: v === 'unknown' ? null : v })}
+              >
+                <SelectTrigger><SelectValue /></SelectTrigger>
+                <SelectContent>
+                  {[...NUSACHS, 'unknown'].map(v => (
+                    <SelectItem key={v} value={v}>{t(`places.nusach.${v}`)}</SelectItem>
+                  ))}
+                </SelectContent>
+              </Select>
+            </div>
+            )}
+            {editForm.category === 'food' && (
+            <div>
+              <Label>{t('places.tabs.food')}</Label>
+              <Select
+                value={editForm.food_types?.[0] || 'restaurant'}
+                onValueChange={v => setEditForm({ ...editForm, food_types: [v] })}
+              >
+                <SelectTrigger><SelectValue /></SelectTrigger>
+                <SelectContent>
+                  {FOOD_KINDS.filter(k => k !== 'kosher_section').map(v => (
+                    <SelectItem key={v} value={v}>{t(`places.food.${v}`)}</SelectItem>
+                  ))}
+                </SelectContent>
+              </Select>
+            </div>
+            )}
           </div>
 
           <div>
@@ -155,6 +193,67 @@ export function AdminEditDialog({ mikvah, open, onOpenChange, onSave }: AdminEdi
               rows={3}
             />
           </div>
+
+          {editForm.category === 'food' && (
+            <div className="space-y-3 rounded-lg border p-3">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <Label>{t('places.meatDairyLabel')}</Label>
+                  <Select
+                    value={editForm.meat_dairy || 'none'}
+                    onValueChange={v => setEditForm({ ...editForm, meat_dairy: v === 'none' ? null : (v as MeatDairy) })}
+                  >
+                    <SelectTrigger><SelectValue /></SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="none">-</SelectItem>
+                      {(['meat', 'dairy', 'pareve', 'fish', 'mixed'] as const).map(v => (
+                        <SelectItem key={v} value={v}>{t(`places.meatDairy.${v}`)}</SelectItem>
+                      ))}
+                    </SelectContent>
+                  </Select>
+                </div>
+                <label className="flex items-center gap-2 text-sm sm:mt-7">
+                  <input
+                    type="checkbox"
+                    checked={!!editForm.kosher_tags?.includes('kosher_section')}
+                    onChange={e => setEditForm({
+                      ...editForm,
+                      kosher_tags: e.target.checked
+                        ? [...(editForm.kosher_tags || []).filter(x => x !== 'kosher_section'), 'kosher_section']
+                        : (editForm.kosher_tags || []).filter(x => x !== 'kosher_section'),
+                    })}
+                  />
+                  {t('places.kosherSectionOnly')}
+                </label>
+              </div>
+              <div>
+                <Label>{t('places.hechsher')}</Label>
+                <div className="mt-1 grid grid-cols-1 sm:grid-cols-2 gap-1 max-h-48 overflow-y-auto rounded border p-2">
+                  {hechshers.map(h => (
+                    <label key={h.id} className={`flex items-center gap-2 text-sm ${h.active ? '' : 'opacity-60'}`}>
+                      <input
+                        type="checkbox"
+                        checked={!!editForm.hechsher_ids?.includes(h.id)}
+                        onChange={e => setEditForm({
+                          ...editForm,
+                          hechsher_ids: e.target.checked
+                            ? [...(editForm.hechsher_ids || []), h.id]
+                            : (editForm.hechsher_ids || []).filter(x => x !== h.id),
+                        })}
+                      />
+                      {h.short_name ? `${h.short_name} - ${h.name}` : h.name}
+                    </label>
+                  ))}
+                </div>
+                <Input
+                  className="mt-2"
+                  placeholder={t('places.hechsherOther')}
+                  value={editForm.hechsher_other || ''}
+                  onChange={e => setEditForm({ ...editForm, hechsher_other: e.target.value || null })}
+                />
+              </div>
+            </div>
+          )}
 
           <div>
             <Label htmlFor="price">Price Info</Label>

@@ -79,7 +79,11 @@ export function AddressInput({
       // that only match by address - so "Montreal" goes to the city, "Montefiore" to the mikvah
       const byName = local.filter(r => r.properties?.accuracy !== 'address')
       const byAddress = local.filter(r => r.properties?.accuracy === 'address')
-      const all = [...byName, ...results, ...byAddress]
+      // typed exactly a town's name ("Lakewood") -> the town first, before "Lakewood Yeshiva"
+      const q = query.trim().toLowerCase()
+      const townFirst = results.length > 0 && results[0].place_name.split(',')[0].trim().toLowerCase() === q
+        && !byName.some(r => r.place_name.trim().toLowerCase() === q)
+      const all = townFirst ? [...results, ...byName, ...byAddress] : [...byName, ...results, ...byAddress]
       if (seq === searchSeqRef.current) {
         setSuggestions(all)
         suggestionsForRef.current = query

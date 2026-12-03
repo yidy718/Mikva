@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useQueryClient } from '@tanstack/react-query'
 import { useTranslation } from 'react-i18next'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
@@ -14,6 +14,10 @@ import { AdminUserManagement } from '@/components/admin/AdminUserManagement'
 import { AdminEditDialog } from '@/components/admin/AdminEditDialog'
 import { AdminHechsherList } from '@/components/admin/AdminHechsherList'
 import { ConfirmDialog } from '@/components/ui/confirm-dialog'
+import { useAdminApproved, ADMIN_PAGE } from '@/lib/hooks/useAdmin'
+import { Input } from '@/components/ui/input'
+import { CATEGORIES, CATEGORY_LABEL_KEY } from '@/lib/place-categories'
+import type { PlaceCategory } from '@/lib/supabase/database.types'
 import { useAdminMikvahs, useAdminUsers, useApproveMikvah, useRejectMikvah, useDeleteMikvah, useUpdateUserRole } from '@/lib/hooks/useAdmin'
 import { useAdminReviews, useApproveReview, useDeleteReview } from '@/lib/hooks/useAdmin'
 import type { Mikvah } from '@/lib/types'
@@ -38,9 +42,17 @@ export default function AdminPage() {
   const approveReview = useApproveReview()
   const deleteReview = useDeleteReview()
 
-  // Separate pending and approved mikvahs
-  const pendingMikvahs = mikvahs.filter(m => m.status === 'pending')
-  const approvedMikvahs = mikvahs.filter(m => m.status === 'approved')
+  const pendingMikvahs = mikvahs
+  // Approved: one tab at a time, searched on the server
+  const [approvedCategory, setApprovedCategory] = useState<PlaceCategory>('mikvah')
+  const [approvedSearch, setApprovedSearch] = useState('')
+  const [approvedSearchLive, setApprovedSearchLive] = useState('')
+  useEffect(() => {
+    const id = setTimeout(() => setApprovedSearch(approvedSearchLive), 300)
+    return () => clearTimeout(id)
+  }, [approvedSearchLive])
+  const { data: approved } = useAdminApproved(approvedCategory, approvedSearch)
+  const approvedMikvahs = approved?.rows || []
 
   const handleEditMikvah = (mikvah: Mikvah) => {
     setEditingMikvah(mikvah)
@@ -62,12 +74,12 @@ export default function AdminPage() {
     if (!error) {
       setEditingMikvah(null)
       queryClient.invalidateQueries({ queryKey: ['admin', 'mikvahs'] })
-      queryClient.invalidateQueries({ queryKey: ['mikvahs'] })
+      queryClient.invalidateQueries({ queryKey: ['places'] })
       queryClient.invalidateQueries({ queryKey: ['mikvah', mikvahId] })
-      toast.success('Mikvah updated successfully')
+      toast.success('Saved')
     } else {
       console.error('Update failed:', error)
-      toast.error(`Failed to update mikvah: ${error.message}`)
+      toast.error(`Could not save: ${error.message}`)
       throw error
     }
   }
@@ -88,7 +100,7 @@ export default function AdminPage() {
             {t('admin.pending')} ({pendingMikvahs.length})
           </TabsTrigger>
           <TabsTrigger value="approved">
-            {t('admin.approved')} ({approvedMikvahs.length})
+            {t('admin.approved')}
           </TabsTrigger>
           <TabsTrigger value="reviews">
             <MessageSquare className="h-4 w-4 mr-2" />
@@ -114,7 +126,31 @@ export default function AdminPage() {
           />
         </TabsContent>
 
-        <TabsContent value="approved">
+        <TabsContent value="approved" className="space-y-4">
+          <div className="flex flex-col sm:flex-row gap-2">
+            <div className="flex gap-1 rounded-lg border p-1 w-fit">
+              {CATEGORIES.map(c => (
+                <button
+                  key={c}
+                  onClick={() => setApprovedCategory(c)}
+                  className={`px-3 py-1.5 rounded-md text-sm font-medium ${c === approvedCategory ? 'bg-primary text-primary-foreground' : 'hover:bg-muted'}`}
+                >
+                  {t(CATEGORY_LABEL_KEY[c])}
+                </button>
+              ))}
+            </div>
+            <Input
+              placeholder="Search name or address..."
+              value={approvedSearchLive}
+              onChange={e => setApprovedSearchLive(e.target.value)}
+              className="sm:max-w-xs"
+            />
+          </div>
+          <p className="text-sm text-muted-foreground">
+            {approved ? (approved.total > ADMIN_PAGE
+              ? `Showing ${ADMIN_PAGE} of ${approved.total.toLocaleString()} - search to find one`
+              : `${approved.total.toLocaleString()} found`) : ''}
+          </p>
           <AdminMikvahList
             mikvahs={approvedMikvahs}
             showActions="approved"

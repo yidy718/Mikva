@@ -11,6 +11,7 @@ import { MIKVAH_TYPES, MIKVAH_TYPE_LABEL_KEY } from '@/lib/mikvah-types'
 
 export interface FilterOptions {
   types: string[]
+  hechsherId?: string | null
   searchQuery: string
   sortBy: 'nearest' | 'name' | 'newest'
   maxDistance?: number

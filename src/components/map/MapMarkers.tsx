@@ -3,8 +3,11 @@
 import { Marker, Popup } from 'react-map-gl'
 import { MikvahMarker, ClusterMarker } from './MikvahMarker'
 import type { Mikvah } from '@/lib/types'
+import type { PlaceCategory } from '@/lib/supabase/database.types'
+import { placeKind } from '@/lib/place-categories'
 
 interface MapMarkersProps {
+  category?: PlaceCategory
   clusters: any[]
   filteredMikvahs: Mikvah[]
   selectedMikvah: Mikvah | null
@@ -17,6 +20,7 @@ interface MapMarkersProps {
 }
 
 export function MapMarkers({
+  category = 'mikvah',
   clusters,
   filteredMikvahs,
   selectedMikvah,
@@ -47,7 +51,7 @@ export function MapMarkers({
                 onClusterClick(cluster.id, longitude, latitude)
               }}
             >
-              <ClusterMarker count={pointCount} size={size} />
+              <ClusterMarker count={pointCount} size={size} category={category} />
             </Marker>
           )
         }
@@ -72,7 +76,8 @@ export function MapMarkers({
               onMouseLeave={() => onMarkerHover(null)}
             >
               <MikvahMarker
-                type={mikvah.mikvah_type}
+                type={placeKind(mikvah)}
+                category={mikvah.category || category}
                 isSelected={isSelected}
                 isHovered={isHovered}
               />

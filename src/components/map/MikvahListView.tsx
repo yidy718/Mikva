@@ -1,6 +1,6 @@
 'use client'
 
-import { mikvahTypeLabelKey } from '@/lib/mikvah-types'
+import { CATEGORY_ICON, kindLabelKey, placeKind } from '@/lib/place-categories'
 import React, { useEffect, useState, useCallback } from 'react'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
@@ -33,6 +33,8 @@ export function MikvahListView({ mikvahs, onMikvahSelect, selectedMikvahId, isLo
 
   const loadRatings = useCallback(async () => {
     const mikvahIds = mikvahs.map(m => m.id)
+    setMikvahsWithRatings(mikvahs) // show the new list right away; ratings fill in after
+    if (mikvahIds.length === 0) return
 
     const { data, error } = await supabase
       .from('reviews')
@@ -72,7 +74,6 @@ export function MikvahListView({ mikvahs, onMikvahSelect, selectedMikvahId, isLo
     loadRatings()
   }, [loadRatings])
 
-  const getMikvahTypeLabel = (type: string) => t(mikvahTypeLabelKey(type))
 
   const formatDistance = (distance?: number) => {
     if (!distance) return ''
@@ -145,8 +146,8 @@ export function MikvahListView({ mikvahs, onMikvahSelect, selectedMikvahId, isLo
               {/* Type and Distance */}
               <div className="flex items-center justify-between pt-1">
                 <Badge variant="outline" className="text-xs">
-                  <Users className="h-3 w-3 me-1" />
-                  {getMikvahTypeLabel(mikvah.mikvah_type)}
+                  {(() => { const Icon = mikvah.category && mikvah.category !== 'mikvah' ? CATEGORY_ICON[mikvah.category] : Users; return <Icon className="h-3 w-3 me-1" /> })()}
+                  {t(kindLabelKey(mikvah.category || 'mikvah', placeKind(mikvah)))}
                 </Badge>
 
                 {mikvah.distance && (

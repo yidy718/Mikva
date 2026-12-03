@@ -1,9 +1,11 @@
 'use client'
 
+import { useEffect, useMemo, useState } from 'react'
 import dynamic from 'next/dynamic'
 import { useTranslation } from 'react-i18next'
-import { useMikvahs } from '@/lib/hooks/useMikvahs'
-import { LoadingScreen } from '@/components/ui/spinner'
+import { usePlaces } from '@/lib/hooks/useMikvahs'
+import { isCategory } from '@/lib/place-categories'
+import type { PlaceCategory } from '@/lib/supabase/database.types'
 
 // Dynamic import to avoid SSR issues with Mapbox
 const MapView = dynamic(
@@ -13,18 +15,37 @@ const MapView = dynamic(
 
 export default function MapPage() {
   const { t } = useTranslation()
-  const { data: mikvahs = [], isLoading, error } = useMikvahs()
-
-  if (isLoading) {
-    return <LoadingScreen message={t('common.loading')} />
+  // the tab lives in the link (/map?tab=food) so it can be shared and survives a reload
+  const [category, setCategory] = useState<PlaceCategory>('mikvah')
+  useEffect(() => {
+    const tab = new URLSearchParams(window.location.search).get('tab')
+    if (isCategory(tab)) setCategory(tab)
+  }, [])
+  const changeCategory = (c: PlaceCategory) => {
+    setCategory(c)
+    const url = new URL(window.location.href)
+    if (c === 'mikvah') url.searchParams.delete('tab')
+    else url.searchParams.set('tab', c)
+    window.history.replaceState(null, '', url)
   }
 
-  if (error) {
+  // all three tabs load at once (light rows), so search finds any place
+  const mikvah = usePlaces('mikvah')
+  const food = usePlaces('food')
+  const shul = usePlaces('shul')
+  const byTab = { mikvah, food, shul }
+  const active = byTab[category]
+  const all = useMemo(
+    () => [...(mikvah.data || []), ...(food.data || []), ...(shul.data || [])],
+    [mikvah.data, food.data, shul.data]
+  )
+
+  if (active.error) {
     return (
       <div className="min-h-[400px] flex items-center justify-center">
         <div className="text-center">
-          <h2 className="text-xl font-semibold mb-2">Failed to load mikvahs</h2>
-          <p className="text-muted-foreground">Please try refreshing the page.</p>
+          <h2 className="text-xl font-semibold mb-2">{t('places.loadFailed')}</h2>
+          <p className="text-muted-foreground">{t('places.tryRefresh')}</p>
         </div>
       </div>
     )
@@ -33,9 +54,12 @@ export default function MapPage() {
   return (
     <div className="h-[calc(100vh-4rem)] w-full">
       <MapView
-        mikvahs={mikvahs}
+        mikvahs={active.data || []}
+        category={category}
+        onCategoryChange={changeCategory}
+        searchPlaces={all}
         showSearch={true}
-        isLoading={isLoading}
+        isLoading={active.isLoading}
       />
     </div>
   )

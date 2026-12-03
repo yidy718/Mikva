@@ -43,6 +43,10 @@ export interface Database {
           hechsher_ids: string[]
           hechsher_other: string | null
           nusach: string | null
+          source: string // 'user' or 'osm'
+          external_id: string | null
+          website: string | null
+          verification_count: number | null
         }
         Insert: {
           id?: string

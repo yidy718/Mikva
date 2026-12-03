@@ -2,6 +2,7 @@ import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query'
 import { createClient } from '@/lib/supabase/client'
 import { toast } from 'sonner'
 import type { Mikvah, UserRole } from '@/lib/types'
+import type { PlaceCategory } from '@/lib/supabase/database.types'
 
 export const useAdminMikvahs = () => {
   const supabase = createClient()
@@ -9,9 +10,11 @@ export const useAdminMikvahs = () => {
   return useQuery({
     queryKey: ['admin', 'mikvahs'],
     queryFn: async (): Promise<Mikvah[]> => {
+      // only what waits for review; approved places are searched (useAdminApproved), there are thousands
       const { data, error } = await supabase
         .from('places')
         .select('*')
+        .eq('status', 'pending')
         .order('created_at', { ascending: false })
 
       if (error) {
@@ -22,6 +25,27 @@ export const useAdminMikvahs = () => {
     },
     staleTime: 30 * 1000, // 30 seconds - admin data should be fresh
     gcTime: 5 * 60 * 1000,
+  })
+}
+
+export const ADMIN_PAGE = 50
+
+/** Approved places of one tab, matching a search (name, Hebrew name, address); first 50 + total. */
+export const useAdminApproved = (category: PlaceCategory, search: string) => {
+  const supabase = createClient()
+  return useQuery({
+    queryKey: ['admin', 'mikvahs', 'approved', category, search],
+    queryFn: async (): Promise<{ rows: Mikvah[]; total: number }> => {
+      let q = supabase.from('places').select('*', { count: 'exact' })
+        .eq('status', 'approved').eq('category', category)
+      const s = search.trim().replace(/[%,()*]/g, ' ')
+      if (s) q = q.or(`name_en.ilike.*${s}*,name_he.ilike.*${s}*,address.ilike.*${s}*`)
+      const { data, error, count } = await q.order('name_en').limit(ADMIN_PAGE)
+      if (error) throw new Error(`Failed to load places: ${error.message}`)
+      return { rows: (data || []) as Mikvah[], total: count ?? 0 }
+    },
+    placeholderData: prev => prev,
+    staleTime: 30 * 1000,
   })
 }
 
@@ -78,7 +102,7 @@ export const useApproveMikvah = () => {
     },
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ['admin', 'mikvahs'] })
-      queryClient.invalidateQueries({ queryKey: ['mikvahs'] })
+      queryClient.invalidateQueries({ queryKey: ['places'] })
       toast.success('Mikvah approved successfully')
     },
     onError: (error: any) => {
@@ -102,7 +126,7 @@ export const useRejectMikvah = () => {
     },
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ['admin', 'mikvahs'] })
-      queryClient.invalidateQueries({ queryKey: ['mikvahs'] })
+      queryClient.invalidateQueries({ queryKey: ['places'] })
       toast.success('Mikvah rejected')
     },
     onError: (error: any) => {
@@ -126,7 +150,7 @@ export const useDeleteMikvah = () => {
     },
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ['admin', 'mikvahs'] })
-      queryClient.invalidateQueries({ queryKey: ['mikvahs'] })
+      queryClient.invalidateQueries({ queryKey: ['places'] })
       toast.success('Mikvah deleted successfully')
     },
     onError: (error: any) => {

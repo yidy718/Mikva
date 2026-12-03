@@ -227,5 +227,105 @@
       "title": "No favorites yet",
       "description": "Start exploring and save your favorite mikvahs for easy access"
     }
+  },
+  "places": {
+    "what": "What to show",
+    "tabs": {
+      "mikvah": "Mikvah",
+      "food": "Kosher food",
+      "shul": "Shul"
+    },
+    "details": "Details",
+    "loadFailed": "Could not load the places",
+    "tryRefresh": "Please try refreshing the page.",
+    "showingNearest": "Showing the nearest {{count}}. Zoom in to see the rest.",
+    "food": {
+      "restaurant": "Restaurant",
+      "takeout": "Takeout",
+      "pizza": "Pizza",
+      "cafe": "Cafe",
+      "deli": "Deli",
+      "bakery": "Bakery",
+      "butcher": "Butcher",
+      "grocery": "Grocery",
+      "caterer": "Caterer",
+      "kosher_section": "Kosher section"
+    },
+    "nusach": {
+      "ashkenaz": "Ashkenaz",
+      "sefard": "Sefard",
+      "edot_hamizrach": "Edot HaMizrach",
+      "chabad": "Chabad",
+      "other": "Other nusach",
+      "unknown": "Nusach not listed"
+    },
+    "nusachLabel": "Nusach",
+    "meatDairy": {
+      "meat": "Meat",
+      "dairy": "Dairy",
+      "pareve": "Pareve",
+      "fish": "Fish",
+      "mixed": "Meat & dairy"
+    },
+    "tags": {
+      "cholov_yisroel": "Cholov Yisroel",
+      "pas_yisroel": "Pas Yisroel",
+      "yoshon": "Yoshon",
+      "glatt": "Glatt",
+      "bishul_yisroel": "Bishul Yisroel",
+      "kosher_section": "Kosher section"
+    },
+    "hechsher": "Hechsher",
+    "anyHechsher": "Any hechsher",
+    "noHechsher": "Hechsher not listed - check before you eat",
+    "kosherSection": "A store with a kosher section - not everything here is kosher.",
+    "fromOsm": "From OpenStreetMap - may be out of date. Use Suggest Edit to fix it.",
+    "minyanim": "Minyanim",
+    "noMinyanim": "No minyan times yet",
+    "prayer": {
+      "shacharis": "Shacharis",
+      "vasikin": "Vasikin (neitz)",
+      "mincha": "Mincha",
+      "maariv": "Maariv",
+      "mincha_maariv": "Mincha/Maariv",
+      "kabbalas_shabbos": "Kabbalas Shabbos"
+    },
+    "days": {
+      "0": "Sun",
+      "1": "Mon",
+      "2": "Tue",
+      "3": "Wed",
+      "4": "Thu",
+      "5": "Fri",
+      "6": "Shabbos"
+    },
+    "zman": {
+      "alos": "alos",
+      "sunrise": "neitz",
+      "chatzos": "chatzos",
+      "mincha_gedola": "mincha gedola",
+      "plag": "plag hamincha",
+      "sunset": "shkiah",
+      "tzeis": "tzeis"
+    },
+    "atZman": "at {{zman}}",
+    "beforeZman": "{{min}} min before {{zman}}",
+    "afterZman": "{{min}} min after {{zman}}",
+    "tabsShort": {
+      "mikvah": "Mikvah",
+      "food": "Food",
+      "shul": "Shul"
+    },
+    "count": {
+      "mikvah_one": "{{count}} mikvah",
+      "mikvah_other": "{{count}} mikvahs",
+      "food_one": "{{count}} kosher place",
+      "food_other": "{{count}} kosher places",
+      "shul_one": "{{count}} shul",
+      "shul_other": "{{count}} shuls"
+    },
+    "meatDairyLabel": "Meat / dairy",
+    "kosherSectionOnly": "Regular store with a kosher section",
+    "hechsherOther": "Other hechsher (not in the list)"
   }
 }

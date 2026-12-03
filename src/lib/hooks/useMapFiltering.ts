@@ -2,12 +2,10 @@
 
 import { useMemo } from 'react'
 import type { Mikvah } from '@/lib/types'
+import type { FilterOptions } from '@/components/map/FilterPanel'
+import { placeKind } from '@/lib/place-categories'
 
-export interface FilterOptions {
-  types: string[]
-  searchQuery: string
-  sortBy: 'nearest' | 'name' | 'newest'
-}
+export type { FilterOptions }
 
 interface UseMapFilteringProps {
   mikvahs: Mikvah[]
@@ -18,9 +16,13 @@ export function useMapFiltering({ mikvahs, filters }: UseMapFilteringProps) {
   const filteredMikvahs = useMemo(() => {
     let result = [...mikvahs]
 
-    // Filter by type
+    // Filter by kind (mikvah type / food type / nusach)
     if (filters.types.length > 0) {
-      result = result.filter(m => filters.types.includes(m.mikvah_type))
+      result = result.filter(m => filters.types.includes(placeKind(m)))
+    }
+
+    if (filters.hechsherId) {
+      result = result.filter(m => m.hechsher_ids?.includes(filters.hechsherId as string))
     }
 
     // Filter by search query

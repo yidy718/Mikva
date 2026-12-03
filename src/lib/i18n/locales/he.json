@@ -216,5 +216,105 @@
     "submitReview": "שליחת ביקורת",
     "title": "ביקורות",
     "writeReview": "כתיבת ביקורת"
+  },
+  "places": {
+    "what": "מה להציג",
+    "tabs": {
+      "mikvah": "מקווה",
+      "food": "אוכל כשר",
+      "shul": "בית כנסת"
+    },
+    "details": "פרטים",
+    "loadFailed": "לא הצלחנו לטעון את המקומות",
+    "tryRefresh": "נסו לרענן את הדף.",
+    "showingNearest": "מוצגים {{count}} הקרובים ביותר. הגדילו את המפה כדי לראות עוד.",
+    "food": {
+      "restaurant": "מסעדה",
+      "takeout": "טייק אווי",
+      "pizza": "פיצה",
+      "cafe": "בית קפה",
+      "deli": "מעדנייה",
+      "bakery": "מאפייה",
+      "butcher": "אטליז",
+      "grocery": "מכולת",
+      "caterer": "קייטרינג",
+      "kosher_section": "מחלקה כשרה"
+    },
+    "nusach": {
+      "ashkenaz": "אשכנז",
+      "sefard": "ספרד",
+      "edot_hamizrach": "עדות המזרח",
+      "chabad": "חב\"ד",
+      "other": "נוסח אחר",
+      "unknown": "נוסח לא ידוע"
+    },
+    "nusachLabel": "נוסח",
+    "meatDairy": {
+      "meat": "בשרי",
+      "dairy": "חלבי",
+      "pareve": "פרווה",
+      "fish": "דגים",
+      "mixed": "בשרי וחלבי"
+    },
+    "tags": {
+      "cholov_yisroel": "חלב ישראל",
+      "pas_yisroel": "פת ישראל",
+      "yoshon": "ישן",
+      "glatt": "חלק",
+      "bishul_yisroel": "בישול ישראל",
+      "kosher_section": "מחלקה כשרה"
+    },
+    "hechsher": "הכשר",
+    "anyHechsher": "כל הכשר",
+    "noHechsher": "ההכשר לא ידוע - בדקו לפני שאוכלים",
+    "kosherSection": "חנות עם מחלקה כשרה - לא כל מה שיש כאן כשר.",
+    "fromOsm": "מ-OpenStreetMap - ייתכן שאינו מעודכן. אפשר לתקן ב\"הצעת עריכה\".",
+    "minyanim": "מניינים",
+    "noMinyanim": "אין עדיין זמני מניינים",
+    "prayer": {
+      "shacharis": "שחרית",
+      "vasikin": "ותיקין (נץ)",
+      "mincha": "מנחה",
+      "maariv": "ערבית",
+      "mincha_maariv": "מנחה/ערבית",
+      "kabbalas_shabbos": "קבלת שבת"
+    },
+    "days": {
+      "0": "א׳",
+      "1": "ב׳",
+      "2": "ג׳",
+      "3": "ד׳",
+      "4": "ה׳",
+      "5": "ו׳",
+      "6": "שבת"
+    },
+    "zman": {
+      "alos": "עלות השחר",
+      "sunrise": "הנץ",
+      "chatzos": "חצות",
+      "mincha_gedola": "מנחה גדולה",
+      "plag": "פלג המנחה",
+      "sunset": "שקיעה",
+      "tzeis": "צאת הכוכבים"
+    },
+    "atZman": "ב{{zman}}",
+    "beforeZman": "{{min}} דק׳ לפני {{zman}}",
+    "afterZman": "{{min}} דק׳ אחרי {{zman}}",
+    "tabsShort": {
+      "mikvah": "מקווה",
+      "food": "אוכל",
+      "shul": "בית כנסת"
+    },
+    "count": {
+      "mikvah_one": "מקווה אחד",
+      "mikvah_other": "{{count}} מקוואות",
+      "food_one": "מקום כשר אחד",
+      "food_other": "{{count}} מקומות כשרים",
+      "shul_one": "בית כנסת אחד",
+      "shul_other": "{{count}} בתי כנסת"
+    },
+    "meatDairyLabel": "בשרי / חלבי",
+    "kosherSectionOnly": "חנות רגילה עם מחלקה כשרה",
+    "hechsherOther": "הכשר אחר (לא ברשימה)"
   }
 }

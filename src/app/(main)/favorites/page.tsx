@@ -2,7 +2,9 @@
 
 import { useTranslation } from 'react-i18next'
 import { useFavorites } from '@/lib/hooks/useFavorites'
-import { useMikvahs } from '@/lib/hooks/useMikvahs'
+import { useQuery } from '@tanstack/react-query'
+import { createClient } from '@/lib/supabase/client'
+import type { Mikvah } from '@/lib/types'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
 import { LoadingScreen } from '@/components/ui/spinner'
@@ -13,14 +15,19 @@ import Link from 'next/link'
 export default function FavoritesPage() {
   const { t } = useTranslation()
   const { data: favorites = [], isLoading: favoritesLoading } = useFavorites()
-  const { data: allMikvahs = [], isLoading: mikvahsLoading } = useMikvahs()
+  // favorites can be any place (mikvah, food, shul): load just those
+  const ids = favorites.map(f => f.mikvah_id).sort()
+  const { data: favoritedMikvahs = [], isLoading: placesLoading } = useQuery({
+    queryKey: ['favorite-places', ids],
+    enabled: ids.length > 0,
+    queryFn: async (): Promise<Mikvah[]> => {
+      const { data, error } = await createClient().from('places').select('*').in('id', ids).eq('status', 'approved')
+      if (error) throw error
+      return (data || []) as Mikvah[]
+    },
+  })
 
-  const isLoading = favoritesLoading || mikvahsLoading
-
-  // Get favorited mikvahs with full data
-  const favoritedMikvahs = allMikvahs.filter(mikvah =>
-    favorites.some(fav => fav.mikvah_id === mikvah.id)
-  )
+  const isLoading = favoritesLoading || (ids.length > 0 && placesLoading)
 
   if (isLoading) {
     return <LoadingScreen message={t('common.loading')} />

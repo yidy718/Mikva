@@ -5,6 +5,7 @@ import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip
 import { Check, X, Edit, Trash2 } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import type { Mikvah } from '@/lib/types'
+import { kindLabelKey, placeKind } from '@/lib/place-categories'
 
 interface AdminMikvahCardProps {
   mikvah: Mikvah
@@ -126,7 +127,7 @@ export function AdminMikvahCard({
           <div>
             <p className="font-medium">{t('mikvah.type')}</p>
             <p className="text-muted-foreground capitalize">
-              {mikvah.mikvah_type.replace('_', ' ')}
+              {t(kindLabelKey(mikvah.category || 'mikvah', placeKind(mikvah)))}
             </p>
           </div>
           {mikvah.price_info && (
