@@ -29,6 +29,8 @@ interface MapViewProps {
   onMapClick?: (lng: number, lat: number) => void
   selectedLocation?: { lng: number; lat: number }
   showSearch?: boolean
+  /** small map inside a scrolling page: one finger scrolls the page, two fingers move the map */
+  embedded?: boolean
   onLocationSelect?: (result: GeocodingResult) => void
   isLoading?: boolean
 }
@@ -46,6 +48,7 @@ export function MapView({
   showSearch = false,
   onLocationSelect,
   isLoading = false,
+  embedded = false,
 }: MapViewProps) {
   const { t } = useTranslation()
   const mapRef = useRef<MapRef>(null)
@@ -292,6 +295,12 @@ export function MapView({
           {...viewState}
           onMove={(evt) => setViewState(evt.viewState)}
           onLoad={refreshClusters}
+          cooperativeGestures={embedded}
+          locale={embedded ? {
+            'TouchPanBlocker.Message': t('map.twoFingers'),
+            'ScrollZoomBlocker.CtrlMessage': t('map.ctrlZoom'),
+            'ScrollZoomBlocker.CmdMessage': t('map.cmdZoom'),
+          } : undefined}
           onClick={(e) => {
             if (onMapClick) {
               onMapClick(e.lngLat.lng, e.lngLat.lat)

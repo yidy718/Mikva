@@ -26,7 +26,10 @@
     "results_other": "{{count}} mikvahs found",
     "searchWorldwide": "Search worldwide...",
     "mapView": "Map view",
-    "listView": "List view"
+    "listView": "List view",
+    "twoFingers": "Use two fingers to move the map",
+    "ctrlZoom": "Hold Ctrl and scroll to zoom the map",
+    "cmdZoom": "Hold Cmd and scroll to zoom the map"
   },
   "filters": {
     "title": "Filters",

@@ -25,7 +25,10 @@
     "results_other": "נמצאו {{count}} מקוואות",
     "searchWorldwide": "חיפוש בכל העולם...",
     "mapView": "תצוגת מפה",
-    "listView": "תצוגת רשימה"
+    "listView": "תצוגת רשימה",
+    "twoFingers": "הזיזו את המפה עם שתי אצבעות",
+    "ctrlZoom": "החזיקו Ctrl וגללו כדי להגדיל",
+    "cmdZoom": "החזיקו Cmd וגללו כדי להגדיל"
   },
   "filters": {
     "type": "סוג מקווה",

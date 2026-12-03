@@ -376,6 +376,7 @@ export default function SubmitPage() {
                     selectedLocation={selectedLocation || undefined}
                     showSearch={true}
                     onLocationSelect={handleLocationSelect}
+                    embedded
                   />
                 </div>
                 {selectedLocation ? (

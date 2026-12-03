@@ -17,6 +17,15 @@ export default function MapPage() {
   const { t } = useTranslation()
   // the tab lives in the link (/map?tab=food) so it can be shared and survives a reload
   const [category, setCategory] = useState<PlaceCategory>('mikvah')
+  // the map fills the screen: the page itself never scrolls (a finger on the map moves the map only)
+  useEffect(() => {
+    const el = document.documentElement
+    const before = [el.style.overflow, el.style.overscrollBehavior]
+    el.style.overflow = 'hidden'
+    el.style.overscrollBehavior = 'none'
+    return () => { [el.style.overflow, el.style.overscrollBehavior] = before }
+  }, [])
+
   useEffect(() => {
     const tab = new URLSearchParams(window.location.search).get('tab')
     if (isCategory(tab)) setCategory(tab)
@@ -52,7 +61,7 @@ export default function MapPage() {
   }
 
   return (
-    <div className="h-[calc(100vh-4rem)] w-full">
+    <div className="h-[calc(100dvh-4rem-1px)] w-full overflow-hidden">
       <MapView
         mikvahs={active.data || []}
         category={category}
