@@ -111,6 +111,10 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   Agencies: `mk` (MK, Montreal; mk.ca, with certificates) and `ksr` (KSR, Sephardic, Grand Rabbinat du Québec; ksrkosher.com,
   one page, geocoded with Photon) and `cor` (COR, Toronto + rest of Canada; cor.ca admin-ajax `cor_establishment_search` per
   button, JSON with lat/long and Glatt / Cholov Yisroel / Pas Yisroel / Yoshon, which go into `kosher_tags`).
+  `orb` (ORB, Florida; one page town > heading > listing, certificate PDFs with expiry date, geocoded) and `km`
+  (Kosher Miami; admin-ajax getLocations JSON + one page per place for CY/PY/yoshon. Its firewall answers 403 to the
+  importer's User-Agent: not run yet, Yidy decides). Florida K (flkosher.com) is down and RCF Orlando (vaadrcf.com)
+  refuses automated requests: not imported.
   Montreal checked 2026-12-03: no other agency publishes a list. Adapters may set `food_types`, `kosher_tags` and
   `kosher_section` themselves (COR: chain supermarkets with a COR department = kosher section).
   Run monthly with `--refetch`; always `--dry-run` first after code changes. A new agency also needs its hechsher in
