@@ -74,8 +74,33 @@ export function MapView({
     mapRef 
   })
 
+  // Our own mikvahs in the search box (name, Hebrew name, address)
+  const localSearch = (query: string): GeocodingResult[] => {
+    const q = query.trim().toLowerCase()
+    if (q.length < 2) return []
+    return mikvahs
+      .filter(m => [m.name_en, m.name_he, m.address].some(v => v && v.toLowerCase().includes(q)))
+      .map(m => ({
+        id: `mikvah:${m.id}`,
+        place_name: m.name_en || m.name_he || 'Mikvah',
+        center: [m.longitude, m.latitude] as [number, number],
+        context: [{ id: 'address', text: m.address }],
+        properties: { mikvahId: m.id },
+      }))
+  }
+
   const handleLocationSelect = (result: GeocodingResult) => {
     const [lng, lat] = result.center
+
+    if (result.properties?.mikvahId) {
+      const m = mikvahs.find(x => x.id === result.properties?.mikvahId)
+      if (m) {
+        setViewState({ longitude: lng, latitude: lat, zoom: 15 })
+        setViewMode('map')
+        handleMikvahClick(m)
+        return
+      }
+    }
 
     // Determine appropriate zoom level based on location type
     let zoomLevel = 15 // Default zoom for specific locations
@@ -165,6 +190,7 @@ export function MapView({
         showSearch={showSearch}
         proximity={[viewState.longitude, viewState.latitude]}
         isSearching={isSearching}
+        localSearch={localSearch}
       />
 
       {/* List View */}

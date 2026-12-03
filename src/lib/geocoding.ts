@@ -11,6 +11,7 @@ export interface GeocodingResult {
     accuracy?: string
     address?: string
     category?: string
+    mikvahId?: string // set on results from our own data (search box "local" results)
   }
 }
 

@@ -4,7 +4,7 @@ import { MapIcon, List } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip'
 import { AddressInput } from '@/components/ui/address-input'
-import { geocodingService, type GeocodingResult } from '@/lib/geocoding'
+import { type GeocodingResult } from '@/lib/geocoding'
 
 interface MapControlsProps {
   viewMode: 'map' | 'list'
@@ -15,6 +15,7 @@ interface MapControlsProps {
   showSearch?: boolean
   proximity?: [number, number]
   isSearching?: boolean
+  localSearch?: (query: string) => GeocodingResult[]
 }
 
 export function MapControls({
@@ -26,26 +27,9 @@ export function MapControls({
   showSearch = false,
   proximity,
   isSearching = false,
+  localSearch,
 }: MapControlsProps) {
   const { t } = useTranslation()
-  const handleSearch = async (query: string) => {
-    if (!query.trim()) return
-
-    try {
-      const results = await geocodingService.searchAddress(query, {
-        proximity,
-        types: ['address', 'poi'],
-        limit: 1,
-      })
-
-      if (results.length > 0) {
-        onLocationSelect(results[0])
-      }
-    } catch (error) {
-      console.error('Search error:', error)
-    }
-  }
-
   return (
     <div className="absolute top-3 left-3 right-14 sm:top-4 sm:left-4 sm:right-auto z-10 flex flex-col sm:flex-row sm:items-start gap-2 animate-slide-down">
       {/* View Mode Toggle */}
@@ -98,16 +82,11 @@ export function MapControls({
           <div className="bg-card/95 backdrop-blur-xl border border-border/60 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 px-2 py-1.5 sm:px-2.5 sm:py-2">
             <AddressInput
               value={searchQuery}
-              onChange={(value) => {
-                onSearchChange(value)
-                if (value.trim()) {
-                  handleSearch(value)
-                }
-              }}
+              onChange={onSearchChange}
               onLocationSelect={onLocationSelect}
               placeholder={t('map.searchWorldwide')}
-              proximity={proximity}
-              searchTypes={['place', 'locality', 'region', 'country']}
+              searchTypes={['place', 'locality', 'neighborhood', 'district', 'region', 'country', 'postcode']}
+              localSearch={localSearch}
             />
           </div>
         </div>

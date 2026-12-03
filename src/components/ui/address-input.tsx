@@ -1,7 +1,7 @@
 'use client'
 
 import { useState, useEffect, useRef, useCallback, useMemo } from 'react'
-import { Search, MapPin, Loader2 } from 'lucide-react'
+import { Search, MapPin, Loader2, Droplets } from 'lucide-react'
 import { Input } from './input'
 import { Button } from './button'
 import { Label } from './label'
@@ -20,6 +20,7 @@ interface AddressInputProps {
   country?: string
   proximity?: [number, number]
   searchTypes?: string[] // Allow customizing search types
+  localSearch?: (query: string) => GeocodingResult[] // our own places, shown above Mapbox results
 }
 
 export function AddressInput({
@@ -34,6 +35,7 @@ export function AddressInput({
   country, // No default country for worldwide access
   proximity,
   searchTypes = ['address', 'poi'], // Default to address and poi, but allow override
+  localSearch,
 }: AddressInputProps) {
   const [suggestions, setSuggestions] = useState<GeocodingResult[]>([])
   const [isLoading, setIsLoading] = useState(false)
@@ -42,6 +44,13 @@ export function AddressInput({
   
   const inputRef = useRef<HTMLInputElement>(null)
   const suggestionsRef = useRef<HTMLDivElement>(null)
+  // text we put in the box ourselves after a pick: don't search it again
+  const pickedRef = useRef<string | null>(null)
+  // stable keys so the debounced function is not rebuilt on every render / map move
+  const proximityKey = proximity ? proximity.map(n => n.toFixed(2)).join(',') : ''
+  const typesKey = searchTypes.join(',')
+  const localSearchRef = useRef(localSearch)
+  localSearchRef.current = localSearch
 
   // Debounced search function
   const debouncedSearch = useMemo(
@@ -52,15 +61,16 @@ export function AddressInput({
         return
       }
 
+      const local = localSearchRef.current ? localSearchRef.current(query).slice(0, 5) : []
       setIsLoading(true)
       try {
         const results = await geocodingService.searchAddress(query, {
           country,
-          proximity,
-          types: searchTypes,
+          proximity: proximityKey ? (proximityKey.split(',').map(Number) as [number, number]) : undefined,
+          types: typesKey ? typesKey.split(',') : undefined,
           limit: 5,
         })
-        setSuggestions(results)
+        setSuggestions([...local, ...results])
       } catch (error) {
         console.error('Address search error:', error)
         // Show a fallback message if geocoding fails
@@ -75,10 +85,11 @@ export function AddressInput({
         setIsLoading(false)
       }
     }, 300),
-    [country, proximity, searchTypes]
+    [country, proximityKey, typesKey]
   )
 
   useEffect(() => {
+    if (value && value === pickedRef.current) return
     if (value) {
       debouncedSearch(value)
     } else {
@@ -88,12 +99,15 @@ export function AddressInput({
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const newValue = e.target.value
+    pickedRef.current = null
     onChange(newValue)
     setShowSuggestions(true)
     setSelectedIndex(-1)
   }
 
   const handleSuggestionClick = (suggestion: GeocodingResult) => {
+    if (suggestion.id === 'error') return
+    pickedRef.current = suggestion.place_name
     onChange(suggestion.place_name)
     setShowSuggestions(false)
     setSelectedIndex(-1)
@@ -119,9 +133,8 @@ export function AddressInput({
         break
       case 'Enter':
         e.preventDefault()
-        if (selectedIndex >= 0 && selectedIndex < suggestions.length) {
-          handleSuggestionClick(suggestions[selectedIndex])
-        }
+        // Enter with nothing highlighted takes the first suggestion
+        handleSuggestionClick(suggestions[selectedIndex >= 0 && selectedIndex < suggestions.length ? selectedIndex : 0])
         break
       case 'Escape':
         setShowSuggestions(false)
@@ -190,9 +203,13 @@ export function AddressInput({
                 )}
                 onClick={() => handleSuggestionClick(suggestion)}
               >
-                <MapPin className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
+                {suggestion.properties?.mikvahId ? (
+                  <Droplets className="h-4 w-4 text-pink-600 mt-0.5 flex-shrink-0" />
+                ) : (
+                  <MapPin className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
+                )}
                 <div className="flex-1 min-w-0">
-                  <p className="text-sm font-medium truncate">
+                  <p dir="auto" className="text-sm font-medium truncate">
                     {suggestion.place_name}
                   </p>
                   {suggestion.context && suggestion.context.length > 0 && (
