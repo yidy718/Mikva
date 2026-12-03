@@ -43,10 +43,11 @@ export interface Database {
           hechsher_ids: string[]
           hechsher_other: string | null
           nusach: string | null
-          source: string // 'user' or 'osm'
+          source: string // 'user', 'osm', or a kashrus agency key such as 'mk' (src/lib/certifiers.ts)
           external_id: string | null
           website: string | null
           verification_count: number | null
+          last_verified_at: string | null
         }
         Insert: {
           id?: string
@@ -169,6 +170,35 @@ export interface Database {
           sort?: number
         }
       }
+      place_sources: {
+        Row: {
+          id: string
+          place_id: string
+          source: string // mk, osm, ...
+          external_id: string | null
+          url: string | null
+          certificate_url: string | null
+          details: Json
+          seen_at: string // last time the source still listed the place
+          created_at: string
+        }
+        Insert: {
+          place_id: string
+          source: string
+          external_id?: string | null
+          url?: string | null
+          certificate_url?: string | null
+          details?: Json
+          seen_at?: string
+        }
+        Update: {
+          external_id?: string | null
+          url?: string | null
+          certificate_url?: string | null
+          details?: Json
+          seen_at?: string
+        }
+      }
       user_roles: {
         Row: {
           user_id: string
@@ -246,4 +276,5 @@ export type MikvahUpdate = Database['public']['Tables']['places']['Update']
 export type Place = Mikvah
 export type Hechsher = Database['public']['Tables']['hechshers']['Row']
 export type Minyan = Database['public']['Tables']['minyanim']['Row']
+export type PlaceSource = Database['public']['Tables']['place_sources']['Row']
 export type UserRoleRow = Database['public']['Tables']['user_roles']['Row']

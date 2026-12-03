@@ -284,6 +284,13 @@
     },
     "hechsher": "הכשר",
     "anyHechsher": "כל הכשר",
+    "certified": {
+      "title": "בהשגחת {{agency}}",
+      "checked": "ברשימה של {{site}} נכון ל-{{date}}",
+      "stale": "נבדק לפני יותר מחודשיים - בדקו לפני שאוכלים",
+      "certificate": "תעודת כשרות (PDF)",
+      "page": "הדף ב-{{agency}}"
+    },
     "anyMeatDairy": "בשרי או חלבי",
     "noHechsher": "ההכשר לא ידוע - בדקו לפני שאוכלים",
     "kosherSection": "חנות עם מחלקה כשרה - לא כל מה שיש כאן כשר.",

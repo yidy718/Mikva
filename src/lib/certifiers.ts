@@ -1,0 +1,12 @@
+// Kashrus agencies whose own lists we import (scripts/import-certifier.py). Key = places.source / place_sources.source.
+export interface Certifier {
+  label: string // what people call it
+  site: string // shown as "checked on <site>"
+  pageUrl?: (externalId: string) => string // the place's page on the agency site
+}
+
+export const CERTIFIERS: Record<string, Certifier> = {
+  mk: { label: 'MK', site: 'mk.ca', pageUrl: id => `https://mk.ca/dining-kosher/${encodeURIComponent(id)}/` },
+}
+
+export const isCertifier = (source: string | null | undefined): source is string => !!source && source in CERTIFIERS

@@ -102,6 +102,25 @@ npm run db:seed         # Seed database (if configured)
 - Automatic user role creation
 - Photo storage in Supabase Storage
 
+## 📥 Data imports (scripts/)
+
+All read `.env.local` (service role key) and are safe to re-run (upsert on `source, external_id`).
+
+- `import-osm-mikvahs.py`, `import-osm-places.py`: OpenStreetMap mikvahs / kosher food / shuls (`source='osm'`).
+- `import-certifier.py <agency> [--dry-run] [--refetch]`: a kashrus agency's own list, one agency (= one city) at a time.
+  Only `mk` (MK, Montreal) so far. Run monthly with `--refetch`; always `--dry-run` first after code changes.
+  - Matches to our places (same agency id > same phone > within 150 m with a similar name), else adds.
+    Added or matched places go live: `status=approved`, the agency's hechsher in `hechsher_ids`, `last_verified_at=now`.
+  - Left out: shuls, hotels, reception halls, hospitals/homes, party planners, places with no address, and places the
+    agency announced as withdrawn in its news (MK's list itself lags: Deli Boyz was still listed after its withdrawal).
+  - Places we show with that hechsher that the agency no longer lists are **only reported**, never changed or deleted.
+  - Agency page link, certificate PDF and last-seen date go in `place_sources` (one row per place + source).
+  - Cache and report: `~/.cache/mikva-certifiers/<agency>/` (`listed.json`, `pages/`, `report-<date>.md`).
+  - New agency: write `fetch_<agency>(cache)` returning the same dict shape as `fetch_mk`, add it to `AGENCIES` with the
+    hechsher's exact name in the `hechshers` table and a lat/lon box of its area. MK's list comes from the WordPress
+    admin-ajax actions behind its "Load More" button; each place page has `lat = ...` / `lon = ...` and the certificate.
+- Migrations are applied by pasting the file into the Supabase SQL editor (no CLI link / access token on this machine).
+
 ## 🌐 Internationalization
 
 Supports Hebrew (RTL) and English with:

@@ -295,6 +295,13 @@
     },
     "hechsher": "Hechsher",
     "anyHechsher": "Any hechsher",
+    "certified": {
+      "title": "Certified by {{agency}}",
+      "checked": "On the {{site}} list as of {{date}}",
+      "stale": "Last checked over 2 months ago - check before you eat",
+      "certificate": "Certificate (PDF)",
+      "page": "{{agency}} page"
+    },
     "anyMeatDairy": "Meat or dairy",
     "noHechsher": "Hechsher not listed - check before you eat",
     "kosherSection": "A store with a kosher section - not everything here is kosher.",

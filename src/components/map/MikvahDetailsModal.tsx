@@ -33,6 +33,7 @@ import { QASection } from '@/components/community/QASection'
 import { useQuery } from '@tanstack/react-query'
 import { useMikvah } from '@/lib/hooks/useMikvahs'
 import { useHechshers } from '@/lib/hooks/useHechshers'
+import { CertifiedBy } from '@/components/food/CertifiedBy'
 import { CATEGORY_ICON, kindLabelKey } from '@/lib/place-categories'
 import { groupMinyanim } from '@/lib/minyanim'
 import { AlertTriangle, BadgeCheck } from 'lucide-react'
@@ -273,6 +274,7 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
                           )}
                         </div>
                       </div>
+                      <CertifiedBy place={mikvah} />
                       {mikvah.kosher_tags?.includes('kosher_section') && (
                         <p className="text-sm text-amber-700 dark:text-amber-400 flex items-start gap-1">
                           <AlertTriangle className="h-4 w-4 shrink-0 mt-0.5" /> {t('places.kosherSection')}
