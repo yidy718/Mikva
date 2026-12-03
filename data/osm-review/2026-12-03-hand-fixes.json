@@ -1,0 +1,13 @@
+[
+ {"id": "bea6ed72-520b-4e41-a3a1-53121db2e633", "name": "Village Pizza South", "verdict": "kosher_shop", "hechsher": "KCL", "food_types": ["pizza"],
+  "evidence": [{"url": "https://www.lakewoodnj.gov/", "says": "Township notice: 'Free Pizza (delivered ... by Village Pizza - South, Kosher under KCL supervision)'", "date": "2018-07-26"},
+               {"url": "https://order.toasttab.com/online/village-pizza-south", "says": "Ordering open; Google: open, Saturday hours only after Shabbos", "date": "read 2026-12-03"}],
+  "notes": "Separate branch (681 River Ave), not a duplicate of Presto Pizza. Checked by browser search 2026-12-03."},
+ {"id": "1e157d86-6f6c-4637-b194-da0e6244cacd", "name": "Pizzeria Casher", "verdict": "kosher_shop", "hechsher": "Beth Din de Montpellier", "food_types": ["pizza", "restaurant", "caterer"],
+  "evidence": [{"url": "https://www.consistoire.org/", "says": "Consistoire list: 'Traiteur et restaurant Place des Fêtes', 45 rue Proudhon, Montpellier, 06 09 17 29 25", "date": "read 2026-12-03"},
+               {"url": "https://www.mangercacher.com/", "says": "Place des Fêtes, 45 rue Proudhon: Cacher Beth-Din, lait", "date": "read 2026-12-03"}],
+  "notes": "Dairy pizzeria; Google now names it 'Pizza Tov' at 45 rue Proudhon."},
+ {"id": "90989a7b-41e3-4ec2-8c21-353eecc1a04f", "name": "Épicerie Casher", "verdict": "kosher_shop", "hechsher": "Beth Din de Montpellier", "food_types": ["grocery", "butcher"],
+  "evidence": [{"url": "https://www.consistoire.org/", "says": "Consistoire list: 'Coopérative / Épicerie casher', 45 rue Proudhon, 04 67 02 10 99 (same phone)", "date": "read 2026-12-03"}],
+  "notes": "Listed as a boucherie/épicerie."}
+]
