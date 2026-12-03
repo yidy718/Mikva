@@ -80,7 +80,7 @@ export async function GET(request: NextRequest) {
       .from('corrections')
       .select(`
         *,
-        mikvahs (
+        places (
           id,
           name_en,
           name_he,

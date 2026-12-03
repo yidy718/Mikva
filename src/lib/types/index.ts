@@ -1,9 +1,9 @@
 import { Database } from '@/lib/supabase/database.types'
 
 // Database table types
-export type Mikvah = Database['public']['Tables']['mikvahs']['Row']
-export type MikvahInsert = Database['public']['Tables']['mikvahs']['Insert']
-export type MikvahUpdate = Database['public']['Tables']['mikvahs']['Update']
+export type Mikvah = Database['public']['Tables']['places']['Row']
+export type MikvahInsert = Database['public']['Tables']['places']['Insert']
+export type MikvahUpdate = Database['public']['Tables']['places']['Update']
 
 export type UserFavorite = Database['public']['Tables']['user_favorites']['Row']
 export type UserFavoriteInsert = Database['public']['Tables']['user_favorites']['Insert']

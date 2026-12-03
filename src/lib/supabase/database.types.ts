@@ -9,11 +9,15 @@ export type Json =
 export type MikvahType = 'men_only' | 'women_only' | 'separate_hours' | 'family' | 'unknown'
 export type MikvahStatus = 'pending' | 'approved' | 'rejected'
 export type UserRole = 'user' | 'admin'
+export type PlaceCategory = 'mikvah' | 'food' | 'shul'
+export type MeatDairy = 'meat' | 'dairy' | 'pareve' | 'fish' | 'mixed'
+export type Prayer = 'shacharis' | 'vasikin' | 'mincha' | 'maariv' | 'mincha_maariv' | 'kabbalas_shabbos'
+export type Zman = 'alos' | 'sunrise' | 'chatzos' | 'mincha_gedola' | 'plag' | 'sunset' | 'tzeis'
 
 export interface Database {
   public: {
     Tables: {
-      mikvahs: {
+      places: {
         Row: {
           id: string
           name_en: string
@@ -32,6 +36,13 @@ export interface Database {
           submitted_by: string | null
           created_at: string
           updated_at: string
+          category: PlaceCategory
+          food_types: string[]
+          meat_dairy: MeatDairy | null
+          kosher_tags: string[]
+          hechsher_ids: string[]
+          hechsher_other: string | null
+          nusach: string | null
         }
         Insert: {
           id?: string
@@ -51,6 +62,13 @@ export interface Database {
           submitted_by?: string | null
           created_at?: string
           updated_at?: string
+          category?: PlaceCategory
+          food_types?: string[]
+          meat_dairy?: MeatDairy | null
+          kosher_tags?: string[]
+          hechsher_ids?: string[]
+          hechsher_other?: string | null
+          nusach?: string | null
         }
         Update: {
           id?: string
@@ -70,6 +88,81 @@ export interface Database {
           submitted_by?: string | null
           created_at?: string
           updated_at?: string
+          category?: PlaceCategory
+          food_types?: string[]
+          meat_dairy?: MeatDairy | null
+          kosher_tags?: string[]
+          hechsher_ids?: string[]
+          hechsher_other?: string | null
+          nusach?: string | null
+        }
+      }
+      hechshers: {
+        Row: {
+          id: string
+          name: string
+          short_name: string | null
+          region: string | null
+          logo_url: string | null
+          active: boolean
+          sort: number
+          created_at: string
+          updated_at: string
+        }
+        Insert: {
+          id?: string
+          name: string
+          short_name?: string | null
+          region?: string | null
+          logo_url?: string | null
+          active?: boolean
+          sort?: number
+        }
+        Update: {
+          name?: string
+          short_name?: string | null
+          region?: string | null
+          logo_url?: string | null
+          active?: boolean
+          sort?: number
+        }
+      }
+      minyanim: {
+        Row: {
+          id: string
+          place_id: string
+          prayer: Prayer
+          days: number[] // 0=Sunday .. 5=Friday, 6=Shabbos
+          time_type: 'fixed' | 'zman'
+          fixed_time: string | null // 'HH:MM:SS'
+          zman: Zman | null
+          offset_minutes: number
+          notes: string | null
+          sort: number
+          created_at: string
+          updated_at: string
+        }
+        Insert: {
+          id?: string
+          place_id: string
+          prayer: Prayer
+          days: number[]
+          time_type?: 'fixed' | 'zman'
+          fixed_time?: string | null
+          zman?: Zman | null
+          offset_minutes?: number
+          notes?: string | null
+          sort?: number
+        }
+        Update: {
+          prayer?: Prayer
+          days?: number[]
+          time_type?: 'fixed' | 'zman'
+          fixed_time?: string | null
+          zman?: Zman | null
+          offset_minutes?: number
+          notes?: string | null
+          sort?: number
         }
       }
       user_roles: {
@@ -142,7 +235,11 @@ export interface Database {
 }
 
 // Export commonly used types
-export type Mikvah = Database['public']['Tables']['mikvahs']['Row']
-export type MikvahInsert = Database['public']['Tables']['mikvahs']['Insert']
-export type MikvahUpdate = Database['public']['Tables']['mikvahs']['Update']
+// A place is a mikvah, kosher food or a shul (table `places`, was `mikvahs`)
+export type Mikvah = Database['public']['Tables']['places']['Row']
+export type MikvahInsert = Database['public']['Tables']['places']['Insert']
+export type MikvahUpdate = Database['public']['Tables']['places']['Update']
+export type Place = Mikvah
+export type Hechsher = Database['public']['Tables']['hechshers']['Row']
+export type Minyan = Database['public']['Tables']['minyanim']['Row']
 export type UserRoleRow = Database['public']['Tables']['user_roles']['Row']

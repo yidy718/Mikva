@@ -22,7 +22,7 @@ export default function MikvahDetailPage() {
   const loadMikvah = useCallback(async (id: string) => {
     setIsLoading(true)
     const { data, error } = await supabase
-      .from('mikvahs')
+      .from('places')
       .select('*')
       .eq('id', id)
       .single()

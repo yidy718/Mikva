@@ -11,7 +11,7 @@ interface AdminReviewCardProps {
     comment: string
     rating: number
     created_at: string
-    mikvahs?: {
+    places?: {
       name_en: string
       name_he: string | null
     }
@@ -31,7 +31,7 @@ export function AdminReviewCard({ review, onApprove, onDelete }: AdminReviewCard
               <h3 className="text-base font-semibold">{review.title}</h3>
             </div>
             <p className="text-sm text-muted-foreground">
-              For: {review.mikvahs?.name_en || 'Unknown Mikvah'}
+              For: {review.places?.name_en || 'Unknown Mikvah'}
             </p>
             <p className="text-sm text-muted-foreground">
               {new Date(review.created_at).toLocaleDateString()}

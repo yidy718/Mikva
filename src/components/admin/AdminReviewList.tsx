@@ -9,7 +9,7 @@ interface AdminReviewListProps {
     comment: string
     rating: number
     created_at: string
-    mikvahs?: {
+    places?: {
       name_en: string
       name_he: string | null
     }

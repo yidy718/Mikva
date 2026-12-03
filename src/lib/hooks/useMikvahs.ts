@@ -9,9 +9,10 @@ export const useMikvahs = () => {
     queryKey: ['mikvahs'],
     queryFn: async (): Promise<Mikvah[]> => {
       const { data, error } = await supabase
-        .from('mikvahs')
+        .from('places')
         .select('*')
         .eq('status', 'approved')
+        .eq('category', 'mikvah') // map is mikvah-only until the 3 tabs land
         .order('created_at', { ascending: false })
 
       if (error) {
@@ -32,7 +33,7 @@ export const useMikvah = (id: string) => {
     queryKey: ['mikvah', id],
     queryFn: async (): Promise<Mikvah | null> => {
       const { data, error } = await supabase
-        .from('mikvahs')
+        .from('places')
         .select('*')
         .eq('id', id)
         .eq('status', 'approved')

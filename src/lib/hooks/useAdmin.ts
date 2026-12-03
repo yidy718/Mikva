@@ -10,7 +10,7 @@ export const useAdminMikvahs = () => {
     queryKey: ['admin', 'mikvahs'],
     queryFn: async (): Promise<Mikvah[]> => {
       const { data, error } = await supabase
-        .from('mikvahs')
+        .from('places')
         .select('*')
         .order('created_at', { ascending: false })
 
@@ -48,7 +48,7 @@ export const useAdminReviews = () => {
     queryFn: async (): Promise<any[]> => {
       const { data, error } = await supabase
         .from('reviews')
-        .select('*, mikvahs(name_en, name_he)')
+        .select('*, places(name_en, name_he)')
         .eq('is_approved', false)
         .order('created_at', { ascending: false })
 
@@ -70,7 +70,7 @@ export const useApproveMikvah = () => {
   return useMutation({
     mutationFn: async (mikvahId: string) => {
       const { error } = await supabase
-        .from('mikvahs')
+        .from('places')
         .update({ status: 'approved', updated_at: new Date().toISOString() })
         .eq('id', mikvahId)
 
@@ -94,7 +94,7 @@ export const useRejectMikvah = () => {
   return useMutation({
     mutationFn: async (mikvahId: string) => {
       const { error } = await supabase
-        .from('mikvahs')
+        .from('places')
         .update({ status: 'rejected', updated_at: new Date().toISOString() })
         .eq('id', mikvahId)
 
@@ -118,7 +118,7 @@ export const useDeleteMikvah = () => {
   return useMutation({
     mutationFn: async (mikvahId: string) => {
       const { error } = await supabase
-        .from('mikvahs')
+        .from('places')
         .delete()
         .eq('id', mikvahId)
 

@@ -4,7 +4,7 @@ import { useState } from 'react'
 import { useQueryClient } from '@tanstack/react-query'
 import { useTranslation } from 'react-i18next'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
-import { MessageSquare, Users } from 'lucide-react'
+import { MessageSquare, Users, BadgeCheck } from 'lucide-react'
 import { LoadingScreen } from '@/components/ui/spinner'
 import { createClient } from '@/lib/supabase/client'
 import { toast } from 'sonner'
@@ -12,6 +12,7 @@ import { AdminMikvahList } from '@/components/admin/AdminMikvahList'
 import { AdminReviewList } from '@/components/admin/AdminReviewList'
 import { AdminUserManagement } from '@/components/admin/AdminUserManagement'
 import { AdminEditDialog } from '@/components/admin/AdminEditDialog'
+import { AdminHechsherList } from '@/components/admin/AdminHechsherList'
 import { ConfirmDialog } from '@/components/ui/confirm-dialog'
 import { useAdminMikvahs, useAdminUsers, useApproveMikvah, useRejectMikvah, useDeleteMikvah, useUpdateUserRole } from '@/lib/hooks/useAdmin'
 import { useAdminReviews, useApproveReview, useDeleteReview } from '@/lib/hooks/useAdmin'
@@ -54,7 +55,7 @@ export default function AdminPage() {
       ...editable
     } = updates as Partial<Mikvah> & Record<string, unknown>
     const { error } = await supabase
-      .from('mikvahs')
+      .from('places')
       .update(editable)
       .eq('id', mikvahId)
 
@@ -82,7 +83,7 @@ export default function AdminPage() {
       <h1 className="text-3xl font-bold mb-8">{t('admin.title')}</h1>
 
       <Tabs defaultValue="pending" className="space-y-6">
-        <TabsList>
+        <TabsList className="w-full justify-start overflow-x-auto">
           <TabsTrigger value="pending">
             {t('admin.pending')} ({pendingMikvahs.length})
           </TabsTrigger>
@@ -92,6 +93,10 @@ export default function AdminPage() {
           <TabsTrigger value="reviews">
             <MessageSquare className="h-4 w-4 mr-2" />
             Reviews ({reviews.length})
+          </TabsTrigger>
+          <TabsTrigger value="hechshers">
+            <BadgeCheck className="h-4 w-4 mr-2" />
+            Hechshers
           </TabsTrigger>
           <TabsTrigger value="users">
             <Users className="h-4 w-4 mr-2" />
@@ -125,6 +130,10 @@ export default function AdminPage() {
             onApprove={(id) => approveReview.mutate(id)}
             onDelete={(id) => setDeleteConfirm({ type: 'review', id })}
           />
+        </TabsContent>
+
+        <TabsContent value="hechshers">
+          <AdminHechsherList />
         </TabsContent>
 
         <TabsContent value="users">

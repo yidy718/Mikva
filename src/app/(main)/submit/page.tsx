@@ -138,7 +138,7 @@ export default function SubmitPage() {
       const photoUrls = await uploadPhotos(user.id)
 
       // Submit mikvah
-      const { error } = await supabase.from('mikvahs').insert({
+      const { error } = await supabase.from('places').insert({
         ...data,
         photos: photoUrls,
         submitted_by: user.id,

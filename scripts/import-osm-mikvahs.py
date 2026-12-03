@@ -100,7 +100,7 @@ def main():
     if DRY:
         for r in rows[:15]: print(" ", r["name_en"], "|", r["name_he"], "|", r["address"], "|", r["mikvah_type"])
         return
-    req = urllib.request.Request(f"{SB}/rest/v1/mikvahs?on_conflict=source,external_id", data=json.dumps(rows).encode(),
+    req = urllib.request.Request(f"{SB}/rest/v1/places?on_conflict=source,external_id", data=json.dumps(rows).encode(),
         headers={"apikey": KEY, "Authorization": f"Bearer {KEY}", "Content-Type": "application/json",
                  "Prefer": "resolution=merge-duplicates,return=minimal"}, method="POST")
     try:
