@@ -2,6 +2,8 @@ export interface GeocodingResult {
   id: string
   place_name: string
   center: [number, number] // [longitude, latitude]
+  bbox?: [number, number, number, number] // area bounds for cities, states, countries
+  place_type?: string[] // e.g. ['place'], ['region'], ['country'], ['address']
   context?: Array<{
     id: string
     text: string
@@ -76,6 +78,8 @@ class GeocodingService {
         id: feature.id,
         place_name: feature.place_name,
         center: feature.center as [number, number],
+        bbox: feature.bbox,
+        place_type: feature.place_type,
         context: feature.context?.map((ctx: any) => ({
           id: ctx.id,
           text: ctx.text,
@@ -123,6 +127,8 @@ class GeocodingService {
         id: feature.id,
         place_name: feature.place_name,
         center: feature.center as [number, number],
+        bbox: feature.bbox,
+        place_type: feature.place_type,
         context: feature.context?.map((ctx: any) => ({
           id: ctx.id,
           text: ctx.text,

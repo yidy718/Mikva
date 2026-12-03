@@ -52,41 +52,59 @@ export function AddressInput({
   const localSearchRef = useRef(localSearch)
   localSearchRef.current = localSearch
 
-  // Debounced search function
-  const debouncedSearch = useMemo(
-    () => debounce(async (query: string) => {
-      if (query.length < 2) {
-        setSuggestions([])
-        setIsLoading(false)
-        return
-      }
+  // Every search gets a number; only the newest one may set the suggestions
+  // (a slow answer for "Lak" must not replace the answer for "Lakewood").
+  const searchSeqRef = useRef(0)
+  // the text the current suggestions belong to
+  const suggestionsForRef = useRef('')
 
-      const local = localSearchRef.current ? localSearchRef.current(query).slice(0, 5) : []
-      setIsLoading(true)
-      try {
-        const results = await geocodingService.searchAddress(query, {
-          country,
-          proximity: proximityKey ? (proximityKey.split(',').map(Number) as [number, number]) : undefined,
-          types: typesKey ? typesKey.split(',') : undefined,
-          limit: 5,
-        })
-        setSuggestions([...local, ...results])
-      } catch (error) {
-        console.error('Address search error:', error)
+  const runSearch = useCallback(async (query: string): Promise<GeocodingResult[]> => {
+    const seq = ++searchSeqRef.current
+    if (query.trim().length < 2) {
+      setSuggestions([])
+      setIsLoading(false)
+      return []
+    }
+
+    const local = localSearchRef.current ? localSearchRef.current(query).slice(0, 5) : []
+    setIsLoading(true)
+    try {
+      const results = await geocodingService.searchAddress(query, {
+        country,
+        proximity: proximityKey ? (proximityKey.split(',').map(Number) as [number, number]) : undefined,
+        types: typesKey ? typesKey.split(',') : undefined,
+        limit: 5,
+      })
+      // mikvahs named like the query first, then places (cities, states...), then mikvahs
+      // that only match by address - so "Montreal" goes to the city, "Montefiore" to the mikvah
+      const byName = local.filter(r => r.properties?.accuracy !== 'address')
+      const byAddress = local.filter(r => r.properties?.accuracy === 'address')
+      const all = [...byName, ...results, ...byAddress]
+      if (seq === searchSeqRef.current) {
+        setSuggestions(all)
+        suggestionsForRef.current = query
+      }
+      return all
+    } catch (error) {
+      console.error('Address search error:', error)
+      if (seq === searchSeqRef.current) {
         // Show a fallback message if geocoding fails
-        setSuggestions([{
+        setSuggestions([...local, {
           id: 'error',
           place_name: 'Geocoding service unavailable. Please check your Mapbox token.',
           center: [0, 0],
           context: [],
           properties: {}
         }])
-      } finally {
-        setIsLoading(false)
+        suggestionsForRef.current = query
       }
-    }, 300),
-    [country, proximityKey, typesKey]
-  )
+      return local
+    } finally {
+      if (seq === searchSeqRef.current) setIsLoading(false)
+    }
+  }, [country, proximityKey, typesKey])
+
+  const debouncedSearch = useMemo(() => debounce((q: string) => { runSearch(q) }, 300), [runSearch])
 
   useEffect(() => {
     if (value && value === pickedRef.current) return
@@ -117,7 +135,21 @@ export function AddressInput({
     }
   }
 
-  const handleKeyDown = (e: React.KeyboardEvent) => {
+  const handleKeyDown = async (e: React.KeyboardEvent) => {
+    // Enter / phone "Go" before the suggestions arrived: search now and take the best match
+    if (e.key === 'Enter') {
+      const q = value.trim()
+      const ready = suggestions.length > 0 && suggestionsForRef.current === value
+      if (!ready && q.length >= 2 && value !== pickedRef.current) {
+        e.preventDefault()
+        const results = (await runSearch(value)).filter(r => r.id !== 'error')
+        if (results.length > 0) {
+          handleSuggestionClick(results[0])
+          inputRef.current?.blur() // close the phone keyboard so the map is visible
+        }
+        return
+      }
+    }
     if (!showSuggestions || suggestions.length === 0) return
 
     switch (e.key) {
@@ -135,6 +167,7 @@ export function AddressInput({
         e.preventDefault()
         // Enter with nothing highlighted takes the first suggestion
         handleSuggestionClick(suggestions[selectedIndex >= 0 && selectedIndex < suggestions.length ? selectedIndex : 0])
+        inputRef.current?.blur()
         break
       case 'Escape':
         setShowSuggestions(false)
@@ -144,6 +177,11 @@ export function AddressInput({
   }
 
   const handleFocus = () => {
+    // after a pick, tapping the box selects the old text so typing replaces it
+    if (value && value === pickedRef.current) {
+      const el = inputRef.current
+      setTimeout(() => el?.select(), 0)
+    }
     if (suggestions.length > 0) {
       setShowSuggestions(true)
     }
@@ -181,6 +219,7 @@ export function AddressInput({
             onBlur={handleBlur}
             placeholder={placeholder}
             disabled={disabled}
+            enterKeyHint="search"
             className="pl-9 sm:pl-10 pr-10 h-10 sm:h-11 text-sm border-none bg-transparent focus-visible:ring-0 focus-visible:ring-offset-0"
             autoComplete="off"
           />
@@ -201,7 +240,9 @@ export function AddressInput({
                   "flex items-start gap-2.5 p-2.5 sm:p-3 cursor-pointer hover:bg-muted/60 transition-all duration-200 first:rounded-t-xl last:rounded-b-xl",
                   index === selectedIndex && "bg-muted/80"
                 )}
-                onClick={() => handleSuggestionClick(suggestion)}
+                // keep focus on press so the list does not close before the tap lands (phones)
+                onPointerDown={(e) => e.preventDefault()}
+                onClick={() => { handleSuggestionClick(suggestion); inputRef.current?.blur() }}
               >
                 {suggestion.properties?.mikvahId ? (
                   <Droplets className="h-4 w-4 text-pink-600 mt-0.5 flex-shrink-0" />

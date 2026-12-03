@@ -78,15 +78,18 @@ export function MapView({
   const localSearch = (query: string): GeocodingResult[] => {
     const q = query.trim().toLowerCase()
     if (q.length < 2) return []
+    const hit = (v?: string | null) => !!v && v.toLowerCase().includes(q)
     return mikvahs
-      .filter(m => [m.name_en, m.name_he, m.address].some(v => v && v.toLowerCase().includes(q)))
+      .filter(m => hit(m.name_en) || hit(m.name_he) || hit(m.address))
       .map(m => ({
         id: `mikvah:${m.id}`,
         place_name: m.name_en || m.name_he || 'Mikvah',
         center: [m.longitude, m.latitude] as [number, number],
         context: [{ id: 'address', text: m.address }],
-        properties: { mikvahId: m.id },
+        // 'name' = the mikvah's name matched; 'address' = only its address did (e.g. a city name)
+        properties: { mikvahId: m.id, accuracy: hit(m.name_en) || hit(m.name_he) ? 'name' : 'address' },
       }))
+      .sort((a, b) => (a.properties.accuracy === 'name' ? 0 : 1) - (b.properties.accuracy === 'name' ? 0 : 1))
   }
 
   const handleLocationSelect = (result: GeocodingResult) => {
@@ -100,6 +103,18 @@ export function MapView({
         handleMikvahClick(m)
         return
       }
+    }
+
+    setViewMode('map') // a pick from list view should show the map, not move it behind the list
+
+    // Cities, states, countries: fit the whole area on screen
+    if (result.bbox && mapRef.current) {
+      const [w, s, e, n] = result.bbox
+      const pt = result.place_type || []
+      const maxZoom = pt.includes('country') ? 5 : pt.includes('region') ? 7 : 12
+      mapRef.current.fitBounds([[w, s], [e, n]], { padding: 40, maxZoom, duration: 900 })
+      if (onLocationSelect) onLocationSelect(result)
+      return
     }
 
     // Determine appropriate zoom level based on location type
