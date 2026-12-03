@@ -30,7 +30,7 @@ export function VerifyButton({ mikvahId, verificationCount, onVerified }: Verify
       .select('id')
       .eq('mikvah_id', mikvahId)
       .eq('user_id', user.id)
-      .single()
+      .maybeSingle()
 
     setHasVerified(!!data)
   }, [mikvahId, supabase])

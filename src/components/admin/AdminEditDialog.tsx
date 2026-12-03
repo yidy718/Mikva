@@ -8,6 +8,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import type { Mikvah } from '@/lib/types'
 import { useTranslation } from 'react-i18next'
 import { MIKVAH_TYPES, MIKVAH_TYPE_LABEL_KEY } from '@/lib/mikvah-types'
+import { AdminPhotoEditor } from './AdminPhotoEditor'
 
 interface AdminEditDialogProps {
   mikvah: Mikvah | null
@@ -146,7 +147,7 @@ export function AdminEditDialog({ mikvah, open, onOpenChange, onSave }: AdminEdi
               value={
                 typeof editForm.hours_of_operation === 'string'
                   ? editForm.hours_of_operation
-                  : editForm.hours_of_operation
+                  : editForm.hours_of_operation && Object.keys(editForm.hours_of_operation).length > 0
                   ? JSON.stringify(editForm.hours_of_operation)
                   : ''
               }
@@ -200,6 +201,14 @@ export function AdminEditDialog({ mikvah, open, onOpenChange, onSave }: AdminEdi
               </SelectContent>
             </Select>
           </div>
+
+          {mikvah && (
+            <AdminPhotoEditor
+              mikvahId={mikvah.id}
+              photos={editForm.photos || []}
+              onChange={photos => setEditForm({ ...editForm, photos })}
+            />
+          )}
         </div>
 
         <DialogFooter>

@@ -45,9 +45,9 @@ export const useIsFavorite = (mikvahId: string) => {
         .select('id')
         .eq('user_id', user.id)
         .eq('mikvah_id', mikvahId)
-        .single()
+        .maybeSingle()
 
-      if (error && error.code !== 'PGRST116') {
+      if (error) {
         throw new Error(`Failed to check favorite status: ${error.message}`)
       }
 

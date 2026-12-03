@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import { useQueryClient } from '@tanstack/react-query'
 import { useTranslation } from 'react-i18next'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { MessageSquare, Users } from 'lucide-react'
@@ -18,6 +19,7 @@ import type { Mikvah } from '@/lib/types'
 
 export default function AdminPage() {
   const { t } = useTranslation()
+  const queryClient = useQueryClient()
   const [editingMikvah, setEditingMikvah] = useState<Mikvah | null>(null)
   const [deleteConfirm, setDeleteConfirm] = useState<{ type: 'mikvah' | 'review', id: string } | null>(null)
   const supabase = createClient()
@@ -44,18 +46,28 @@ export default function AdminPage() {
   }
 
   const handleSaveEdit = async (mikvahId: string, updates: Partial<Mikvah>) => {
-    // Update the mikvah in the database
+    // Send only editable columns: the form holds the whole row, and the generated
+    // `location` column (and id / timestamps) can't be written.
+    const {
+      id: _id, created_at: _c, updated_at: _u, submitted_by: _s,
+      location: _l, averageRating: _r, reviewCount: _n, distance: _d,
+      ...editable
+    } = updates as Partial<Mikvah> & Record<string, unknown>
     const { error } = await supabase
       .from('mikvahs')
-      .update(updates)
+      .update(editable)
       .eq('id', mikvahId)
 
     if (!error) {
       setEditingMikvah(null)
-      // Refetch data will happen automatically via React Query
+      queryClient.invalidateQueries({ queryKey: ['admin', 'mikvahs'] })
+      queryClient.invalidateQueries({ queryKey: ['mikvahs'] })
+      queryClient.invalidateQueries({ queryKey: ['mikvah', mikvahId] })
       toast.success('Mikvah updated successfully')
     } else {
-      toast.error('Failed to update mikvah')
+      console.error('Update failed:', error)
+      toast.error(`Failed to update mikvah: ${error.message}`)
+      throw error
     }
   }
 
