@@ -254,6 +254,21 @@ export interface Database {
           created_at?: string
         }
       }
+      place_quick_edits: {
+        Row: {
+          id: string
+          place_id: string
+          user_id: string
+          field: 'mens_mikvah' | 'mikvah_type'
+          old_value: Json
+          new_value: Json
+          created_at: string
+          undone_at: string | null
+          undone_by: string | null
+        }
+        Insert: Record<string, never> // rows come only from set_mens_mikvah / set_mikvah_for
+        Update: Record<string, never>
+      }
       community_links: {
         Row: {
           id: string
@@ -360,6 +375,10 @@ export interface Database {
       }
     }
     Functions: {
+      undo_quick_edit: {
+        Args: { p_edit: string }
+        Returns: undefined
+      }
       set_mens_mikvah: {
         Args: { p_place: string; p_has: boolean; p_when?: string[]; p_notes?: string | null }
         Returns: undefined

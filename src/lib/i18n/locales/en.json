@@ -676,5 +676,17 @@
     "men": "Men",
     "both": "Both (separate hours)",
     "ask": "Who is this mikvah for? Tell us:"
+  },
+  "quickEdits": {
+    "tab": "Visitor edits",
+    "intro": "Changes logged-in visitors made right away (men's mikvah on a shul, who a mikvah is for). Newest first.",
+    "none": "No visitor edits yet.",
+    "undo": "Undo",
+    "undone": "Undone.",
+    "undoneAt": "undone {{when}}",
+    "changedSince": "It changed again since. Undo the newer edit first.",
+    "notSet": "not set",
+    "showUndone": "Show {{count}} undone",
+    "hideUndone": "Hide undone"
   }
 }

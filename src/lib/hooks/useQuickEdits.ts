@@ -1,4 +1,4 @@
-import { useMutation, useQueryClient } from '@tanstack/react-query'
+import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { toast } from 'sonner'
 import { useTranslation } from 'react-i18next'
 import { createClient } from '@/lib/supabase/client'
@@ -46,5 +46,56 @@ export function useSetMikvahFor(placeId: string) {
       if (error) throw new Error(error.message)
     },
     ...useAfterSave(placeId),
+  })
+}
+
+// ---- Admin: the log of visitor quick edits, with undo ----
+
+export type QuickEdit = {
+  id: string
+  place_id: string
+  user_id: string
+  field: 'mens_mikvah' | 'mikvah_type'
+  old_value: unknown
+  new_value: unknown
+  created_at: string
+  undone_at: string | null
+  place: { id: string; name_en: string | null; name_he: string | null; category: string; address: string } | null
+}
+
+export function useQuickEditLog(enabled = true) {
+  return useQuery({
+    queryKey: ['admin', 'quick-edits'],
+    enabled,
+    queryFn: async (): Promise<QuickEdit[]> => {
+      const { data, error } = await createClient()
+        .from('place_quick_edits')
+        .select('id,place_id,user_id,field,old_value,new_value,created_at,undone_at,place:places(id,name_en,name_he,category,address)')
+        .order('created_at', { ascending: false })
+        .limit(300)
+      if (error) throw new Error(error.message)
+      return (data || []) as unknown as QuickEdit[]
+    },
+    staleTime: 30 * 1000,
+  })
+}
+
+export function useUndoQuickEdit() {
+  const { t } = useTranslation()
+  const queryClient = useQueryClient()
+  return useMutation({
+    mutationFn: async (editId: string) => {
+      const { error } = await createClient().rpc('undo_quick_edit', { p_edit: editId })
+      if (error) throw new Error(error.message)
+    },
+    onSuccess: () => {
+      queryClient.invalidateQueries({ queryKey: ['admin', 'quick-edits'] })
+      queryClient.invalidateQueries({ queryKey: ['places'] })
+      queryClient.invalidateQueries({ queryKey: ['mikvah'] })
+      toast.success(t('quickEdits.undone'))
+    },
+    onError: (e: Error) => {
+      toast.error(/changed since/.test(e.message) ? t('quickEdits.changedSince') : t('mensMikvah.failed'))
+    },
   })
 }

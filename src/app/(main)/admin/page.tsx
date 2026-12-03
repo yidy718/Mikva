@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
-import { MessageSquare, Users, BadgeCheck, Clock, Inbox, KeyRound, UsersRound } from 'lucide-react'
+import { MessageSquare, Users, BadgeCheck, Clock, Inbox, KeyRound, UsersRound, History } from 'lucide-react'
 import { LoadingScreen } from '@/components/ui/spinner'
 import { createClient } from '@/lib/supabase/client'
 import { AdminMikvahList } from '@/components/admin/AdminMikvahList'
@@ -15,6 +15,8 @@ import { AdminMinyanSuggestions } from '@/components/admin/AdminMinyanSuggestion
 import { AdminSuggestions } from '@/components/admin/AdminSuggestions'
 import { AdminOwners } from '@/components/admin/AdminOwners'
 import { AdminGroups } from '@/components/admin/AdminGroups'
+import { AdminQuickEdits } from '@/components/admin/AdminQuickEdits'
+import { useQuickEditLog } from '@/lib/hooks/useQuickEdits'
 import { useAdminClaims } from '@/lib/hooks/useClaims'
 import { usePendingSuggestions } from '@/lib/hooks/useSuggestions'
 import { usePendingMinyanSuggestions } from '@/lib/hooks/useMinyanSuggestions'
@@ -37,6 +39,8 @@ export default function AdminPage() {
   // React Query hooks for data fetching
   const { data: mikvahs = [], isLoading: mikvahsLoading } = useAdminMikvahs()
   const { data: users = [], isLoading: usersLoading } = useAdminUsers()
+  const { data: quickEdits = [] } = useQuickEditLog()
+  const userEmails = Object.fromEntries(users.map((u: { id: string; email?: string }) => [u.id, u.email || '']))
   const { data: reviews = [], isLoading: reviewsLoading } = useAdminReviews()
 
   // Mutation hooks for actions
@@ -101,6 +105,10 @@ export default function AdminPage() {
           <TabsTrigger value="minyanim">
             <Clock className="h-4 w-4 mr-2" />
             {t('minyan.updates')} ({minyanSuggestions?.rows.length ?? 0})
+          </TabsTrigger>
+          <TabsTrigger value="visitor-edits">
+            <History className="h-4 w-4 mr-2" />
+            {t('quickEdits.tab')} ({quickEdits.filter(e => !e.undone_at).length})
           </TabsTrigger>
           <TabsTrigger value="owners">
             <KeyRound className="h-4 w-4 mr-2" />
@@ -183,6 +191,10 @@ export default function AdminPage() {
 
         <TabsContent value="owners">
           <AdminOwners />
+        </TabsContent>
+
+        <TabsContent value="visitor-edits">
+          <AdminQuickEdits userEmails={userEmails} />
         </TabsContent>
 
         <TabsContent value="groups">
