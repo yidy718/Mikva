@@ -196,6 +196,11 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   MX CPs), else the CP centre. The card's Google Maps link is used only when it agrees: KMD copied some links from
   other branches. OSM has almost no house numbers in CDMX, so many pins are the street (Av. Stim, Atlaltunco, Av. de
   las Fuentes: 8-15 places share one pin). KMD_ADDR_FIX holds hand fixes (Cancún 'km' addresses pinned by hand).
+  Then scripts/denue-pins.py moves pins to INEGI DENUE (national business directory, exact coordinates): same name on
+  the same street, else any business at the same street + number, else between the nearest numbers. DENUE_TOKEN in
+  .env.local (free key, sent to info@yidy.dev 2026-12-03). API gotchas: coordinates need 6 decimals ('19.39' finds
+  nothing), radius up to ~3 km works. 2026-12-03: 114 of 203 moved (data/denue-pins-2026-12-03.json). Re-run it after
+  each KMD import (the importer never changes coordinates of places it already has, only sets them on insert).
   Rest of Mexico: data/curated/mexico.json (research agent: Playa, Cozumel, Isla Mujeres, Tulum, Cabo, Vallarta,
   San Miguel, Guadalajara; mostly Chabad, one hechsher per Chabad house). Its Playa/Cozumel pins were set from OSM
   street corners ('Av. 10 entre Calle 6 y 8'). Cancún's restaurants are all KMD. CDMX's other agency, KA Kosher

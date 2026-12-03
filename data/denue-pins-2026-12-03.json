@@ -1,0 +1,1712 @@
+[
+ {
+  "id": "9cb4f34d-ed63-4f31-aeeb-17af89e06765",
+  "name": "La Piazza",
+  "address": "Avenida Stim 1358, Lomas del Chamizal, Cuajimalpa de Morelos, 05129, Ciudad de México",
+  "from": [
+   19.3930762,
+   -99.2600168
+  ],
+  "to": [
+   19.3892738,
+   -99.2614241
+  ],
+  "km": 0.448,
+  "how": "building: STIM 1358 (DAY STORE STIM)"
+ },
+ {
+  "id": "73de2bf9-52ad-40ac-8b7a-960afab2a4e4",
+  "name": "Tesorito",
+  "address": "Avenida Jesús del Monte 154 Jesús del Monte, 52764 Ciudad de México, México",
+  "from": [
+   19.3782603,
+   -99.2949207
+  ],
+  "to": [
+   19.378503,
+   -99.295625
+  ],
+  "km": 0.079,
+  "how": "next door: JESUS DEL MONTE 150"
+ },
+ {
+  "id": "4b15c076-3e1a-465d-a5ce-ec56b290fe0c",
+  "name": "Ajla Gourmet",
+  "address": "Avenida Jesús del Monte 271, 19 y 20 Jesús del Monte, 52764 Estado de México",
+  "from": [
+   19.3747998,
+   -99.2937998
+  ],
+  "to": [
+   19.3678364,
+   -99.2925517
+  ],
+  "km": 0.785,
+  "how": "between JESUS DEL MONTE 269 and 303"
+ },
+ {
+  "id": "26a4d6cd-874c-4398-8d70-1f85b0ce0a46",
+  "name": "Ajla Gourmet",
+  "address": "Avenida Jesús del Monte 41 , Hacienda de las Palmas, 52763 Estado de México",
+  "from": [
+   19.3928982,
+   -99.2954086
+  ],
+  "to": [
+   19.3901449,
+   -99.2916024
+  ],
+  "km": 0.503,
+  "how": "building: JESUS DEL MONTE 41 (DAY STORE INTERLOMAS)"
+ },
+ {
+  "id": "aa055c4b-171e-45f9-8d69-a7fd1bd09781",
+  "name": "Ajla Gourmet",
+  "address": "Paseo De Los Tamarindos 90 Bosques de las Lomas , Cuajimalpa de Morelos, 05110 Ciudad de México",
+  "from": [
+   19.3863725,
+   -99.2521032
+  ],
+  "to": [
+   19.3886199,
+   -99.2512756
+  ],
+  "km": 0.265,
+  "how": "building: PASEO DE LOS TAMARINDOS 90 (GRUPO ALIGLASS)"
+ },
+ {
+  "id": "be50e48d-b68e-4524-b2cb-7b7fbabc8a43",
+  "name": "Ajla Gourmet Sucursal Lagrange",
+  "address": "José Luis Lagrange 11, Polanco, Miguel Hidalgo, 11510 Ciudad de México",
+  "from": [
+   19.4370775,
+   -99.2109184
+  ],
+  "to": [
+   19.4385043,
+   -99.2107334
+  ],
+  "km": 0.16,
+  "how": "building: JOSÉ LUIS LAGRANGE 11 (MERCANTIL DE PRODUCTOS MORELOS)"
+ },
+ {
+  "id": "8ac4e49d-d69a-4482-b984-d9576a5800b8",
+  "name": "Ajla Gourmet Sucursal Moliere",
+  "address": "Avenida Moliere 328 Polanco, Miguel Hidalgo, 11560 Ciudad de México",
+  "from": [
+   19.4360552,
+   -99.2013508
+  ],
+  "to": [
+   19.4365388,
+   -99.2012959
+  ],
+  "km": 0.054,
+  "how": "name: PANADERIA AJLA GOURMET (MOLIERE 328)"
+ },
+ {
+  "id": "ef8dc806-6384-4bac-b972-43235125ff2e",
+  "name": "Amelia Naftali (Comida Para Llevar )",
+  "address": "Fuente de Las Pirámides 23, Lomas de Tecamachalco, México",
+  "from": [
+   19.42454,
+   -99.2278719
+  ],
+  "to": [
+   19.4230528,
+   -99.2292739
+  ],
+  "km": 0.221,
+  "how": "next door: FUENTE DE LAS PIRÁMIDES 19"
+ },
+ {
+  "id": "0b2e8e65-cf25-473b-9f03-fed2c2333d8c",
+  "name": "Auguri Kosher Trattoria",
+  "address": "Avenida Cordillera de Los Andes 375, Lomas de Chapultepec 11000 Ciudad de México",
+  "from": [
+   19.4299152,
+   -99.2096576
+  ],
+  "to": [
+   19.4288566,
+   -99.2109782
+  ],
+  "km": 0.182,
+  "how": "building: AVENIDA CORDILLERA DE LOS ANDES 375 (LA CASA DE TOFU)"
+ },
+ {
+  "id": "848890ce-cd9a-4a46-881e-c02c67e133fc",
+  "name": "Baalbeck",
+  "address": "Tláloc 62, Tlaxpana Miguel Hidalgo, México",
+  "from": [
+   19.4439744,
+   -99.1674742
+  ],
+  "to": [
+   19.4404927,
+   -99.1694899
+  ],
+  "km": 0.441,
+  "how": "building: TLALOC 62 (PANIFICADORA BAALBECK)"
+ },
+ {
+  "id": "f4b7f4f0-26f1-46ed-a92a-7b54f714cc99",
+  "name": "Bombonet",
+  "address": "Calle Atlaltunco 70, San Miguel Tecamachalco, 53970 Naucalpan de Juárez, México",
+  "from": [
+   19.4246974,
+   -99.2311265
+  ],
+  "to": [
+   19.425034,
+   -99.2313114
+  ],
+  "km": 0.042,
+  "how": "between ATLALTUNCO 44 and 98"
+ },
+ {
+  "id": "efc2cd7f-4350-4d36-9ea7-009cf93c37db",
+  "name": "Bon Appetit",
+  "address": "Calle Atlaltunco 81, San Miguel Tecamachalco, Lomas de Tecamachalco, 53970 Naucalpan de Juárez, México",
+  "from": [
+   19.4270315,
+   -99.2287192
+  ],
+  "to": [
+   19.4245061,
+   -99.2319581
+  ],
+  "km": 0.441,
+  "how": "between ATLALTUNCO 44 and 98"
+ },
+ {
+  "id": "20efef0f-51df-46ad-b51a-9e161013b30e",
+  "name": "Caramelo",
+  "address": "Calle Atlaltunco 69, San Miguel Tecamachalco, Lomas de Tecamachalco, 53970 Naucalpan de Juárez, México",
+  "from": [
+   19.4270315,
+   -99.2287192
+  ],
+  "to": [
+   19.425082,
+   -99.2312526
+  ],
+  "km": 0.343,
+  "how": "between ATLALTUNCO 44 and 98"
+ },
+ {
+  "id": "c44df1ce-0795-4600-8f87-e80899ddfa3c",
+  "name": "Casa Amiga",
+  "address": "Avenida de las Fuentes 184, Lomas de Tecamachalco, 53950 Naucalpan de Juárez, México",
+  "from": [
+   19.4283758,
+   -99.2294431
+  ],
+  "to": [
+   19.4219011,
+   -99.2382206
+  ],
+  "km": 1.169,
+  "how": "name: CASA AMIGA (DE LAS FUENTES 184)"
+ },
+ {
+  "id": "daba74c4-35be-4bd7-8ee0-ed7c5f26e008",
+  "name": "Celia´S",
+  "address": "Avenida de las Fuentes 174, . C, Lomas de Tecamachalco, 53950 Naucalpan de Juárez, México",
+  "from": [
+   19.4283758,
+   -99.2294431
+  ],
+  "to": [
+   19.422704,
+   -99.237222
+  ],
+  "km": 1.031,
+  "how": "building: DE LAS FUENTES 174 (DIGITAL BANNERS)"
+ },
+ {
+  "id": "392a480a-3063-46b9-a788-877b2b0461a6",
+  "name": "Chedraui Tecamachalco (Tortilleria)",
+  "address": "Avenida de los bosques 128, Lomas de Tecamachalco, 52780 Naucalpan de Juárez, México",
+  "from": [
+   19.4111681,
+   -99.2510066
+  ],
+  "to": [
+   19.411048,
+   -99.2507945
+  ],
+  "km": 0.026,
+  "how": "building: DE LOS BOSQUES 128 (TINTORERIA BOSQUES)"
+ },
+ {
+  "id": "52778961-662e-4d09-8583-7c0c6e8f0f08",
+  "name": "Chedraui Selecto Sucursal Cervantes",
+  "address": "Miguel de Cervantes Saavedra 397, Irrigación, Del. Miguel Hidalgo, 11500 México, Ciudad de México",
+  "from": [
+   19.4416778,
+   -99.2057165
+  ],
+  "to": [
+   19.4403643,
+   -99.2076363
+  ],
+  "km": 0.249,
+  "how": "building: MIGUEL DE CERVANTES SAAVEDRA 397 (COSTCO MEXICO SUCURSAL POLANCO)"
+ },
+ {
+  "id": "88a48f5d-9735-49ef-b19b-1dfd4bedb560",
+  "name": "Chocolate Delicious",
+  "address": "Avenida de Las Fuentes 34 Lomas de Tecamachalco, 53950 Naucalpan de Juárez, México",
+  "from": [
+   19.4283758,
+   -99.2294431
+  ],
+  "to": [
+   19.4251675,
+   -99.2330402
+  ],
+  "km": 0.519,
+  "how": "between DE LAS FUENTES 28 and 40"
+ },
+ {
+  "id": "75bf18c8-7c18-4b1e-86b8-47e4dd7c67be",
+  "name": "Cocina De La Abuela",
+  "address": "Boulevard Miguel de cervantes Saavedra 397. Irrigación Miguel Hidalgo, 11500 Ciudad de México",
+  "from": [
+   19.4416778,
+   -99.2057165
+  ],
+  "to": [
+   19.4403643,
+   -99.2076363
+  ],
+  "km": 0.249,
+  "how": "building: MIGUEL DE CERVANTES SAAVEDRA 397 (COSTCO MEXICO SUCURSAL POLANCO)"
+ },
+ {
+  "id": "47332363-f35f-4f3a-9bad-adc47757d17a",
+  "name": "Consinee",
+  "address": "Siporex 2, Alce blanco, Naucalpan de Juárez, 53370, Estado de México",
+  "from": [
+   19.4718596,
+   -99.2249333
+  ],
+  "to": [
+   19.4797443,
+   -99.2268215
+  ],
+  "km": 0.899,
+  "how": "building: SIPOREX 2 (GRUPO OM MEXICO COMUNICACION VISUAL)"
+ },
+ {
+  "id": "c30a5a52-fee2-4b74-87ad-c4d213f435c5",
+  "name": "Delicias",
+  "address": "Avenida Stim 1281, Lomas del Chamizal, Cuajimalpa de Morelos, 05129, Ciudad de México",
+  "from": [
+   19.3919328,
+   -99.2624679
+  ],
+  "to": [
+   19.3914968,
+   -99.2599398
+  ],
+  "km": 0.27,
+  "how": "building: STIM 1281 (RESTAURANTE FLAUTAS BOSQUES)"
+ },
+ {
+  "id": "77ebd34a-7052-4aab-ae6a-2455c5bf926f",
+  "name": "Delicias De Oriente",
+  "address": "Avenida Secretaría de Marina 5111, Lomas de Vista Hermosa, Cuajimalpa de Morelos, 05100 Ciudad de México",
+  "from": [
+   19.384158,
+   -99.2661366
+  ],
+  "to": [
+   19.3898313,
+   -99.2650283
+  ],
+  "km": 0.641,
+  "how": "name, other street: ABARROTES DELICIAS DE ORIENTE (ESCUELA NAUTICA 511)"
+ },
+ {
+  "id": "1557b134-71d3-4966-a94d-25bb5cf88f6c",
+  "name": "Delirio Gourmet",
+  "address": "Santana 25, San Miguel Tecamachalco, Lomas de Tecamachalco, 53970 Naucalpan de Juárez, México",
+  "from": [
+   19.4266108,
+   -99.2275719
+  ],
+  "to": [
+   19.4254478,
+   -99.2289478
+  ],
+  "km": 0.194,
+  "how": "building: SANTANA 25 (INSTITUTO MEXICANO DE LA PAREJA)"
+ },
+ {
+  "id": "ada43c01-1b24-4759-b3ab-e8a9a14255d1",
+  "name": "Dolce Vita",
+  "address": "Huitlapexco 37, San Miguel Tecamachalco, Lomas de Tecamachalco, 53970 Naucalpan de Juárez, México",
+  "from": [
+   19.423865,
+   -99.2293419
+  ],
+  "to": [
+   19.4248075,
+   -99.228635
+  ],
+  "km": 0.128,
+  "how": "building: HUITLAPEXCO 37 (TINTORERIA PALMAS)"
+ },
+ {
+  "id": "a79b2fa2-ffcc-44a6-9812-f8c228ab1070",
+  "name": "Don Avi",
+  "address": "Calle Atlaltunco 51, San Miguel Tecamachalco, Lomas de Tecamachalco, 53970 Naucalpan de Juárez, México",
+  "from": [
+   19.4270315,
+   -99.2287192
+  ],
+  "to": [
+   19.4259459,
+   -99.2301943
+  ],
+  "km": 0.196,
+  "how": "between ATLALTUNCO 44 and 98"
+ },
+ {
+  "id": "d7b0b057-46f1-46ba-bd53-2af9711042cf",
+  "name": "Doona Sweet",
+  "address": "Avenida Fuente de Los Leones 4, Lomas de Tecamachalco, 53950 Naucalpan de Juárez, México",
+  "from": [
+   19.4277041,
+   -99.2361352
+  ],
+  "to": [
+   19.427947,
+   -99.2356583
+  ],
+  "km": 0.057,
+  "how": "next door: FUENTE DE LOS LEONES 6"
+ },
+ {
+  "id": "6c91be0a-63e0-498e-b4df-2a6f4a9b49f6",
+  "name": "Dragon Box",
+  "address": "Tecamachalco 58, San Miguel Tecamachalco, Lomas de Tecamachalco, 53970 Naucalpan de Juárez, México",
+  "from": [
+   19.4244348,
+   -99.2306865
+  ],
+  "to": [
+   19.4259,
+   -99.2293683
+  ],
+  "km": 0.214,
+  "how": "building: TECAMACHALCO 58 (COCINA BETY)"
+ },
+ {
+  "id": "4c9e2583-c9f3-4e7b-bccf-922d6e5e1c9b",
+  "name": "Dulzura De Limon",
+  "address": "Ramón Rayón 23 Morelos, 62577 Jiutepec Morelos, México",
+  "from": [
+   18.93104,
+   -99.1848181
+  ],
+  "to": [
+   18.9325423,
+   -99.1847376
+  ],
+  "km": 0.167,
+  "how": "next door: RAMÓN RAYÓN 27"
+ },
+ {
+  "id": "1e505e10-c3ba-4316-a130-d726057df2aa",
+  "name": "El Buen Kipe",
+  "address": "Avenida de las fuentes 174,Lomas de Tecamachalco, 53950 Naucalpan de Juárez, Estado de México",
+  "from": [
+   19.4283758,
+   -99.2294431
+  ],
+  "to": [
+   19.422704,
+   -99.237222
+  ],
+  "km": 1.031,
+  "how": "building: DE LAS FUENTES 174 (DIGITAL BANNERS)"
+ },
+ {
+  "id": "53463669-1400-44df-a9f0-db7e31ed5121",
+  "name": "El Rey Del Falafel (Sucursal Polanco)",
+  "address": "José Luis Lagrange 11, Polanco, Miguel Hidalgo, 11550 Ciudad de México",
+  "from": [
+   19.4370775,
+   -99.2109184
+  ],
+  "to": [
+   19.4385043,
+   -99.2107334
+  ],
+  "km": 0.16,
+  "how": "building: JOSÉ LUIS LAGRANGE 11 (MERCANTIL DE PRODUCTOS MORELOS)"
+ },
+ {
+  "id": "6f9dbec3-d3eb-4762-a18a-a1e33b0e81ca",
+  "name": "El Rey Del Falafel (Templanza)",
+  "address": "Calle Atlaltunco 6, Lomas de Tecamachalco, 53950 Naucalpan de Juárez, México",
+  "from": [
+   19.4270315,
+   -99.2287192
+  ],
+  "to": [
+   19.4249238,
+   -99.2313588
+  ],
+  "km": 0.363,
+  "how": "name, other street: EL REY DEL FALAFEL (CHAYIYICAME )"
+ },
+ {
+  "id": "39ab2502-1674-4ee3-901e-63360e1d53a2",
+  "name": "Emet Sucursal Moliere",
+  "address": "Avenida Moliere 331, Polanco, Miguel Hidalgo, 11540, Ciudad de México",
+  "from": [
+   19.4360496,
+   -99.2012281
+  ],
+  "to": [
+   19.436682,
+   -99.2010605
+  ],
+  "km": 0.072,
+  "how": "building: MOLIERE 331 (SUPER EMET)"
+ },
+ {
+  "id": "9664b10d-b28a-4467-8b99-dfa14307cf82",
+  "name": "Emet Sucursal Polanco",
+  "address": "Avenida Moliere 331, Polanco, Miguel Hidalgo , 11540, ciudad de México",
+  "from": [
+   19.4360496,
+   -99.2012281
+  ],
+  "to": [
+   19.436682,
+   -99.2010605
+  ],
+  "km": 0.072,
+  "how": "building: MOLIERE 331 (SUPER EMET)"
+ },
+ {
+  "id": "9aac7370-ce06-4060-8292-9b6ae431d375",
+  "name": "Emet Sucursal Polanco",
+  "address": "Avenida Moliere 331, Polanco, Polanco , Miguel Hidalgo, 11540 Ciudad de México",
+  "from": [
+   19.4360496,
+   -99.2012281
+  ],
+  "to": [
+   19.436682,
+   -99.2010605
+  ],
+  "km": 0.072,
+  "how": "building: MOLIERE 331 (SUPER EMET)"
+ },
+ {
+  "id": "a2d2396a-516b-4d5e-a8ef-7119fd9b84d2",
+  "name": "Eurobagel",
+  "address": "Calle 8 BIS Fraccionamiento industrial Alce Blanco, 53370 Naucalpan de Juárez Estado de México",
+  "from": [
+   19.4725721,
+   -99.2223067
+  ],
+  "to": [
+   19.4773675,
+   -99.2292879
+  ],
+  "km": 0.906,
+  "how": "name: EUROBAGEL (8 15)"
+ },
+ {
+  "id": "7424312b-63ea-4a73-a675-af9eac127fb6",
+  "name": "Fresh Meat",
+  "address": "Avenida de los Bosques 234, Tecamachalco, 52780 Naucalpan de Juárez, México",
+  "from": [
+   19.4111385,
+   -99.2507523
+  ],
+  "to": [
+   19.4068524,
+   -99.2557984
+  ],
+  "km": 0.712,
+  "how": "building: DE LOS BOSQUES 234 (SCOTIABANK LOMAS DE TECAMACHALCO)"
+ },
+ {
+  "id": "5e92035a-df3e-4bac-a41c-50045fc1dbbb",
+  "name": "Frozen",
+  "address": "Fuente de Tritones 32, - 7, Lomas de Tecamachalco, 53950 Naucalpan de Juárez, México",
+  "from": [
+   19.4289459,
+   -99.2284915
+  ],
+  "to": [
+   19.4286757,
+   -99.2284234
+  ],
+  "km": 0.031,
+  "how": "between FUENTE DE TRITONES 28 and 36"
+ },
+ {
+  "id": "0096d572-c9fe-45d1-803a-7b2fcbbcd454",
+  "name": "Glidartt",
+  "address": "Avenida de las Fuentes 40, Lomas de Tecamachalco, 53950 Naucalpan de Juarez, méxico",
+  "from": [
+   19.4283758,
+   -99.2294431
+  ],
+  "to": [
+   19.4281509,
+   -99.2280405
+  ],
+  "km": 0.149,
+  "how": "name: GLIDARTT (DE LAS FUENTES 40)"
+ },
+ {
+  "id": "18143376-012b-47e2-915d-6204597977f2",
+  "name": "Glidartt Sucursal Polanco",
+  "address": "José Luis Lagrange 55, Polanco , Miguel Hidalgo, 11510 Ciudad de México",
+  "from": [
+   19.4370775,
+   -99.2109184
+  ],
+  "to": [
+   19.4373273,
+   -99.2107971
+  ],
+  "km": 0.031,
+  "how": "between JOSE LUIS LAGRANGE 39 and 71"
+ },
+ {
+  "id": "111fe488-e869-415b-aa64-1414c1781978",
+  "name": "Hayati Toast",
+  "address": "Avenida Stim 1360, lomas del chamizal, Cuajimalpa de Morelos, 05129, Ciudad de México",
+  "from": [
+   19.3930762,
+   -99.2600168
+  ],
+  "to": [
+   19.3892738,
+   -99.2614241
+  ],
+  "km": 0.448,
+  "how": "next door: STIM 1358"
+ },
+ {
+  "id": "6ea2cad2-09ae-4ff1-81a5-aa25750d2413",
+  "name": "Helados Cremoso",
+  "address": "Avenida Eucalipto 22. Residencial Acuario, Ciudad de México, 52764, México",
+  "from": [
+   19.3845891,
+   -99.2915505
+  ],
+  "to": [
+   19.3835779,
+   -99.2918992
+  ],
+  "km": 0.118,
+  "how": "building: EUCALIPTO 22 (THERAPY OF BEAUTY)"
+ },
+ {
+  "id": "aeba4fee-dcc1-4d3f-ae34-8de0ec738a76",
+  "name": "Heritage Parque",
+  "address": "Avenida Jesus del monte 41, Hacienda de las Palmas, 52763 Jesús del Monte, Estado de México",
+  "from": [
+   19.398215,
+   -99.2868726
+  ],
+  "to": [
+   19.3967151,
+   -99.2881218
+  ],
+  "km": 0.212,
+  "how": "building: JESUS DEL MONTE 41 (FGI AXIAL SA DE CV)"
+ },
+ {
+  "id": "e6a96d88-6007-4fd8-bfe4-68a457b219ab",
+  "name": "Hospital Angeles Lomas",
+  "address": "Vialidad de la Barranca s/n, Hacienda de las Palmas, 52763 Jesús del Monte, Estado de México",
+  "from": [
+   19.3963881,
+   -99.2810318
+  ],
+  "to": [
+   19.3973099,
+   -99.2835467
+  ],
+  "km": 0.283,
+  "how": "name: MAISON KAYSER HOSPITAL ANGELES LOMAS (ENTRONQUE INTERLOMAS 6)"
+ },
+ {
+  "id": "63723770-de6d-46b8-b336-049384255de4",
+  "name": "Joes´S Smoke House",
+  "address": "Avenida de las Fuentes 35, Lomas de San Isidro, 53950 Naucalpan de Juárez, México",
+  "from": [
+   19.4265002,
+   -99.2317152
+  ],
+  "to": [
+   19.4286838,
+   -99.2265129
+  ],
+  "km": 0.597,
+  "how": "building: DE LAS FUENTES 35 (COPEMSA TECAMACHALCO 1076)"
+ },
+ {
+  "id": "5c598e79-f440-481b-a663-cbfb54607cf6",
+  "name": "Junky ´S Sucre",
+  "address": "Hacienda del ciervo 24 52763 Jesús Del Monte, México",
+  "from": [
+   19.3893374,
+   -99.2858823
+  ],
+  "to": [
+   19.3785,
+   -99.2933895
+  ],
+  "km": 1.44,
+  "how": "next door: HACIENDA EL CIERVO 26"
+ },
+ {
+  "id": "4e10ee1a-0d98-4410-8df4-3b7940cfb814",
+  "name": "Katz Jesed Center",
+  "address": "Huitlapexco 45, San Miguel Tecamachalco, Lomas de Tecamachalco, 53970 Naucalpan de Juárez, México",
+  "from": [
+   19.423865,
+   -99.2293419
+  ],
+  "to": [
+   19.425419,
+   -99.2278883
+  ],
+  "km": 0.23,
+  "how": "building: HUITLAPEXCO 45 (TEMPLO GEMAC)"
+ },
+ {
+  "id": "9522a1aa-45e6-47db-89ca-c41d04f1c590",
+  "name": "Kineret",
+  "address": "Atlaltunco 83, San Miguel Tecamachalco, Lomas del Tecamalcho, 53950, Naucalpan de Juárez, México",
+  "from": [
+   19.4270315,
+   -99.2287192
+  ],
+  "to": [
+   19.4244101,
+   -99.2320757
+  ],
+  "km": 0.457,
+  "how": "between ATLALTUNCO 44 and 98"
+ },
+ {
+  "id": "f2477b7a-21e0-4a51-add3-96bdb892b6c3",
+  "name": "Kipe Y Kosas",
+  "address": "Lago Iseo 124, Mariano Escobedo Miguel Hidalgo, 11310, Ciudad de México",
+  "from": [
+   19.4442266,
+   -99.1818399
+  ],
+  "to": [
+   19.4462985,
+   -99.1814884
+  ],
+  "km": 0.233,
+  "how": "building: LAGO ISEO 124 (KIPE Y KOSAS FROZEN GOURMET)"
+ },
+ {
+  "id": "ed721844-fe5f-4383-8972-8863ab311802",
+  "name": "Klayre",
+  "address": "Sofocles 121, Polanco, Miguel Hidalgo 11530, Ciudad de México",
+  "from": [
+   19.4354345,
+   -99.2047755
+  ],
+  "to": [
+   19.4377182,
+   -99.2047252
+  ],
+  "km": 0.254,
+  "how": "between SOFOCLES 115 and 127"
+ },
+ {
+  "id": "7bb1022e-09e5-4940-802c-b9ab83564674",
+  "name": "Kolel Store",
+  "address": "Fuente de Tritones 14, Lomas de Tecamachalco, 53950 Naucalpan de Juárez, México",
+  "from": [
+   19.4298003,
+   -99.227646
+  ],
+  "to": [
+   19.4305158,
+   -99.2269175
+  ],
+  "km": 0.11,
+  "how": "name: THE KOLEL STORE (FUENTE DE TRITONES 14)"
+ },
+ {
+  "id": "1c620789-f12b-4847-a809-e872c7747721",
+  "name": "Kosher City",
+  "address": "Avenida Secretaría de Marina No. 574, Lomas del Chamizal, Cuajimalpa de Morelos, 05219 Ciudad de México",
+  "from": [
+   19.3867401,
+   -99.2655611
+  ],
+  "to": [
+   19.3928577,
+   -99.2651343
+  ],
+  "km": 0.682,
+  "how": "between SECRETARIA DE MARINA 572 and 578"
+ },
+ {
+  "id": "64133cd8-6928-4451-94de-122f734fc159",
+  "name": "Kosher Click",
+  "address": "Avenida Stim 91, Lomas del Chamizal, Cuajimalpa de Morelos, 05129 Ciudad de México, Mexico",
+  "from": [
+   19.3930762,
+   -99.2600168
+  ],
+  "to": [
+   19.3960264,
+   -99.2589657
+  ],
+  "km": 0.346,
+  "how": "name: KOSHER CLICK (STIM 95)"
+ },
+ {
+  "id": "b19611e8-6df8-4c95-9ac6-3214a1ae758e",
+  "name": "Kosher Do Brasil",
+  "address": "Avenida Paseo de los Laureles 458 A - 3 Bosques de las Lomas, Cuajimalpa de Morelos , 05120, Ciudad de méxico",
+  "from": [
+   19.3903189,
+   -99.2517241
+  ],
+  "to": [
+   19.3861845,
+   -99.2575277
+  ],
+  "km": 0.763,
+  "how": "building: PASEO DE LOS LAURELES 458 (CONSORCIO DE INGENIEROS CONSTRUCTORES Y )"
+ },
+ {
+  "id": "f8f66759-cc68-4066-a520-b0bb4ff9be2c",
+  "name": "Kosher House",
+  "address": "Avenida Stim 12 A, Lomas del Chamizal, Cuajimalpa de Morelos, 05129 Ciudad de México",
+  "from": [
+   19.3930762,
+   -99.2600168
+  ],
+  "to": [
+   19.3927531,
+   -99.2602096
+  ],
+  "km": 0.041,
+  "how": "building: STIM 12 (ABRROTES KOSHERHOUSE)"
+ },
+ {
+  "id": "91e750c5-a78d-481b-94ff-dbd70a5f958a",
+  "name": "Koshertel",
+  "address": "Calle Atlaltunco 69 C, San Miguel Tecamachalco, Lomas de Tecamachalco, 53970 Naucalpan de Juárez, Estado de México",
+  "from": [
+   19.4270315,
+   -99.2287192
+  ],
+  "to": [
+   19.425082,
+   -99.2312526
+  ],
+  "km": 0.343,
+  "how": "between ATLALTUNCO 44 and 98"
+ },
+ {
+  "id": "a15bd86b-8bb8-4df1-a96c-09d215e58ce0",
+  "name": "Kuki",
+  "address": "Avenida de las Fuentes 35, Lomas de San Isidro, 53950 Naucalpan de Juárez, México",
+  "from": [
+   19.4265002,
+   -99.2317152
+  ],
+  "to": [
+   19.4286838,
+   -99.2265129
+  ],
+  "km": 0.597,
+  "how": "building: DE LAS FUENTES 35 (COPEMSA TECAMACHALCO 1076)"
+ },
+ {
+  "id": "c8a56456-9c83-4fc4-affc-b933e6df3958",
+  "name": "La Bakery-A",
+  "address": "Secretaría de Marina 485, Lomas del Chamizal, Cuajimalpa de Morelos, 05129, Ciudad de México",
+  "from": [
+   19.3867401,
+   -99.2655611
+  ],
+  "to": [
+   19.3882234,
+   -99.2653105
+  ],
+  "km": 0.167,
+  "how": "building: SECRETARIA DE MARINA 485 (PASTELERIA LA BAKERYA)"
+ },
+ {
+  "id": "0fe6722f-e43c-4037-832e-5fbba81bc3fd",
+  "name": "La Bakery-A",
+  "address": "Avenida de los Bosques 234, Lomas de Tecamachalco, 52780, Naucalpan, México",
+  "from": [
+   19.4111385,
+   -99.2507523
+  ],
+  "to": [
+   19.4068524,
+   -99.2557984
+  ],
+  "km": 0.712,
+  "how": "building: DE LOS BOSQUES 234 (SCOTIABANK LOMAS DE TECAMACHALCO)"
+ },
+ {
+  "id": "a275b23c-29dc-44bc-9a46-b767e7628c63",
+  "name": "La Casa Del Zaatar",
+  "address": "Juan Vázquez de Mella 442, Polanco , Miguel Hidalgo, 11510 Ciudad de México",
+  "from": [
+   19.4365955,
+   -99.2079964
+  ],
+  "to": [
+   19.4346546,
+   -99.2081726
+  ],
+  "km": 0.217,
+  "how": "building: JUAN VAZQUEZ DE LA MELLA 442 (MONTESCANO)"
+ },
+ {
+  "id": "b6e18653-1d4d-4f07-8818-7c497f24ca4f",
+  "name": "La Migaja Dulce",
+  "address": "Santana 63, San Miguel Tecamachalco, Lomas de Tecamachalco, 53970 Naucalpan de Juárez, México",
+  "from": [
+   19.4266108,
+   -99.2275719
+  ],
+  "to": [
+   19.4235194,
+   -99.2306835
+  ],
+  "km": 0.474,
+  "how": "name: LA MIGAJA DULCE (SANTANA 61)"
+ },
+ {
+  "id": "e6368c0e-d627-4c4d-8b71-2e6b1c5a69c3",
+  "name": "La Pesca Kasher",
+  "address": "Calle Atlaltunco 70 , San Miguel Tecamachalco, Lomas de Tecamachalco, 53970 Naucalpan de Juárez, México",
+  "from": [
+   19.4270315,
+   -99.2287192
+  ],
+  "to": [
+   19.425034,
+   -99.2313114
+  ],
+  "km": 0.351,
+  "how": "between ATLALTUNCO 44 and 98"
+ },
+ {
+  "id": "759ecae5-4423-4a47-b85e-0614151072b3",
+  "name": "La Semilla",
+  "address": "Huitlapexco 39, San Miguel Tecamachalco, Lomas de Tecamachalco, 53970 Naucalpan de Juárez, México",
+  "from": [
+   19.423865,
+   -99.2293419
+  ],
+  "to": [
+   19.4248117,
+   -99.2285016
+  ],
+  "km": 0.137,
+  "how": "building: HUITLAPEXCO 39 (RINCON GOURMET LA SEMILLA)"
+ },
+ {
+  "id": "0f269bff-bfbb-4569-9df5-c930f6b2cfc3",
+  "name": "Las Kekas",
+  "address": "Avenida de las Fuentes 184,Lomas de Tecamachalco, (Plaza Comercial Tecamachalco), 53950 Naucalpan de Juárez, Estado de México",
+  "from": [
+   19.4221784,
+   -99.2375844
+  ],
+  "to": [
+   19.4219011,
+   -99.2382206
+  ],
+  "km": 0.073,
+  "how": "building: DE LAS FUENTES 184 (COMERCIO AL POR MENOR EN TIENDAS DE ABAR)"
+ },
+ {
+  "id": "82b02029-111e-4918-a986-904f842f70de",
+  "name": "Lasova",
+  "address": "Avenida de las Fuentes 34, Lomas de Tecamachalco, 53950 Naucalpan de Juárez, México",
+  "from": [
+   19.4283758,
+   -99.2294431
+  ],
+  "to": [
+   19.4251675,
+   -99.2330402
+  ],
+  "km": 0.519,
+  "how": "between DE LAS FUENTES 28 and 40"
+ },
+ {
+  "id": "775685a8-902a-446d-98c7-6b2a29fc06f0",
+  "name": "Lela´S Catering",
+  "address": "Circuito Empresarial 13 B Villa de Las Palmas, 52787 Naucalpan de Júarez, Estado de México",
+  "from": [
+   19.4001786,
+   -99.2731872
+  ],
+  "to": [
+   19.3993146,
+   -99.271363
+  ],
+  "km": 0.214,
+  "how": "building: EMPRESARIAL 13 (TANYA MOSS)"
+ },
+ {
+  "id": "a8a2767f-3b5a-4c32-b29d-918865bc270f",
+  "name": "Los Takosh",
+  "address": "Avenida Stim 1308, Lomas del Chamizal, Cuajimalpa de Morelos, 05120 Ciudad de México",
+  "from": [
+   19.3923909,
+   -99.2596334
+  ],
+  "to": [
+   19.3903927,
+   -99.2595671
+  ],
+  "km": 0.222,
+  "how": "building: STIM 1308 (PASTELERIA MOHN)"
+ },
+ {
+  "id": "64cbc4f7-6d0b-468c-a12c-3f28d621ceb9",
+  "name": "Luchona",
+  "address": "Avenida Stim 1303, Lomas del Chamizal Cuajimalpa de Morelos, 05129 Ciudad de México",
+  "from": [
+   19.3930762,
+   -99.2600168
+  ],
+  "to": [
+   19.3910557,
+   -99.2598537
+  ],
+  "km": 0.225,
+  "how": "between STIM 1297 and 1307"
+ },
+ {
+  "id": "76a11cc8-7f4c-4771-9aa5-b263485d2498",
+  "name": "Magic Chocolate",
+  "address": "Hacienda de las Palmas 4, Hacienda de las Palmas, 52763 Jesús del Monte, Estado de México",
+  "from": [
+   19.3951403,
+   -99.2876236
+  ],
+  "to": [
+   19.38892,
+   -99.2915167
+  ],
+  "km": 0.803,
+  "how": "next door: HACIENDA DE LAS PALMAS 1"
+ },
+ {
+  "id": "05dcd5d4-d644-4f3c-95f6-634c1234bfd1",
+  "name": "Makura",
+  "address": "Avenida Stim 1350, Lomas Del Chamizal, Cuajimalpa de Morelos, 05129 Ciudad de México",
+  "from": [
+   19.3930762,
+   -99.2600168
+  ],
+  "to": [
+   19.3893135,
+   -99.2611325
+  ],
+  "km": 0.434,
+  "how": "between STIM 1338 and 1358"
+ },
+ {
+  "id": "6f550ccc-4b27-4c79-b1c7-72a01b5addd4",
+  "name": "Mendel Chef",
+  "address": "Hacienda Del Ciervo 30, 52763, Jesús del Monte, México",
+  "from": [
+   19.3893374,
+   -99.2858823
+  ],
+  "to": [
+   19.3785,
+   -99.2933895
+  ],
+  "km": 1.44,
+  "how": "next door: HACIENDA EL CIERVO 26"
+ },
+ {
+  "id": "af06281c-478d-450e-be28-38cab5f7de03",
+  "name": "Milk",
+  "address": "Avenida Stim 1365, Bosques de Las Lomas, Cuajimalpa de Morelos, 05129, Ciudad de México",
+  "from": [
+   19.3831744,
+   -99.2672671
+  ],
+  "to": [
+   19.3890791,
+   -99.2622356
+  ],
+  "km": 0.842,
+  "how": "name, other street: MILK (BOSQUE DE REFORMA 1365)"
+ },
+ {
+  "id": "876bfded-1879-46a4-9fd3-1cbeb8833e55",
+  "name": "Mozza",
+  "address": "Avenida Jaime Balmes 11, Polanco, Miguel Hidalgo, 11510 Ciudad de México",
+  "from": [
+   19.4379315,
+   -99.2096669
+  ],
+  "to": [
+   19.4385784,
+   -99.2099777
+  ],
+  "km": 0.079,
+  "how": "building: JAIME BALMES 11 (CAB COMUNICACIONES)"
+ },
+ {
+  "id": "9b67f1ec-e61d-43d4-a017-87d281d339bd",
+  "name": "NESHER y METIKUT",
+  "address": "Concepción Beistegui 713 del valle centro 03100, Benito Juarez, México",
+  "from": [
+   19.3887246,
+   -99.1632572
+  ],
+  "to": [
+   19.3892888,
+   -99.1656099
+  ],
+  "km": 0.255,
+  "how": "between CONCEPCIÓN BEISTEGUI 701 and 715"
+ },
+ {
+  "id": "16ba958f-5c76-4aa7-a3ef-437eb07d2c40",
+  "name": "Pan Arabe Helú",
+  "address": "Calle de Mesones 90 Centro Histórico de la Ciudad de México, Centro, Cuahtémoc, 06090 Ciudad de México",
+  "from": [
+   19.4282286,
+   -99.1286283
+  ],
+  "to": [
+   19.4284217,
+   -99.1344463
+  ],
+  "km": 0.61,
+  "how": "building: MESONES 90 (NEGOCIO DE FOMI SIN NOMBRE)"
+ },
+ {
+  "id": "fd8a0542-59af-4634-8640-7cf4049169b9",
+  "name": "Panes De La Tia Renee",
+  "address": "Avenida Stim 1293, Lomas del Chamizal, Cuajimalpa de Morelos, 05129 Ciudad de México",
+  "from": [
+   19.3930762,
+   -99.2600168
+  ],
+  "to": [
+   19.3910322,
+   -99.2598479
+  ],
+  "km": 0.228,
+  "how": "building: STIM 1293 (RESTAURANTE MICHELADAS LAGUNILLA)"
+ },
+ {
+  "id": "3db3cd40-311e-4bc0-9747-8e613a8ce8be",
+  "name": "Pasteleria D´Pruff",
+  "address": "Calle Atlaltunco 79, San Miguel Tecamachalco, Lomas de Tecamachalco, 53970 Naucalpan de Juárez, México",
+  "from": [
+   19.4270315,
+   -99.2287192
+  ],
+  "to": [
+   19.4246021,
+   -99.2318406
+  ],
+  "km": 0.424,
+  "how": "between ATLALTUNCO 44 and 98"
+ },
+ {
+  "id": "3a22efbd-d3e5-4755-84d2-842ee66289aa",
+  "name": "Pasteleria La Vienesa",
+  "address": "Calle Atlaltunco 55, San Miguel Tecamachalco, Lomas de Tecamachalco, 53970 Naucalpan de Juárez, México",
+  "from": [
+   19.4270315,
+   -99.2287192
+  ],
+  "to": [
+   19.4257539,
+   -99.2304295
+  ],
+  "km": 0.229,
+  "how": "between ATLALTUNCO 44 and 98"
+ },
+ {
+  "id": "c51f8d49-277c-4d86-9482-e55a8e33845f",
+  "name": "Pastelería Matok",
+  "address": "Avenida Stim 97, Lomas del Chamizal, 05120, Ciudad de México",
+  "from": [
+   19.3923909,
+   -99.2596334
+  ],
+  "to": [
+   19.3961349,
+   -99.2588887
+  ],
+  "km": 0.424,
+  "how": "name: PASTELERIA MATOK (STIM 97)"
+ },
+ {
+  "id": "7be3e984-3b0b-4af7-a364-8f60b70b1837",
+  "name": "Pastelería Sophie",
+  "address": "Acuezcunco 3, San Miguel Tecamachalco, Lomas de Tecamachalco, 53970 Naucalpan de Juárez, México",
+  "from": [
+   19.4259796,
+   -99.2274159
+  ],
+  "to": [
+   19.4239324,
+   -99.2322008
+  ],
+  "km": 0.551,
+  "how": "name: PASTELERIA SOPHIE (ACUEZCUNCO 3)"
+ },
+ {
+  "id": "970f0a1b-8477-46c0-9082-e6c9a7969ed8",
+  "name": "Pasteles Tere",
+  "address": "Osa Menor 202, Prado Churubusco, Coyoacán, 04230, Ciudad de México",
+  "from": [
+   19.3533732,
+   -99.125981
+  ],
+  "to": [
+   19.353409,
+   -99.1223937
+  ],
+  "km": 0.376,
+  "how": "name: PASTELERIA PASTELES TERE (OSA MENOR 202)"
+ },
+ {
+  "id": "99d63733-f447-42bf-bdc9-8265eadd0fed",
+  "name": "Pizzas Fratelli´S",
+  "address": "Tecamachalco 58, San Miguel Tecamachalco, Lomas de Tecamachalco, 53970 Naucalpan de Juárez, México",
+  "from": [
+   19.4244348,
+   -99.2306865
+  ],
+  "to": [
+   19.4259,
+   -99.2293683
+  ],
+  "km": 0.214,
+  "how": "building: TECAMACHALCO 58 (COCINA BETY)"
+ },
+ {
+  "id": "fe74d57b-6931-41f7-853b-88e5db7bb875",
+  "name": "Pollos Lety",
+  "address": "Huitlapexco 6 , Lomas de Tecamachalco, 53950 Naucalpan de Juárez, México",
+  "from": [
+   19.423865,
+   -99.2293419
+  ],
+  "to": [
+   19.4224312,
+   -99.2316503
+  ],
+  "km": 0.29,
+  "how": "name, other street: POLLOS LETY (SANTANA 79)"
+ },
+ {
+  "id": "b9a70dd9-29a0-42e4-96b8-65494d0df484",
+  "name": "Postres Carlota",
+  "address": "Venustiano Carranza31 Lazaro Cardenas, 53960 Naucalpande Juárez, Estado de México",
+  "from": [
+   19.4347481,
+   -99.2379823
+  ],
+  "to": [
+   19.4298822,
+   -99.249056
+  ],
+  "km": 1.281,
+  "how": "between VENUSTIANO CARRANZA 3 and 49"
+ },
+ {
+  "id": "86131e14-82d6-4c9e-88d4-fb1c2efe03fd",
+  "name": "Productos Sara´S",
+  "address": "Tlaxcaltitlan 70, San Miguel Tecamachalco, Lomas de Tecamachalco, 53970 Naucalpan de Juárez, México",
+  "from": [
+   19.4251909,
+   -99.2298465
+  ],
+  "to": [
+   19.4257022,
+   -99.2303106
+  ],
+  "km": 0.075,
+  "how": "building: TLAXCALTITLAN 70 (ARI TALLER DE JOYERIA)"
+ },
+ {
+  "id": "c1528973-5d9e-4b37-82e8-519d780240fc",
+  "name": "Quesadillas Sra. Ascencio",
+  "address": "Huitlapexco 37, San Miguel Tecamachalco, Lomas de Tecamachalco, 53970 Naucalpan de Juárez, México",
+  "from": [
+   19.423865,
+   -99.2293419
+  ],
+  "to": [
+   19.4248075,
+   -99.228635
+  ],
+  "km": 0.128,
+  "how": "building: HUITLAPEXCO 37 (TINTORERIA PALMAS)"
+ },
+ {
+  "id": "ca9051a4-f390-4844-bd62-c2299cb8b903",
+  "name": "Quesadillas Sra. Ascencio",
+  "address": "Tecamachalco 67, San Miguel Tecamachalco, Lomas de Tecamachalco, 53970 Naucalpan de Juárez, México",
+  "from": [
+   19.4244348,
+   -99.2306865
+  ],
+  "to": [
+   19.4258191,
+   -99.2295767
+  ],
+  "km": 0.193,
+  "how": "building: TECAMACHALCO 67 (MARCOS TIZIANO)"
+ },
+ {
+  "id": "4784087f-cd1b-4f24-a03b-e00aa086bdd0",
+  "name": "Quesadillas Sra. Ascencio",
+  "address": "Avenida Jesús del Monte 35, 52764 Jesús del Monte, Estado de México",
+  "from": [
+   19.3879907,
+   -99.2930081
+  ],
+  "to": [
+   19.3945159,
+   -99.2905672
+  ],
+  "km": 0.769,
+  "how": "building: JESUS DEL MONTE 35 (SUPERAMA F DE LAS LOMAS 3034)"
+ },
+ {
+  "id": "59d36357-47e6-4ed6-afe0-b40981e2c064",
+  "name": "Quesadillas Sra. Ascencio Sucursal Moliere",
+  "address": "Avenida Moliere 340, Polanco, Secc II, Miguel Hidalgo, 11560, Ciudad de México",
+  "from": [
+   19.4360552,
+   -99.2013508
+  ],
+  "to": [
+   19.43727,
+   -99.2013556
+  ],
+  "km": 0.135,
+  "how": "name: QUESADILLAS SRA. ASCENCIO (MOLIERE 340)"
+ },
+ {
+  "id": "9a2435d5-2284-4784-9169-bdecb226d110",
+  "name": "Ranch Burger",
+  "address": "Avenida Jaime Balmes 11, Polanco , Miguel Hidalgo, 11510, Ciudad de México",
+  "from": [
+   19.4379315,
+   -99.2096669
+  ],
+  "to": [
+   19.4385784,
+   -99.2099777
+  ],
+  "km": 0.079,
+  "how": "building: JAIME BALMES 11 (CAB COMUNICACIONES)"
+ },
+ {
+  "id": "47d90c45-f967-4757-86c6-2cbe2811e57c",
+  "name": "Sarita'S Kitchen",
+  "address": "Horacio 1603, Polanco, Miguel Hidalgo 11510, Ciudad de México",
+  "from": [
+   19.4350506,
+   -99.2110018
+  ],
+  "to": [
+   19.43563,
+   -99.2079902
+  ],
+  "km": 0.322,
+  "how": "building: HORACIO 1603 (IMPORTS BOREAU MEXICO)"
+ },
+ {
+  "id": "f8979c20-de55-4874-8d32-5f27804e9b2e",
+  "name": "Shiraz",
+  "address": "Privada Granados 3 Amate Redondo 62334 Cuernavaca, Morelos, México",
+  "from": [
+   18.9164655,
+   -99.1890084
+  ],
+  "to": [
+   18.913007,
+   -99.1893577
+  ],
+  "km": 0.386,
+  "how": "between PASEO DE LOS GRANADOS 1 and 7"
+ },
+ {
+  "id": "23c3b247-bbc2-4bda-94fe-e31ed1c4285d",
+  "name": "Shouly´S Company",
+  "address": "Avenida Stim 60, Lomas del Chamizal, 05129, Ciudad de México",
+  "from": [
+   19.3930762,
+   -99.2600168
+  ],
+  "to": [
+   19.3905408,
+   -99.2599233
+  ],
+  "km": 0.282,
+  "how": "between STIM 32 and 72"
+ },
+ {
+  "id": "77aa0d05-1139-4c67-9463-18779da8f6b0",
+  "name": "Shuky Kosher",
+  "address": "Avenida Jesús del Monte 261, Jesús del Monte, 52764 Jesus del Monte, México",
+  "from": [
+   19.3879907,
+   -99.2930081
+  ],
+  "to": [
+   19.3878633,
+   -99.2932543
+  ],
+  "km": 0.029,
+  "how": "next door: JESUS DEL MONTE 263"
+ },
+ {
+  "id": "d73a7471-6706-47c6-97c8-c421ac4747b9",
+  "name": "Sinaí Deli & Bakery Chamizal",
+  "address": "Avenida Stim 72, Lomas del Chamizal, Cuajimalpa de Morelos, 05129, Ciudad de México",
+  "from": [
+   19.3930762,
+   -99.2600168
+  ],
+  "to": [
+   19.3905408,
+   -99.2599233
+  ],
+  "km": 0.282,
+  "how": "name: SINAI DELI & BAKERY KOCHER MEHADRIN (STIM 72)"
+ },
+ {
+  "id": "1faaeb20-b873-4124-9963-71b560ef86ee",
+  "name": "Sinaí Deli & Bakery Chamizal 2",
+  "address": "Avenida Secretaria de Marina 578, Lomas del Chamizal, Cuajimalpa de Morelos, 05100, Ciudad de México",
+  "from": [
+   19.3867401,
+   -99.2655611
+  ],
+  "to": [
+   19.392837,
+   -99.2650594
+  ],
+  "km": 0.68,
+  "how": "building: SECRETARIA DE MARINA 578 (SINAI DELI & BAKERY SECRETARIA DE MARINA)"
+ },
+ {
+  "id": "f4130d05-97b7-4e80-836d-fe12bba67255",
+  "name": "Sinaí Deli & Bakery Interlomas",
+  "address": "Avenida Jesús del Monte 37, Hacienda de las Palmas, 52764, Naucalpan, Estado de México",
+  "from": [
+   19.3951752,
+   -99.2892428
+  ],
+  "to": [
+   19.3954149,
+   -99.2895347
+  ],
+  "km": 0.041,
+  "how": "name: SINAI DELI & BAKERY INTERLOMAS (JESUS DEL MONTE 37)"
+ },
+ {
+  "id": "b9e47f45-9e80-429c-8b73-900e3815db35",
+  "name": "So Sweet",
+  "address": "Huitlapexco 39, San Miguel Tecamachalco, Lomas de Tecamachalco, 53970 Naucalpan de Juárez, México",
+  "from": [
+   19.423865,
+   -99.2293419
+  ],
+  "to": [
+   19.4248117,
+   -99.2285016
+  ],
+  "km": 0.137,
+  "how": "building: HUITLAPEXCO 39 (RINCON GOURMET LA SEMILLA)"
+ },
+ {
+  "id": "a0c7517c-f969-4935-90a7-5b485a7cdec9",
+  "name": "Super Emet Interlomas",
+  "address": "Avenida Jesús del Monte 41, de las Palmas, 52763 Jesús del Monte, Estado de México",
+  "from": [
+   19.398215,
+   -99.2868726
+  ],
+  "to": [
+   19.3961342,
+   -99.2887043
+  ],
+  "km": 0.301,
+  "how": "name: EMET INTERLOMAS (JESUS DEL MONTE 41)"
+ },
+ {
+  "id": "05572c16-8198-450e-af81-f3e5156db466",
+  "name": "The Fish Boutique",
+  "address": "Santana 63, San Miguel Tecamachalco, Lomas de Tecamachalco, 53970 Naucalpan de Juárez, México",
+  "from": [
+   19.4266108,
+   -99.2275719
+  ],
+  "to": [
+   19.4234131,
+   -99.2307913
+  ],
+  "km": 0.49,
+  "how": "name: FISH BOUTIQUE (SANTANA 63)"
+ },
+ {
+  "id": "d2c24778-4933-450c-8916-2b29fe6a4f52",
+  "name": "The Goat",
+  "address": "Avenida Stim 1350, del Chamizal, Cuajimalpa de Morelos, 05129 Ciudad de México",
+  "from": [
+   19.3930762,
+   -99.2600168
+  ],
+  "to": [
+   19.3893135,
+   -99.2611325
+  ],
+  "km": 0.434,
+  "how": "between STIM 1338 and 1358"
+ },
+ {
+  "id": "728cbb5a-845e-4f6a-ac03-d241e28b7741",
+  "name": "The Kipe Factory",
+  "address": "Avenida Secretaria de Marina 469, Lomas de Vista hermosa, Cuajimalpa de Morelos, 05129 Ciudad de México",
+  "from": [
+   19.3843077,
+   -99.2662073
+  ],
+  "to": [
+   19.3873714,
+   -99.2654525
+  ],
+  "km": 0.35,
+  "how": "name: COCINA THE KIPE FACTORY (SECRETARIA DE MARINA 469)"
+ },
+ {
+  "id": "607b80c2-c6d3-4a00-8b35-f94a7832c691",
+  "name": "Tortilleria La Estrella De Israel",
+  "address": "Calle Atlaltunco 91, San Miguel Tecamachalco, Lomas de Tecamachalco, 53970 Naucalpan de Juárez, México",
+  "from": [
+   19.4270315,
+   -99.2287192
+  ],
+  "to": [
+   19.4240262,
+   -99.2325461
+  ],
+  "km": 0.522,
+  "how": "between ATLALTUNCO 44 and 98"
+ },
+ {
+  "id": "dc342df4-889f-472c-999f-9e06b9cae4d4",
+  "name": "Tortilleria Mazel",
+  "address": "Avenida Stim 87 Lomas del Chamizal Cuajimalpa de Morelos 05129 Ciudad de México",
+  "from": [
+   19.3930762,
+   -99.2600168
+  ],
+  "to": [
+   19.3957994,
+   -99.2591276
+  ],
+  "km": 0.317,
+  "how": "building: STIM 87 (SERVICIO DE PAQUETERIA PAKMAIL)"
+ },
+ {
+  "id": "21cb5576-48cf-4eaa-aaae-b58a8e63e211",
+  "name": "Tutto Dolce",
+  "address": "Metepec 113 , San Esteban, Naucalpan de Juárez, 53550, Estado de México",
+  "from": [
+   19.4605147,
+   -99.2294668
+  ],
+  "to": [
+   19.4612369,
+   -99.2306313
+  ],
+  "km": 0.146,
+  "how": "building: METEPEC 113 (POSTRES TUTTO DOLCE)"
+ },
+ {
+  "id": "46a9520a-7e15-4c2e-ac9e-6cd1ee64fe66",
+  "name": "Tutto Dolce",
+  "address": "Avenida Stim 74, Lomas del Chamizal, Cuajimalpa de Morelos, 05120, Ciudad de México",
+  "from": [
+   19.3923909,
+   -99.2596334
+  ],
+  "to": [
+   19.3909383,
+   -99.2598412
+  ],
+  "km": 0.163,
+  "how": "between STIM 72 and 104"
+ },
+ {
+  "id": "9dae28ff-2179-412e-8af7-674498281f53",
+  "name": "Vico´S Grill Sucursal Polanco",
+  "address": "Avenida Jaime Balmes 8, Polanco, Miguel Hidalgo, 11510 Ciudad de México",
+  "from": [
+   19.4379315,
+   -99.2096669
+  ],
+  "to": [
+   19.4383925,
+   -99.2099049
+  ],
+  "km": 0.057,
+  "how": "building: JAIME BALMES 8 (SHARP CORPORATION MEXICO)"
+ },
+ {
+  "id": "638c1a5c-1ed4-43e9-8fd8-95a2cfb29337",
+  "name": "Walmart Express Tecamachalco",
+  "address": "Avenida de las Fuentes 174, Lomas de Tecamachalco, 53950 Naucalpan de Juárez, México",
+  "from": [
+   19.4283758,
+   -99.2294431
+  ],
+  "to": [
+   19.422704,
+   -99.237222
+  ],
+  "km": 1.031,
+  "how": "building: DE LAS FUENTES 174 (DIGITAL BANNERS)"
+ },
+ {
+  "id": "018f1cc7-11a9-4812-a057-e96e7c28f4c4",
+  "name": "Wok & Wings",
+  "address": "Avenida Stim 10 , lomas del chamizal Cuajimalpa de Morelos, 05129 Ciudad de México",
+  "from": [
+   19.3930762,
+   -99.2600168
+  ],
+  "to": [
+   19.3926713,
+   -99.2601818
+  ],
+  "km": 0.048,
+  "how": "building: STIM 10 (RESTAURANTE WOK AND WINGS)"
+ },
+ {
+  "id": "9098610e-577c-4406-895c-6c372dd97f9d",
+  "name": "Yesod Haolam",
+  "address": "Avenida Jesús del Monte 35, Jesús del Monte 52764, Estado de México",
+  "from": [
+   19.3879907,
+   -99.2930081
+  ],
+  "to": [
+   19.3945159,
+   -99.2905672
+  ],
+  "km": 0.769,
+  "how": "building: JESUS DEL MONTE 35 (SUPERAMA F DE LAS LOMAS 3034)"
+ },
+ {
+  "id": "ae552ee6-c61e-492c-9934-06b18cd7dfdb",
+  "name": "Zuma House By Mazuma",
+  "address": "Constituyente C. Echanove 224, Lomas de Vista Hermosa, Cuajimalpa de Morelos, 05249 Ciudad de México",
+  "from": [
+   19.3688264,
+   -99.2789992
+  ],
+  "to": [
+   19.3701042,
+   -99.2788043
+  ],
+  "km": 0.144,
+  "how": "building: CONSTITUYENTE ECHÁNOVE 224 (COLEGIO ATID A C)"
+ },
+ {
+  "id": "439c3046-c04e-4ea7-908a-494804a598b8",
+  "name": "Zuman Kosher Deli",
+  "address": "General José Maria Cueto 32, Observatorio, 11860, Ciudad de México",
+  "from": [
+   19.4046029,
+   -99.1932684
+  ],
+  "to": [
+   19.4044802,
+   -99.1939295
+  ],
+  "km": 0.071,
+  "how": "between GENERAL JOSE MARIA CUETO 28 and 34"
+ },
+ {
+  "id": "2b027526-68ee-4ff9-8ca7-d365273e54c6",
+  "name": "El Rey del Falafel Tecamachalco",
+  "address": "Av. de los Bosques 234, Lomas de Tecamachalco, 52780 Naucalpan de Juárez, Estado de México",
+  "from": [
+   19.4124944,
+   -99.2486391
+  ],
+  "to": [
+   19.4068524,
+   -99.2557984
+  ],
+  "km": 0.978,
+  "how": "building: DE LOS BOSQUES 234 (SCOTIABANK LOMAS DE TECAMACHALCO)"
+ },
+ {
+  "id": "4715babf-dff7-48c9-aabd-ad47cfd74954",
+  "name": "Ranch Burguer",
+  "address": "Av. de los Bosques 234, Lomas de Tecamachalco, 52780 Naucalpan de Juárez, Estado de México",
+  "from": [
+   19.4124944,
+   -99.2486391
+  ],
+  "to": [
+   19.4066898,
+   -99.25608
+  ],
+  "km": 1.013,
+  "how": "name: RANCH BURGUER (DE LOS BOSQUES 234)"
+ },
+ {
+  "id": "7cb2f30e-4b51-4241-9a8b-de7c7d5cc0b6",
+  "name": "Taquería el Carboncito",
+  "address": "Av. Stim 1379, Lomas del Chamizal, Cuajimalpa de Morelos, 05129 Ciudad de México",
+  "from": [
+   19.3930762,
+   -99.2600168
+  ],
+  "to": [
+   19.3886167,
+   -99.2626917
+  ],
+  "km": 0.57,
+  "how": "name, other street: TAQUERIA EL CARBONCITO (BOSQUE DE REFORMA 1379)"
+ }
+]
