@@ -24,7 +24,9 @@ function LoginForm() {
   const { t } = useTranslation()
   const router = useRouter()
   const searchParams = useSearchParams()
-  const redirectTo = searchParams.get('redirectTo') || '/map'
+  // only paths on this site (never another site)
+  const wanted = searchParams.get('redirectTo') || ''
+  const redirectTo = wanted.startsWith('/') && !wanted.startsWith('//') ? wanted : '/map'
   const [isLoading, setIsLoading] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const supabase = createClient()
