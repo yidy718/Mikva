@@ -290,6 +290,58 @@ def fetch_km(cache):
     return out
 
 
+# ---------- KLBD (London Beth Din, kosher.org.uk; London and the rest of the UK) ----------
+KLBD_PAGES = [("restaurants", "Restaurant"), ("bakeries", "Bakery"), ("delis-shops-pop-ups", "Deli / shop / pop-up"),
+              ("fishmongers", "Fishmonger"), ("caterers-party-food", "Caterer")]
+
+
+def fetch_klbd(cache):
+    """kosher.org.uk 'Kosher places': one page per kind, every business on the page (grid show_all), one <article>
+    each with the title "Name (Meat|Dairy|Parev)", address, phone, website and a short note. No coordinates."""
+    out = []
+    for slug, label in KLBD_PAGES:
+        url = f"https://kosher.org.uk/kosher-places/{slug}/"
+        page = http(url).decode(errors="replace")
+        (cache / f"{slug}.html").write_text(page)
+        for a in page.split('<article class="w-grid-item')[1:]:
+            a = a.split("</article>")[0]
+            clean = lambda m: html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip() if m else ""
+            title = clean(re.search(r"<h2[^>]*>(.*?)</h2>", a, re.S))
+            if not title: continue
+            m = re.match(r"(.*?)\s*\(([^()]*)\)\s*$", title)
+            name, ktype = (m.group(1), m.group(2)) if m and re.search(r"(?i)meat|dairy|parev|fish", m.group(2)) else (title, "")
+            note = clean(re.search(r'class="[^"]*\bnote\b[^"]*"[^>]*><span[^>]*>(.*?)</span>', a, re.S))
+            site = re.search(r'href="(https?://[^"]+)"[^>]*>\s*<i class="fas fa-globe"', a)
+            text = f"{name} {note}".lower()
+            if slug == "restaurants":
+                ft = ["takeout"] if re.search(r"take ?aways? only", text) else ["restaurant"]
+                if re.search(r"pizz", text): ft.insert(0, "pizza")
+                if re.search(r"take ?-?away|deliveroo", text) and "takeout" not in ft: ft.append("takeout")
+                if re.search(r"caf[eé]|coffee", text): ft.append("cafe")
+            elif slug == "bakeries":
+                ft = ["bakery"] + (["cafe"] if re.search(r"caf[eé]|coffee", text) else [])
+            elif slug == "fishmongers":
+                ft, ktype = ["grocery"], ktype or "fish"
+            elif slug == "caterers-party-food":
+                ft = ["caterer"]
+            else:   # delis / shops / pop-ups: the note says what it is
+                ft = ["grocery"] if re.search(r"gift|homeware|fruit|supermarket|grocer", text) else \
+                    [k for k in food_types(f"{name} {note}") if k != "caterer"
+                     if any(re.search(rx, f"{name} {note}", re.I) for rx, _ in KINDS)] or ["grocery"]
+            out.append({
+                "agency_id": re.search(r'data-id="(\d+)"', a).group(1), "url": url, "name": name,
+                "address": clean(re.search(r'class="[^"]*\baddress\b[^"]*".*?<span class="w-post-elm-value">(.*?)</span>', a, re.S)),
+                "phone": clean(re.search(r'href="tel:[^"]*"><span[^>]*>(.*?)</span>', a, re.S)),
+                "website": html.unescape(site.group(1)) if site else None, "lat": None, "lon": None,
+                "business_type": "manufacturer" if "business-type-food-manufacturers" in a.split(">")[0]
+                else "factory / wholesale" if re.search(r"(?i)\(commerc?i?al\)", name) else label,
+                "kashrus_type": ktype, "certificate": None, "food_types": ft, "kosher_section": False,
+                "details": {"note": note} if note else {},
+            })
+    print(f"  klbd: {len(out)} listed businesses", flush=True)
+    return out
+
+
 # ---------- researched lists (cities without an agency list: Budapest, Vienna, Krakow, ...) ----------
 CURATED_DIR = Path(__file__).resolve().parent.parent / "data" / "curated"
 
@@ -322,6 +374,8 @@ AGENCIES = {
     # hechsher_name: name in the hechshers table. area: lat/lon box the agency covers (for "no longer listed").
     "mk": {"fetch": fetch_mk, "withdrawn": withdrawn_mk, "label": "MK (Montreal Kosher)", "hechsher_name": "Montreal Kosher (Va'ad Ha'ir)",
            "area": (45.30, 45.80, -74.10, -73.35), "geocode_hint": "Montreal, Quebec, Canada"},
+    "klbd": {"fetch": fetch_klbd, "label": "KLBD (London Beth Din)", "hechsher_name": "London Beth Din",
+             "area": (49.8, 58.8, -8.2, 1.8), "geocode_hint": "United Kingdom"},
     "ksr": {"fetch": fetch_ksr, "label": "KSR (Grand Rabbinat du Québec)",
             "hechsher_name": "Kashrut Supervision du Rabbinat (Grand Rabbinat du Québec)",
             "area": (44.95, 46.10, -74.60, -71.40), "geocode_hint": "Quebec, Canada"},  # Montreal + Sherbrooke/Magog
@@ -504,6 +558,8 @@ def main():
                 match, why = p, "already from this list"
         if not match:
             for p in by_phone.get(digits(x["phone"]), []):
+                # branches of a chain share one phone number: same phone + far apart is another branch
+                if x["lat"] and meters(x["lat"], x["lon"], p["latitude"], p["longitude"]) > 1000: continue
                 if alike(p["name_en"], x["name"]) > 0.5 or \
                    (x["lat"] and meters(x["lat"], x["lon"], p["latitude"], p["longitude"]) < 150):
                     match, why = p, "same phone"

@@ -117,6 +117,11 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   (Kosher Miami; admin-ajax getLocations JSON + one page per place for CY/PY/yoshon. Its firewall answers 403 to the
   importer's User-Agent, so `km` alone sends a plain `Mozilla/5.0` - OK'd by Yidy 2026-12-03). Florida K (flkosher.com) is down and RCF Orlando (vaadrcf.com)
   refuses automated requests: not imported.
+  `klbd` (KLBD / London Beth Din, kosher.org.uk: one page per kind - restaurants, bakeries, delis-shops-pop-ups,
+  fishmongers, caterers - all items on the page, title "Name (Meat|Dairy|Parev)"; "(Commercial)" bakeries and places
+  with no address (most caterers) are left out; geocoded, UK postcodes put a pin within ~150 m). London's other
+  agencies: KF (kfkosher.org) answers 403 to the importer, Kedassia and the Sephardi Kashrut Authority have no list
+  online (checked 2026-12-03). Chain branches share one phone, so a phone match must also be within 1 km.
   Montreal checked 2026-12-03: no other agency publishes a list. Adapters may set `food_types`, `kosher_tags` and
   `kosher_section` themselves (COR: chain supermarkets with a COR department = kosher section).
   Run monthly with `--refetch`; always `--dry-run` first after code changes. A new agency also needs its hechsher in
