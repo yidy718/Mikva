@@ -5,8 +5,8 @@ Usage: python3 scripts/import-osm-places.py [--dry-run] [--only food|shul] [--fr
 Reads NEXT_PUBLIC_SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY from .env.local. Rows go in as status='approved'.
 
 What comes in (decided 2026-12-03, see docs/kosher-traveler-plan.md):
-- food: every place tagged diet:kosher=only (fully kosher), plus groceries tagged diet:kosher=yes
-  (kosher_tags 'kosher_section'). Restaurants that only "have kosher" are left out (not reliable).
+- food: every place tagged diet:kosher=only (fully kosher), plus shops tagged diet:kosher=yes whose name says
+  kosher. Shops and restaurants that only "have kosher" are left out (not reliable).
 - shuls: amenity=place_of_worship + religion=jewish, without Reform/Conservative/etc. denominations and
   without historic / disused / museum buildings.
 - hechsher: diet:kosher:certifier matched to the hechshers list when unambiguous; the raw text always
@@ -218,6 +218,10 @@ def build(e, match):
         if ONLY == "shul": return None
         kind = t.get("amenity") or t.get("shop") or ""
         if t.get("diet:kosher") != "only" and kind not in GROCERY:
+            return None
+        # a supermarket that only "has kosher" (diet:kosher=yes) is not shown: OSM can't tell a real supervised meat/dairy
+        # counter from a shelf of kosher products (Yidy 2026-12-03). Agency lists bring the real kosher counters.
+        if t.get("diet:kosher") != "only" and not KOSHER_NAME.search(t.get("name", "")):
             return None
         if kind not in FOOD_TYPE and t.get("diet:kosher") != "only":
             return None

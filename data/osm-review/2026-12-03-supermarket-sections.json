@@ -1,0 +1,3142 @@
+[
+ {
+  "id": "2eec122b-f830-4215-a9a4-2882a4d31246",
+  "name": "Shufersal",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut",
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [],
+  "notes": "Israeli supermarket chain that is kosher chain-wide (Rabbanut); branch certificate not checked"
+ },
+ {
+  "id": "670d637b-a63f-464b-b7ae-90f60c9616f7",
+  "name": "Shufersal",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut",
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [],
+  "notes": "Israeli supermarket chain that is kosher chain-wide (Rabbanut); branch certificate not checked"
+ },
+ {
+  "id": "68ca3e66-991c-4eb4-af56-962a5e419e97",
+  "name": "Shufersal Sheli",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut",
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [],
+  "notes": "Israeli supermarket chain that is kosher chain-wide (Rabbanut); branch certificate not checked"
+ },
+ {
+  "id": "d0bd21a9-8432-448a-9620-f7923c1891ec",
+  "name": "Shufersal",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut",
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [],
+  "notes": "Israeli supermarket chain that is kosher chain-wide (Rabbanut); branch certificate not checked"
+ },
+ {
+  "id": "052608d8-4ad9-4950-bfcd-a1eeea686233",
+  "name": "Shufersal Deal",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut",
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [],
+  "notes": "Israeli supermarket chain that is kosher chain-wide (Rabbanut); branch certificate not checked"
+ },
+ {
+  "id": "62ce5f71-c1d4-45c3-b363-471cd3fe1ee0",
+  "name": "Victory",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut",
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [],
+  "notes": "Israeli supermarket chain that is kosher chain-wide (Rabbanut); branch certificate not checked"
+ },
+ {
+  "id": "d9d637ee-f845-4a2e-92e7-62e0e541ed58",
+  "name": "Shufersal Deal",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut",
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [],
+  "notes": "Israeli supermarket chain that is kosher chain-wide (Rabbanut); branch certificate not checked"
+ },
+ {
+  "id": "3adc5d1e-0a24-4144-adbf-e150d3ca82bc",
+  "name": "Shefa Te'amim",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut",
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [],
+  "notes": "Israeli supermarket chain that is kosher chain-wide (Rabbanut); branch certificate not checked"
+ },
+ {
+  "id": "46e667ba-ca20-4d5c-bb4e-277ccc61acff",
+  "name": "Zol Uvegadol",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut",
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [],
+  "notes": "Israeli supermarket chain that is kosher chain-wide (Rabbanut); branch certificate not checked"
+ },
+ {
+  "id": "adc4245e-6a43-40f7-9287-00529d022791",
+  "name": "Victory",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut",
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [],
+  "notes": "Israeli supermarket chain that is kosher chain-wide (Rabbanut); branch certificate not checked"
+ },
+ {
+  "id": "e62b5708-cefa-475b-acae-f52278dab4c3",
+  "name": "Shufersal Sheli",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut",
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [],
+  "notes": "Israeli supermarket chain that is kosher chain-wide (Rabbanut); branch certificate not checked"
+ },
+ {
+  "id": "12686048-eec7-4d5b-b649-81ed0e8da7bb",
+  "name": "Shufersal Sheli",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut",
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [],
+  "notes": "Israeli supermarket chain that is kosher chain-wide (Rabbanut); branch certificate not checked"
+ },
+ {
+  "id": "00fdb99c-21da-400c-b923-3de55f0aaa79",
+  "name": "Yochananof",
+  "verdict": "kosher_shop",
+  "hechsher": "Rabbanut",
+  "food_types": [
+   "grocery"
+  ],
+  "evidence": [],
+  "notes": "Israeli supermarket chain that is kosher chain-wide (Rabbanut); branch certificate not checked"
+ },
+ {
+  "id": "fc136d3c-1b77-4818-bffa-24fbc85e08b6",
+  "name": "REWE",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "35a5272f-d422-466b-a35e-daff102fdcce",
+  "name": "Albert Heijn XL",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "1aba7661-8e6e-40c9-8728-993512d50aa1",
+  "name": "Albert Heijn XL",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "49c598b7-8203-4877-90b8-d70dc600744b",
+  "name": "Lidl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "57c24caf-351d-41a2-95d8-6a51336c008e",
+  "name": "Kaufland",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "fbb4493f-6bee-4330-9ce2-b576899c0654",
+  "name": "Dunnes Stores",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "c7a6e89e-8e18-453c-8d71-8ec9edac9dde",
+  "name": "REWE",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "03496c1a-166a-40a4-a71c-343b9adc37ae",
+  "name": "REWE",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "af939cb8-45e9-4dbf-a55f-de343abe468b",
+  "name": "Kaufland",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "2efac175-ef51-4e3e-b894-0eb9dd35a99b",
+  "name": "Edeka Anders",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "4e92b892-0f8a-4200-806e-f93e6f182811",
+  "name": "Kaufland",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "faa0c602-f9ae-4ac4-812e-9cbd0b8045a6",
+  "name": "Edeka Neue Kantstraße",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "044779dd-3be6-4498-bd9f-bc93e5b8f3fb",
+  "name": "Edeka xpress",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "5ed06d3a-3f9f-4cb1-b665-d255856f9a41",
+  "name": "Interspar",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "ad47b585-7833-46c0-b921-ec393f483f40",
+  "name": "Lidl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "8e8c3c89-2c7d-4c33-94e2-876e0f75c477",
+  "name": "Monoprix",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "c9c918ec-54e6-4b03-a588-f9e3bd0e16c5",
+  "name": "Publix",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "424e0a6c-11ab-47ab-80bc-b7a973634025",
+  "name": "Lidl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "06ccb4c5-d2c5-4663-b1a9-6321d6fb6660",
+  "name": "ALDI Nord",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "48bd43a0-72f5-40ec-8dd7-76892181d8a7",
+  "name": "Lidl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "bee29452-09c1-4d9a-91aa-cf92e2392ee4",
+  "name": "EDEKA",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "8a15ca90-084e-4e55-9889-4a75ca504512",
+  "name": "Lidl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "ef2bac78-934a-43f4-8d0c-c22c3a5215df",
+  "name": "REWE",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "ff708dda-7af1-4560-9151-b7e0ee91ef4c",
+  "name": "Kroger",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "eec8a9c8-b4eb-407d-bced-adc5506b028c",
+  "name": "Eurospar",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "430d6e73-b461-4e38-986d-9f0edeed9b2e",
+  "name": "Kaufland",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "dbbdd3fd-7daa-40ac-9dd5-1185c67078a2",
+  "name": "Penny",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "d647e0bd-10b7-459d-a297-aa24eadbffd5",
+  "name": "REWE",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "2eeef1cb-c9a9-4f9b-857b-e0384a9875fb",
+  "name": "Aldi",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "7640d0cb-ed85-4430-a6af-3dee4fbd6639",
+  "name": "REWE",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "6dd4b7b1-1568-4a55-ac67-bd29463fe6c7",
+  "name": "Rewe Center",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "d3a13245-6994-4a49-bdb9-c4e7fc3794b1",
+  "name": "REWE",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "ae75f40c-8b5b-4a20-849b-9ae57249bccb",
+  "name": "Pick n Pay",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "296f1b31-5394-453e-93db-76936bc6b72d",
+  "name": "Checkers Hyper",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "998ed67c-3227-477c-9022-cb5f056e5a44",
+  "name": "Coop",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "058b0189-a67d-4cd1-9ad8-bf397911734f",
+  "name": "Giant",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "df276a1a-0ac7-4334-b40e-1647cae23b9b",
+  "name": "Woolworths",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "08a3c4d7-1f8b-4343-ae93-cdb6fd6bc01f",
+  "name": "Franprix",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "c81110b6-a723-47d7-8c6f-70604ccd9791",
+  "name": "Despar",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "e720628c-36c3-4d84-9b43-80cb0ee4b3d1",
+  "name": "Sobeys",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "cc1be267-257f-4231-9033-27295d42b499",
+  "name": "Jumbo",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "bbb5bbab-002d-4cc7-bc46-25d4b9b23e66",
+  "name": "Kaufland",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "890d8fc7-3437-4cfd-b35e-dc73c19b65bf",
+  "name": "Lidl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "df44e131-db9a-4094-b085-8bca0c92ba0d",
+  "name": "Lidl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "3ef5f90c-db42-4120-95e9-1cab3a1d4035",
+  "name": "ALDI Süd",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "ee7bdca4-e820-4461-b30a-31b86fd11ed1",
+  "name": "Intermarché",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "f9ae456c-4523-46e4-a1e6-597be3653663",
+  "name": "REWE",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "5c2252df-d7bc-4447-9f66-90e53c1ee4f7",
+  "name": "EDEKA",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "72a06b2f-ef80-4316-8ce5-8a8c9afbfa95",
+  "name": "Jumbo",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "15626d6f-31b8-4cd1-952c-77b719999f00",
+  "name": "REWE",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "c9e30b90-f174-4449-ae15-7fa37f9ee680",
+  "name": "Publix",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "6d92cf5a-32f2-48af-b414-54646f62b82f",
+  "name": "Publix",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "3f98e4ce-022f-4126-8d51-041f4ee7d479",
+  "name": "Rewe",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "0d13b6be-5d24-4355-8c57-063dbfd024e0",
+  "name": "Supermarché Metro Mont-Royal",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "60d44605-4b09-48b6-ac02-8fa7ed715b05",
+  "name": "Harris Teeter",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "5a638623-6ced-4574-930e-e9ee92aed885",
+  "name": "Tesco",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "0fd0ac3a-c448-461f-9142-31349300562e",
+  "name": "REWE",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "80d6eada-1047-4df6-aa4a-7e2cc0eec998",
+  "name": "Penny Garching",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "2a84f2df-3fda-47a6-8122-88094b5b1365",
+  "name": "REWE",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "5faebe39-3cf5-420c-929e-890cc0833e09",
+  "name": "Franprix",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "d2f182fa-1db1-4e5c-8a7c-25fc6f9933ad",
+  "name": "Monoprix",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "76743a92-4650-43a0-9f21-9959827b5e0a",
+  "name": "Coop",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "ba1cea89-31e0-4b2c-bc4e-b35784b678a7",
+  "name": "Albert Heijn",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "8aa97a6d-e134-4e68-91dd-dc3f377fee6f",
+  "name": "Kaufland",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "f7d85f78-e896-45dd-bdd2-513786d42f85",
+  "name": "ShopRite",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "745867df-d286-4fa7-9171-3419b2271b24",
+  "name": "Edeka Ernst",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "7b68809c-eb80-49ab-8ddf-dd6e4005a571",
+  "name": "Carrefour Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "734c05ae-5db7-4af9-86ab-05b789df49fb",
+  "name": "REWE",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "a59b32f7-f037-499f-9bd6-bffec3be754c",
+  "name": "Netto City",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "bc032c80-1027-4112-9679-edf822577208",
+  "name": "REWE",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "8cf0a585-9cb1-4e87-b859-54ff6d0751d3",
+  "name": "EDEKA",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "42312aa6-5576-48cc-9255-8790048bc4a7",
+  "name": "Coop",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "eb072aa1-cf06-4254-98e4-1fd982ba39a0",
+  "name": "Pick n Pay",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "69dbc7f3-afad-4dc2-aeee-9c2e0ec3e893",
+  "name": "Woolworths Newington",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "ae5e531b-5ab3-4bb8-aecf-f17b6341841c",
+  "name": "Albert Heijn",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "29a527d7-098b-4911-8fcb-dfdd12b0bca2",
+  "name": "EDEKA",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "12d0b8eb-0e0c-4c11-bcb8-f22f7d624e76",
+  "name": "Edeka Pape",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "9b739c3b-30b6-4929-b985-7fc8ce40dba2",
+  "name": "Monoprix",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "4a7721ca-bb70-4942-974d-d9556da4b06d",
+  "name": "EDEKA Häfner",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "2f8ac040-03ae-43af-8f99-8c2ad0933c26",
+  "name": "Franprix",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "98eb5ad2-b8c2-4ea7-8414-512b34613e69",
+  "name": "Publix",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "7e0a74bd-8c58-4d0d-91c8-7d39d371adb8",
+  "name": "InterSpar",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "476479db-8b0f-4c7e-aca0-68a0240cf231",
+  "name": "Carrefour Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "5e9db790-f7c8-4f3a-9604-8ccee6ae59a2",
+  "name": "Lidl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "184c9683-d889-436f-a544-9141ccbec5fd",
+  "name": "Sprouts Farmers Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "fbe4331c-c1b8-4604-8a0d-e1fe322d4901",
+  "name": "REWE CENTER",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "050cae6f-dd14-4b3a-a5a1-777e56e1e562",
+  "name": "People's Food Co-op",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "b7a3a311-3214-4bc7-8313-1259d5df6fe7",
+  "name": "Albert Heijn XL",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "e9452c0b-d814-4fe3-a007-9daa4116b01f",
+  "name": "Carrefour Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "ed4ff3c9-14d2-4d7c-93c9-35a04e2039f8",
+  "name": "Franprix",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "82a79e13-394d-4e17-bea0-77ee88546fa9",
+  "name": "Lidl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "6b7d7c4e-7a75-4055-b9b5-d0f2684512ec",
+  "name": "Safeway",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "d41653f2-fbc6-42b7-affb-2c277c8b7d0d",
+  "name": "REWE City",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "eb994318-7aa6-4b08-91bb-92e41fdfd7c4",
+  "name": "Rewe",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "f7543ba4-488a-493d-b47a-b820b3b23f36",
+  "name": "Coles",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "81b63a0f-9dc1-4454-bef6-641c1674ee29",
+  "name": "Co-op",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "71622bcb-15fe-4a81-aae2-58711c46bce0",
+  "name": "PENNY Bismarckring",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "c01147ce-b27d-4c54-9f75-df95b6d7e2c5",
+  "name": "Kaufland",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "cbc31f4e-d24f-498d-a4b0-e708e7805b54",
+  "name": "Carrefour Market Divonne",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "e37dd55b-a74f-4cb8-a5d0-69bf8e9ca1fd",
+  "name": "Carrefour",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "9d82be7c-b9ef-4fc5-be9b-6d442bab090f",
+  "name": "Kaufland",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "d577cc99-ab40-4ec2-b698-52877ddc6cfd",
+  "name": "Publix",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "6314dd18-823d-4ddd-86a3-6965c01421d1",
+  "name": "Migros",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "cf7f08b0-fd52-4e13-814f-fac8a8883e58",
+  "name": "Coop",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "c9b5c3f4-da33-4529-8ce1-6c42a082acdb",
+  "name": "Aldi",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "24a1022a-5dba-4b7a-8d92-0b88a345970f",
+  "name": "Aldi Süd",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "7427e6a3-ab59-483e-bb1c-f2d04bdb1cf2",
+  "name": "Lidl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "dc6d9797-d171-43a5-8d1e-07e7c867572f",
+  "name": "Aldi",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "888530c9-3d08-4168-b28b-96ee29b8e24f",
+  "name": "Foodtown",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "76faa148-394b-4d35-a7e4-8bc9fef29cb5",
+  "name": "Franprix",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "0197dc17-b6c1-4c33-9a43-fea770c50015",
+  "name": "Walmart Neighborhood Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "9337bc7e-ae2f-4e50-b9e4-7e15589822a3",
+  "name": "Aldi Süd",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "4a2099bf-da26-4673-a886-af5294a88280",
+  "name": "Carrefour City",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "d494b753-e6be-4fe6-9a8d-8363c61447d7",
+  "name": "Franprix",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "196d44f5-7297-402d-afd1-261612e9a74f",
+  "name": "Trader Joe's",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "851053fe-a43b-47b8-8167-423313d6b00d",
+  "name": "Migros",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "d82db890-fa27-4cc7-b2c6-52c171628cb2",
+  "name": "Migros",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "ed148429-032d-4c1b-b617-19cdcda7b9df",
+  "name": "Urban Co-op",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "1a41ef45-b90c-499c-a3d3-9a3419c9a70d",
+  "name": "Publix",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "554fa6cd-02e7-429e-910b-89917166e2a8",
+  "name": "Monoprix",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "b9fff3fc-4174-492e-bd3e-cbd343ca35bb",
+  "name": "REWE",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "da717dff-902a-42d1-b554-77485e551dbc",
+  "name": "Rewe",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "14730655-b302-43ee-84b6-5090efbd2885",
+  "name": "H-E-B",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "42c9ca4f-2c8e-4b9c-bfa5-bc039f3e30cb",
+  "name": "Publix",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "54670d2d-7b2e-489e-8093-be9345662ce3",
+  "name": "Woolworths",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "748bdc75-92ea-4e49-930d-3db3513b7e49",
+  "name": "Stop & Shop",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "5bcac6bc-9980-48fa-8cb2-22b7af082aa7",
+  "name": "ShopRite",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "c7085bae-538f-4b19-9539-c9cd3c8fb76b",
+  "name": "Migros",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "b745584f-6fdf-4749-89a6-f2df7bdf037e",
+  "name": "Edeka",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "554ea457-dbb1-47d8-bac5-2053ae9b03cc",
+  "name": "Coles",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "548d723f-5888-480b-b15e-602c249da3b0",
+  "name": "Auchan Supermarché",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "b2ae21c7-b83b-4537-8351-633ec15fe7cd",
+  "name": "Delhaize",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "c4239dbb-d86e-4189-aae4-7362ced8331e",
+  "name": "REWE To Go",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "04ac7f1b-21fe-441c-82b3-94da9d818418",
+  "name": "SPAR Nobes Avenue",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "3db6dc1c-d9b6-41b0-845d-acb61c43b0df",
+  "name": "Aldi Süd",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "17569cd0-b2f8-43ae-adec-e07f995f44e2",
+  "name": "Franprix",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "8c162785-fb33-4d92-ba2f-bf23b23e53a5",
+  "name": "Trader Joe's",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "80de7ca1-95fa-41e1-95cf-0465315523f7",
+  "name": "REWE",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "ddd8e249-5083-4836-9d65-e719f84c0893",
+  "name": "ShopRite",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "ad7c4931-c05b-4842-b33f-0ae6328eccfb",
+  "name": "Carrefour Express",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "21d95ca1-9e96-4e70-93f3-f29ef463875e",
+  "name": "REWE",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "08cc1e34-6cd1-4627-a1e2-fd6178958a77",
+  "name": "Aldi",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "57b0af0b-e5a7-40c7-894e-041d885a7738",
+  "name": "Trader Joe's",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "2080abfb-2baf-478d-b530-e61dd80f9223",
+  "name": "REWE Geladaris",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "011fdb01-a45a-4cf3-a3dd-3014000164e5",
+  "name": "Trader Joe's",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "9009ec76-c6f9-49e4-9271-ff6dea4b2b0a",
+  "name": "Monoprix",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "4c3547f9-bb29-495c-a9f9-ef9c4dc09d35",
+  "name": "Netto Marken-Discount",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "cd7d40f2-0118-425a-afd2-4424dec542c1",
+  "name": "Giant",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "d663145a-3ceb-4fed-b37c-623ec9ae3060",
+  "name": "Conad",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "e4df27bc-b4b4-415f-aced-5a4e13b257fc",
+  "name": "Whole Foods Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "5d7113b6-b242-43d0-9aad-1cc4f1db25da",
+  "name": "Trader Joe's",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "25102e42-eb63-4ed4-9f24-4747ea25ed83",
+  "name": "Lidl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "aaaac982-ce49-4041-804e-6eb6217ad89f",
+  "name": "Kroger",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "2a56e764-2bb9-43a7-9629-c2ac5d3290a4",
+  "name": "Coles",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "52625845-4903-4e02-9dd8-c506b24052ab",
+  "name": "Publix",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "0c8cdf2a-746c-4c76-b350-9d24c49ac029",
+  "name": "Maxi",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "e8607963-434f-4a1a-a6df-691f0662b395",
+  "name": "CarrefourSA",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "0bae4350-4bf3-43be-9d26-bf01ef01ca3e",
+  "name": "Sprouts Farmers Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "ef29abaa-8f5f-47ad-bca4-b5946d398eda",
+  "name": "Smart & Final Extra!",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "ccb6c572-5cd8-41d0-a12b-44aa2e77e48a",
+  "name": "Carrefour express",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "5584d583-6536-43a2-b163-bd50b039c3d5",
+  "name": "Kwikspar Glencairn",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "d4b3ec11-0f73-44d3-a467-921bfc733e5c",
+  "name": "Spar",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "3aafd1f9-a307-4608-913b-85cb3a1adff4",
+  "name": "REWE City",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "c392cdcf-b108-4e18-9d97-b86b16b0a0ec",
+  "name": "Tesco",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "567f3abf-e85b-4e2a-8421-2a061691ab5e",
+  "name": "Lidl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "86f037a6-89e3-4940-ba08-34d1b53130f3",
+  "name": "Kaufland",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "e1511721-13aa-46a4-85df-997a44203e5f",
+  "name": "Netto Marken-Discount",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "33c5bc0e-1a2c-4e93-b1ac-c74c41241768",
+  "name": "Lidl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "41706430-92df-46fd-9928-927587a07824",
+  "name": "Lidl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "7b19a5a8-5487-470d-8135-b9ccea7da350",
+  "name": "EDEKA",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "e7d5a652-865c-49f5-8e7a-5a6989e5d533",
+  "name": "REWE",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "17467cc4-3fd9-4846-97f6-56b313708431",
+  "name": "Aldi Süd",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "9f325b33-0f91-4fa8-813f-3ac20e700a0e",
+  "name": "Aldi Süd",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "d7227431-dbe5-4a56-9fc9-c84722efbce8",
+  "name": "ALDI Süd",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "71de9a4c-fc37-4085-8bab-49fe05159fdb",
+  "name": "Lidl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "e110947f-4faa-494b-ba49-aa40987826be",
+  "name": "Aldi",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "59436432-bc47-46c6-bebb-39c0041aac16",
+  "name": "Edeka Frischmarkt Weinle",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "829e6ca8-51c8-43d6-87c0-b8d5b0438d83",
+  "name": "Tesco Extra",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "a2479052-d80b-4882-afd1-2d9e325aa136",
+  "name": "Lidl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "1092686d-58c5-41b4-8aa7-18b1f441cd68",
+  "name": "REWE",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "f462bf3d-304f-427e-a334-f1bf2830221d",
+  "name": "Safeway",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "4fd90841-89b8-4fbd-bf4a-f1fbe1d961a6",
+  "name": "Monoprix",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "a267983f-a24c-470d-bb25-90b2f83f262b",
+  "name": "REWE",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "3cf76357-fda8-4fe4-b812-343b2f8b6bec",
+  "name": "Netto Marken-Discount",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "ee67b54f-0ce4-4ffd-8432-38db594c5010",
+  "name": "Waitrose",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "8a18b905-3288-4049-a45b-3a494e3083fa",
+  "name": "Sainsbury's",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "2d5b1faa-72e9-4b1f-91aa-3d8dd7fa755a",
+  "name": "Rewe",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "e1ab0940-8de3-482c-8a72-d23d2ed404d8",
+  "name": "Netto",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "35862c4e-a776-488f-85eb-ec8278d25b1f",
+  "name": "Tesco",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "1e1818c1-7fa5-459a-b9ae-36b37da2e7bd",
+  "name": "REWE",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "629e7425-ed51-4d02-bc6f-754fc0d023c8",
+  "name": "ALDI Süd",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "49df443b-9f02-4b3a-8a1f-2a0a49b7a07b",
+  "name": "Lidl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "e92b7fbf-bb55-45e6-be52-a4ab9c428384",
+  "name": "Walmart Supercenter",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "69f147f1-3658-451b-a2d9-1d9ad9878c73",
+  "name": "Kaufland",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "a9424c99-1f06-4fe7-9003-9043fe5a35c9",
+  "name": "EDEKA Center Niemann",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "e696ae5c-1712-4ccd-8820-9b79c311c09f",
+  "name": "Asda",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "9b0a1263-3c57-4579-ae11-09732050dc33",
+  "name": "Lidl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "e79c89ad-723b-45ef-8a00-75881ef15088",
+  "name": "Giant",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "e1237294-a31f-404f-8859-58f5c58a7c84",
+  "name": "REWE",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "9d58a269-1d82-4c87-af72-363f17c1c228",
+  "name": "REWE",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "51a7ff39-8710-4c67-9464-40e1fc0074f3",
+  "name": "Carrefour Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "593a2ac9-fa0d-49c6-9882-b08feb188cf1",
+  "name": "Aldi",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "eee0cc53-0ab5-4c16-9aeb-16c0cca33242",
+  "name": "Aldi",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "3954c705-a948-4175-bb28-5a3f7144a09a",
+  "name": "Shaw's",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "95c0fd70-25cf-4688-a9ac-a555669ff9f3",
+  "name": "Intermarché Super",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "f39bd3c5-e4b1-4c6c-9788-2b8c1379e28b",
+  "name": "Auchan",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "314a3605-aa74-4c0b-98da-c9f03b385e97",
+  "name": "Aldi",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "cf841e39-f2f1-4a31-8077-40c2f673b1b9",
+  "name": "Edeka",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "b65e8053-a6e3-422c-98a6-8d20f97ff010",
+  "name": "Lidl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "f091f5f4-15e6-43ba-aa4a-8521667f7b88",
+  "name": "Aldi",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "cdd5e2ea-5eb9-4e5f-9cf6-6a61eb6d5ab1",
+  "name": "Sainsbury's",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "82c16f57-e5a2-4f84-9c9b-f2ae47db6a38",
+  "name": "Aldi Süd",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "5ff70128-0a5e-4799-a47c-0fe17d1a8bc6",
+  "name": "Aldi Süd",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "32de5230-16d0-4306-83f9-42daa59c2723",
+  "name": "Carrefour Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "15f27f72-5f24-4a73-881e-2a2acd7e36b6",
+  "name": "Aldi",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "ea6a711e-ac14-4e23-b9f6-12a38c4a712a",
+  "name": "E.Leclerc",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "b9fc1dac-b7ef-4f0d-9be5-75ba50137468",
+  "name": "Auchan",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "59255b31-791a-4da6-9383-2958ff80bd7c",
+  "name": "Stop & Shop",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "9443d585-ef23-43ad-ad54-d92d2e06a2d8",
+  "name": "Aldi Süd",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "cdb5a71b-16f8-4337-877c-d04b1656a080",
+  "name": "Edeka Niemöller",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "2c29b478-6f60-4b1e-a3b2-7bd04594ef0d",
+  "name": "Pavilions",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "f04600d2-0bf0-481c-b297-b64d3f19cb05",
+  "name": "Safeway",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "fd31dcd7-9d64-4af5-924e-0b03b948564c",
+  "name": "Safeway",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "080d2f9f-0647-4be8-9d42-78eb7ae1ce54",
+  "name": "Asda",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "0018e871-029e-4695-96c6-33b3467bc50b",
+  "name": "H-E-B",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "34f8fcfc-a847-4089-b7b6-de54b5d95219",
+  "name": "Jewel-Osco",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "dc629d9f-2384-41d2-a626-6e963ee7f32c",
+  "name": "Carrefour",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "db1c66de-8d77-4177-818e-00b32f5bb82e",
+  "name": "Carrefour",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "b8868f17-9d18-4070-8d8e-ea81403fcbbf",
+  "name": "Loblaws",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "45549d57-62b9-4226-b3f1-78941ed93369",
+  "name": "ShopRite",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "fd56ed6a-fd06-4d9b-bccc-1c6646cfbd1a",
+  "name": "Super U",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "c2ea4da3-3ec3-4d7a-98d2-3f7007a78069",
+  "name": "ShopRite",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "470e537a-2cc0-4a5a-81d4-dd09f21c85f6",
+  "name": "Walmart Supercenter",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "7f8d70ef-7292-46f6-9c25-9a757ddecb46",
+  "name": "Fortinos",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "3842930f-31a9-47cd-9436-a5961966d5b1",
+  "name": "Walmart Supercenter",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "8db770a9-4bbd-4125-90ba-fd36ff829463",
+  "name": "Colruyt",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "0a6406d7-3ec9-4806-9f18-ed12521fd281",
+  "name": "Tesco",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "9d6332de-e69c-45da-96e5-a6ec7d620ab5",
+  "name": "Tesco Express",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "f2178638-2b30-4fee-97fe-accced85e26f",
+  "name": "Netto",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "f62fbadc-0ff4-40bd-a73a-6dad10d7c59c",
+  "name": "Lidl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "b0ce582c-de8e-4b2b-8af3-ef2c611779e9",
+  "name": "Aldi Süd",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "05a44b90-d8db-4dd5-ba5f-164816ec13fa",
+  "name": "Waitrose",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "38ab0b03-ed32-401e-9b6e-cff68bef990d",
+  "name": "Food Lion",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "d77efdc3-2671-4ca4-9eed-9abdbafd5eca",
+  "name": "Morrisons",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "24660e93-4cc7-41d1-84db-256da6b253d1",
+  "name": "Waitrose",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "f3329521-4e9b-4376-bc5c-d652356024f7",
+  "name": "Metro",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "7ada31ac-e8d4-4aa4-b6bf-0501aceb08bf",
+  "name": "Centre Commercial E. Leclerc",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "324a36af-525f-4b6a-8e17-5067eb222407",
+  "name": "Edeka Mummert",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "cbf7a1af-1458-47e2-a41b-695a50d642ad",
+  "name": "Metro",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "8bbd6a01-9b00-43d1-8e2c-65eca6a61d4c",
+  "name": "Walmart Supercenter",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "3a7613df-3725-43e2-b5fe-9f0f48f0d670",
+  "name": "Key Food",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "a9613ebe-a3e5-40ba-9d07-00afc9fff316",
+  "name": "Lidl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "ac838cf4-47c3-40ec-900f-794b9f552582",
+  "name": "Edeka",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "1a06c524-8cac-47a1-a484-fac96ccbabdb",
+  "name": "Carrefour",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "90ef6322-3521-479a-8e0c-241cb8f4ed51",
+  "name": "Trader Joe's",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "97aa428d-e981-467d-ac13-59e45a7ed42c",
+  "name": "Netto Marken-Discount",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "1536fb0a-6615-4c97-95f9-16293cd0a7d6",
+  "name": "Aldi Süd",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "f5583041-a0ab-45bd-af4b-c39a43e701d7",
+  "name": "Netto Marken-Discount",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "7f1e12bb-5700-4d74-9ea1-319819923ea6",
+  "name": "Metro",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "b4c594ec-8fad-4115-970c-dca7d16e2d2b",
+  "name": "Lidl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "b3917dd2-c038-4a84-9cf6-0ad6691f07f0",
+  "name": "Walmart Supercenter",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "44397853-7d85-4714-815f-2d9c028af4e7",
+  "name": "Publix",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "c0da5f7b-27f2-4bd5-8ce5-6cdc740cd594",
+  "name": "Whole Foods Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "868837ae-47c9-48e4-bbe9-7f5523dd9110",
+  "name": "Walmart Supercenter",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "f246d00d-3654-44b5-b796-b54563bf7aff",
+  "name": "Auchan",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "55972931-bdc5-4494-b257-39dd4d5f94f5",
+  "name": "Sainsbury's",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "3e858f46-3e85-446e-a762-c73a03eb6dfc",
+  "name": "Sainsbury's Local",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "b547639d-0b79-41e9-96e2-54a91e870983",
+  "name": "Kroger",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "683c998f-90fa-488f-8539-8ebea6cc9b7c",
+  "name": "Walmart Supercenter",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "e23e6ad6-5f96-480d-9ea5-f7c9dcf50607",
+  "name": "Aldi",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "e68ec75d-1476-49a7-8265-d76b3788b4e9",
+  "name": "Spar",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "e4b23a06-9679-4899-94e3-7966f361458d",
+  "name": "Aldi",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "090397c0-77f3-4d99-8952-a9fb5d3b0714",
+  "name": "ShopRite",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "441b1cc3-1c32-4839-8b42-42f4e9c548ba",
+  "name": "ALDI",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "c055ab5b-625d-47a7-a67e-ab226dffda9f",
+  "name": "Whole Foods Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "4753a1a3-a989-4317-9a55-cd6c2d6fe054",
+  "name": "Woolworths",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "af17feef-f100-4725-889f-142289acfa53",
+  "name": "Intermarché Supermarché",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "1bbecfc8-8535-4a10-a32b-9ac64162fca7",
+  "name": "Ralphs",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "71bd3735-d208-441a-90c9-42df40bb7f67",
+  "name": "Ralphs",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "8ffc8c02-b0d0-4253-bf46-ba925b1e3a73",
+  "name": "Lidl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "a56b592a-c17a-4573-a3a5-0f5f9d4184e3",
+  "name": "Tesco Extra",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "5bd704b5-e3c3-4f32-982b-cbfc768e5f2f",
+  "name": "Woolworths Metro",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "3eee264f-50c5-4315-90b4-ac2f658db1c5",
+  "name": "E. Leclerc",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "a339e9bb-7a49-4733-9bd9-6e04093e0491",
+  "name": "Walmart Supercenter",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "f45e67f2-c181-4b52-90b1-e16aed3e97d4",
+  "name": "Tesco",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "0bb1c675-f5cf-4f2f-87a3-dd4f9adfcd94",
+  "name": "Circle K",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "14dda377-ec82-4edb-9c78-b96247b649af",
+  "name": "Walmart Supercenter",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "67e3094a-a02a-4051-86d5-8b0cb4b4bb6b",
+  "name": "Kroger",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "154ca18b-bb73-46a4-860c-cbed8c975d59",
+  "name": "Big Y",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "8eb1a774-be4a-433a-b32f-2bd7f6348df6",
+  "name": "REWE",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "55ef4c95-f53f-4da5-89aa-cec9961b69cd",
+  "name": "REWE",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "14cedcb8-77c7-4a16-a302-79ec1feab19b",
+  "name": "Whole Foods Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "dd8e066b-a5da-4034-91fa-00d86ed0669c",
+  "name": "Holiday Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "bce5cf6e-11a5-45ab-82aa-ec20f934ee76",
+  "name": "Sobeys",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "7fc0b201-9b1d-4399-8eb8-97185e0be0a5",
+  "name": "Big Y",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "0d70de59-23a4-48c5-8b35-6908cfadefb7",
+  "name": "Kroger",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "e723b283-f7e9-4a94-8ac2-6848c908937c",
+  "name": "ALDI",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "2775b51f-6064-47d0-8123-42576861ea7c",
+  "name": "Acme",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "2db7623d-d7e8-47ba-a5b8-89a77df29525",
+  "name": "EDEKA Griese",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "577f388c-7442-48f4-9c5f-acecbd938683",
+  "name": "Monoprix",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "ff33ce89-e6ed-4665-90c6-02a814fb154a",
+  "name": "Super U",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "ad2fbe04-fc29-4f79-b68f-7455fd45fe4f",
+  "name": "Ritchies IGA",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "607665c3-5332-4ba8-bce0-3158f09c1b4e",
+  "name": "Price Chopper",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "bbf24137-e74a-4199-a515-b49216012598",
+  "name": "H-E-B",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "ce65db34-774a-40e3-a57e-e379a8c1d3cb",
+  "name": "Waitrose",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "546e3725-f5dc-499c-8710-77cce239d445",
+  "name": "Lidl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "075bcfc1-86e3-42c8-b15f-1f1d0e6155dd",
+  "name": "ShopRite",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "e9a740df-dcb1-49a7-8a80-6603899e2609",
+  "name": "EDEKA",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "de63a86c-5f13-4d97-9345-cbed6bad17aa",
+  "name": "Centre Commercial E.Leclerc",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "e5a48d1e-c4a3-4558-bcc0-3f646b7126a0",
+  "name": "Lidl",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "4ebb6f13-4d58-4fd9-9298-21bef098be21",
+  "name": "Carrefour Express",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "bd65342b-0e9e-4d72-afd5-9ba0e232cf7d",
+  "name": "7-Eleven",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "8ec3dbdc-baad-43d8-91f8-b892130a054c",
+  "name": "ShopRite",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "3a5f0f09-9423-4d62-9934-602c52e6906d",
+  "name": "Big Y",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "217dfb29-984e-4458-8b02-d9cd989fecf4",
+  "name": "Whole Foods Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "888388ab-8761-4738-9b49-5cd831e76622",
+  "name": "REWE Blankenagel",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "284ee3e0-72c6-4e81-932f-cc527eff215c",
+  "name": "Woolworths",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "21503cc1-5933-4732-a8c7-d650f074ce72",
+  "name": "Publix",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "89257637-84fc-4f5d-9321-86552decb6f9",
+  "name": "Milam's Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "038f0ff3-4f4a-4caa-a3a1-0211c10c5c8d",
+  "name": "Sena bode",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "95316df4-7ee6-4c5b-a3f5-85a4f2bb1fb6",
+  "name": "Top Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "0e25bcfe-3a65-4582-a759-1402ff18b5ff",
+  "name": "Uncle Edik's Pickles",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "7226529d-5aba-4469-b739-08a0d5845fe8",
+  "name": "COOK 2GO",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "e4a1503c-923d-4675-b576-35fcdb681325",
+  "name": "Ketal",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "efafc1ef-35cc-4f9f-ac65-55fd214124e1",
+  "name": "HYPERMARKET HALO GROUP",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "2e92d3f2-cef1-4970-b8df-b1fb94515d88",
+  "name": "Grandiet",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "b61aaf4f-d485-4588-a704-d8a36e1ac20d",
+  "name": "Çağlayan Mini Market",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "9f1d3fc7-61f6-4729-897b-6ca43ccc9394",
+  "name": "Berry Goods Supermarket",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "b8c7a650-1d34-490f-b21a-b65c94f52600",
+  "name": "Snaxit",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "d617e371-2c9f-469b-a9ed-f756d83946f8",
+  "name": "Asya Süpermarket",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "4520bb9c-16a7-4299-bc1b-bff06fd1b09b",
+  "name": "Market 32",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "ef802110-5f63-4f97-81e5-478ad43bf6a2",
+  "name": "Fresh Approach",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ },
+ {
+  "id": "eaf3e218-71b0-436c-bd08-d7af508b9fbc",
+  "name": "Mamma's International Food Store",
+  "verdict": "not_kosher",
+  "hechsher": null,
+  "food_types": null,
+  "evidence": [],
+  "notes": "Supermarket 'kosher section' from OSM only, no sign of supervised meat/dairy; hidden (Yidy 2026-12-03)"
+ }
+]

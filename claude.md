@@ -191,6 +191,10 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   OSM 'fully kosher' review 2026-12-03 (399 places no agency confirmed; data/osm-review/2026-12-03-kosher-*.json):
   100 confirmed kosher with evidence (researched source, amber box), 64 hidden (mis-tags/closed), 234 unknown = unchanged.
   Review rule: a verdict resting only on the OSM tag or a name match is 'unknown', not kosher.
+  Supermarket kosher sections (Yidy 2026-12-03): shown only from agency lists (supervised meat/dairy/fish counters:
+  MK IGA counters, Ralphs Kosher Experience, cRc Jewel/Mariano's...). OSM-only sections: 333 hidden, and
+  import-osm-places.py no longer imports diet:kosher=yes shops unless the name says kosher. Israeli chains that are
+  kosher chain-wide (Shufersal, Victory, Yochananof...) shown as kosher shops; Tel Aviv left for later.
   Sources used 2026-12-03: Budapest = Chabad Hungary directory (chabadhungary.com/en/food/<id>/, names the supervisor);
   Vienna = IKG Wien Drink & Dine map (place list with lat/lng in the page's `:initial-places`, no supervisor per
   place: hechsher "IKG Wien list") + kosherwien.com (Komitee Kosher Wien); Krakow = kosherkrakow.com only
