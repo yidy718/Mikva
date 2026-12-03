@@ -106,20 +106,53 @@ def withdrawn_mk():
     return names
 
 
+# ---------- KSR (Montreal, Grand Rabbinat du Québec) ----------
+KSR_LIST = "https://www.ksrkosher.com/restaurants.html?lng=en"
+
+
+def fetch_ksr(cache):
+    """ksrkosher.com: one page, one <article> per business (no coordinates: geocoded later)."""
+    page = http(KSR_LIST).decode(errors="replace")
+    (cache / "list.html").write_text(page)
+    out = []
+    for a in page.split("<article")[1:]:
+        a = a.split("</article>")[0]
+        name = re.search(r"<h3[^>]*>(.*?)</h3>", a, re.S)
+        if not name: continue
+        cat = re.search(r'<p class="[^"]*text-red-dark[^"]*">(.*?)</p>', a, re.S)
+        addr = re.search(r'maps/search/[^>]*>.*?<span[^>]*>(.*?)</span>', a, re.S)
+        tel = re.search(r'href="tel:[^"]*"[^>]*>.*?<span[^>]*>(.*?)</span>', a, re.S)
+        site = next((u for u in re.findall(r'href="(https?://[^"]+)"', a)
+                     if not re.search(r"google\.com/maps|instagram|facebook", u)), None)
+        logo = re.search(r"/api/logos/(\d+)", a)
+        clean = lambda m: html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip() if m else ""
+        out.append({
+            "agency_id": logo.group(1) if logo else norm_name(clean(name)), "url": KSR_LIST,
+            "name": clean(name).title() if clean(name).isupper() else clean(name),  # "BENNY & FILS" -> "Benny & Fils"
+            "address": clean(addr), "phone": clean(tel), "website": html.unescape(site) if site else None,
+            "lat": None, "lon": None, "business_type": clean(cat), "kashrus_type": "", "certificate": None,
+        })
+    print(f"  ksr: {len(out)} listed businesses", flush=True)
+    return out
+
+
 AGENCIES = {
     # hechsher_name: name in the hechshers table. area: lat/lon box the agency covers (for "no longer listed").
     "mk": {"fetch": fetch_mk, "withdrawn": withdrawn_mk, "label": "MK (Montreal Kosher)", "hechsher_name": "Montreal Kosher (Va'ad Ha'ir)",
            "area": (45.30, 45.80, -74.10, -73.35), "geocode_hint": "Montreal, Quebec, Canada"},
+    "ksr": {"fetch": fetch_ksr, "label": "KSR (Grand Rabbinat du Québec)",
+            "hechsher_name": "Kashrut Supervision du Rabbinat (Grand Rabbinat du Québec)",
+            "area": (44.95, 46.10, -74.60, -71.40), "geocode_hint": "Quebec, Canada"},  # Montreal + Sherbrooke/Magog
 }
 
 # ---------- mapping ----------
 # by business type: not a place a traveler walks into to eat or shop
-SKIP = re.compile(r"hospital|nursing|rehab|\bhomes?\b|shul|synagogue|party planner|reception hall|hotel|venue|school|camp|residence", re.I)
+SKIP = re.compile(r"hospital|nursing|rehab|\bhomes?\b|shul|synagogue|party planner|reception hall|hotel|venue|school|camp|residence|manufacturer|passover|cafeteria", re.I)
 KINDS = [  # first hit wins for the main kind; all hits are kept
-    (r"pizz", "pizza"), (r"restaurant|resto|bistro|grill|sushi bar|steakhouse|dining", "restaurant"),
-    (r"take ?-?out|takeaway|ready.?made|sushi|fast food|chicken|shawarma|burger", "takeout"),
+    (r"pizz", "pizza"), (r"restaurant|resto|bistro|grill|sushi bar|steakhouse|dining|cuisine", "restaurant"),
+    (r"take ?-?out|takeaway|ready.?made|sushi|fast.?food|chicken|shawarma|burger|salad", "takeout"),
     (r"cafe|café|coffee|ice cream|gelato|frozen yogurt", "cafe"), (r"\bdeli\b", "deli"),
-    (r"bak|boulang|p[aâ]tiss|cake|chocolat|cand|sweets|confectio|gift", "bakery"),
+    (r"bak|boulang|p[aâ]tiss|cake|chocolat|cand|sweets|confectio|gift|bagel", "bakery"),
     (r"butcher|boucher|meat market", "butcher"),
     (r"cater|traiteur|reception|hall|banquet|event", "caterer"),
     (r"grocer|[ée]picerie|supermarket|fish (store|market|counter)|poisson|counter", "grocery"),
