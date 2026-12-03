@@ -1,0 +1,1220 @@
+[
+ {
+  "id": "1228c240-e5ee-4a64-a1b3-be9c910d4747",
+  "name": "Lower Merion Community Mikvah",
+  "verdict": "separate_hours",
+  "evidence": [
+   {
+    "url": "https://lmcmikvah.org",
+    "says": "Page titled 'Women - Lower Merion Community Mikveh', 111 Union Avenue, Bala Cynwyd: 'The mikvah will be open from 7:30PM - 9:30PM every weeknight.' Site has a separate Men's Mikvah page.",
+    "date": null
+   },
+   {
+    "url": "https://lmcmikvah.org/mens-mikvah/",
+    "says": "Men's mikvah at 111 Union Avenue (entrance on right side of building, closest to Bryn Mawr Ave): Sun-Thu 4:30-10 AM, Fri 4:30 AM until 1 hour before candle lighting, Shabbat 4:30-10 AM.",
+    "date": null
+   }
+  ],
+  "website": "https://lmcmikvah.org",
+  "phone": "+1 484-808-5626",
+  "notes": "Same address, women evenings by appointment, men mornings with their own entrance. Two mikvaos, 10 prep rooms."
+ },
+ {
+  "id": "79957e61-1b28-4437-b045-cc97b9469a96",
+  "name": "Mikveh Nachman v’Raizel",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://www.jewishrhody.com/stories/rhode-island-mikveh-dedication-ceremony,2458",
+    "says": "Dedication of the new Mikveh Nachman v'Raizel; 'has special relevance for the community's women'; entrance behind the JCC walls; contact MLARI (Mikveh Ladies Association of Rhode Island).",
+    "date": "2014-09-11"
+   },
+   {
+    "url": "https://mikvah.org/mikvaos/245/ri/providence/rhode-island-community-mikveh",
+    "says": "Mikvah.org (women's mikvah directory): Rhode Island Community Mikveh, 401 Elmgrove Avenue (Sessions Street, behind the Bonnie & Donald Dwares JCC), 'By Appointment Only, 48 Hours Prior', contact Lynn Jakubowicz.",
+    "date": null
+   }
+  ],
+  "website": "https://www.providencemikveh.org",
+  "phone": "+1 401-621-9119",
+  "notes": "Mikvah.org gives the address as 401 Elmgrove Ave with entrance from Sessions St behind the JCC; OSM's 140 Sessions St is the same spot. Run by the Mikveh Ladies Association of RI. Alt phone 646-209-7366."
+ },
+ {
+  "id": "4b70de40-123c-4a61-b8ea-978b1064bb4a",
+  "name": "Irving & Elizabeth Weiss Mikvah Building",
+  "verdict": "unknown",
+  "evidence": [],
+  "website": null,
+  "phone": null,
+  "notes": "This is Mikvah Israel, Oak Park (10 Mile Rd Jewish campus, next to Young Israel of Oak Park). Search snippets of old Detroit Jewish News pages (1997-2004) say a new women's mikvah (opened 2001, Mikvah Israel + Women's Orthodox League) was built and the older building was to be kept mostly for men/keilim. Listings use both 15116 and 15150 W 10 Mile, so it is unclear which building is the Weiss building. The archive (bentley.umich.edu) and yiop.org would not load. Old phones: 248-967-5402 / 248-967-0289."
+ },
+ {
+  "id": "ee3a33e8-127d-44bd-9074-a0a4e471b7fe",
+  "name": "Mikveh Maim Haim",
+  "verdict": "unknown",
+  "evidence": [],
+  "website": null,
+  "phone": null,
+  "notes": "Not in the ministry's Beit Shemesh list (15 women's mikvaot) or Kipa's list; no source found for a mikvah at Nahal Luz 16 (Ramat Beit Shemesh Aleph). Possibly a private/kehilla mikvah."
+ },
+ {
+  "id": "6bfadbeb-02ce-4f9a-a202-16580f20033d",
+  "name": "House of Jacob Mikveh Israel",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://www.chabadalberta.org/2437160",
+    "says": "Calgary Community Women's Mikvah, 1613 92nd Avenue SW, in the basement of Congregation House of Jacob Mikveh Israel; women by appointment only; 'Currently there is no men's mikvah available.' Booking: Mrs. Adina Shimonov (403) 890-8770.",
+    "date": null
+   }
+  ],
+  "website": "https://jewishcalgary.org/mikvah",
+  "phone": "+1 403-890-8770",
+  "notes": "The OSM object is the synagogue building; the mikvah is in its basement. Synagogue office: (403) 259-3230, hojmi.org. Managed by Calgary Jewish Federation."
+ },
+ {
+  "id": "f5345d84-0239-40a5-93f6-8ec2fec011f2",
+  "name": "Pittsburgh Mikvah",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://mikvah.org/mikvaos/242/pa/pittsburgh/pittsburgh-jewish-womens-league",
+    "says": "Pittsburgh Jewish Women's League, 1722 Denniston Street (Forbes and Denniston), 'By Appointment Only', contact Mrs. Leah Milch, website pittsburghmikvah.org.",
+    "date": null
+   },
+   {
+    "url": "https://issuu.com/pittchron/docs/lr_pjc_061821",
+    "says": "Search snippet (Pittsburgh Jewish Chronicle): 'the Jewish Women's League of Pittsburgh, which oversees the women's mikvah on Denniston Street.'",
+    "date": "2021-06-18"
+   }
+  ],
+  "website": "https://www.pittsburghmikvah.org",
+  "phone": "+1 412-422-7110",
+  "notes": "New building dedicated 2016 (Rauh Jewish Archives snippet). Alt phone 412-400-4497."
+ },
+ {
+  "id": "250091d5-abb3-4d9b-86e5-8878e7f02f3d",
+  "name": "Mikvah, Ariel",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://data.gov.il/dataset/mikve",
+    "says": "Religious Services Ministry open dataset 'מקוואות טהרה' (CSV): row 'מקווה שומרון | אריאל | השומרון 1 | 03-5336312 | mikveForWomen=כן | mikveForMen=לא'",
+    "date": "2026-12-03 (resource last modified)"
+   },
+   {
+    "url": "https://www.kipa.co.il/מקוואות/אריאל/",
+    "says": "Kipa mikvaot-by-city list: 'השומרון, השומרון 1, אריאל — נשים'",
+    "date": null
+   }
+  ],
+  "website": null,
+  "phone": "03-5336312",
+  "notes": "Phone as given in ministry list."
+ },
+ {
+  "id": "ed6bee41-c193-4b33-8acc-de7a49c118e5",
+  "name": "Mikvah, Ashkelon",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://data.gov.il/dataset/mikve",
+    "says": "Religious Services Ministry open dataset 'מקוואות טהרה' (CSV): row 'מעיין תמר | אשקלון | בלפור 4 | 053-6722257 | women=כן | men=לא'",
+    "date": "2026-12-03 (resource last modified)"
+   }
+  ],
+  "website": null,
+  "phone": "053-6722257",
+  "notes": "Name matches (מעיין תמר). Ministry gives the address as Balfour 4 (Barnea), OSM/our record says Avraham Blasbalg 2 - nearby in the same neighborhood; check address."
+ },
+ {
+  "id": "c72c821a-fccf-4b82-9e13-9d4be7355b50",
+  "name": "Mikvah of Rockland County",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://mikvah.org/mikvaos/198/ny/monsey/mikvah-of-rockland-county",
+    "says": "Mikvah.org (women's directory): 236 Viola Road (West Maple Avenue), Monsey; 'Open Daily, Appointment Suggested. Different Location Branches For Shabbos Yom Tov Appointment Needed.'",
+    "date": null
+   }
+  ],
+  "website": null,
+  "phone": "+1 845-371-0211",
+  "notes": "Evidence is only the mikvah.org listing, which gives no men's info. Same org runs a branch at 720 Union Rd, Spring Valley."
+ },
+ {
+  "id": "c8ce5076-1914-445d-ac4f-3994f03447f4",
+  "name": "Stamford Hill & District Mikvah",
+  "verdict": "unknown",
+  "evidence": [
+   {
+    "url": "https://www.chabad.org.uk/templates/articlecco_cdo/aid/2971694/jewish/Mikvah-List.htm",
+    "says": "Lists 'Stamford Hill Mikvah, Margaret Road, Stamford Hill, London N16 6BX, Mikvah Tel. 020 8806 3880'. The list doesn't say who it is for.",
+    "date": null
+   }
+  ],
+  "website": null,
+  "phone": "+44 20 8806 3880",
+  "notes": "Address looks wrong: directories give 25 Margaret Road, N16 6UX (TotallyJewishTravel snippet). JewishGen snippets list 26 Lampard Grove as the Stamford Hill Beth Hamedrash (a shul), not a mikvah. Probably a women's mikvah, but no source says so."
+ },
+ {
+  "id": "6ad7723d-6657-49bb-8d96-2226b39bc162",
+  "name": "Mikvah, Beit Shemesh",
+  "verdict": "unknown",
+  "evidence": [],
+  "website": null,
+  "phone": null,
+  "notes": "'מקווה אמשינאוו' at Rav Papa 3: not in ministry or Kipa lists; no source found. Attached to a chassidic (Amshinov) community, so it may be a men's mikvah, but unverified."
+ },
+ {
+  "id": "a2940582-aae2-400f-967e-88da99e0f63b",
+  "name": "Montefiore Mikvah",
+  "verdict": "unknown",
+  "evidence": [],
+  "website": null,
+  "phone": null,
+  "notes": "No source found for a mikvah in Lowell. Mikvah.org's Massachusetts directory has no Lowell entry. Montefiore Synagogue (Orthodox) was at 460 Westford St, not Princeton Blvd; an isjm.org snippet reports it closed in 2020. The only Princeton Blvd shul found is Temple Beth El at 105 Princeton Blvd (Conservative). Likely defunct or misplaced; could be 'closed', but there is no direct evidence."
+ },
+ {
+  "id": "6d705873-9eff-4fd4-bef0-9dc1d113f070",
+  "name": "Mikvah, Hayim Weizmann",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://data.gov.il/dataset/mikve",
+    "says": "Religious Services Ministry open dataset 'מקוואות טהרה' (CSV): row 'דולב | בית שמש | נחל דולב 30 | 02-9925213 | women=כן | men=לא'",
+    "date": "2026-12-03 (resource last modified)"
+   },
+   {
+    "url": "https://www.kipa.co.il/מקוואות/בית-שמש/",
+    "says": "Kipa mikvaot-by-city list: 'נחל דולב, נחל דולב 30, בית שמש — נשים כלים'",
+    "date": null
+   }
+  ],
+  "website": null,
+  "phone": "02-9925213",
+  "notes": "name_en 'Hayim Weizmann' looks wrong; the mikvah is Mikveh Dolev, Nahal Dolev 30, Beit Shemesh."
+ },
+ {
+  "id": "9d8b1395-fc7c-424e-b7a0-468b0f69410a",
+  "name": "Mikvah",
+  "verdict": "historic",
+  "evidence": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:IHM_מקווה.jpeg",
+    "says": "Photo for this OSM node, description 'מקווה טהרה חצוב בסלע' (rock-hewn ritual bath), category Hirbat Atri, coords 31.649680, 34.971882",
+    "date": "2020-06-18"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Horvat_%27Ethri",
+    "says": "Horvat 'Ethri (31°38′58″N 34°58′19″E): archaeological site, restored Second Temple-period Jewish village with mikvehs; a mass grave from the Bar Kokhba revolt found in one of the ritual baths",
+    "date": null
+   }
+  ],
+  "website": null,
+  "phone": null,
+  "notes": "Ancient rock-cut mikveh at the archaeological site Horvat 'Ethri (Adullam area, Mateh Yehuda). Not a working mikvah."
+ },
+ {
+  "id": "432b2295-58a0-4032-93b2-093577211780",
+  "name": "Chicago Mikvah Association",
+  "verdict": "separate_hours",
+  "evidence": [
+   {
+    "url": "https://www.juf.org/guide-category/mikva-ot/",
+    "says": "JUF guide: Touhy Mikvah, 3110 W. Touhy Ave. (Joseph & Rose Robinson Memorial Building), for women and men; contact Yitzchok Bider, ybider@agudathisrael-il.org.",
+    "date": null
+   },
+   {
+    "url": "https://mikvah.org/mikvaos/99/il/chicago/chicago-mikvah-association",
+    "says": "Search snippet: open daily, by appointment on Shabbos/Yom Tov; handicapped accessible with lift and bars.",
+    "date": null
+   }
+  ],
+  "website": null,
+  "phone": null,
+  "notes": "Same building has men's and women's mikvaos. JUF prints phone (777) 274-7133, which is an invalid area code, so it was not used."
+ },
+ {
+  "id": "9ed39fc0-1ac9-414e-be10-ede8d5984e32",
+  "name": "Bains rituels juifs ou Mikve",
+  "verdict": "historic",
+  "evidence": [
+   {
+    "url": "https://www.grandsudinsolite.fr/2287--.html",
+    "says": "Ritual baths documented since 1752, in an old private house at 32 place de la République (faubourg Saint-Esprit), Bayonne; registered as a Monument historique (2014); the town wants to open it to the public eventually.",
+    "date": null
+   },
+   {
+    "url": "https://monumentum.fr/monument-historique/pa64000086/bayonne-bains-rituels-juifs-ou-mikve",
+    "says": "Search snippet: Mérimée PA64000086 'Bains rituels juifs ou Mikvé', 32 place de la République 64100 Bayonne, commune-owned, arrêté du 7 janvier 2022.",
+    "date": null
+   }
+  ],
+  "website": null,
+  "phone": null,
+  "notes": "Heritage monument, visited on guided 'Histoire et Patrimoine Juif' tours. Not a working mikvah."
+ },
+ {
+  "id": "51e24f8e-1d8f-46de-96e5-142b0e60c594",
+  "name": "Mikvah, Ariel",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://www.kipa.co.il/מקוואות/אריאל/",
+    "says": "Kipa mikvaot-by-city list: 'בית לחם, בית לחם 33, אריאל — נשים'",
+    "date": null
+   }
+  ],
+  "website": null,
+  "phone": null,
+  "notes": "Mikveh of Rova B. Not in the ministry CSV (which lists only one Ariel mikvah)."
+ },
+ {
+  "id": "6c4e1974-5b83-490f-bc1f-92c091e6f28d",
+  "name": "Glenbrook Mikvah",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://www.juf.org/guide/glenbrook-mikvah/",
+    "says": "'Women's mikvah open by appointment only.' 'Keilim mikvah open daily.' 3465 Techny Rd, Northbrook. No men's use mentioned.",
+    "date": null
+   }
+  ],
+  "website": "http://www.glenbrookmikvah.org",
+  "phone": "+1 847-278-2939",
+  "notes": "Also has a keilim (dish) mikvah. Open since May 2017, run by women volunteers."
+ },
+ {
+  "id": "b22d1b49-7f7f-4235-b525-305b5b88e64a",
+  "name": "Mikvah Association of Worcester",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://mikvah.org/mikvah116/worcester_mikvah",
+    "says": "Mikvah.org (women's directory): Worcester Mikvah, 4 Huntley Street (between Midland St. & Pleasant St.); 'By Appointment Only 24 Hours Notice Please'; contact Chanie Fogelman; website centralmasschabad.com.",
+    "date": null
+   }
+  ],
+  "website": "https://centralmasschabad.com",
+  "phone": "+1 508-756-6483",
+  "notes": "Evidence is only the mikvah.org listing. Chabad-run. Alt phone 508-579-1852."
+ },
+ {
+  "id": "801d8883-98be-4de0-9ff2-3efbbe3cb900",
+  "name": "Mikvah, Giv'at Shmuel",
+  "verdict": "separate_hours",
+  "evidence": [
+   {
+    "url": "https://data.gov.il/dataset/mikve",
+    "says": "Religious Services Ministry open dataset 'מקוואות טהרה' (CSV): row 'הולצברג | גבעת שמואל | הולצברג 5 | 050-4711338 | women=כן | men=כן'",
+    "date": "2026-12-03 (resource last modified)"
+   }
+  ],
+  "website": null,
+  "phone": "050-4711338",
+  "notes": "Ministry lists it as serving both women and men (no detail on hours). Ministry address Holtzberg 5 vs OSM 4. Phone is the shared Giv'at Shmuel council number used for all 3 of its mikvaot."
+ },
+ {
+  "id": "bc3643fb-e8cf-4fa9-ab12-3d06cb60a7fe",
+  "name": "Chabad Mikvah Tahara",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://chabadisraelsi.com/mikvahtahara",
+    "says": "Listed 'For Women': 'a beautiful community mikvah for women available by appointment', 44 Brunswick Street (corner Richmond Hill Rd, Heartland Village); entrance on Richmond Hill Road.",
+    "date": null
+   },
+   {
+    "url": "https://collive.com/festive-dedication-for-new-staten-island-mikvah/",
+    "says": "New women's mikvah in Heartland Village under Chabad Israel Center dedicated (4 Tammuz).",
+    "date": "2019-07-14"
+   }
+  ],
+  "website": "https://chabadisraelsi.com/mikvahtahara",
+  "phone": null,
+  "notes": "Email Mikvah@chabadisraelsi.com. Mikvah.org also lists 718-877-7700."
+ },
+ {
+  "id": "e9fc8bf9-20dd-4731-bb2d-6f44c67e6014",
+  "name": "Congregation Mikveh Israel",
+  "verdict": "unknown",
+  "evidence": [
+   {
+    "url": "https://www.mikvehisrael.org/history",
+    "says": "The congregation's history mentions a mikvah only historically: the 1782 first building lot had space approved for 'a school and a mikvah', and a 'Petition to build a mikvah (1784)'. No current mikvah is mentioned.",
+    "date": null
+   }
+  ],
+  "website": "https://www.mikvehisrael.org/",
+  "phone": null,
+  "notes": "NOT a mikvah: this is the historic Sephardic synagogue (name = 'Hope of Israel'), and the OSM object is the shul building. No sign of a working mikvah there. Recommend removing or hiding it."
+ },
+ {
+  "id": "87649069-42b6-47e7-a980-cd6179395658",
+  "name": "Mikvah, El'ad",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://www.kipa.co.il/מקוואות/אלעד/",
+    "says": "Kipa mikvaot-by-city list: 'ניסים גאון, ניסים גאון 39, אלעד — נשים כלים'; no men's mikvaot listed for Elad",
+    "date": null
+   }
+  ],
+  "website": null,
+  "phone": null,
+  "notes": "Kipa gives Nissim Gaon 39, OSM 45 (same street, ~60 m). Elad not in the ministry CSV."
+ },
+ {
+  "id": "25e0d833-4fba-417d-a098-0c51421619e8",
+  "name": "Ritual Bath",
+  "verdict": "unknown",
+  "evidence": [],
+  "website": null,
+  "phone": null,
+  "notes": "Location is the Oz Zion outpost (Mateh Binyamin, near Kochav Yaakov/Highway 60); OSM node has no other tags. No source found. Wikipedia says this outpost was evacuated/demolished many times, so it may not be working; could also be an ancient bath."
+ },
+ {
+  "id": "41afc46b-a18b-49bc-a99b-0701ac3b192e",
+  "name": "Rachel's Well Portland Mikvah",
+  "verdict": "separate_hours",
+  "evidence": [
+   {
+    "url": "https://www.jewishportland.org/ourcommunity/rachels-well-portland-mikvah",
+    "says": "'Anyone who identifies as Jewish is welcome to experience Rachel's Well Community Mikvah'; by appointment only; contact 971-220-5580.",
+    "date": null
+   },
+   {
+    "url": "https://www.jewishportland.org/highholidays/erev-rosh-hashana-mens-mikvah-immersion",
+    "says": "Search snippet: men's drop-in mikvah immersions before the holidays (e.g. Erev Yom Kippur Men's Drop In); the mikvah also hosts monthly immersions for Orthodox women.",
+    "date": null
+   }
+  ],
+  "website": "https://jewishportland.org/ourcommunity/rachels-well-portland-mikvah",
+  "phone": "+1 971-220-5580",
+  "notes": "Federation-owned community mikvah (Oregon Board of Rabbis), used by women and men at different times, plus conversions. A separate women-only Mikvah Shoshana is across the road at 6612 SW Capitol Hwy."
+ },
+ {
+  "id": "e5490527-717a-466d-8d3d-4a5ed3dc11ca",
+  "name": "Mikvah",
+  "verdict": "historic",
+  "evidence": [
+   {
+    "url": "https://www.tiuli.com/points-of-interest/503/%D7%91%D7%90%D7%A8-%D7%98%D7%91%D7%A2%D7%95%D7%9F-%D7%A2%D7%99%D7%9F-%D7%A9%D7%A8%D7%A7%D7%A8%D7%A7",
+    "says": "search snippet: 'באר טבעון' is a small structure near Alonim junction, also called 'המקווה של רבי יהודה הנשיא' and 'עין שרקרק', with a small pool surrounded by basalt stones",
+    "date": null
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:IHM_באר_טבעון.jpeg",
+    "says": "Photo linked to this OSM node (tagged man_made=water_well, ref:IL:inature='באר טבעון'), uploaded by Israel Hiking Map",
+    "date": "2021-08-11"
+   }
+  ],
+  "website": null,
+  "phone": null,
+  "notes": "Not a working mikvah: a spring/well heritage/nature site ('Be'er Tivon', traditionally 'the mikveh of Rabbi Yehuda HaNasi') by Alonim junction. Better to hide it than show it as a mikvah."
+ },
+ {
+  "id": "f4497c3b-28aa-41b9-94cd-f740dcbe3ff5",
+  "name": "Mikvah, Margaliyot",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://data.gov.il/dataset/mikve",
+    "says": "Religious Services Ministry open dataset 'מקוואות טהרה' (CSV): row 'מרגליות | council מבואות החרמון | מרגליות | address אין | 050-7665765 | women=כן | men=לא' (the only mikvah listed for the moshav)",
+    "date": "2026-12-03 (resource last modified)"
+   }
+  ],
+  "website": null,
+  "phone": "050-7665765",
+  "notes": null
+ },
+ {
+  "id": "44969324-d2c8-412f-802d-ee1fa925632e",
+  "name": "Mikvah, Beit Yosef",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://data.gov.il/dataset/mikve",
+    "says": "Religious Services Ministry open dataset 'מקוואות טהרה' (CSV): row 'בית יוסף | בית יוסף | בית יוסף | 058-6084200 | women=כן | men=לא' (the only mikvah listed for the moshav)",
+    "date": "2026-12-03 (resource last modified)"
+   }
+  ],
+  "website": null,
+  "phone": "058-6084200",
+  "notes": null
+ },
+ {
+  "id": "596861e6-913e-497d-8219-e7199e19c1c9",
+  "name": "Mikvah Yisroel of Scranton",
+  "verdict": "separate_hours",
+  "evidence": [
+   {
+    "url": "https://chabadofthemountains.org/templates/articlecco_cdo/aid/6351480/jewish/Visitors-info.htm",
+    "says": "Chabad of the Mountains visitor info lists 'Scranton Mikvah: Mikvas Yisroel, (570) 344-5138' under both 'Men's Mikvah' and 'Women's Mikvah (Mikvas Nashim)'.",
+    "date": null
+   },
+   {
+    "url": "https://mikvah.org/directory/scranton",
+    "says": "Mikvah.org lists two entries at 917 East Gibson Street: 'Scranton Mikvah Yisroel' (Bor min hatzad) and 'Mikveh Yisroel' (Bor al gabai bor), phone 570-344-5138.",
+    "date": null
+   }
+  ],
+  "website": null,
+  "phone": "+1 570-344-5138",
+  "notes": "Two pools at one address, serving men and women (Scranton Ritualarium Association). Hours by gender not found."
+ },
+ {
+  "id": "e8a1b13f-4479-4aa1-9c43-0c1e68964afd",
+  "name": "Mikvah, Herzliya",
+  "verdict": "separate_hours",
+  "evidence": [
+   {
+    "url": "https://data.gov.il/dataset/mikve",
+    "says": "Religious Services Ministry open dataset 'מקוואות טהרה' (CSV): row 'שביב | הרצליה | זיסו 12 | 09-9567917 | women=כן | men=כן'",
+    "date": "2026-12-03 (resource last modified)"
+   }
+  ],
+  "website": null,
+  "phone": "09-9567917",
+  "notes": "Mikveh 'Shaviv'. Ministry lists it as serving both women and men (no detail on hours)."
+ },
+ {
+  "id": "047f290d-275c-4689-963b-b00d13e82707",
+  "name": "Mikvah, Beersheba",
+  "verdict": "unknown",
+  "evidence": [],
+  "website": null,
+  "phone": null,
+  "notes": "OSM building on Almog street, Neve Noy, tagged leisure=sports_centre/sport=swimming plus name 'מקווה טהרה'. Kipa lists a women's mikvah 'נווה נוי' at 'יסמין' (no number), about 500 m away; the ministry CSV has no Neve Noy mikvah. Could not confirm this building is that mikvah."
+ },
+ {
+  "id": "5e525766-bbc5-406e-9dc8-53d42dea6a90",
+  "name": "Mikvah, Haifa",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://www.kipa.co.il/מקוואות/חיפה/",
+    "says": "Kipa mikvaot-by-city list: 'שכונת הדר, בצלאל 2, חיפה — נשים כלים'; no Haifa mikvah listed as men's",
+    "date": null
+   }
+  ],
+  "website": null,
+  "phone": null,
+  "notes": "Bezalel street ends at Arlosoroff about 20 m from this OSM point, so Bezalel 2 at the corner of Arlosoroff fits. Official address is probably Bezalel 2, Hadar. Haifa not in the ministry CSV. OSM tags it amenity=place_of_worship."
+ },
+ {
+  "id": "88e43d8e-6b00-447b-8071-15d318b22cd4",
+  "name": "Mikvah, Reshit",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://data.gov.il/dataset/mikve",
+    "says": "Religious Services Ministry open dataset 'מקוואות טהרה' (CSV): row 'שכונה א | בית אל | שביל שבות סיני 1 | 058-4561826 | women=כן | men=לא'",
+    "date": "2026-12-03 (resource last modified)"
+   },
+   {
+    "url": "https://www.kipa.co.il/מקוואות/בית-אל/",
+    "says": "Kipa mikvaot-by-city list: 'שכונה א׳, שבות סיני, בית אל — נשים'",
+    "date": null
+   }
+  ],
+  "website": null,
+  "phone": "058-4561826",
+  "notes": "Matched by location: Shvut Sinai street (Ginot Beit El, Reshit) is about 90 m from the OSM point; address is probably Shvut Sinai 1, not Arugot HaBosem. Medium confidence."
+ },
+ {
+  "id": "7ef2c6b2-b7a6-4214-b4dd-7baa7e081d8e",
+  "name": "Mikvah, Sde Ilan",
+  "verdict": "unknown",
+  "evidence": [],
+  "website": null,
+  "phone": null,
+  "notes": "Religious moshav (Lower Galilee); not in the ministry CSV (no Lower Galilee rows) or Kipa index. No source found."
+ },
+ {
+  "id": "ca32c470-a2bc-469c-803b-a99e11790eb4",
+  "name": "Mikvah, Meron",
+  "verdict": "unknown",
+  "evidence": [],
+  "website": null,
+  "phone": null,
+  "notes": "'מקווה טדגי' about 150 m from the Rashbi tomb. YWN (2025-05-11) says Meron's only women's mikvah, next to the tomb site, was unfit for use and being rebuilt by Merkaz L'Taharas HaMishpacha, but nothing ties that to 'Tedgi'. The many pilgrim mikvaot near the tomb are men's, so this one could be either."
+ },
+ {
+  "id": "1024ee9b-b387-4bcf-9c3b-5396e9a5a4ec",
+  "name": "Mikvah, Bnei Brak",
+  "verdict": "separate_hours",
+  "evidence": [
+   {
+    "url": "https://data.gov.il/dataset/mikve",
+    "says": "Religious Services Ministry open dataset 'מקוואות טהרה' (CSV): row 'בארי | בני ברק | בארי 7 | 03-5744868 | women=כן | men=כן'",
+    "date": "2026-12-03 (resource last modified)"
+   }
+  ],
+  "website": null,
+  "phone": "03-5744868",
+  "notes": "Ministry lists it as serving both women and men (no detail on hours)."
+ },
+ {
+  "id": "17d887dc-2094-4b8d-8de5-e0a4bb0e77b6",
+  "name": "Mikvah, Horesh Yaron",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://data.gov.il/dataset/mikve",
+    "says": "Religious Services Ministry open list of mikvaot (CSV): row 'טלמון', council מטה בנימין, city טלמון, address ברכת הבנים, for women: כן, for men: לא, phone 054-8110908.",
+    "date": "2026-12-03 (dataset last modified)"
+   }
+  ],
+  "website": null,
+  "phone": "054-8110908",
+  "notes": "Horesh Yaron is formally a neighborhood of Talmon (hamichlol). Kipa's Talmon list has two women's+kelim mikvaot with no street, and none could be tied to this building. Address 'Birkat Habanim, Palestine' is the OSM settlement tag. Street match: the ministry calls it the Talmon mikvah on Birkat HaBanim (Horesh Yaron is a Talmon neighborhood)."
+ },
+ {
+  "id": "428244e4-4c52-43d4-a86a-5b2ce3447d3a",
+  "name": "Mikvah, Cigeľka",
+  "verdict": "unknown",
+  "evidence": [],
+  "website": null,
+  "phone": null,
+  "notes": "No source found for a mikvah in Cigeľka (a small former spa village in Bardejov district with a WWII memorial naming a few Jewish families). If it exists, it is surely a historic remnant, not a working mikvah. Consider hiding it."
+ },
+ {
+  "id": "1cdb987a-4b05-4b93-9ee8-51d8c94d4f51",
+  "name": "Mikvah, Nesher",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://www.kipa.co.il/מקוואות/נשר/",
+    "says": "Kipa mikvaot list, Nesher: 'בן דור' - 'דרך הטכניון 13, נשר' - type 'נשים כלים' (women + kelim).",
+    "date": "undated (fetched 2026-12-03)"
+   }
+  ],
+  "website": null,
+  "phone": null,
+  "notes": "Name in the listing: Ben Dor mikvah."
+ },
+ {
+  "id": "a2e8d824-ed83-4303-884d-31959fc3d84b",
+  "name": "Mikvah, Safed",
+  "verdict": "men_only",
+  "evidence": [
+   {
+    "url": "https://blogs.timesofisrael.com/the-mikveh-of-the-ari/",
+    "says": "Mikveh of the Ari, 'in a stone building, near the old cemetery (and the ARI's grave)', 'always available round the clock (unfortunately, only to men)'.",
+    "date": "2016-07-04"
+   },
+   {
+    "url": "https://www.lonelyplanet.com/israel/tsfat-safed/attractions/aris-mikveh/a/poi-sig/1444956/361046",
+    "says": "Search snippet: 'A boldface Hebrew sign on the gate reads entry for men only' - natural spring, naked men immerse.",
+    "date": "undated (fetched 2026-12-03)"
+   }
+  ],
+  "website": null,
+  "phone": null,
+  "notes": "The famous spring mikvah by the old cemetery. Not the same as the women's 'הארי' mikvah at HaAri 100 on the Kipa list."
+ },
+ {
+  "id": "4f6d0e9d-8da9-4512-9580-a2112a956431",
+  "name": "Mikvah, Even HaPina",
+  "verdict": "unknown",
+  "evidence": [],
+  "website": null,
+  "phone": null,
+  "notes": "Hebrew name 'מקווה בני צבי' points to Yeshivat Bnei Tzvi (boys' high-school yeshiva in Beit El), so it is probably a men's/yeshiva mikvah, but no source confirms this. Not on Kipa's Beit El women's list (Givat HaUlpana / Shchuna Aleph)."
+ },
+ {
+  "id": "178625dd-8010-498b-89df-08a71aa13ba7",
+  "name": "Mikvah, HaNeviim",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://www.kipa.co.il/מקוואות/מודיעין/",
+    "says": "Kipa list, Modi'in: 'אליהו הנביא 14', 'שכונת שמשוני', type 'נשים כלים' (women + kelim).",
+    "date": "undated (fetched 2026-12-03)"
+   },
+   {
+    "url": "https://modiinapp.com/en/category/104/mikvaot",
+    "says": "ModiinApp lists 'Women's Mikve - Shimshoni (Meginim & Nevi'im)'; the HaNevi'im mikvah is women's + kelim.",
+    "date": "undated (fetched 2026-12-03)"
+   },
+   {
+    "url": "https://data.gov.il/dataset/mikve",
+    "says": "Religious Services Ministry open list of mikvaot (CSV): row 'מקווה שמשוני', מודיעין-מכבים-רעות, אליהו הנביא 14, for women: כן, for men: לא, phone 053-4831585.",
+    "date": "2026-12-03 (dataset last modified)"
+   }
+  ],
+  "website": null,
+  "phone": "053-4831585",
+  "notes": "Name in the listings: Shimshoni women's mikvah."
+ },
+ {
+  "id": "e17c220f-53ba-4e43-a3a3-7f254d74bbf4",
+  "name": "Mikvah, Bad Sobernheim",
+  "verdict": "historic",
+  "evidence": [
+   {
+    "url": "https://www.ich-geh-wandern.de/bad-sobernheim",
+    "says": "'In einem Keller eines Privathauses in der den historischen Kern nördlich umlaufenden Großstraße findet sich auch noch eine Mikwe, ein jüdisches Ritualbad.'",
+    "date": null
+   }
+  ],
+  "website": null,
+  "phone": null,
+  "notes": "Historic cellar mikveh in a private house on Großstraße (the house number 53 is unconfirmed). Förderverein Synagoge Sobernheim (Kulturhaus Synagoge, Gymnasialstr. 9) manages heritage visits."
+ },
+ {
+  "id": "a3133357-355d-4fd2-938d-94d61c0129f1",
+  "name": "Mikvah, Ma'alot-Tarshiha",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://www.kipa.co.il/מקוואות/מעלות-תרשיחא/",
+    "says": "Kipa list: 'ההגנה' - 'ההגנה 22, מעלות תרשיחא' - type 'נשים כלים'.",
+    "date": "undated (fetched 2026-12-03)"
+   },
+   {
+    "url": "https://data.gov.il/dataset/mikve",
+    "says": "Religious Services Ministry open list of mikvaot (CSV): row 'הגנה', מעלות-תרשיחא, הגנה 21, for women: כן, for men: לא, phone 052-3811327.",
+    "date": "2026-12-03 (dataset last modified)"
+   }
+  ],
+  "website": null,
+  "phone": "052-3811327",
+  "notes": "Ministry gives HaHagana 21 (OSM 22)."
+ },
+ {
+  "id": "0ae3f1ed-cb0a-40be-8e49-5fddebdc7a5f",
+  "name": "Mikvah, Sderot",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://data.gov.il/dataset/mikve",
+    "says": "Religious Services Ministry open list of mikvaot (CSV): row 'הברוש', שדרות, ההגנה 23, for women: כן, for men: לא, phone 053-3106957.",
+    "date": "2026-12-03 (dataset last modified)"
+   }
+  ],
+  "website": null,
+  "phone": "053-3106957",
+  "notes": "Kipa's Sderot list: Bar Lev 1, HaShita (Yad Marcel, private), 'Merkazi' (no street), HaAchuza 3, all women's. HaHagana 23 is not named; it could be the 'Merkazi' one but that is unconfirmed. Exact address match in the ministry list (mikveh HaBrosh)."
+ },
+ {
+  "id": "b08dd119-1cbd-41f7-b1ae-3ef5a4f7aed1",
+  "name": "Mikvah, Zichron Yaakov",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://www.kipa.co.il/מקוואות/זכרון-יעקב/",
+    "says": "Kipa list: 'מרכז המושבה' - 'מיסדים 87, זכרון יעקב' - type 'נשים'.",
+    "date": "undated (fetched 2026-12-03)"
+   }
+  ],
+  "website": null,
+  "phone": null,
+  "notes": "The listing says HaMeyasdim 87; OSM says 89. Probably the same building (Merkaz HaMoshava mikvah)."
+ },
+ {
+  "id": "0af25124-2b39-4ec1-9234-2afae048fe23",
+  "name": "Mikvah, Neve Daniel",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://www.kipa.co.il/מקוואות/נוה-דניאל/",
+    "says": "Kipa list, Neve Daniel: one entry, 'מרכז היישוב' - 'נשים כלים' (women + kelim), no street given.",
+    "date": "undated (fetched 2026-12-03)"
+   }
+  ],
+  "website": null,
+  "phone": null,
+  "notes": "Lower confidence: it is the only mikvah listed for the settlement, but the listing gives no street to match 'HaMoriya'."
+ },
+ {
+  "id": "de4e80b4-dcd4-4c6d-90df-eb9323954101",
+  "name": "Mikvah, Nahlaot",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://www.kipa.co.il/מקוואות/ירושלים/",
+    "says": "Kipa Jerusalem list: 'בתי ראנד' - 'נשים כלים' - 'הנציב 8, ירושלים'.",
+    "date": "undated (fetched 2026-12-03)"
+   }
+  ],
+  "website": null,
+  "phone": null,
+  "notes": "Name in the listing: Batei Rand mikvah."
+ },
+ {
+  "id": "c5917769-6147-483d-a3b3-cc77a43b5db3",
+  "name": "Mikvah, Safed",
+  "verdict": "separate_hours",
+  "evidence": [
+   {
+    "url": "https://www.kipa.co.il/מקוואות/צפת/",
+    "says": "Kipa Safed list: 'איביקור' - 'הנשרים, צפת' - type 'נשים גברים כלים' (women, men and kelim). Nominatim puts HaNesharim street in the Marom Kna'an-Ibikor neighborhood.",
+    "date": "undated (fetched 2026-12-03)"
+   },
+   {
+    "url": "https://data.gov.il/dataset/mikve",
+    "says": "Religious Services Ministry open list of mikvaot (CSV): row 'איביקור', צפת, רחוב הנשרים, for women: כן, for men: כן, phone 052-4785899.",
+    "date": "2026-12-03 (dataset last modified)"
+   }
+  ],
+  "website": null,
+  "phone": "052-4785899",
+  "notes": "The OSM name 'מי מנחם' does not appear in the listing. Matched only by street (the only mikvah listed on HaNesharim), so lower confidence. Ministry confirms the Ivikur mikvah on HaNesharim serves women and men."
+ },
+ {
+  "id": "39f7d6e3-a781-495a-82e2-4c1b48800668",
+  "name": "Givat Sharet Mikva",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://www.kipa.co.il/מקוואות/בית-שמש/",
+    "says": "Kipa Beit Shemesh list: 'גבעת שרת' - 'הרקפת 42, בית שמש' - type 'נשים כלים'.",
+    "date": "undated (fetched 2026-12-03)"
+   },
+   {
+    "url": "https://www.d.co.il/h-c8120-e1-p40-l0/",
+    "says": "Search snippet: d.co.il lists 'מקווה - גבעת שרת' at 'הרקפת 72, בית שמש'.",
+    "date": "undated (fetched 2026-12-03)"
+   },
+   {
+    "url": "https://data.gov.il/dataset/mikve",
+    "says": "Religious Services Ministry open list of mikvaot (CSV): row 'רקפת', בית שמש, רקפת 42, for women: כן, for men: לא, phone 02-9925536.",
+    "date": "2026-12-03 (dataset last modified)"
+   }
+  ],
+  "website": null,
+  "phone": "02-9925536",
+  "notes": "Possible wrong address: the listings put the Givat Sharet mikvah on HaRakefet (42 or 72), not HaNurit 55. HaRakefet and HaNurit are neighboring streets in Givat Sharet. Check the pin. Ministry address HaRakefet 42 (OSM HaNurit 55) - check the pin."
+ },
+ {
+  "id": "bfabaae1-dd2e-4c82-a09e-531124a4e6d5",
+  "name": "Mikvah, Holon",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://www.kipa.co.il/מקוואות/חולון/",
+    "says": "Kipa Holon list: 'עדנה' - 'הרב קוק 9, חולון' - type 'נשים כלים'.",
+    "date": "undated (fetched 2026-12-03)"
+   },
+   {
+    "url": "https://data.gov.il/dataset/mikve",
+    "says": "Religious Services Ministry open list of mikvaot (CSV): row 'עדנה', חולון, הרב קוק 9, for women: כן, for men: לא, phone 052-2954916.",
+    "date": "2026-12-03 (dataset last modified)"
+   }
+  ],
+  "website": null,
+  "phone": "052-2954916",
+  "notes": "Name in the listing: Edna mikvah."
+ },
+ {
+  "id": "ea0215d6-0312-4cb7-bd57-7ce7bbf030dc",
+  "name": "Mikvah, Sderot",
+  "verdict": "unknown",
+  "evidence": [],
+  "website": null,
+  "phone": null,
+  "notes": "HaRav Ovadia Yosef street is not on Kipa's Sderot list (see the other Sderot row). No source found."
+ },
+ {
+  "id": "d901b952-9ff6-4a67-952e-251fc62eaf72",
+  "name": "Mikvah, Har Nof",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://data.gov.il/dataset/mikve",
+    "says": "Religious Services Ministry open list of mikvaot (CSV): row 'הר נוף ב', ירושלים, שאולזון 82, for women: כן (men field blank), phone 02-5363830.",
+    "date": "2026-12-03 (dataset last modified)"
+   }
+  ],
+  "website": null,
+  "phone": "02-5363830",
+  "notes": "Kipa's Jerusalem list has only one Har Nof women's mikvah, at Agassi 10, about 500 m from this pin. No source found for a mikvah on HaRav Shaulzon. Ministry list has a Har Nof B women's mikvah at Shaulzon 82; OSM gives the street with no number."
+ },
+ {
+  "id": "d8fb6740-e7a5-4bbd-a4b8-7aa17fe982b9",
+  "name": "Mikvah, Ashdod",
+  "verdict": "unknown",
+  "evidence": [],
+  "website": null,
+  "phone": null,
+  "notes": "Rozovski is in Rova Gimmel. Kipa lists that quarter's women's mikvah at HaPalmach 25, about 0.5 km away, and has no Rozovski entry. Possibly a men's or private mikvah; unconfirmed."
+ },
+ {
+  "id": "320a902e-593c-402e-a264-29424452791f",
+  "name": "Mikvah, Ofarim",
+  "verdict": "unknown",
+  "evidence": [],
+  "website": null,
+  "phone": null,
+  "notes": "Ofarim is part of Beit Aryeh-Ofarim. Kipa has no Beit Aryeh or Ofarim listing, and no other source was found."
+ },
+ {
+  "id": "d0ecdc40-31f5-4bc3-ab5b-76090cee240e",
+  "name": "Ritual bath",
+  "verdict": "separate_hours",
+  "evidence": [
+   {
+    "url": "https://www.kipa.co.il/מקוואות/קרית-נטפים/",
+    "says": "Kipa list, Kiryat Netafim: one entry, 'קרית נטפים' - 'נשים כלים' (women + kelim).",
+    "date": "undated (fetched 2026-12-03)"
+   },
+   {
+    "url": "https://data.gov.il/dataset/mikve",
+    "says": "Religious Services Ministry open list of mikvaot (CSV): row 'קרית נטפים', council שומרון, for women: כן, for men: כן, phone 053-2464845 (only mikvah listed for the settlement).",
+    "date": "2026-12-03 (dataset last modified)"
+   }
+  ],
+  "website": null,
+  "phone": "053-2464845",
+  "notes": "Lower confidence: it is the only mikvah listed for this small settlement; no street given. Ministry marks it for women and men; Kipa says women+kelim. The ministry flag gives no hours."
+ },
+ {
+  "id": "8485b5c5-9046-4c2c-8866-e76ef0219e2b",
+  "name": "Mikvah, Safed",
+  "verdict": "unknown",
+  "evidence": [],
+  "website": null,
+  "phone": null,
+  "notes": "'מקווה טריסק', Chatam Sofer 6, Old City, by the Trisker Maggid synagogue. Not on Kipa's Safed list. Probably a shul (men's) mikvah, but no source found."
+ },
+ {
+  "id": "13e2702a-1267-4d70-bef6-29f22aa51543",
+  "name": "Mikvah, Mitzpe Netofa",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://www.kipa.co.il/מקוואות/מצפה-נטופה/",
+    "says": "Kipa list, Mitzpe Netofa: one entry, type 'נשים' (women), no street given.",
+    "date": "undated (fetched 2026-12-03)"
+   }
+  ],
+  "website": null,
+  "phone": null,
+  "notes": "Lower confidence: it is the only mikvah listed for this small settlement; no street given."
+ },
+ {
+  "id": "50680b7f-7831-48c3-ba55-7d37531a19d7",
+  "name": "Mikvah, Safed",
+  "verdict": "separate_hours",
+  "evidence": [
+   {
+    "url": "https://data.gov.il/dataset/mikve (Ministry of Religious Services 'מקוואות טהרה' CSV: https://data.gov.il/dataset/dfb26230-2d0c-46f9-a189-7cc0de547832/resource/e80a5e59-3b0f-4be9-983a-dc0971907626/download/-.csv)",
+    "says": "Safed row: 'מקווה הרצל דרום', address 'הרצל 3', phone 054-9303146, hours 'רבע שעה לפני השקיעה למשך 4 שעות', mikveForWomen=כן, mikveForMen=כן",
+    "date": "dataset last modified 2026-12-03"
+   }
+  ],
+  "website": null,
+  "phone": "054-9303146",
+  "notes": "Ministry list gives Herzl 3, OSM says Herzl 10; Nominatim puts Herzl St (south Safed) at 32.9588,35.4952, ~120 m from the OSM point, so probably the same building. Ministry flags it for both women and men; the listed hours are the women's evening (sunset) hours."
+ },
+ {
+  "id": "0360caf6-b49a-4ce9-841b-32fa413c2d35",
+  "name": "Mikvah, Mevo'ot Yeriho",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://data.gov.il/dataset/mikve (Ministry of Religious Services 'מקוואות טהרה' CSV: https://data.gov.il/dataset/dfb26230-2d0c-46f9-a189-7cc0de547832/resource/e80a5e59-3b0f-4be9-983a-dc0971907626/download/-.csv)",
+    "says": "Council 'בקעת הירדן', name 'מבואות יריחו', hours 'בתיאום מראש', phone 052-7203054, mikveForWomen=כן, mikveForMen=לא",
+    "date": "dataset last modified 2026-12-03"
+   }
+  ],
+  "website": null,
+  "phone": "052-7203054",
+  "notes": "By appointment only."
+ },
+ {
+  "id": "7e73d197-c598-4be1-876d-66a09438546e",
+  "name": "Mikvah, שלב א",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://data.gov.il/dataset/mikve (Ministry of Religious Services 'מקוואות טהרה' CSV: https://data.gov.il/dataset/dfb26230-2d0c-46f9-a189-7cc0de547832/resource/e80a5e59-3b0f-4be9-983a-dc0971907626/download/-.csv)",
+    "says": "Council 'מטה בנימין', name 'בית אריה', city 'בית אריה', hours 'בתאום יומיים מראש', phone 052-2216914, mikveForWomen=כן, mikveForMen=לא",
+    "date": "dataset last modified 2026-12-03"
+   }
+  ],
+  "website": null,
+  "phone": "052-2216914",
+  "notes": "Address is wrong: the OSM address says 'Katlav, Palestine', but the point (32.0386,35.0508) and name_he 'מקווה בית אריה' put it in Beit Aryeh-Ofarim (Mateh Binyamin). name_en 'שלב א' is a neighborhood label, not a name. Needs an appointment 2 days ahead."
+ },
+ {
+  "id": "028e3b5d-f88b-48d6-aa89-53b38fda2316",
+  "name": "Mikvah, Zur Yigal",
+  "verdict": "separate_hours",
+  "evidence": [
+   {
+    "url": "https://data.gov.il/dataset/mikve (Ministry of Religious Services 'מקוואות טהרה' CSV: https://data.gov.il/dataset/dfb26230-2d0c-46f9-a189-7cc0de547832/resource/e80a5e59-3b0f-4be9-983a-dc0971907626/download/-.csv)",
+    "says": "Council 'כוכב יאיר', name 'צור יגאל', address 'אבני החושן 1', phone 052-8119829, hours 20:00-22:00 summer / 19:00-21:00 winter, mikveForWomen=כן, mikveForMen=כן",
+    "date": "dataset last modified 2026-12-03"
+   }
+  ],
+  "website": null,
+  "phone": "052-8119829",
+  "notes": "Ministry address is Avnei HaHoshen 1, not Leshem 4. Nominatim puts Avnei HaHoshen at 32.2100,34.9880, ~120 m from the OSM point, so it is likely the same corner building. Flagged for both women and men; the listed hours look like women's evening hours."
+ },
+ {
+  "id": "98219de9-47f0-476b-a7ec-f3f7b28d5f03",
+  "name": "Mikvah, Kefar Hasidim",
+  "verdict": "unknown",
+  "evidence": [],
+  "website": null,
+  "phone": null,
+  "notes": "Not in the ministry dataset (no Kfar Hasidim, Zevulun or Rechasim rows). The point (32.7515,35.0933) is at the edge of Rechasim, so it may be a Rechasim mikvah (news reports a long-delayed mikvah in Rechasim's Givat Gimel). Not confirmed."
+ },
+ {
+  "id": "9523c745-bd15-462d-936b-310a11703001",
+  "name": "Mikvah, Laudenbach",
+  "verdict": "historic",
+  "evidence": [
+   {
+    "url": "https://hdbg.eu/juedisches_leben/pdf/ort/09677148-006",
+    "says": "Haus der Bayerischen Geschichte: the Jewish community built a new mikveh in 1825 in the garden of house No. 35 (today Mühlecke 1) on the Laudenbach stream; it was closed in 1939 on NSDAP orders; in 1995 the ritual bath on Mühlecke 1 was sold to a private owner who uncovered the basin.",
+    "date": null
+   }
+  ],
+  "website": null,
+  "phone": null,
+  "notes": "Privately owned heritage remnant (former oil mill, Mühlecke 1). Not a working mikvah."
+ },
+ {
+  "id": "bda66b30-eb64-4774-bff4-cfb7c0fac821",
+  "name": "Mikvah, Bayreuth",
+  "verdict": "unknown",
+  "evidence": [
+   {
+    "url": "https://www.bayreuth-tourismus.de/wp-content/uploads/2022/02/Pressetext-Juedisches-Bayreuth_20220209_FN.pdf",
+    "says": "'Im Garten der Synagoge ... wurde 2013 die moderne Mikwe, das rituelle Tauchbad, fertiggestellt' (fed by an artesian well); Mikwe and synagogue can be visited by appointment with the Israelitische Kultusgemeinde, Tel. +49-(0)921-64389, ikgbayreuth@freenet.de.",
+    "date": "2022-02-09"
+   }
+  ],
+  "website": null,
+  "phone": "+49 921 64389",
+  "notes": "NOT historic: a modern working community mikvah (2013) of IKG Bayreuth, in the garden of the 1760 synagogue by the Opera House. No source says if it is for women, men or both. Jewish-places lists it as 'Mikvah in the community center', Münzgasse 2 (OSM has Münzgasse 7), so the location may need checking."
+ },
+ {
+  "id": "7785606b-012b-4388-bb55-1436e6d6fd36",
+  "name": "Mikvah, Beersheba",
+  "verdict": "unknown",
+  "evidence": [],
+  "website": null,
+  "phone": null,
+  "notes": "Naaman Belkind St is in the new Neve Menachem neighborhood (Nominatim). None of the 15 Beersheba mikvaot in the ministry dataset is there. The OSM way id is recent, so it may be new or under construction."
+ },
+ {
+  "id": "eb7fb6a2-de11-4f44-ad6b-6dcece261b95",
+  "name": "Reuven Mikva",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://data.gov.il/dataset/mikve (Ministry of Religious Services 'מקוואות טהרה' CSV: https://data.gov.il/dataset/dfb26230-2d0c-46f9-a189-7cc0de547832/resource/e80a5e59-3b0f-4be9-983a-dc0971907626/download/-.csv)",
+    "says": "Beit Shemesh row: name 'ראובן', address 'ראובן 20', phone 02-9952016, hours Sun-Thu 40 min before sunset to 22:30 (summer), mikveForWomen=כן, mikveForMen=לא",
+    "date": "dataset last modified 2026-12-03"
+   }
+  ],
+  "website": null,
+  "phone": "02-9952016",
+  "notes": "Exact address match."
+ },
+ {
+  "id": "2bc52cc0-0436-417a-9602-8b3c6c5d7680",
+  "name": "Mikvah, Sanapur",
+  "verdict": "unknown",
+  "evidence": [
+   {
+    "url": "https://www.inn.co.il/news/316406",
+    "says": "Chabad emissaries Motti & Libi Gromach of Chabad Hampi built a mikveh 'לנשים' (for women) in memory of their daughter; 'המקווה כבר מוכשר'.",
+    "date": "2016-02-18"
+   },
+   {
+    "url": "https://www.hidabroot.com/article/17750",
+    "says": "The Gromachs 'built a mikvah in a nearby village' (near their Hampi Chabad house) in their daughter's memory; 'Today, it serves women daily.'",
+    "date": null
+   }
+  ],
+  "website": null,
+  "phone": null,
+  "notes": "Probably NOT an OSM mistake. Sanapur (Gangavathi taluk) is the village across the river from Hampi where hundreds of Israeli backpackers stay, and the Hampi Chabad couple built a women's mikveh 'in a nearby village'. No source names Sanapur, so the verdict stays unknown. If confirmed, it would be women_only. Seasonal (Israeli travel season Oct-Mar)."
+ },
+ {
+  "id": "5c5a559d-a10e-4c4f-8ca9-94b1e3ed24b2",
+  "name": "Mikvah, Kiryat HaRav Salomon",
+  "verdict": "unknown",
+  "evidence": [],
+  "website": null,
+  "phone": null,
+  "notes": "Petah Tikva has no rows in the ministry dataset. Searches found a new men's mikvah (named for R. Asher Deutsch, jdn.co.il 2025-09-02), but no location was given, so it can't be tied to this point. This row and Yona Green 2 are two nodes about 300 m apart in the same neighborhood; one may be men's and one women's."
+ },
+ {
+  "id": "dddd511f-9cfe-4422-a9ef-706b0da4e69e",
+  "name": "Mikvah, Nitzanei Beit El",
+  "verdict": "separate_hours",
+  "evidence": [
+   {
+    "url": "https://data.gov.il/dataset/mikve (Ministry of Religious Services 'מקוואות טהרה' CSV: https://data.gov.il/dataset/dfb26230-2d0c-46f9-a189-7cc0de547832/resource/e80a5e59-3b0f-4be9-983a-dc0971907626/download/-.csv)",
+    "says": "Beit El row: name 'שכונה ב', address 'מעגלי הראה 1', phone 052-3114937, hours 21:00-23:00 summer / 20:30-22:30 winter, mikveForWomen=כן, mikveForMen=כן",
+    "date": "dataset last modified 2026-12-03"
+   }
+  ],
+  "website": null,
+  "phone": "052-3114937",
+  "notes": "Matched by name: OSM name_he 'מקווה שכונה ב׳' matches the ministry name 'שכונה ב'. The ministry address is Ma'aglei HaRe'iah 1, but OSM gives Sulam Yaakov; Nominatim could not geocode Ma'aglei HaRe'iah, so the location is not confirmed. Flagged for both women and men."
+ },
+ {
+  "id": "2da2d2aa-57ee-48a0-86fe-d98af151946c",
+  "name": "Mikvah, Boskovice",
+  "verdict": "historic",
+  "evidence": [
+   {
+    "url": "https://www.seznamzpravy.cz/clanek/magazin-architektura-goticke-perly-i-zidovska-ctvrt-historicke-mesto-roku-boskovice-slavi-800-let-205831",
+    "says": "Search snippet: the mikve 'is no longer in use, but can be found in the cellar of the house opposite the synagogue and is accessible to the public'.",
+    "date": null
+   },
+   {
+    "url": "https://kampocesku.cz/jpg/files_ic/34_boskovice-zidovske-pamatky.pdf",
+    "says": "Search snippet (city brochure): ritual bath with natural spring water, perfectly preserved and open to the public, in the cellar of U Templu 3/5 opposite the Synagoga Maior.",
+    "date": null
+   }
+  ],
+  "website": null,
+  "phone": null,
+  "notes": "Heritage site in the Jewish quarter, visited with the synagogue (guide tel. 777 089 265 per tourist guide)."
+ },
+ {
+  "id": "510d21d8-ac2c-4a8c-81da-189126c86545",
+  "name": "Mikvah, Ramla",
+  "verdict": "separate_hours",
+  "evidence": [
+   {
+    "url": "https://data.gov.il/dataset/mikve (Ministry of Religious Services 'מקוואות טהרה' CSV: https://data.gov.il/dataset/dfb26230-2d0c-46f9-a189-7cc0de547832/resource/e80a5e59-3b0f-4be9-983a-dc0971907626/download/-.csv)",
+    "says": "Ramla row: name 'וילנא', address 'וילנא 10', phone 054-7587246, hours sunset to 22:00 summer / 21:00 winter, mikveForWomen=כן, mikveForMen=כן",
+    "date": "dataset last modified 2026-12-03"
+   }
+  ],
+  "website": null,
+  "phone": "054-7587246",
+  "notes": "Ministry address is Vilna 10 (OSM: Vilna 8). Flagged for both women and men."
+ },
+ {
+  "id": "a81d2061-3d3f-40c8-9643-e752972a1e09",
+  "name": "Mikvah, Yokneam Illit",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://data.gov.il/dataset/mikve (Ministry of Religious Services 'מקוואות טהרה' CSV: https://data.gov.il/dataset/dfb26230-2d0c-46f9-a189-7cc0de547832/resource/e80a5e59-3b0f-4be9-983a-dc0971907626/download/-.csv)",
+    "says": "Yokneam Illit row: name 'סחלבים', address 'ירדן 98', phone 052-3134856, hours 18:00-21:00 summer / 17:00-20:30 winter, mikveForWomen=כן, mikveForMen=לא",
+    "date": "dataset last modified 2026-12-03"
+   }
+  ],
+  "website": null,
+  "phone": "052-3134856",
+  "notes": "Ministry address is Yarden 98 (OSM: Yarden 87), probably the same building. The ministry lists the town's men's mikvah separately at Vradim 10 (24 hours)."
+ },
+ {
+  "id": "c3cab9e8-56e0-4b84-ac1d-9aa6f22c1eae",
+  "name": "Mikvah, Kiryat HaRav Salomon",
+  "verdict": "unknown",
+  "evidence": [],
+  "website": null,
+  "phone": null,
+  "notes": "See the other Kiryat HaRav Salomon row (Shmuel HaNagid 1). No Petah Tikva source ties either point to women or men."
+ },
+ {
+  "id": "c3761c38-9376-402b-94fa-3520146b767c",
+  "name": "Mikvah, Rishon LeZion",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://data.gov.il/dataset/mikve (Ministry of Religious Services 'מקוואות טהרה' CSV: https://data.gov.il/dataset/dfb26230-2d0c-46f9-a189-7cc0de547832/resource/e80a5e59-3b0f-4be9-983a-dc0971907626/download/-.csv)",
+    "says": "Rishon LeZion row: 'מקווה טהרת מלכה (שיכון)', address 'יוסף הנשיא 5', phone 050-5226400, hours 19:00-22:30 summer / 16:00-20:30 winter, mikveForWomen=כן, mikveForMen=לא",
+    "date": "dataset last modified 2026-12-03"
+   }
+  ],
+  "website": null,
+  "phone": "050-5226400",
+  "notes": "Ministry address is Yosef HaNassi 5 (OSM: 3). Nominatim puts the street at 31.9508,34.8215, right next to the OSM point. Name: Taharat Malka (Shikun)."
+ },
+ {
+  "id": "c1245779-4757-478e-8cfa-afd365c8da0e",
+  "name": "Mikvah, Safed",
+  "verdict": "unknown",
+  "evidence": [],
+  "website": null,
+  "phone": null,
+  "notes": "Zahal 4 is in the Maor Haim neighborhood. None of the 5 Safed mikvaot in the ministry list (Ivikur/HaNesharim, Canaan, Herzl South, Nof Kinneret, Ramat Razim) is there, and no other source was found."
+ },
+ {
+  "id": "84ee5452-adbb-478d-bfeb-91e9ce3ed32e",
+  "name": "Mikvah, Givat HaUlpena",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://data.gov.il/dataset/mikve (Ministry of Religious Services 'מקוואות טהרה' CSV: https://data.gov.il/dataset/dfb26230-2d0c-46f9-a189-7cc0de547832/resource/e80a5e59-3b0f-4be9-983a-dc0971907626/download/-.csv)",
+    "says": "Beit El row: name 'אולפנה', address 'זבולון 1', phone 054-2040699, hours 'חצי שעה לפני השקיעה למשך שעתיים', mikveForWomen=כן, mikveForMen=לא",
+    "date": "dataset last modified 2026-12-03"
+   }
+  ],
+  "website": null,
+  "phone": "054-2040699",
+  "notes": "Street matches (Zevulun 1)."
+ },
+ {
+  "id": "63c3b7db-6ef0-4171-a6d1-a0ed4dc85f52",
+  "name": "Mikvah, שכונת הקראוונים",
+  "verdict": "unknown",
+  "evidence": [],
+  "website": null,
+  "phone": null,
+  "notes": "name_he 'מקווה דורשי יחודך' refers to the Dorshei Yihudcha yeshiva in Yitzhar (part of Od Yosef Chai; the Education Ministry closed the high-school yeshiva in 2011, per kipa/srugim). Possibly a yeshiva (men's) mikvah, but no source says so. The ministry lists only one women's mikvah in Yitzhar, which fits the other row ('מקווה יצהר'), about 100 m away."
+ },
+ {
+  "id": "da11664b-5336-48b1-bf05-ff4d402cd6dc",
+  "name": "Mikvah, שכונת הקראוונים",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://data.gov.il/dataset/mikve (Ministry of Religious Services 'מקוואות טהרה' CSV: https://data.gov.il/dataset/dfb26230-2d0c-46f9-a189-7cc0de547832/resource/e80a5e59-3b0f-4be9-983a-dc0971907626/download/-.csv)",
+    "says": "Council 'שומרון', name 'יצהר', city 'יצהר', address 'יצהר', phone 052-7203607, hours 20:30-21:15, mikveForWomen=כן, mikveForMen=לא",
+    "date": "dataset last modified 2026-12-03"
+   }
+  ],
+  "website": null,
+  "phone": "052-7203607",
+  "notes": "The ministry gives no street, so this is matched by name: it is the only ministry-listed Yitzhar mikvah, and this OSM point is the one named 'מקווה יצהר'. Moderate confidence. A second ministry row, Havat Gilad, is a separate place."
+ },
+ {
+  "id": "2e28b779-42f9-4aa7-9928-de63ad90bf92",
+  "name": "Mikvah, Har Gilo",
+  "verdict": "unknown",
+  "evidence": [],
+  "website": null,
+  "phone": null,
+  "notes": "OSM tags it as illegal construction ('בנייה לא חוקית'). Har Gilo / Gush Etzion are not in the ministry dataset and searches found nothing. It may be unbuilt or not working, and is worth checking before showing."
+ },
+ {
+  "id": "76bc81b9-500c-4f79-adf8-d7732d2d95e6",
+  "name": "Mikvah, Sderot",
+  "verdict": "unknown",
+  "evidence": [],
+  "website": null,
+  "phone": null,
+  "notes": "Mish'ol HaNarkis 5 is not in the ministry's 4 Sderot entries. A candidate is 'ניר עם', HaPaamonit 5, phone 052-2718019, women-only: same flower-street area and same house number, but not confirmed. Nominatim could not geocode HaPaamonit."
+ },
+ {
+  "id": "2da1ee35-1f42-4b24-ad06-056d9718f6a0",
+  "name": "Mikvah, Tzur Hadassah",
+  "verdict": "women_only",
+  "evidence": [
+   {
+    "url": "https://www.mikvezh.com/",
+    "says": "Own site addresses women ('נשים יקרות, אנא היו רגישות לזמנן של המתנדבות במקווה'), offers 'טבילת כלה' booking; address 'רחוב שלדג, צור הדסה (מאחורי המרכז המסחרי)'; hours Sun-Thu 20:00-21:30, Motzei Shabbat 20:00-21:30 (winter); Fri/holiday eves and brides by phone appointment",
+    "date": "fetched 2026-12-03"
+   }
+  ],
+  "website": "https://www.mikvezh.com/",
+  "phone": null,
+  "notes": "The site also gives 050-3360038 (input phone 02-5435177 is also on the site). Volunteer-run."
+ }
+]
