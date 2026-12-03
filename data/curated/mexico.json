@@ -1,0 +1,922 @@
+{
+ "city": "Mexico (outside CDMX)",
+ "country": "Mexico",
+ "checked": "2026-12-03",
+ "area": [
+  14.5,
+  32.8,
+  -118.5,
+  -86.5
+ ],
+ "hechshers": [
+  {
+   "name": "Chabad of Playa del Carmen (Rabbi Mendel Goldberg)",
+   "short_name": "Chabad Playa",
+   "website": "https://www.chabadplaya.com/"
+  },
+  {
+   "name": "Beit Chabad Playa del Carmen (Rabbi Chaim Brod)",
+   "short_name": "Beit Chabad Playa",
+   "website": null
+  },
+  {
+   "name": "Rabbi Simantob Rafael Nigri",
+   "short_name": "Rabbi Nigri",
+   "website": null
+  },
+  {
+   "name": "American Kosher",
+   "short_name": "American Kosher",
+   "website": null
+  },
+  {
+   "name": "Kosher Alef Alef (Kehilá Ashkenazí de México)",
+   "short_name": "Kosher Alef Alef",
+   "website": null
+  },
+  {
+   "name": "Chabad of Cozumel (Rabbi Dudi Caplin)",
+   "short_name": "Chabad Cozumel",
+   "website": "https://chabadcozumel.com/"
+  },
+  {
+   "name": "Chabad of Isla Mujeres (Rabbi Yosef Yitzchak Ben Shimon)",
+   "short_name": "Chabad Isla Mujeres",
+   "website": "https://chabadisla.com/"
+  },
+  {
+   "name": "Chabad of Tulum (Rabbi Netanael Binyamini)",
+   "short_name": "Chabad Tulum",
+   "website": "https://chabadtulum.org/"
+  },
+  {
+   "name": "Chabad of Cabo (Rabbi Benny Hershcovich)",
+   "short_name": "Chabad Cabo",
+   "website": "https://jewishcabo.org/kosher"
+  },
+  {
+   "name": "Chabad of Puerto Vallarta (Rabbi Shneur Hecht)",
+   "short_name": "Chabad Puerto Vallarta",
+   "website": "https://www.chabadvallarta.com/"
+  },
+  {
+   "name": "Chabad of San Miguel de Allende (Rabbi Daniel Huebner)",
+   "short_name": "Chabad San Miguel de Allende",
+   "website": "https://www.chabadsma.com/"
+  },
+  {
+   "name": "Comunidad Israelita de Guadalajara (Rabinato)",
+   "short_name": "Comunidad Israelita Guadalajara",
+   "website": "https://www.comunidadisraelitadeguadalajara.com/"
+  }
+ ],
+ "places": [
+  {
+   "name": "Caribbean Market (Kosher Deli & To Go)",
+   "address": "Av. 1 Norte entre Calle 20 y Calle 22, Gonzalo Guerrero, 77710 Playa del Carmen, Q.R., México",
+   "phone": "+52 984 383 0029",
+   "website": "https://caribbeankosher.com.mx/",
+   "lat": 20.63046,
+   "lon": -87.06875,
+   "food_types": [
+    "grocery",
+    "deli",
+    "takeout",
+    "bakery",
+    "caterer"
+   ],
+   "meat_dairy": "mixed",
+   "kosher_tags": [
+    "glatt"
+   ],
+   "hechsher": "Chabad of Playa del Carmen (Rabbi Mendel Goldberg)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://yeahthatskosher.com/2026/11/caribbean-market-kosher-supermarket-playa-del-carmen/",
+     "kind": "news",
+     "says": "New kosher supermarket announced by Chabad of Playa del Carmen (video on @chabadplayadelcarmen, late Oct 2026); deli/to-go counter with daily menu, challah, burekas, babka; glatt meat and chicken; across from Hyatt Vivid, one block from the new Chabad House; Sun-Thu 9-21, Fri 8-16; kosher supervision by Chabad of Playa del Carmen",
+     "date": "2026-11-28"
+    },
+    {
+     "url": "https://caribbeankosher.com.mx/",
+     "kind": "own_site",
+     "says": "Caribbean Kosher Market: daily take-away menu (dated Thu 3 Dec 2026), breads (challah, pita), Shabbat orders, catering, small grocery; Av. 1 Norte between Calle 20 and 22; WhatsApp +52 984 383 0029",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": "Opened Oct/Nov 2026. Own site names no certifier; supervision per the Chabad announcement. Pin: Av. 1 Norte between Calle 20 and 22 (OSM street corners)."
+  },
+  {
+   "name": "Kosher Riviera Maya (Chabad Playa catering)",
+   "address": "Av. 10 Norte entre Calle 6 y Calle 8, Centro, 77710 Playa del Carmen, Q.R., México (Chabad of Playa del Carmen)",
+   "phone": "+52 984 147 2387",
+   "website": "https://www.kosherrivieramaya.com/",
+   "lat": 20.625689,
+   "lon": -87.074163,
+   "food_types": [
+    "caterer",
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt",
+    "beit_yosef"
+   ],
+   "hechsher": "Chabad of Playa del Carmen (Rabbi Mendel Goldberg)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.chabadplaya.com/templates/articlecco_cdo/aid/1932359/jewish/Kosher-Catering.htm",
+     "kind": "agency",
+     "says": "Kosher catering of Chabad Playa del Carmen: weekday meals, Shabbat packages, events; meals prepared under the supervision of Rabbi Mendel Goldberg; order online at kosherrivieramaya.com or WhatsApp +1 718 710 7740; delivered sealed to hotels",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://www.kosherrivieramaya.com/",
+     "kind": "own_site",
+     "says": "Online ordering; meat Glatt chalak Beit Yosef; delivery 1-6pm (Fri 2-5pm, Shabbat menu only); same-day orders until 1-2pm, Shabbat orders by Thu 3pm; delivery only, no takeout",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/4616393/kosher-riviera-maya",
+     "kind": "review",
+     "says": "Google place 'Kosher Riviera Maya', AV 10 norte entre calle 6 y 8, phone +52 984 147 2387 (the Chabad's), Sun-Thu 10-22, Fri 10-15",
+     "date": null
+    }
+   ],
+   "notes": "Order-and-delivery kitchen (to hotels), not a sit-down restaurant; the site says pickup is not offered. Coordinates are the Google place via Wanderlog."
+  },
+  {
+   "name": "Malka",
+   "address": "Calle 28 Norte Local 13, entre Av. Cozumel y Playa Mamitas (Aldea Thai), Gonzalo Guerrero, 77710 Playa del Carmen, Q.R., México",
+   "phone": "+52 984 167 9098",
+   "website": "https://malkakosher.com/",
+   "lat": 20.6315191,
+   "lon": -87.066457,
+   "food_types": [
+    "restaurant",
+    "pizza",
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel"
+   ],
+   "hechsher": "American Kosher",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://malkakosher.com/",
+     "kind": "own_site",
+     "says": "Kosher Mediterranean restaurant; site has a 'Certificate' page; FAQ: 'Sí, nuestra certificación es American Kosher'; Sun-Thu 08:00-22:00, Fri 08:30-15:00, Sat 21:00-00:00; WhatsApp +52 984 167 9098",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://www.chabadplaya.com/templates/articlecco_cdo/aid/6708751/jewish/List-of-Kosher-Restaurent.htm",
+     "kind": "agency",
+     "says": "Chabad Playa's list of kosher places: Malka, dairy, American Kosher, chalav Yisroel, Calle 28",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://yeahthatskosher.com/?p=44986",
+     "kind": "news",
+     "says": "Kosher dairy Mediterranean restaurant (pizza, fish, pasta, breakfast) in the Aldea Thai complex, open daily until 10 PM",
+     "date": "2025-06-12"
+    },
+    {
+     "url": "https://es.restaurantguru.com/MALKA-Kosher-Restaurante-Playa-del-Carmen",
+     "kind": "review",
+     "says": "Malka Cocina Mediterránea, 4.8 from 352 reviews",
+     "date": null
+    }
+   ],
+   "notes": "Chalav Yisroel per Chabad Playa's list. American Kosher is the agency also used in Cozumel (Rabbi Dudi Caplin); the restaurant names no rabbi. Pin: Aldea Thai complex (OSM pin of Malka)."
+  },
+  {
+   "name": "Moshe Cube",
+   "address": "Calle 38 Norte entre Av. 10 y Av. 20 Norte, Gonzalo Guerrero, 77720 Playa del Carmen, Q.R., México",
+   "phone": "+52 984 173 0773",
+   "website": null,
+   "lat": 20.63607,
+   "lon": -87.067442,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Rabbi Simantob Rafael Nigri",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://www.chabadplaya.com/templates/articlecco_cdo/aid/6708751/jewish/List-of-Kosher-Restaurent.htm",
+     "kind": "agency",
+     "says": "Chabad Playa's list of kosher places: Moshe Cube, meat, 'Kashrut Rabbi Nigri', Calle 38",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/1532603",
+     "kind": "review",
+     "says": "Moshe Cube Kosher; Sun-Thu 1-9:30pm, Fri 11:30-4pm, Sat closed; Google reviews dated Mar, Jul and Aug 2026; not marked closed",
+     "date": "2026-08-11"
+    }
+   ],
+   "notes": "Israeli/Middle Eastern grill. Chabad's list names only 'Rabbi Nigri' (taken as Rabbi Simantob Rafael Nigri, who also certifies Liora at SLS Playa Mujeres). Not from the certifier itself. The owner's Cancún spin-off Yaffo lost its One Kosher supervision in May 2025 (see closed list); that does not concern this restaurant, but worth knowing."
+  },
+  {
+   "name": "Let's Meat Kosher Steakhouse",
+   "address": "Av. 20 Norte entre Av. Benito Juárez y Calle 2 (inside Beit Chabad Playa), Centro, 77710 Playa del Carmen, Q.R., México",
+   "phone": "+52 984 314 7438",
+   "website": "https://www.instagram.com/letsmeatkosher/",
+   "lat": 20.62455,
+   "lon": -87.07759,
+   "food_types": [
+    "restaurant",
+    "deli",
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "beit_yosef"
+   ],
+   "hechsher": "Beit Chabad Playa del Carmen (Rabbi Chaim Brod)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://yeahthatskosher.com/?p=36039",
+     "kind": "news",
+     "says": "New American-style steakhouse by Ariela and Shaya Lyttle, inside Beit Chabad Playa at Av. 20 between Calle 2 and Juárez; certified Mehadrin chalak Beit Yosef by Chabad",
+     "date": "2023-08-19"
+    },
+    {
+     "url": "https://www.instagram.com/letsmeatkosher/",
+     "kind": "social",
+     "says": "Bio: kosher grill & deli, Mehadrin chalak Beit Yosef, delivery/takeaway/dine-in; posts dated Mar 20 - Apr 14, 2026",
+     "date": "2026-04-14"
+    },
+    {
+     "url": "https://yeahthatskosher.com/2026/11/caribbean-market-kosher-supermarket-playa-del-carmen/",
+     "kind": "news",
+     "says": "Mentions Let's Meat steakhouse at Chabad's 20 Avenida Norte compound among existing kosher places",
+     "date": "2026-11-28"
+    }
+   ],
+   "notes": "Rabbi's name (Chaim Brod, Beit Chabad Playa) comes from directory listings that credit him with kashrut at the Av. 20 Chabad; the restaurant's own posts only say 'Chabad'. Not on chabadplaya.com's list (that Chabad says it does not supervise restaurants). Website letsmeatplaya.com did not load. Pin: Av. 20 Norte between Juárez and Calle 2 (OSM street corners)."
+  },
+  {
+   "name": "Two Smokers Kosher Smokehouse",
+   "address": "Calle 38 esq. Quinta Avenida (5a Av.), Local N2, Centro, 77710 Playa del Carmen, Q.R., México",
+   "phone": "+52 984 179 6977",
+   "website": "https://www.facebook.com/twosmokerskosher/",
+   "lat": 20.635768,
+   "lon": -87.066047,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Kosher Alef Alef (Kehilá Ashkenazí de México)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://www.chabadplaya.com/templates/articlecco_cdo/aid/6708751/jewish/List-of-Kosher-Restaurent.htm",
+     "kind": "agency",
+     "says": "Chabad Playa's list of kosher places: Two Smokers, meat, 'Kosher Alef Alef, Kehile Ashkenazi Mexico City', Calle 38",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://wanderlog.com/es/place/details/4109770/two-smokers-smokehouse",
+     "kind": "review",
+     "says": "Two Smokers Kosher Smokehouse; Google 4.7 (905 reviews), Sun-Thu 2:30-10:30pm, Fri 1-4pm, Sat closed; Google reviews dated Jan and Mar 2026",
+     "date": "2026-03-07"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g150812-d23578778-Reviews-Two_Smokers_Kosher-Playa_del_Carmen_Yucatan_Peninsula.html",
+     "kind": "review",
+     "says": "Two Smokers Kosher, 5ta Avenida y Calle 38 Local N2; open; one Oct 2023 reviewer claims 'it is NOT kosher'",
+     "date": "2025-02"
+    }
+   ],
+   "notes": "Certifier is unclear: Chabad Playa's list says Kosher Alef Alef; other listings say American Kosher with a mashgiach from Beit Chabad Playa. Confirm the certificate on site."
+  },
+  {
+   "name": "Yummi Lawaj",
+   "address": "Av. 10 Norte Local 5, entre Calle 6 y Calle 8, Centro, 77710 Playa del Carmen, Q.R., México",
+   "phone": null,
+   "website": null,
+   "lat": 20.62602,
+   "lon": -87.07404,
+   "food_types": [
+    "restaurant",
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Chabad of Playa del Carmen (Rabbi Mendel Goldberg)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://yeahthatskosher.com/?p=44849",
+     "kind": "news",
+     "says": "Opened late 2024; Yemeni malawach, shakshuka, pita, juices; Sun-Thu 10-21, Fri 9:30-15:30, Sat night; 'kosher certified by Chabad of Playa del Carmen'",
+     "date": "2025-05-28"
+    },
+    {
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g150812-d32808098-Reviews-Yummilawaj_Kosher-Playa_del_Carmen_Yucatan_Peninsula.html",
+     "kind": "review",
+     "says": "Yummilawaj Kosher, Av. 10 Norte Local 5 between Calle 8 and 6; reviews dated Jan and Feb 2026",
+     "date": "2026-02"
+    }
+   ],
+   "notes": "Not on chabadplaya.com's list (which says Chabad does not supervise restaurants); GoKosher says KMD, but KMD's list does not include it. Dairy is inferred from the menu (malawach, cheese, eggs) - check. Certifier uncertain. Pin: Av. 10 Norte between Calle 6 and 8 (OSM street corners)."
+  },
+  {
+   "name": "Alma Restaurant (Chabad Cozumel)",
+   "address": "5a Avenida Sur esq. Calle 1 Sur, Centro, 77600 San Miguel de Cozumel, Q.R., México",
+   "phone": "+52 987 104 0770",
+   "website": "https://chabadcozumel.com/food/210/",
+   "lat": 20.50929,
+   "lon": -86.95004,
+   "food_types": [
+    "restaurant",
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt",
+    "pas_yisroel",
+    "cholov_yisroel",
+    "bishul_yisroel",
+    "beit_yosef",
+    "mashgiach_temidi"
+   ],
+   "hechsher": "Chabad of Cozumel (Rabbi Dudi Caplin)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadcozumel.com/food/210/",
+     "kind": "agency",
+     "says": "Meat restaurant; Kashrut: Chabad House Cozumel; constant mashgiach, pat Israel, chalav Israel, meat Beit Yosef chalak, bishul Israel; Sun-Thu 08:00-23:00; delivery, Shabbat/holiday food, pickup, dine-in",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://chabadcozumel.com/",
+     "kind": "agency",
+     "says": "Chabad Cozumel site active (Hanukkah 2026/5787 schedule); lists Alma under Kosher food",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": "Inside the Chabad House; Shabbat meals to go are ordered through it. Pin: 5a Av. Sur at Calle 1 Sur (OSM street corner)."
+  },
+  {
+   "name": "Chabad Cozumel Kosher Grocery & Bakery",
+   "address": "5a Avenida Sur esq. Calle 1 Sur, Centro, 77600 San Miguel de Cozumel, Q.R., México",
+   "phone": "+52 987 104 0770",
+   "website": "https://chabadcozumel.com/food/953/",
+   "lat": 20.50929,
+   "lon": -86.95004,
+   "food_types": [
+    "bakery",
+    "butcher",
+    "grocery"
+   ],
+   "meat_dairy": "mixed",
+   "kosher_tags": [],
+   "hechsher": "Chabad of Cozumel (Rabbi Dudi Caplin)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadcozumel.com/food/953/",
+     "kind": "agency",
+     "says": "Kosher grocery (meat, dairy, parve): steaks, ground beef, chicken, sausages, cheeses, Israeli products, Shabbat/holiday goods; Sun-Thu 10:00-22:00",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://chabadcozumel.com/food/17063/",
+     "kind": "agency",
+     "says": "Kosher parve bakery at Chabad Cozumel: challah, breads, pita, cakes; Sun-Thu 10:00-22:00, Fri 10:00-15:00; order via WhatsApp",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": "Run by Chabad House Cozumel. Pin: 5a Av. Sur at Calle 1 Sur (OSM street corner)."
+  },
+  {
+   "name": "Chocolatte Espresso Bar - Kosher",
+   "address": "Calle 1 Sur 58, Centro, 77600 San Miguel de Cozumel, Q.R., México",
+   "phone": "+52 987 104 0770",
+   "website": "https://chabadcozumel.com/food/205/",
+   "lat": 20.50902,
+   "lon": -86.94878,
+   "food_types": [
+    "cafe",
+    "restaurant"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "American Kosher",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadcozumel.com/food/205/",
+     "kind": "agency",
+     "says": "Dairy restaurant; kashrut 'AMERICAN KOSHER' / Rabbi Dudi Kaplin, city rabbi of Cozumel; Sun-Thu 08:00-23:00, Fri 08:00-18:00, Sat 20:30-23:59",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/3304488",
+     "kind": "review",
+     "says": "Google 4.2 (277 reviews), kosher dairy near the ferry pier",
+     "date": null
+    }
+   ],
+   "notes": "Phone shown is Chabad Cozumel's. American Kosher here is under Rabbi Dudi Caplin, city rabbi of Cozumel (Chabad Cozumel). Pin: Calle 1 Sur near 10a Av. (approximate, OSM street corner)."
+  },
+  {
+   "name": "Fuego (Riviera Kosher)",
+   "address": "Av. Rafael E. Melgar entre Calle 2 y Calle 4 Norte, Centro, 77600 San Miguel de Cozumel, Q.R., México",
+   "phone": "+52 987 871 9770",
+   "website": "https://chabadcozumel.com/food/2240/",
+   "lat": 20.512225,
+   "lon": -86.94866,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt"
+   ],
+   "hechsher": "American Kosher",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadcozumel.com/food/2240/",
+     "kind": "agency",
+     "says": "Fuego, meat restaurant, kashrut 'american kosher', phone 9878719770",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://reservandonos.com/en/place/restaurante-fuego-cozumel",
+     "kind": "review",
+     "says": "Kosher-certified; Rafael Melgar btw Calle 2 & 4; Sun-Thu 12:00-23:00, Fri 12:00-17:00, Sat 19:30-23:30; reviews dated 2026-03-16 and 2026-08-21",
+     "date": "2026-08-21"
+    }
+   ],
+   "notes": "Waterfront, upstairs with a terrace. Coordinates from the Reservandonos Google Maps link. American Kosher here is under Rabbi Dudi Caplin, city rabbi of Cozumel (Chabad Cozumel)."
+  },
+  {
+   "name": "Viva Kosher (catering)",
+   "address": "10a Avenida Sur 14, Centro, 77600 San Miguel de Cozumel, Q.R., México",
+   "phone": "+52 987 104 0770",
+   "website": "https://chabadcozumel.com/food/1403/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "caterer"
+   ],
+   "meat_dairy": "mixed",
+   "kosher_tags": [
+    "pas_yisroel",
+    "cholov_yisroel",
+    "bishul_yisroel",
+    "beit_yosef",
+    "mashgiach_temidi"
+   ],
+   "hechsher": "American Kosher",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadcozumel.com/food/1403/",
+     "kind": "agency",
+     "says": "Kosher event planning and catering on Cozumel, certified by American Kosher under the direct supervision of Rabbi Dudi Caplin (Chabad Cozumel); constant mashgiach; private chefs, events",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": "Mainly events/private chefs, ordered through Chabad (WhatsApp); the address may not be a walk-in storefront. American Kosher here is under Rabbi Dudi Caplin, city rabbi of Cozumel (Chabad Cozumel)."
+  },
+  {
+   "name": "Shalom - Chabad Isla Mujeres",
+   "address": "Calle Guerrero 7 esq. Matamoros, Centro, 77400 Isla Mujeres, Q.R., México",
+   "phone": "+52 998 114 7707",
+   "website": "https://chabadisla.com/food/1146/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Chabad of Isla Mujeres (Rabbi Yosef Yitzchak Ben Shimon)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadisla.com/food/1146/",
+     "kind": "agency",
+     "says": "Home-style meat restaurant; kashrut: Rabbi Yosef Yitzchak Ben Shimon; Sun-Thu 09:00-22:30, Fri 09:00-14:00; dine-in, delivery, Shabbat/holiday food",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://chabadisla.com/",
+     "kind": "agency",
+     "says": "Site active: Hanukkah 2026/5787 times, events 03/12/2026 and 05/12/2026",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": "Israeli-Mexican food. Chabad House itself is at Av. Adolfo López Mateos 11. Phone is the Chabad WhatsApp."
+  },
+  {
+   "name": "Kosher Tulum",
+   "address": "Av. Kukulkan, Mza 57, Lt 3, La Veleta, 77760 Tulum, Q.R., México (at Chabad of Tulum)",
+   "phone": "+52 984 246 1111",
+   "website": "https://chabadtulum.org/kosher-tulum-menu",
+   "lat": 20.2034265,
+   "lon": -87.4691751,
+   "food_types": [
+    "restaurant",
+    "takeout",
+    "caterer"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Chabad of Tulum (Rabbi Netanael Binyamini)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadtulum.org/kosher-tulum-menu",
+     "kind": "agency",
+     "says": "Chabad Tulum's own restaurant page; menu (schnitzel, kebab, shawarma, burgers, salmon); Sun-Thu 11am-10pm, Fri by reservation; WhatsApp +52 984 246 1111; separate Shabbat catering menu",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://chabadtulum.org/",
+     "kind": "agency",
+     "says": "Chabad of Tulum, Avenida Kukulkan Mza 57 Lt 3, 77760 Tulum; links to Kosher Tulum menu and catering menu",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/11748338/kosher-tulum-restaurant",
+     "kind": "review",
+     "says": "Kosher Tulum - Restaurant, Av. Kukulkan, La Veleta; Google 4.9 (168 reviews), latest review 2026-03-10; not marked closed",
+     "date": "2026-03-10"
+    }
+   ],
+   "notes": "Run by Chabad Tulum itself. Coordinates are the 'Chabad Of Tulum' Google Maps pin linked from the Chabad site. Wanderlog hours Sun-Thu 2-9:30pm vs Chabad site 11am-10pm. Rabbi's name from a 2021 JPost article (site names none)."
+  },
+  {
+   "name": "Café Mor - Kosher Kitchen and Bakery",
+   "address": "La Veleta, Tulum, Q.R., México (about 1 km NE of Chabad Tulum; street address not published)",
+   "phone": "+52 984 246 1111",
+   "website": "https://chabadtulum.org/cafemor",
+   "lat": 20.2096886,
+   "lon": -87.461029,
+   "food_types": [
+    "cafe",
+    "bakery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Chabad of Tulum (Rabbi Netanael Binyamini)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://chabadtulum.org/cafemor",
+     "kind": "agency",
+     "says": "Chabad Tulum page for Café Mor Tulum Bakery & Kitchen: kosher dairy bakery and kitchen (pastries, bagels, savory dishes); links to Google Maps place 'Cafe Mor - Kosher kitchen and bakery'",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://maps.app.goo.gl/j9bjExsTkiYyn99W8",
+     "kind": "social",
+     "says": "Google Maps place 'Cafe Mor - Kosher kitchen and bakery' at 20.2096886,-87.461029",
+     "date": "2025-03-25"
+    }
+   ],
+   "notes": "Listed and linked by Chabad Tulum (probably Chabad-run/supervised) but the page states no supervisor, hours or street address; phone may be the Chabad's. No independent reviews found."
+  },
+  {
+   "name": "Ray's Cabo",
+   "address": "Camino de la Plaza 135, planta baja (Cabo Jewish Center), Col. Pedregal, 23450 Cabo San Lucas, B.C.S., México",
+   "phone": "+52 624 125 7932",
+   "website": "https://jewishcabo.org/kosher",
+   "lat": 22.879822,
+   "lon": -109.914182,
+   "food_types": [
+    "restaurant",
+    "takeout",
+    "caterer"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt"
+   ],
+   "hechsher": "Chabad of Cabo (Rabbi Benny Hershcovich)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://jewishcabo.org/kosher",
+     "kind": "agency",
+     "says": "Ray's Cabo, glatt kosher meat, ground floor CJC; Sun-Thu 1-9pm, Fri 10am-3pm; +52 624 125 7932; supervision Rabbi Benny Hershcovich, Chabad of Cabo; delivers to hotels; Shabbat meals and catering",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://form.jotform.com/220813185957866",
+     "kind": "agency",
+     "says": "Cabo Passover 2026/5786 seder & catering form: meals at Ray's Cabo, chol hamoed hours Apr 5-7 2026, supervised by Rabbi Benny Hershcovich",
+     "date": "2026-04"
+    },
+    {
+     "url": "https://yeahthatskosher.com/?p=37771",
+     "kind": "news",
+     "says": "New fleishig restaurant on the ground floor of the Cabo Jewish Center, Camino de la Plaza 135, local Chabad hashgacha; took over from Baja Kosher",
+     "date": "2024-02-10"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/3738164",
+     "kind": "review",
+     "says": "Ray's Cabo Kosher; Google 4.8 (129), Tripadvisor 4.5 (49)",
+     "date": null
+    }
+   ],
+   "notes": "Instagram @rayscabokosher. Chabad/CJC main line +52 624 133 0489. Coordinates from Wanderlog (Google data). The Cabo Jewish Center also has a kosher meat freezer (glatt meat and chicken, price list from CJC; special orders 2 weeks ahead)."
+  },
+  {
+   "name": "The Bagel Spot",
+   "address": "Camino de la Plaza 135, 2.º piso (Cabo Jewish Center), Col. Pedregal, 23450 Cabo San Lucas, B.C.S., México",
+   "phone": "+52 624 138 1661",
+   "website": "https://jewishcabo.org/bagelspot",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe",
+    "pizza"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Chabad of Cabo (Rabbi Benny Hershcovich)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://jewishcabo.org/kosher",
+     "kind": "agency",
+     "says": "The Bagel Spot (coffee, bagel sandwiches, pizzas, salads, smoothies), second floor CJC; Sun-Thu 8am-3pm, Fri 10am-3pm; +52 624 138 1661; supervision Rabbi Benny Hershcovich, Chabad of Cabo; delivers to hotels",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://jewishcabo.org/bagelspot",
+     "kind": "agency",
+     "says": "Bagel Spot page, Camino de la Plaza 135; menu section titled 'Rachel's Cafe menu'; limited delivery by WhatsApp",
+     "date": "read 2026-12-03"
+    }
+   ],
+   "notes": "Dairy inferred from the menu. Its page also says 'Rachel's Cafe' (maybe a rename). No independent 2025-2026 evidence outside Chabad's page."
+  },
+  {
+   "name": "Kosher Vallarta (Chabad Puerto Vallarta)",
+   "address": "Av. Francisco Medina Ascencio 1951, Local 1A, Zona Hotelera Las Glorias, 48333 Puerto Vallarta, Jal., México",
+   "phone": "+52 322 141 7279",
+   "website": "https://www.chabadvallarta.com/templates/articlecco_cdo/aid/7418518/jewish/Menu.htm",
+   "lat": 20.6332,
+   "lon": -105.2304,
+   "food_types": [
+    "caterer",
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Chabad of Puerto Vallarta (Rabbi Shneur Hecht)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.chabadvallarta.com/templates/articlecco_cdo/aid/7418518/jewish/Menu.htm",
+     "kind": "agency",
+     "says": "Kosher Vallarta menu (koshervallarta.com redirects here): grilled chicken, salmon, schnitzel, platters, challah, wine, frozen meat/chicken, frozen pizza; Mon-Fri; delivery Mon-Thu 4-6pm, Fri 2-4pm; order online 24h ahead; pickup at Francisco Medina Asencio 1951 Local 1a",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://www.chabadvallarta.com/",
+     "kind": "agency",
+     "says": "Center at Francisco Medina Asencio 1951 Local 1a, 52-322-141-7279; events listed for Dec 3-6 2026",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://www.chabad.org/3555060",
+     "kind": "news",
+     "says": "Rabbi Shneur & Mushkie Hecht co-direct Chabad of Puerto Vallarta; kosher meats and fresh meals via Chabad-run koshervallarta.com",
+     "date": "2017-01-11"
+    }
+   ],
+   "notes": "Chabad-run order/delivery kitchen with a pickup address (hotels incl. Vidanta / Nuevo Vallarta), not a sit-down restaurant. Also sells challah and baked goods at the Thursday Farmers Market at Marina Vallarta. Pin: between Medina Ascencio 1804 and 1989 in OSM (approximate)."
+  },
+  {
+   "name": "Chabad SMA Kosher Kitchen & Challah Shoppe",
+   "address": "Independencia 7, San Miguel de Allende, Gto., México",
+   "phone": "+52 415 181 8092",
+   "website": "https://www.chabadsma.com/kosher",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "caterer",
+    "bakery",
+    "takeout"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Chabad of San Miguel de Allende (Rabbi Daniel Huebner)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.chabadsma.com/kosher",
+     "kind": "agency",
+     "says": "Chabad of San Miguel de Allende prepares fresh kosher meals by advance request in the Chabad SMA kitchen; pickup or delivery; Shabbat dinner most Friday nights",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://www.chabadsma.com/challah",
+     "kind": "agency",
+     "says": "Challah Shoppe: kosher challah, babka, rugelach; order by Thursday noon, ready Friday after 10am at Chabad SMA; US$7 delivery in San Miguel",
+     "date": "read 2026-12-03"
+    },
+    {
+     "url": "https://www.chabadsma.com/upcoming-events",
+     "kind": "agency",
+     "says": "Events listed Sept-Nov 2026 (latest Nov 28, 2026); contact page gives Independencia 7 and WhatsApp +52 415 181 8092",
+     "date": "2026-11"
+    },
+    {
+     "url": "https://www.lubavitch.com/off-the-beaten-path-chabad-houses-you-didnt-know-existed",
+     "kind": "news",
+     "says": "Rabbi Daniel and Raizel Huebner founded Chabad of San Miguel de Allende in 2018",
+     "date": "2025-12"
+    }
+   ],
+   "notes": "Chabad's own kitchen: meals only by advance request (WhatsApp), not a walk-in restaurant. Challah Shoppe is weekly Friday pickup/delivery."
+  },
+  {
+   "name": "Tienda Kosher - Comunidad Israelita de Guadalajara",
+   "address": "Av. Juan Palomar y Arias 651, Fracc. Monraz, 44670 Guadalajara, Jal., México",
+   "phone": "+52 33 3641 6411",
+   "website": "https://www.comunidadisraelitadeguadalajara.com/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery",
+    "butcher"
+   ],
+   "meat_dairy": "mixed",
+   "kosher_tags": [],
+   "hechsher": "Comunidad Israelita de Guadalajara (Rabinato)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://www.comunidadisraelitadeguadalajara.com/",
+     "kind": "own_site",
+     "says": "Horario de la Tienda Kosher: Lunes a Jueves 11:00-14:00 y 16:00-18:00, Domingos 11:00-14:00; amplio surtido de productos, carne kosher, vinos y jugos; footer (c) 2015-2025",
+     "date": "2025"
+    },
+    {
+     "url": "https://www.comunidadisraelitadeguadalajara.com/contacto/ubicacion/",
+     "kind": "own_site",
+     "says": "Juan Palomar y Arias No. 651, Fracc. Monraz, Guadalajara, Jal., C.P. 44670, Tel. 3641-6411",
+     "date": null
+    },
+    {
+     "url": "https://www.comunidadisraelitadeguadalajara.com/actividades/judaismo/kashrut/",
+     "kind": "own_site",
+     "says": "El Rabinato ofrece asesoramiento sobre kashrut y supervisión de eventos comunitarios",
+     "date": null
+    }
+   ],
+   "notes": "Small community-run shop inside the Jewish community center selling packaged kosher products and frozen kosher meat (products carry their own hechshers; the hechsher field names the operator). No dated 2025-26 post found - call before going. Chabad of Guadalajara (Rabbi Abraham Srugo, Domingo Sarmiento 3043, Prados Providencia) publishes no food outlet."
+  }
+ ],
+ "not_kosher_or_closed": [
+  {
+   "name": "770 Kosher Restaurant (Hotel 770)",
+   "city": "Playa del Carmen",
+   "reason": "Tripadvisor lists it as permanently closed",
+   "url": "https://www.tripadvisor.com/Restaurant_Review-g150812-d8500732-Reviews-770_Kosher_Restaurant-Playa_del_Carmen_Yucatan_Peninsula.html"
+  },
+  {
+   "name": "The Grill (Grand Hyatt Playa del Carmen)",
+   "city": "Playa del Carmen",
+   "reason": "Hotel left Hyatt and ended its kosher offering, including The Grill, on 2025-07-31",
+   "url": "https://yeahthatskosher.com/?p=45136"
+  },
+  {
+   "name": "The Ember (Banyan Tree Mayakoba)",
+   "city": "Playa del Carmen (Mayakoba)",
+   "reason": "Marked closed on Chabad Playa's list of kosher places",
+   "url": "https://www.chabadplaya.com/templates/articlecco_cdo/aid/6708751/jewish/List-of-Kosher-Restaurent.htm"
+  },
+  {
+   "name": "Menfis, Paz, Yummy",
+   "city": "Playa del Carmen",
+   "reason": "Reported closed in the 2022 YeahThatsKosher guide",
+   "url": "https://yeahthatskosher.com/2022/01/kosher-restaurant-travel-guide-to-mexicos-riviera-maya-cancun-region/4"
+  },
+  {
+   "name": "Plank",
+   "city": "Playa del Carmen",
+   "reason": "Non-kosher restaurant advertising a 'kosher menu' without any supervision (2022 guide)",
+   "url": "https://yeahthatskosher.com/2022/01/kosher-restaurant-travel-guide-to-mexicos-riviera-maya-cancun-region/4"
+  },
+  {
+   "name": "Yaffo / Yaffo Street Kitchen (by Moshe Cube)",
+   "city": "Cancún",
+   "reason": "One Kosher withdrew supervision on 2025-05-23 (kashrut.com alert), a day after it opened at Av. Bonampak (Plaza KUN); not on Chabad Cancún's current list; no sign of activity after that",
+   "url": "https://www.kashrut.com/Alerts/?s=5"
+  },
+  {
+   "name": "Dag Dag Kosher Restaurant",
+   "city": "Cancún",
+   "reason": "OpenTable shows it permanently closed; not on Chabad Cancún's current list",
+   "url": "https://www.opentable.co.th/r/dag-dag-kosher-restaurant-cancun"
+  },
+  {
+   "name": "Red Heifer Grill",
+   "city": "Cancún",
+   "reason": "Reported closed (YeahThatsKosher 2022 guide)",
+   "url": "https://yeahthatskosher.com/2022/01/kosher-restaurant-travel-guide-to-mexicos-riviera-maya-cancun-region/2"
+  },
+  {
+   "name": "Garden Beach",
+   "city": "Cancún",
+   "reason": "Reported closed (YeahThatsKosher 2022 guide)",
+   "url": "https://yeahthatskosher.com/2022/01/kosher-restaurant-travel-guide-to-mexicos-riviera-maya-cancun-region/2"
+  },
+  {
+   "name": "Kosher Hotspot Cancún (Plaza Caracol)",
+   "city": "Cancún",
+   "reason": "Not on Chabad Cancún's current kosher page (which lists only three KMD restaurants); Chabad has moved to Plaza Kukulcán km 13; only old directories list it",
+   "url": "https://www.jewishcancun.com/templates/articlecco_cdo/aid/513110/jewish/KOSHER-CANCUN.htm"
+  },
+  {
+   "name": "CoCo Rico Restaurant Kosher",
+   "city": "Cozumel",
+   "reason": "Google shows 'Temporarily closed' (via Wanderlog); latest review Feb 2024; no certifier named; not on Chabad Cozumel's list",
+   "url": "https://wanderlog.com/place/details/6690349/coco-rico-kosher-restaurant"
+  },
+  {
+   "name": "Jerusalem Kosher Bar & Grill / Sombrero Falafel (Pita Loca) / Cafe Rimon",
+   "city": "Cozumel",
+   "reason": "Older Chabad-supervised names no longer on Chabad Cozumel's current food list",
+   "url": "https://chabadcozumel.com/food/"
+  },
+  {
+   "name": "El Rey del Falafel / Fuego by Riviera Kosher Isla Mujeres / Maya Cafe",
+   "city": "Isla Mujeres",
+   "reason": "Maya Cafe reported closed (2022); the others are not on Chabad Isla Mujeres' current food page, which lists only Shalom",
+   "url": "https://chabadisla.com/food/"
+  },
+  {
+   "name": "Yafe",
+   "city": "Tulum",
+   "reason": "Opened 2021 (meat, Rabbi Elihau Barim); Google/Airbnb place shows 'Cerrado permanentemente'; not on Chabad Tulum's site",
+   "url": "https://airbnb.mx/things-to-do/places/19010049"
+  },
+  {
+   "name": "Baja Kosher",
+   "city": "Cabo San Lucas",
+   "reason": "Chabad Cabo restaurant opened 2017; replaced by Ray's Cabo (2024); not on Chabad Cabo's current kosher page",
+   "url": "https://yeahthatskosher.com/?p=37771"
+  },
+  {
+   "name": "The Ember (Cabo Jewish Center)",
+   "city": "Cabo San Lucas",
+   "reason": "Opened Jan 2023 in the Cabo Jewish Center (Rabbi Rotenberg); not on Chabad Cabo's current kosher page, the space is now Ray's Cabo; assumed closed",
+   "url": "https://gringogazette.com/?p=26245"
+  },
+  {
+   "name": "Kosher Baja California / Chabad Without Borders (restaurant with delivery to hotels and hospitals)",
+   "city": "Tijuana",
+   "reason": "Only a 2017 directory listing; the rabbi now runs a Chabad in San Diego; nothing found for 2025-26",
+   "url": "https://www.kosherdelight.com/Mexico_Kosher_Food.shtml"
+  },
+  {
+   "name": "Sheraton Acapulco kosher restaurant",
+   "city": "Acapulco",
+   "reason": "Only a 1994 news mention; no current kosher restaurant in Acapulco",
+   "url": "https://digital.bentley.umich.edu/djnews/djn.1994.02.25.001/64"
+  }
+ ]
+}

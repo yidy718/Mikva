@@ -432,6 +432,149 @@ def fetch_rcbc(cache):
     return out
 
 
+# ---------- KMD (Kosher Maguen David, Mexico) ----------
+KMD_LIST = "https://kosher.com.mx/productos/establecimientos"
+KMD_KIND = {"Banqueteros": ["caterer"], "Cafeterías": ["cafe"], "Carnes Frías": ["deli"], "Carnicerías": ["butcher"],
+            "Comida para Llevar": ["takeout"], "Dulces y Chocolates": ["bakery"], "Helados, Paletas y Nieves": ["cafe"],
+            "Hornos Lajmayin": ["bakery"], "Otro": ["grocery"], "Panaderías y Pastelerías": ["bakery"], "Pescaderías": ["grocery"],
+            "Restaurantes Lácteos": ["restaurant"], "Restaurantes Parve": ["restaurant"], "Restaurantes de Carne": ["restaurant"],
+            "Tiendas de Abarrotes": ["grocery"], "Tortillerías": ["bakery"]}
+KMD_SKIP = re.compile(r"Fábricas de Queso|Hospitales|Salones", re.I)
+KMD_ADDR_FIX = {   # KMD addresses with no town / postal code or a 'km' address, checked by hand 2026-12-03.
+    # (address, lat, lon) pins it by hand; None = no usable address, left out
+    "platinumgrill": ("Calle 28 Norte, Aldea Thai, Gonzalo Guerrero, 77710 Playa del Carmen, Quintana Roo", 20.6315, -87.0665),
+    "shomerteva": "Paseo de la Reforma 454, Lomas de Cuernavaca, 62584 Temixco, Morelos",
+    # Cancún hotel zone: 'Blvd Kukulcán km N' - pinned at that km of the boulevard (OSM), within about 500 m
+    "vicosgrillcancun": ("Boulevard Kukulcán km 13, local 112, Zona Hotelera, 77500 Cancún, Quintana Roo", 21.1058, -86.7631),
+    "italianandmexicankoshercancn": ("Boulevard Kukulcán km 13, Zona Hotelera, 77500 Cancún, Quintana Roo", 21.1058, -86.7631),
+    "theemberkoshercancun": ("Boulevard Kukulcán km 15.1, Plaza Zazil-Ha, Zona Hotelera, 77500 Cancún, Quintana Roo", 21.0894, -86.7699),
+    "sorbettosyheladosartesanalesdelcaribe": None,   # 'Blvd Colosio, Plaza Universidad' (Cancún): no number, not found
+    "servicioyexelencia": None,
+}
+MX_CHAIN = re.compile(r"chedraui|superama|walmart|soriana|city market|la comer|fresko|costco|sumesa|sam'?s", re.I)
+MX_HOTEL = re.compile(r"westin|marriott|hilton|hyatt|camino real|presidente|sheraton|hotel|four seasons|st\.? regis", re.I)
+
+
+MX_ABBR = [(r"^\s*C\.\s", "Calle "), (r"\bCto\.", "Circuito"), (r"\bPso\.", "Paseo"), (r"\bProl\.", "Prolongación"),
+           (r"\bBLV(R)?D\.?", "Boulevard"), (r"^\s*(A\.?V\.?|Av\.?)\s", "Avenida "), (r"\bGral\.", "General"),
+           (r"\bPriv\.", "Privada"), (r"\bCuidad\b", "Ciudad"), (r"\bCdad\.", "Ciudad")]
+
+
+def mx_address(a):
+    """Mexican address for the geocoder: no unit / local / floor / tower parts ('Loc 3', 'P.B', '121-101', 'Torre C'),
+    abbreviations spelled out, 'Edo. Méx.' as 'Estado de México', the city named once, country at the end."""
+    a = re.sub(r"(?i)\bC\.?\s?P\.?\s*(\d{5})", r"\1", a)
+    a = re.sub(r"(?i)\bEdo\.?\s*(de\s*)?M[eé]x(ico)?\.?|\bM[eé]x\.?(?=\s*(,\s*M[eé]xico)?\s*$)", "Estado de México", a)
+    a = re.sub(r"(?i)\b(loc(al)?|int(erior)?|piso|pb|p\.\s?b|planta baja|depto?|dep\.|ofic(ina)?|torre|edif(icio)?|lote|mza?|manzana)\.?\s*[\w-]*(\s*y\s*\d+)?", "", a)
+    a = re.sub(r"(?i)\bP\.\s*\d+\b|\bph\b|\b\d+(do|ro|er)\.|\b[CL]-\d+\b|#|\bcol(onia)?\.?\s|\b[IV]+\s*secc?(ión)?\.?", " ", a)
+    a = re.sub(r"\b(\d+)\s*-\s*[\w]*", r"\1", a)                    # 121-101, 400-, 6-1a -> the street number
+    a = re.sub(r"(?i)\bCDMX\b", "Ciudad de México", a)
+    if re.search(r"(?i)cuernavaca|temixco|jiutepec", a) and not re.search(r"(?i)morelos\s*(,\s*m[eé]xico)?\s*$", a): a += ", Morelos"
+    for rx, to in MX_ABBR: a = re.sub(rx, to, a, flags=re.I)
+    a = re.sub(r"(?i)(Ciudad de M[eé]xico)[\s,.]+Ciudad de M[eé]xico", r"\1", a)
+    a = re.sub(r"\s*,\s*(,\s*)+", ", ", re.sub(r"\s+", " ", a)).strip(" ,.")
+    return a if re.search(r"(?i)m[eé]xico\s*$", a) else f"{a}, México"
+
+
+def photon_mx(q, **extra):
+    r = json.loads(http("https://photon.komoot.io/api/?" + urllib.parse.urlencode(
+        {"q": q, "limit": 1, "bbox": "-118.5,14.5,-86.5,32.8", "lat": 19.40, "lon": -99.25, **extra})))
+    f = r["features"][0]
+    if f["properties"].get("countrycode") not in (None, "MX"): raise ValueError
+    lon, lat = f["geometry"]["coordinates"]
+    return lat, lon
+
+
+def km_apart(a, b):
+    return math.hypot((a[0] - b[0]) * 111.2, (a[1] - b[1]) * 111.2 * math.cos(math.radians(a[0])))
+
+
+def geocode_mx(address, near=None):
+    """Photon inside Mexico only: the address, then the street without its number, then the colonia. Most house numbers
+    in CDMX are not in OSM, so a pin is often the street: close, not exact. A pin must lie within 3 km of the address's
+    postal code (Photon knows Mexican CPs); with none that fits, the pin is the postal code itself. `near` (coordinates
+    from the agency's own map link) wins when it agrees with the address: KMD copied some links from other branches."""
+    key = "mx2:" + address
+    if key in GEOCACHE and not near: return tuple(GEOCACHE[key])
+    cp = re.search(r"\b(\d{5})\b", address)
+    centre = None
+    if cp:
+        ck = "mxcp:" + cp.group(1)
+        if ck not in GEOCACHE:
+            try: GEOCACHE[ck] = photon_mx(cp.group(1), osm_tag="place:postcode")
+            except Exception: GEOCACHE[ck] = None
+            time.sleep(1)
+        centre = GEOCACHE[ck]
+    fits = lambda ll: centre is None or km_apart(ll, centre) <= 3
+    if near and centre and fits(near): return near
+    if key in GEOCACHE: return tuple(GEOCACHE[key])
+    parts = [x.strip() for x in address.split(",") if x.strip()]
+    street = re.sub(r"\s+\d+\w?\b.*$", "", parts[0] if parts else address)   # 'Avenida Stim 1358 ...' -> 'Avenida Stim'
+    rest = ", ".join(parts[1:])
+    found = None
+    for q in dict.fromkeys(t for t in (address, f"{street}, {rest}" if rest else street, rest) if t and t != "México"):
+        try: ll = photon_mx(q)
+        except Exception: ll = None
+        time.sleep(1)
+        if ll and fits(ll): found = ll; break
+    if not found and centre: found = tuple(centre)
+    if not found and near and not cp: found = near
+    if found:
+        GEOCACHE[key] = found; GEOCACHE_FILE.write_text(json.dumps(GEOCACHE))
+        return tuple(found)
+    return None, None
+
+
+def fetch_kmd(cache):
+    """kosher.com.mx/productos/establecimientos: KMD's own list, 12 a page (/page:N). Each card: name (h3), category
+    (button), scope note (italic), Estatus (Carne / Lácteo Jalav Israel / Parve Mehadrin...), Dirección, Horarios, tel:."""
+    pages = cache / "pages"; pages.mkdir(exist_ok=True)
+    out, n = [], 1
+    while True:
+        f = pages / f"{n}.html"
+        if REFETCH or not f.exists():
+            f.write_text(http(KMD_LIST + (f"/page:{n}" if n > 1 else "")).decode(errors="replace")); time.sleep(1)
+        cards = [c for c in f.read_text().split("u-repeater-item")[1:] if "Estatus:" in c]   # the class name is also in the CSS
+        for i, c in enumerate(cards):
+            txt = lambda rx: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", m.group(1)))).strip() if (m := re.search(rx, c, re.S)) else ""
+            name, cat, scope = txt(r"<h3[^>]*>(.*?)</h3>"), txt(r'u-btn-2">(.*?)</a>'), txt(r"<i>(.*?)</i>")
+            status, addr, hours = txt(r"Estatus:</b><br>(.*?)<br><b>Direcci"), txt(r"Dirección:</b><br>(.*?)<br><b>"), txt(r"Horarios:</b><br>(.*?)</p>")
+            if not name or KMD_SKIP.search(cat) or MX_HOTEL.search(name): continue
+            # 'events with a KMD card' only (Hacienda de los Morales, Bar Barra...): nothing a visitor can walk in for
+            if cat == "Banqueteros" and re.search(r"(?i)tarjet[oó]n", scope) and not re.search(r"(?i)kosher", name): continue
+            if cat == "Otro":                       # 'Otro' says what it is in the scope note
+                cat = next((c for rx, c in ((r"(?i)restaurante", "Restaurantes de Carne" if "carne" in scope.lower() else "Restaurantes Parve"),
+                                            (r"(?i)panader|reposter|panificad", "Panaderías y Pastelerías"),
+                                            (r"(?i)tortill", "Tortillerías"), (r"(?i)chocolat|dulce", "Dulces y Chocolates"),
+                                            (r"(?i)comida empacada", "Comida para Llevar")) if re.search(rx, scope)), cat)
+            phone = (re.search(r'href="tel:([^"]*)"', c) or [None, ""])[1].strip(" .")
+            # the card's Google Maps link sometimes has the place's own coordinates (!3d..!4d.., or @lat,lon of a search)
+            maps = html.unescape((re.search(r'href="(https://www\.google[^"]*maps[^"]*)"', c) or [None, ""])[1])
+            ll = re.search(r"!3d(-?\d+\.\d+)!4d(-?\d+\.\d+)", maps) or re.search(r"/(?:search|place)/[^@]*@(-?\d+\.\d+),(-?\d+\.\d+)", maps)
+            fix = KMD_ADDR_FIX.get(norm_name(name), addr)
+            if fix is None: continue
+            if isinstance(fix, tuple): addr, lat, lon = fix
+            else: addr = fix; lat, lon = geocode_mx(mx_address(addr), (float(ll.group(1)), float(ll.group(2))) if ll else None)
+            st = status.lower()
+            ktype = ", ".join(w for w, k in (("meat", "carne"), ("dairy", "lácteo"), ("dairy", "leche"), ("pareve", "parve")) if k in st)
+            ktype = ", ".join(dict.fromkeys(ktype.split(", "))) if ktype else ""
+            if cat == "Restaurantes Lácteos": ktype = ktype or "dairy"
+            if cat == "Restaurantes de Carne": ktype = ktype or "meat"
+            tags = (["cholov_yisroel"] if "jalav israel" in st else []) + (["glatt"] if "carne mehadrin" in st else [])
+            out.append({
+                "agency_id": f"{norm_name(name)[:40]}|{norm_name(addr)[:30]}", "url": f"{KMD_LIST}/page:{n}", "name": name.title() if name.isupper() else name,
+                "address": mx_address(addr), "phone": phone, "website": None, "lat": lat, "lon": lon,
+                "business_type": cat, "kashrus_type": ktype, "certificate": None,
+                "food_types": KMD_KIND.get(cat, ["restaurant"]), "kosher_tags": tags,
+                "kosher_section": bool(MX_CHAIN.search(name)),
+                "details": {k: v for k, v in (("status", status), ("scope", scope), ("hours", hours)) if v},
+            })
+        if len(cards) < 12: break
+        n += 1
+    print(f"  kmd: {len(out)} listed businesses ({n} pages)", flush=True)
+    return out
+
+
 # ---------- MBD (Manchester Beth Din, "MK") ----------
 MBD_DATA = "https://mbd-eats.mbd-uk.workers.dev/data/places.js"   # MK Eats app, linked from mbd.org.uk/mkeats
 MBD_LIST = "https://www.mbd.org.uk/licensees"
@@ -616,6 +759,8 @@ AGENCIES = {
     "rcbc": {"fetch": fetch_rcbc, "label": "RCBC (Rabbinical Council of Bergen County)",
              "hechsher_name": "Rabbinical Council of Bergen County", "area": (40.70, 41.20, -74.35, -73.85),
              "geocode_hint": "Bergen County, New Jersey, USA"},   # Bergen County, NJ
+    "kmd": {"fetch": fetch_kmd, "label": "KMD (Kosher Maguen David, Mexico)", "hechsher_name": "Kosher Maguen David (KMD)",
+            "area": (14.5, 32.8, -118.5, -86.5), "geocode_hint": "México"},   # all of Mexico (mostly CDMX / Edo. Méx.)
     "rcc": {"fetch": fetch_rcc, "label": "RCC (Rabbinical Council of California)", "hechsher_name": "Rabbinical Council of California",
             "area": (32.4, 36.5, -121.0, -114.0), "geocode_hint": "California, USA"},   # Southern California
     "bdp": {"fetch": fetch_bdp, "label": "Beth Din de Paris (Consistoire)", "hechsher_name": "Beth Din de Paris",
@@ -731,6 +876,7 @@ US_ADDR = re.compile(r",\s*(A[LKZR]|C[AOT]|D[EC]|FL|GA|HI|I[DLNA]|K[SY]|LA|M[EDA
 
 def geocode(address, hint):
     """Census for US addresses, else (or if it finds nothing) Photon (OSM). Cached, so re-runs ask only for new addresses."""
+    if hint == "México": return geocode_mx(mx_address(address))
     if US_ADDR.search(address) or "USA" in hint:
         one = re.sub(r",?\s*(suite|ste\.?|apt\.?|unit|bldg\.?|#)\s*[\w&-]+", "", address.split(" / ")[0], flags=re.I)
         lat, lon = census(one if US_ADDR.search(one) else f"{one}, {hint.replace(', USA', '')}")
@@ -795,7 +941,7 @@ def main():
         lat, lon = geocode(f"{d['city']}, {d['country']}", "")
         A = {"label": f"Researched list: {d['city']}",   # "area": [s, n, w, e] in the file for a list wider than one city
              "area": tuple(d["area"]) if d.get("area") else (lat - 0.35, lat + 0.35, lon - 0.5, lon + 0.5),
-             "geocode_hint": f"{d['city']}, {d['country']}"}
+             "geocode_hint": "México" if d["country"] == "Mexico" else f"{d['city']}, {d['country']}"}
         hid, withdrawn = None, []
         for x in listed:
             if x["confidence"] == "unclear":

@@ -188,6 +188,18 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   Dallas: dallaskosher.org (Squarespace; ?format=json gives the page) is free text, so data/curated/dallas.json is
   built from it by hand (confirmed, agency). OSM around Dallas/Plano had 24 mainstream chains tagged kosher
   (Subway, Chick-fil-A, IHOP...): all hidden. Watch for this elsewhere: OSM diet:kosher=only is not reliable.
+  Mexico (2026-12-03): `kmd` = Kosher Maguen David's own list (kosher.com.mx/productos/establecimientos, /page:N,
+  12 cards a page; ~200 places, mostly CDMX west: Polanco, Tecamachalco, Interlomas, Chamizal; a few in Cuernavaca,
+  Cancún, Playa). Event-only caterers ('con tarjetón'), hotels, halls, hospitals, cheese plants are left out; Chedraui
+  counters = kosher_section. Geocoding: geocode_mx() (Photon inside MX, address cleaned by mx_address(): no Loc/P.B/
+  unit parts), then street without number, then colonia; every pin must be within 3 km of its postal code (Photon knows
+  MX CPs), else the CP centre. The card's Google Maps link is used only when it agrees: KMD copied some links from
+  other branches. OSM has almost no house numbers in CDMX, so many pins are the street (Av. Stim, Atlaltunco, Av. de
+  las Fuentes: 8-15 places share one pin). KMD_ADDR_FIX holds hand fixes (Cancún 'km' addresses pinned by hand).
+  Rest of Mexico: data/curated/mexico.json (research agent: Playa, Cozumel, Isla Mujeres, Tulum, Cabo, Vallarta,
+  San Miguel, Guadalajara; mostly Chabad, one hechsher per Chabad house). Its Playa/Cozumel pins were set from OSM
+  street corners ('Av. 10 entre Calle 6 y 8'). Cancún's restaurants are all KMD. Bake & Roll (Playa) has no
+  certifier anywhere: left as it was.
   OSM 'fully kosher' review 2026-12-03 (399 places no agency confirmed; data/osm-review/2026-12-03-kosher-*.json):
   100 confirmed kosher with evidence (researched source, amber box), 64 hidden (mis-tags/closed), 234 unknown = unchanged.
   Review rule: a verdict resting only on the OSM tag or a name match is 'unknown', not kosher.
