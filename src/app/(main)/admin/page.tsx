@@ -1,13 +1,11 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { useQueryClient } from '@tanstack/react-query'
 import { useTranslation } from 'react-i18next'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { MessageSquare, Users, BadgeCheck, Clock, Inbox } from 'lucide-react'
 import { LoadingScreen } from '@/components/ui/spinner'
 import { createClient } from '@/lib/supabase/client'
-import { toast } from 'sonner'
 import { AdminMikvahList } from '@/components/admin/AdminMikvahList'
 import { AdminReviewList } from '@/components/admin/AdminReviewList'
 import { AdminUserManagement } from '@/components/admin/AdminUserManagement'
@@ -19,6 +17,7 @@ import { usePendingSuggestions } from '@/lib/hooks/useSuggestions'
 import { usePendingMinyanSuggestions } from '@/lib/hooks/useMinyanSuggestions'
 import { ConfirmDialog } from '@/components/ui/confirm-dialog'
 import { useAdminApproved, ADMIN_PAGE } from '@/lib/hooks/useAdmin'
+import { useSavePlace } from '@/lib/hooks/useSavePlace'
 import { Input } from '@/components/ui/input'
 import { CATEGORIES, CATEGORY_LABEL_KEY } from '@/lib/place-categories'
 import type { PlaceCategory } from '@/lib/supabase/database.types'
@@ -28,7 +27,6 @@ import type { Mikvah } from '@/lib/types'
 
 export default function AdminPage() {
   const { t } = useTranslation()
-  const queryClient = useQueryClient()
   const [editingMikvah, setEditingMikvah] = useState<Mikvah | null>(null)
   const [deleteConfirm, setDeleteConfirm] = useState<{ type: 'mikvah' | 'review', id: string } | null>(null)
   const supabase = createClient()
@@ -64,30 +62,10 @@ export default function AdminPage() {
     setEditingMikvah(mikvah)
   }
 
+  const savePlace = useSavePlace()
   const handleSaveEdit = async (mikvahId: string, updates: Partial<Mikvah>) => {
-    // Send only editable columns: the form holds the whole row, and the generated
-    // `location` column (and id / timestamps) can't be written.
-    const {
-      id: _id, created_at: _c, updated_at: _u, submitted_by: _s,
-      location: _l, averageRating: _r, reviewCount: _n, distance: _d,
-      ...editable
-    } = updates as Partial<Mikvah> & Record<string, unknown>
-    const { error } = await supabase
-      .from('places')
-      .update(editable)
-      .eq('id', mikvahId)
-
-    if (!error) {
-      setEditingMikvah(null)
-      queryClient.invalidateQueries({ queryKey: ['admin', 'mikvahs'] })
-      queryClient.invalidateQueries({ queryKey: ['places'] })
-      queryClient.invalidateQueries({ queryKey: ['mikvah', mikvahId] })
-      toast.success('Saved')
-    } else {
-      console.error('Update failed:', error)
-      toast.error(`Could not save: ${error.message}`)
-      throw error
-    }
+    await savePlace(mikvahId, updates)
+    setEditingMikvah(null)
   }
 
   const isLoading = mikvahsLoading || usersLoading || reviewsLoading

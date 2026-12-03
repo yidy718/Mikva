@@ -42,6 +42,9 @@ import { MinyanSuggestDialog } from '@/components/minyanim/MinyanSuggestDialog'
 import { BuildingPhoto } from '@/components/photos/BuildingPhoto'
 import { AddPhotoDialog } from '@/components/photos/AddPhotoDialog'
 import { Pencil, CalendarClock } from 'lucide-react'
+import { useAuth } from '@/lib/hooks/useAuth'
+import { useSavePlace } from '@/lib/hooks/useSavePlace'
+import { AdminEditDialog } from '@/components/admin/AdminEditDialog'
 
 // Extended type for mikvahs with distance
 type MikvahWithDistance = Mikvah & { distance?: number }
@@ -75,6 +78,10 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
     },
   })
   const [showCorrectionForm, setShowCorrectionForm] = useState(false)
+  // admins edit the place right here (same dialog as Admin > Approved); everyone else suggests an edit
+  const { isAdmin } = useAuth()
+  const savePlace = useSavePlace()
+  const [showAdminEdit, setShowAdminEdit] = useState(false)
   const [showReviewForm, setShowReviewForm] = useState(false)
   const [showReportForm, setShowReportForm] = useState(false)
   const [averageRating, setAverageRating] = useState<number | null>(null)
@@ -405,14 +412,26 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
                 </Button>
               )}
 
-              <Button
-                variant="outline"
-                onClick={() => setShowCorrectionForm(true)}
-                className="flex-1"
-              >
-                <MessageSquare className="h-4 w-4 mr-2" />
-                Suggest Edit
-              </Button>
+              {isAdmin ? (
+                <Button
+                  variant="outline"
+                  onClick={() => setShowAdminEdit(true)}
+                  disabled={!full}
+                  className="flex-1"
+                >
+                  <Pencil className="h-4 w-4 mr-2" />
+                  Edit
+                </Button>
+              ) : (
+                <Button
+                  variant="outline"
+                  onClick={() => setShowCorrectionForm(true)}
+                  className="flex-1"
+                >
+                  <MessageSquare className="h-4 w-4 mr-2" />
+                  Suggest Edit
+                </Button>
+              )}
             </div>
 
             {/* Community Actions */}
@@ -454,6 +473,16 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
             <QASection mikvahId={mikvah.id} />
           </TabsContent>
         </Tabs>
+
+        {/* Admin: edit the place in place (whole row loaded, so every field is filled in) */}
+        {isAdmin && full && (
+          <AdminEditDialog
+            mikvah={showAdminEdit ? full : null}
+            open={showAdminEdit}
+            onOpenChange={setShowAdminEdit}
+            onSave={savePlace}
+          />
+        )}
 
         {/* Correction Form Modal */}
         {showCorrectionForm && (

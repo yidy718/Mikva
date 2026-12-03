@@ -158,6 +158,16 @@ export function AdminEditDialog({ mikvah, open, onOpenChange, onSave }: AdminEdi
                 onChange={(e) => setEditForm({ ...editForm, phone: e.target.value })}
               />
             </div>
+            <div>
+              <Label htmlFor="website">Website</Label>
+              <Input
+                id="website"
+                type="url"
+                placeholder="https://"
+                value={editForm.website || ''}
+                onChange={(e) => setEditForm({ ...editForm, website: e.target.value.trim() || null })}
+              />
+            </div>
             {(editForm.category || 'mikvah') === 'mikvah' && (
             <div>
               <Label htmlFor="type">Type *</Label>
