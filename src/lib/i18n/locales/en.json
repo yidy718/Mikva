@@ -158,7 +158,20 @@
     "submittedAt": "Submitted at",
     "manageUsers": "Manage Users",
     "makeAdmin": "Make Admin",
-    "removeAdmin": "Remove Admin"
+    "removeAdmin": "Remove Admin",
+    "owners": "Owners",
+    "claimsTitle": "Requests to manage a place",
+    "noClaims": "No requests waiting.",
+    "callFirst": "Call {{phone}} to check before approving.",
+    "revoke": "Remove",
+    "approvedTitle": "Approved owners",
+    "noApproved": "No approved owners yet.",
+    "editsTitle": "Owner edits",
+    "noEdits": "No owner edits yet.",
+    "undo": "Undo",
+    "undone": "Undone",
+    "minyanTimes": "Minyan times",
+    "empty": "(empty)"
   },
   "auth": {
     "email": "Email",
@@ -389,6 +402,15 @@
     "shabbatMeals": {
       "label": "Shabbat meals",
       "hint": "e.g. \"Prepaid, register by Thursday 6pm: https://...\" Leave empty if none."
+    },
+    "nearby": {
+      "title": "Within walking distance",
+      "shul": "Shul",
+      "food": "Kosher food",
+      "mikvah": "Mikvah",
+      "km": "{{km}} km",
+      "none": "Nothing else on our map nearby.",
+      "shabbat": "Shabbat around here"
     }
   },
   "minyan": {
@@ -514,5 +536,69 @@
     "noPlace": "Open the map, go to where you will be for Shabbat, and tap Shabbat here.",
     "showOthers_one": "Show 1 more nearby",
     "showOthers_other": "Show {{count}} more nearby"
+  },
+  "claims": {
+    "iRun": "I run this place",
+    "iRunHint": "Owner, manager or gabbai? Keep this listing up to date yourself.",
+    "loginFirst": "Run this place? Log in to manage it",
+    "title": "Manage {{name}}",
+    "intro": "Tell us who you are. We will call to check. Once approved, you can update the hours, phone, minyan times and Shabbat meals yourself.",
+    "role": "Your role",
+    "roles": {
+      "owner": "Owner",
+      "manager": "Manager",
+      "gabbai": "Gabbai",
+      "rabbi": "Rabbi",
+      "staff": "Staff",
+      "other": "Other"
+    },
+    "name": "Your name",
+    "phone": "Phone we can call",
+    "note": "Anything else (optional)",
+    "send": "Send request",
+    "sent": "Request sent. We will be in touch.",
+    "pending": "Your request to manage this place is waiting for approval.",
+    "rejected": "Your request to manage this place was not approved.",
+    "youManage": "You manage this place",
+    "editMine": "Edit",
+    "ownerEditHint": "Update the details and press Save. Changes go live right away. Kashrus, the address and photos can only be changed by us: use Suggest Edit for those.",
+    "cancel": "Cancel"
+  },
+  "groups": {
+    "title": "Local groups",
+    "tab": "Groups",
+    "add": "Add a group",
+    "edit": "Edit group",
+    "intro": "WhatsApp or other groups for travelers in an area. They show on the Shabbat page and in the windows of places inside the area.",
+    "name": "Name",
+    "kind": "Type",
+    "kinds": {
+      "whatsapp": "WhatsApp",
+      "telegram": "Telegram",
+      "facebook": "Facebook",
+      "website": "Website",
+      "other": "Other"
+    },
+    "link": "Link (https://...)",
+    "badLink": "The link must start with https://",
+    "area": "Area",
+    "areaHint": "Search a city, e.g. Antwerp",
+    "pickArea": "Search and pick the area first",
+    "areaSet": "Area: {{name}}",
+    "radius": "Radius (km)",
+    "from": "Show from",
+    "until": "Show until",
+    "datesHint": "Leave the dates empty for a group that is always shown. For a holiday group, e.g. show from 3 weeks before Pesach until Isru Chag.",
+    "note": "Note",
+    "noteHint": "e.g. Pesach 5787 - meals and minyanim",
+    "active": "Show it",
+    "save": "Save",
+    "saved": "Saved",
+    "list": "Groups",
+    "none": "No groups yet.",
+    "showing": "Showing now",
+    "hidden": "Not showing now",
+    "delete": "Delete",
+    "confirmDelete": "Delete this group?"
   }
 }

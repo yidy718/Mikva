@@ -245,6 +245,93 @@ export interface Database {
           created_at?: string
         }
       }
+      community_links: {
+        Row: {
+          id: string
+          name: string
+          url: string
+          kind: 'whatsapp' | 'telegram' | 'facebook' | 'website' | 'other'
+          area_name: string | null
+          latitude: number
+          longitude: number
+          radius_km: number
+          note: string | null
+          show_from: string | null
+          show_until: string | null
+          active: boolean
+          created_at: string
+          created_by: string | null
+        }
+        Insert: {
+          name: string
+          url: string
+          latitude: number
+          longitude: number
+          kind?: 'whatsapp' | 'telegram' | 'facebook' | 'website' | 'other'
+          area_name?: string | null
+          radius_km?: number
+          note?: string | null
+          show_from?: string | null
+          show_until?: string | null
+          active?: boolean
+        }
+        Update: {
+          name?: string
+          url?: string
+          latitude?: number
+          longitude?: number
+          kind?: 'whatsapp' | 'telegram' | 'facebook' | 'website' | 'other'
+          area_name?: string | null
+          radius_km?: number
+          note?: string | null
+          show_from?: string | null
+          show_until?: string | null
+          active?: boolean
+        }
+      }
+      place_claims: {
+        Row: {
+          id: string
+          place_id: string
+          user_id: string
+          role: 'owner' | 'manager' | 'gabbai' | 'rabbi' | 'staff' | 'other'
+          contact_name: string | null
+          phone: string
+          email: string | null
+          note: string | null
+          status: 'pending' | 'approved' | 'rejected' | 'revoked'
+          created_at: string
+          reviewed_at: string | null
+          reviewed_by: string | null
+        }
+        Insert: {
+          place_id: string
+          role: 'owner' | 'manager' | 'gabbai' | 'rabbi' | 'staff' | 'other'
+          phone: string
+          user_id?: string
+          contact_name?: string | null
+          email?: string | null
+          note?: string | null
+          status?: 'pending'
+        }
+        Update: {
+          status?: 'pending' | 'approved' | 'rejected' | 'revoked'
+          reviewed_at?: string | null
+          reviewed_by?: string | null
+        }
+      }
+      place_edits: {
+        Row: {
+          id: string
+          place_id: string
+          user_id: string | null
+          changes: Record<string, [Json, Json]>
+          created_at: string
+          undone_at: string | null
+        }
+        Insert: { place_id: string; changes: Record<string, [Json, Json]>; user_id?: string | null }
+        Update: { undone_at?: string | null }
+      }
       user_preferences: {
         Row: {
           user_id: string
@@ -264,6 +351,10 @@ export interface Database {
       }
     }
     Functions: {
+      links_near: {
+        Args: { p_lat: number; p_lng: number }
+        Returns: Database['public']['Tables']['community_links']['Row'][]
+      }
       nearby_places: {
         Args: { p_lat: number; p_lng: number; p_radius_m?: number; p_category?: string }
         Returns: {

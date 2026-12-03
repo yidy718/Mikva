@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
-import { MessageSquare, Users, BadgeCheck, Clock, Inbox } from 'lucide-react'
+import { MessageSquare, Users, BadgeCheck, Clock, Inbox, KeyRound, UsersRound } from 'lucide-react'
 import { LoadingScreen } from '@/components/ui/spinner'
 import { createClient } from '@/lib/supabase/client'
 import { AdminMikvahList } from '@/components/admin/AdminMikvahList'
@@ -13,6 +13,9 @@ import { AdminEditDialog } from '@/components/admin/AdminEditDialog'
 import { AdminHechsherList } from '@/components/admin/AdminHechsherList'
 import { AdminMinyanSuggestions } from '@/components/admin/AdminMinyanSuggestions'
 import { AdminSuggestions } from '@/components/admin/AdminSuggestions'
+import { AdminOwners } from '@/components/admin/AdminOwners'
+import { AdminGroups } from '@/components/admin/AdminGroups'
+import { useAdminClaims } from '@/lib/hooks/useClaims'
 import { usePendingSuggestions } from '@/lib/hooks/useSuggestions'
 import { usePendingMinyanSuggestions } from '@/lib/hooks/useMinyanSuggestions'
 import { ConfirmDialog } from '@/components/ui/confirm-dialog'
@@ -47,6 +50,7 @@ export default function AdminPage() {
   const pendingMikvahs = mikvahs
   const { data: minyanSuggestions } = usePendingMinyanSuggestions()
   const { data: suggestions } = usePendingSuggestions()
+  const { data: claims } = useAdminClaims()
   // Approved: one tab at a time, searched on the server
   const [approvedCategory, setApprovedCategory] = useState<PlaceCategory>('mikvah')
   const [approvedSearch, setApprovedSearch] = useState('')
@@ -97,6 +101,14 @@ export default function AdminPage() {
           <TabsTrigger value="minyanim">
             <Clock className="h-4 w-4 mr-2" />
             {t('minyan.updates')} ({minyanSuggestions?.rows.length ?? 0})
+          </TabsTrigger>
+          <TabsTrigger value="owners">
+            <KeyRound className="h-4 w-4 mr-2" />
+            {t('admin.owners')} ({claims?.filter(c => c.status === 'pending').length ?? 0})
+          </TabsTrigger>
+          <TabsTrigger value="groups">
+            <UsersRound className="h-4 w-4 mr-2" />
+            {t('groups.tab')}
           </TabsTrigger>
           <TabsTrigger value="hechshers">
             <BadgeCheck className="h-4 w-4 mr-2" />
@@ -167,6 +179,14 @@ export default function AdminPage() {
 
         <TabsContent value="minyanim">
           <AdminMinyanSuggestions />
+        </TabsContent>
+
+        <TabsContent value="owners">
+          <AdminOwners />
+        </TabsContent>
+
+        <TabsContent value="groups">
+          <AdminGroups />
         </TabsContent>
 
         <TabsContent value="hechshers">

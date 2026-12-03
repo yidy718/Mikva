@@ -48,6 +48,10 @@ import { LastChecked } from '@/components/places/LastChecked'
 import { LinkifiedText } from '@/components/ui/linkified-text'
 import { UtensilsCrossed } from 'lucide-react'
 import { PlaceActions } from '@/components/places/PlaceActions'
+import { WalkingNearby } from '@/components/places/WalkingNearby'
+import { ClaimSection } from '@/components/places/ClaimSection'
+import { CommunityLinks } from '@/components/places/CommunityLinks'
+import { OWNER_FIELDS } from '@/lib/hooks/useClaims'
 import { useMyHechshers } from '@/lib/hooks/useMyHechshers'
 
 // Extended type for mikvahs with distance
@@ -86,6 +90,14 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
   const { isAdmin } = useAuth()
   const savePlace = useSavePlace()
   const [showAdminEdit, setShowAdminEdit] = useState(false)
+  const [showOwnerEdit, setShowOwnerEdit] = useState(false)
+  // an owner saves only what owners may change (the database refuses the rest anyway)
+  const saveAsOwner = async (id: string, updates: Partial<Mikvah>) => {
+    const allowed = Object.fromEntries(
+      Object.entries(updates).filter(([k]) => (OWNER_FIELDS as readonly string[]).includes(k))
+    ) as Partial<Mikvah>
+    await savePlace(id, allowed)
+  }
   const queryClient = useQueryClient()
   const { ids: myHechshers } = useMyHechshers()
   const [showReviewForm, setShowReviewForm] = useState(false)
@@ -370,6 +382,9 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
             </CardContent>
           </Card>
 
+          {full && <WalkingNearby place={full} />}
+          {full && <CommunityLinks lat={Number(full.latitude)} lng={Number(full.longitude)} />}
+
           {/* Additional Details */}
           {(mikvah.directions_parking || mikvah.accessibility_info) && (
             <Card>
@@ -453,6 +468,7 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
                 Report Issue
               </Button>
             </div>
+            {full && <ClaimSection place={full} onEdit={() => setShowOwnerEdit(true)} />}
           </div>
           </TabsContent>
 
@@ -484,6 +500,16 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
             open={showAdminEdit}
             onOpenChange={setShowAdminEdit}
             onSave={savePlace}
+          />
+        )}
+
+        {!isAdmin && full && (
+          <AdminEditDialog
+            mikvah={showOwnerEdit ? full : null}
+            open={showOwnerEdit}
+            onOpenChange={setShowOwnerEdit}
+            onSave={saveAsOwner}
+            limited
           />
         )}
 

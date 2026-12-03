@@ -23,9 +23,11 @@ interface AdminEditDialogProps {
   open: boolean
   onOpenChange: (open: boolean) => void
   onSave: (mikvahId: string, updates: Partial<Mikvah>) => Promise<void>
+  /** a place's owner editing it: no address / map position / kashrus / status / photos (the database refuses them too) */
+  limited?: boolean
 }
 
-export function AdminEditDialog({ mikvah, open, onOpenChange, onSave }: AdminEditDialogProps) {
+export function AdminEditDialog({ mikvah, open, onOpenChange, onSave, limited = false }: AdminEditDialogProps) {
   const { t } = useTranslation()
   const [editForm, setEditForm] = useState<Partial<Mikvah>>({})
   const [isLoading, setIsLoading] = useState(false)
@@ -90,7 +92,7 @@ export function AdminEditDialog({ mikvah, open, onOpenChange, onSave }: AdminEdi
         <DialogHeader>
           <DialogTitle>Edit {mikvah?.name_en || "place"}</DialogTitle>
           <DialogDescription>
-            {t('places.editHint')}
+            {limited ? t('claims.ownerEditHint') : t('places.editHint')}
           </DialogDescription>
         </DialogHeader>
         <div className="space-y-4">
@@ -113,6 +115,7 @@ export function AdminEditDialog({ mikvah, open, onOpenChange, onSave }: AdminEdi
             </div>
           </div>
 
+          {!limited && (<>
           <div>
             <Label htmlFor="address">Address *</Label>
             <Input
@@ -148,6 +151,7 @@ export function AdminEditDialog({ mikvah, open, onOpenChange, onSave }: AdminEdi
               />
             </div>
           </div>
+          </>)}
 
           <div className="grid grid-cols-2 gap-4">
             <div>
@@ -249,7 +253,7 @@ export function AdminEditDialog({ mikvah, open, onOpenChange, onSave }: AdminEdi
             />
           </div>
 
-          {editForm.category === 'food' && (
+          {!limited && editForm.category === 'food' && (
             <div className="space-y-3 rounded-lg border p-3">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
@@ -335,6 +339,7 @@ export function AdminEditDialog({ mikvah, open, onOpenChange, onSave }: AdminEdi
             />
           </div>
 
+          {!limited && (<>
           <div>
             <Label htmlFor="status">Status</Label>
             <Select
@@ -359,6 +364,7 @@ export function AdminEditDialog({ mikvah, open, onOpenChange, onSave }: AdminEdi
               onChange={photos => setEditForm({ ...editForm, photos })}
             />
           )}
+          </>)}
         </div>
 
         <DialogFooter>

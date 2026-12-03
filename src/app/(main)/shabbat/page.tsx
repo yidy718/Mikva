@@ -15,6 +15,7 @@ import { CATEGORY_ICON, isCategory, kindLabelKey } from '@/lib/place-categories'
 import { Card, CardContent } from '@/components/ui/card'
 import { LoadingScreen } from '@/components/ui/spinner'
 import { LinkifiedText } from '@/components/ui/linkified-text'
+import { CommunityLinks } from '@/components/places/CommunityLinks'
 import type { Database, Minyan } from '@/lib/supabase/database.types'
 
 type Near = Database['public']['Functions']['nearby_places']['Returns'][number]
@@ -202,6 +203,8 @@ export default function ShabbatPage() {
           )}
         </CardContent>
       </Card>
+
+      <CommunityLinks lat={pt.lat} lng={pt.lng} />
 
       {nearLoading ? <div className="h-40 rounded-xl bg-muted animate-pulse" /> : (
         <>

@@ -249,6 +249,16 @@ Supports Hebrew (RTL) and English with:
   Shabbat-morning minyanim, Shabbat meals (`places.shabbat_meals` text, set in the admin edit dialog; plus Chabad
   houses), Friday shopping with Friday hours (`lib/shabbat.ts` reads OSM hour strings), nearest mikvahs
 - `/map?lat=..&lng=..&z=..` starts the map there
+- Place window "Within walking distance" (`components/places/WalkingNearby.tsx`): nearest shul, kosher food (one of
+  My hechsherim if any is near) and mikvah from `nearby_places()`, walking minutes, link to the Shabbat page there.
+  No hotels / booking links yet (Yidy is deciding, maybe Expedia TAAP)
+- Owners claim a place ("I run this place", `place_claims`): admin calls the phone and approves in Admin > Owners;
+  then the owner edits directly (AdminEditDialog `limited`). Database rule `places_owner_guard` lets owners change
+  only `owner_editable_columns()` (never hechsher / meat-dairy / tags / address / position / status / photos) and logs
+  every change in `place_edits` (also minyan schedules, via `replace_minyanim`); Admin > Owners shows them with Undo.
+  Keep `OWNER_FIELDS` in `lib/hooks/useClaims.ts` in step with `owner_editable_columns()`
+- Local groups (`community_links`: WhatsApp etc. with an area + radius and optional show-from / show-until dates for
+  holiday groups), added in Admin > Groups, shown on the Shabbat page and place windows via `links_near()`
 
 ### Admin Features
 - Review pending submissions
