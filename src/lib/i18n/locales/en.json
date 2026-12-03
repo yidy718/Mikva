@@ -330,6 +330,7 @@
     "noHechsher": "Hechsher not listed - check before you eat",
     "kosherSection": "A store with a kosher section - not everything here is kosher.",
     "fromOsm": "From OpenStreetMap - may be out of date. Use Suggest Edit to fix it.",
+    "fromGovIl": "From the Religious Services Ministry mikvah list (data.gov.il). Hours may change: call ahead.",
     "minyanim": "Minyanim",
     "noMinyanim": "No minyan times yet",
     "prayer": {

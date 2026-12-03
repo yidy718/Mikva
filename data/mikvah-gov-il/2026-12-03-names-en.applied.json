@@ -1,0 +1,1382 @@
+[
+ {
+  "id": "cf3ca5ee-5500-4773-bbb4-e979972e97fb",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Arnona, Jerusalem"
+ },
+ {
+  "id": "ab81f5dc-bc93-47da-913b-58558e6ef8b6",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Beit HaKerem, Jerusalem"
+ },
+ {
+  "id": "3e1ed961-23ae-40db-b11c-652d6c079d2c",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah French Hill, Jerusalem"
+ },
+ {
+  "id": "551a9bbf-c034-49a7-b1d2-e40f76bcd98d",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Givat Mordechai, Jerusalem"
+ },
+ {
+  "id": "0bf4a70a-53e7-400a-b0d9-6ae097f28492",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Jerusalem"
+ },
+ {
+  "id": "d427efd8-48f2-4f98-9a6a-a8384992a847",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Gilo B, Jerusalem"
+ },
+ {
+  "id": "31d9cfd3-8b0b-448b-8f93-c3983c296f6c",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Dabach, Jerusalem"
+ },
+ {
+  "id": "62137ab0-fe77-4de7-91b6-2afc57f91de3",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Old City, Jerusalem"
+ },
+ {
+  "id": "3dd578d0-dd6f-40d7-ae24-5aa4d23e1ba6",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Har Homa A, Jerusalem"
+ },
+ {
+  "id": "28ae9d98-4876-47e9-abf5-8341ec338a63",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Har Homa B, Jerusalem"
+ },
+ {
+  "id": "8d0d64e6-8380-40cb-b5e6-c920f4788708",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Har Nof Agassi, Jerusalem"
+ },
+ {
+  "id": "8c676e02-aab7-4df9-a244-fa13ffe41b91",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Tal, Jerusalem"
+ },
+ {
+  "id": "f8066662-1453-4e72-b247-96acbff46d3b",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Morasha, Jerusalem"
+ },
+ {
+  "id": "a4998292-09f9-4b30-ada7-36d6161ced61",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Neve Yaakov East, Jerusalem"
+ },
+ {
+  "id": "3ecea679-cdec-41b5-8dec-587acddae692",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Neve Yaakov Center, Jerusalem"
+ },
+ {
+  "id": "3b3a2593-016e-4a90-a47e-7efbea4fb929",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Ein Kerem, Jerusalem"
+ },
+ {
+  "id": "b48bfa00-eb70-446d-8cce-65a56fbbf693",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Pisgat Ze'ev South, Jerusalem"
+ },
+ {
+  "id": "d61209da-c897-436d-979e-0c88c5128356",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Pisgat Ze'ev East, Jerusalem"
+ },
+ {
+  "id": "567115b3-fda3-4181-b958-8c1aa65b9f8e",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Pisgat Ze'ev Center, Jerusalem"
+ },
+ {
+  "id": "da752eb1-059c-4ce5-9429-eafb49f78086",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Pisgat Ze'ev North, Jerusalem"
+ },
+ {
+  "id": "6e600068-2ab5-4c7d-9c4e-2507aa73b37d",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Old Katamon, Jerusalem"
+ },
+ {
+  "id": "d8b0984f-955f-437e-8e4f-e6c8ce4aa883",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Kiryat Yovel, Jerusalem"
+ },
+ {
+  "id": "e3383d0f-955f-4f76-b6dc-e8dfef6cfed1",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Kiryat Menachem, Jerusalem"
+ },
+ {
+  "id": "969beb14-21ff-4ff6-a400-dd1109328a5d",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Kiryat Moshe, Jerusalem"
+ },
+ {
+  "id": "2956eea1-e454-467d-bb8d-9ee87039b362",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Jerusalem"
+ },
+ {
+  "id": "3c006a46-bbe8-4051-801a-9ebbb227bff7",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Jerusalem"
+ },
+ {
+  "id": "56c3b139-7ede-47c2-a2e3-1281b269fe3d",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Jerusalem"
+ },
+ {
+  "id": "ac927018-b177-49e4-b24e-4ee7e887bace",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Jerusalem"
+ },
+ {
+  "id": "c179334b-637e-4fd7-834c-8dcdacbfcdb6",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Ramat Eshkol, Jerusalem"
+ },
+ {
+  "id": "23222370-d31d-4caa-ac7c-657d8bcce332",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Ramat Beit HaKerem, Jerusalem"
+ },
+ {
+  "id": "d3190b0e-4e74-44e9-a476-07acbb929402",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Ramat Shlomo B, Jerusalem"
+ },
+ {
+  "id": "169f5f40-12ff-4a77-9138-981927425553",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah Ramat Shlomo, Jerusalem"
+ },
+ {
+  "id": "c22f12bc-f2f9-424a-8beb-e2fb571be9fc",
+  "before": "Mikvah, Jerusalem",
+  "after": "Mikvah East Talpiot, Jerusalem"
+ },
+ {
+  "id": "299476e6-d208-4883-8da3-417608b997f9",
+  "before": "Mikvah, Bnei Brak",
+  "after": "Mikvah Achiya HaShiloni, Bnei Brak"
+ },
+ {
+  "id": "34fcd50e-7606-47a4-8c39-66a25dad1e2b",
+  "before": "Mikvah, Bnei Brak",
+  "after": "Mikvah Vizhnitz, Bnei Brak"
+ },
+ {
+  "id": "b1ec0d58-2881-4bc5-8cac-c2ae8634034a",
+  "before": "Mikvah, Bnei Brak",
+  "after": "Mikvah Chafetz Chaim, Bnei Brak"
+ },
+ {
+  "id": "7ffb58ac-ec31-4328-b284-0b928b8f56b2",
+  "before": "Mikvah, Bnei Brak",
+  "after": "Mikvah Dangur, Bnei Brak"
+ },
+ {
+  "id": "073e56f8-ebf8-4322-8f8b-7bd294caeb68",
+  "before": "Mikvah, Bnei Brak",
+  "after": "Mikvah Neve Achiezer, Bnei Brak"
+ },
+ {
+  "id": "e430aa46-58cd-4035-9959-23924cfef188",
+  "before": "Mikvah, Bnei Brak",
+  "after": "Mikvah Neufeld, Bnei Brak"
+ },
+ {
+  "id": "81878d4a-6b56-4bb5-976e-cbbc5bf216be",
+  "before": "Mikvah, Bnei Brak",
+  "after": "Mikvah Sokolov, Bnei Brak"
+ },
+ {
+  "id": "2a2ee4b3-6d50-4d1a-b0ce-760244c6e7a5",
+  "before": "Mikvah, Bnei Brak",
+  "after": "Mikvah Kalish, Bnei Brak"
+ },
+ {
+  "id": "0eb00e3a-a8ed-48b7-b993-90063e45ce7a",
+  "before": "Mikvah, Bnei Brak",
+  "after": "Mikvah Ramat Elchanan, Bnei Brak"
+ },
+ {
+  "id": "198fa4bf-ecf0-4dc3-be21-6ad7936fc035",
+  "before": "Mikvah, Bnei Brak",
+  "after": "Mikvah Shikun Hei, Bnei Brak"
+ },
+ {
+  "id": "f3783cb3-30ec-45d4-80d3-1bbc3f70a933",
+  "before": "מקווה עמידר, רמת גן",
+  "after": "Mikvah Amidar, Ramat Gan"
+ },
+ {
+  "id": "ddaced1f-99cd-4cd4-9f71-0797e572cb5a",
+  "before": "מקווה קרית קריניצי, רמת גן",
+  "after": "Mikvah Kiryat Krinitzi, Ramat Gan"
+ },
+ {
+  "id": "ede20b9c-ff01-4bf3-b0e5-06fcec8d1bf0",
+  "before": "מקווה רמת אפעל, רמת גן",
+  "after": "Mikvah Ramat Efal, Ramat Gan"
+ },
+ {
+  "id": "fb261d08-1524-4e58-b3b6-bfef308d98c9",
+  "before": "מקווה רמת אפעל, רמת גן",
+  "after": "Mikvah Ramat Efal, Ramat Gan"
+ },
+ {
+  "id": "b510b2a0-44ae-4e13-8c76-7dc1726afe66",
+  "before": "מקווה רמת יצחק, רמת גן",
+  "after": "Mikvah Ramat Yitzhak, Ramat Gan"
+ },
+ {
+  "id": "2a2040a2-e182-411b-a081-8fb75077f5e1",
+  "before": "מקווה רמת שקמה, רמת גן",
+  "after": "Mikvah Ramat Shikma, Ramat Gan"
+ },
+ {
+  "id": "c2bc47f6-5fb5-4ffb-8b28-d00f8f463a89",
+  "before": "מקווה שדרות הגיבורים, רמת גן",
+  "after": "Mikvah Sderot HaGiborim, Ramat Gan"
+ },
+ {
+  "id": "a6784499-f12b-4f12-9595-a3f70c20f6c3",
+  "before": "מקווה שדרות העם הצרפתי, רמת גן",
+  "after": "Mikvah Sderot HaAm HaTzarfati, Ramat Gan"
+ },
+ {
+  "id": "917091f8-bdca-46b9-8956-382574bfed2f",
+  "before": "Mikvah, Oranit",
+  "after": "Mikvah HaArbel, Oranit"
+ },
+ {
+  "id": "4cddd402-2390-410e-b4b2-60eb4c052717",
+  "before": "Mikvah, Oranit",
+  "after": "Mikvah HaTe'ena, Oranit"
+ },
+ {
+  "id": "973d2c98-7c8e-4152-9087-a0ac9733288c",
+  "before": "Mikvah, Beitar Ilit",
+  "after": "Mikvah Arieli, Beitar Illit"
+ },
+ {
+  "id": "6100a6cf-a716-4b93-8c94-bbae4cb8e225",
+  "before": "Mikvah, Beitar Ilit",
+  "after": "Mikvah Baal Shem Tov, Beitar Illit"
+ },
+ {
+  "id": "bd012762-a271-4393-a5de-22d1033cddcb",
+  "before": "Mikvah, Beitar Ilit",
+  "after": "Mikvah Barim, Beitar Illit"
+ },
+ {
+  "id": "6b29616b-671b-47b1-b356-559bf716e028",
+  "before": "Mikvah, Beitar Ilit",
+  "after": "Mikvah HaRav Shach, Beitar Illit"
+ },
+ {
+  "id": "42f0acd4-928f-4c82-add1-7d64bfc8a1de",
+  "before": "Mikvah, Beitar Ilit",
+  "after": "Mikvah Mutzafi, Beitar Illit"
+ },
+ {
+  "id": "b4f75d6c-9120-4494-8701-e7c4ba0812b6",
+  "before": "Mikvah, Beitar Ilit",
+  "after": "Mikvah Kedushat Levi, Beitar Illit"
+ },
+ {
+  "id": "0f5e7563-530e-41a1-859d-246557aeab4e",
+  "before": "Mikvah, Beitar Ilit",
+  "after": "Mikvah Kanievsky, Beitar Illit"
+ },
+ {
+  "id": "aa5ff024-3773-40ca-bf1c-461a0d691e3d",
+  "before": "מקווה אמרי סופר, ביתר",
+  "after": "Mikvah Imrei Sofer, Beitar Illit"
+ },
+ {
+  "id": "ffd7ebbc-140f-4089-a3ce-e01eb5046ff1",
+  "before": "Mikvah, Bat Yam",
+  "after": "Mikvah Halutzim, Bat Yam"
+ },
+ {
+  "id": "a6f47fcd-07a9-426e-90de-27c3a9091942",
+  "before": "Mikvah, Bat Yam",
+  "after": "Mikvah Maayan Refael, Bat Yam"
+ },
+ {
+  "id": "f9711f99-e1f4-4c74-a531-22845729b26f",
+  "before": "Mikvah, Modi'in Illit",
+  "after": "Mikvah Avnei Nezer, Modi'in Illit"
+ },
+ {
+  "id": "33854618-1743-4d69-bc0c-be805279e88e",
+  "before": "Mikvah, Modi'in Illit",
+  "after": "Mikvah Chazon David, Modi'in Illit"
+ },
+ {
+  "id": "08d0b1fb-3415-40f0-978c-ed5dd55876e9",
+  "before": "Mikvah, Modi'in Illit",
+  "after": "Mikvah Yehuda HaNasi, Modi'in Illit"
+ },
+ {
+  "id": "30625afb-1b7c-4666-a6a4-8720d25a4c07",
+  "before": "Mikvah, Modi'in Illit",
+  "after": "Mikvah Mesilat Yosef, Modi'in Illit"
+ },
+ {
+  "id": "53f90365-8789-43b5-b96f-15419c0345ee",
+  "before": "Mikvah, Modi'in Illit",
+  "after": "Mikvah Kehilot Yaakov, Modi'in Illit"
+ },
+ {
+  "id": "7c1a4b4f-f46f-4d6a-a2d7-ac81a2d410f0",
+  "before": "Mikvah, Modi'in Illit",
+  "after": "Mikvah Ritva, Modi'in Illit"
+ },
+ {
+  "id": "1a5a0466-77d5-471f-b40a-6b0dee412fac",
+  "before": "Mikvah, Modi'in Illit",
+  "after": "Mikvah Modi'in Illit"
+ },
+ {
+  "id": "894180eb-cb0b-4f88-9f0e-e9276e510fe5",
+  "before": "Mikvah, Rehovot",
+  "after": "Mikvah Bar Ilan, Rehovot"
+ },
+ {
+  "id": "be112065-24e0-424a-820e-d358fe1f8f7d",
+  "before": "Mikvah, Rehovot",
+  "after": "Mikvah Kfar Gvirol, Rehovot"
+ },
+ {
+  "id": "2cb558db-e8cb-4f0c-a284-d1a80868952a",
+  "before": "Mikvah, Rehovot",
+  "after": "Mikvah Madar, Rehovot"
+ },
+ {
+  "id": "c6be5c9d-b0b7-4a0e-9ac3-979f2d3a57fe",
+  "before": "Mikvah, Rehovot",
+  "after": "Mikvah Shabazi, Rehovot"
+ },
+ {
+  "id": "c53d8843-a72f-4606-8b31-7ba6a1c7a8e6",
+  "before": "Mikvah, Rehovot",
+  "after": "Mikvah Shchunat HaMada, Rehovot"
+ },
+ {
+  "id": "cb6d18e0-1529-4534-a299-ceb699b82070",
+  "before": "Mikvah, Ashkelon",
+  "after": "Mikvah Agamim, Ashkelon"
+ },
+ {
+  "id": "b6c5faf8-a978-41b9-9ddf-9524cd657fd2",
+  "before": "Mikvah, Ashkelon",
+  "after": "Mikvah Masada, Ashkelon"
+ },
+ {
+  "id": "297645a4-e3d0-4fb9-a2bc-d29ab0e6575f",
+  "before": "Mikvah, Ashkelon",
+  "after": "Mikvah Park Alon (formerly Maayan Shoshana), Ashkelon"
+ },
+ {
+  "id": "0571e52c-45ed-4805-9b0d-266018c1884c",
+  "before": "Mikvah, Ashkelon",
+  "after": "Mikvah Ramat Eshkol, Ashkelon"
+ },
+ {
+  "id": "73fb28c1-d7c2-4814-bb3c-98cfd33f9f6a",
+  "before": "Mikvah, Ashkelon",
+  "after": "Mikvah Shapira, Ashkelon"
+ },
+ {
+  "id": "4971281e-87ea-4691-a98c-436c83dacfe0",
+  "before": "Mikvah, Beit Shemesh",
+  "after": "Mikvah Ben Zakai, Beit Shemesh"
+ },
+ {
+  "id": "907fe464-9f8c-4b01-b0b1-893082553168",
+  "before": "Mikvah, Beit Shemesh",
+  "after": "Mikvah HaMishlat, Beit Shemesh"
+ },
+ {
+  "id": "f8c4b830-403a-4bea-92d2-607b93db3e46",
+  "before": "Mikvah, Beit Shemesh",
+  "after": "Mikvah Heftziba, Beit Shemesh"
+ },
+ {
+  "id": "91a376f8-a237-4936-85e8-2929215f655d",
+  "before": "Mikvah, Beit Shemesh",
+  "after": "Mikvah Yoel HaNavi, Beit Shemesh"
+ },
+ {
+  "id": "671eb238-069d-4c7d-bc5e-c0de40735b84",
+  "before": "Mikvah, Beit Shemesh",
+  "after": "Mikvah Magavot, Beit Shemesh"
+ },
+ {
+  "id": "22a549a4-cdd6-4dd0-a97f-56a027a8f878",
+  "before": "Mikvah, Beit Shemesh",
+  "after": "Mikvah Mishkafayim, Beit Shemesh"
+ },
+ {
+  "id": "71461db3-ec29-4348-979c-0c89e74893eb",
+  "before": "Mikvah, Beit Shemesh",
+  "after": "Mikvah Natan HaNavi, Beit Shemesh"
+ },
+ {
+  "id": "f84bd1d1-0409-44a2-8fa9-3bc169f5a356",
+  "before": "Mikvah, Beit Shemesh",
+  "after": "Mikvah Ulla, Beit Shemesh"
+ },
+ {
+  "id": "7508331a-66f9-49fd-8f71-4c6759b1087b",
+  "before": "Mikvah, Beit Shemesh",
+  "after": "Mikvah Rav Chanan, Beit Shemesh"
+ },
+ {
+  "id": "41cb05d2-87bc-4c8b-b4bc-c6e5657d4021",
+  "before": "Mikvah, Beit Shemesh",
+  "after": "Mikvah Rakefet, Beit Shemesh"
+ },
+ {
+  "id": "fedd93a4-3663-4d80-b7cf-3adf09442e36",
+  "before": "Mikvah, Beit Shemesh",
+  "after": "Mikvah Shvil HaEshel, Beit Shemesh"
+ },
+ {
+  "id": "83d3a4e0-fc60-4980-ac5d-277e722b8c94",
+  "before": "Mikvah, Beit Shemesh",
+  "after": "Mikvah Talmud Bavli, Beit Shemesh"
+ },
+ {
+  "id": "7778fa0a-8b97-42b2-9f86-afb22c6087e1",
+  "before": "Mikvah, Kfar Adumim",
+  "after": "Mikvah Alon, Kfar Adumim"
+ },
+ {
+  "id": "896fc44f-992a-46d6-aeb0-88484bff4645",
+  "before": "Mikvah, Kfar Adumim",
+  "after": "Mikvah Kfar Adumim"
+ },
+ {
+  "id": "33cc85f7-5b32-4f0a-b382-755719781416",
+  "before": "מקווה עלי אגוז מרכז",
+  "after": "Mikvah Alei Egoz Center"
+ },
+ {
+  "id": "3c990ea0-1191-4c17-a0b1-b61ce2d4b967",
+  "before": "Mikvah, Psagot Afek",
+  "after": "Mikvah Givat Asaf, Psagot"
+ },
+ {
+  "id": "0df0c94c-bfd3-48eb-aac1-97c5c2964a8d",
+  "before": "Mikvah, Psagot Afek",
+  "after": "Mikvah Migron, Psagot"
+ },
+ {
+  "id": "10215fae-66c4-4c61-9a6f-be4cbbe05384",
+  "before": "Mikvah, Hinanit",
+  "after": "Mikvah Hinanit"
+ },
+ {
+  "id": "3160dfe1-0186-4de2-937f-553c8280f1a2",
+  "before": "Mikvah, Hinanit",
+  "after": "Mikvah Tal Menashe, Hinanit"
+ },
+ {
+  "id": "03b01245-d65c-4eb3-98a4-8c3459c22a81",
+  "before": "Mikvah, Yakir",
+  "after": "Mikvah Havat Yair, Yakir"
+ },
+ {
+  "id": "c8ba0573-e4c3-4f2d-94d0-f65ac5661091",
+  "before": "Mikvah, Yakir",
+  "after": "Mikvah Yakir"
+ },
+ {
+  "id": "04b52ded-95f7-4cb0-a994-0b292dd8210f",
+  "before": "Mikvah, Alay Zahav",
+  "after": "Mikvah Leshem, Alei Zahav"
+ },
+ {
+  "id": "d4ea0b17-d646-4836-9589-66db70769b83",
+  "before": "Mikvah, Alay Zahav",
+  "after": "Mikvah Alei Zahav"
+ },
+ {
+  "id": "ff7ab5f8-896c-4cb9-a040-df3e88c2be06",
+  "before": "Mikvah, Rechelim",
+  "after": "Mikvah Nofei Nechemia, Rechelim"
+ },
+ {
+  "id": "278a66d9-2af6-4041-a6e6-cc7bc1f421b2",
+  "before": "Mikvah, Rechelim",
+  "after": "Mikvah Rechelim"
+ },
+ {
+  "id": "e8c8b3c1-9357-4e7e-aef8-3d5d25c0e044",
+  "before": "Mikvah, Herzliya",
+  "after": "Mikvah Yated, Herzliya"
+ },
+ {
+  "id": "79920c5c-fcca-4c99-858d-1405bfe44d12",
+  "before": "Mikvah, Herzliya",
+  "after": "Mikvah Merkazi Sirkin, Herzliya"
+ },
+ {
+  "id": "485dcd05-e63f-4da7-a6c2-9715e4693f92",
+  "before": "Mikvah, Herzliya",
+  "after": "Mikvah Neve Amal, Herzliya"
+ },
+ {
+  "id": "3637df87-ca80-4d13-ad52-9be1d913477a",
+  "before": "Mikvah, Herzliya",
+  "after": "Mikvah Pituach, Herzliya"
+ },
+ {
+  "id": "4cecc6c7-b541-4df4-ad79-44dbb8fcbf5d",
+  "before": "Mikvah, Hadera",
+  "after": "Mikvah Beit Eliezer, Hadera"
+ },
+ {
+  "id": "2b50789f-1e9a-474d-8b46-74a5e7b999f5",
+  "before": "Mikvah, Hadera",
+  "after": "Mikvah HaPark - Taharat Zion, Hadera"
+ },
+ {
+  "id": "304520fd-0a86-45db-b1dd-11d7fbcc921b",
+  "before": "Mikvah, Hadera",
+  "after": "Mikvah Hadera"
+ },
+ {
+  "id": "bb52f1c6-11ae-45ce-8f3b-278186761fae",
+  "before": "Mikvah, Hadera",
+  "after": "Mikvah Taharat Yisrael (Beit Eliezer), Hadera"
+ },
+ {
+  "id": "50ec5aae-c61b-483e-87a4-76f565763e24",
+  "before": "Mikvah, Hadera",
+  "after": "Mikvah Taharat Zion (HaPark), Hadera"
+ },
+ {
+  "id": "a96f2efa-be81-4ee7-a681-67d92f54ddec",
+  "before": "Mikvah, Hadera",
+  "after": "Mikvah Maalot Esther (Neve Chaim), Hadera"
+ },
+ {
+  "id": "7fdb37be-a917-48dc-a02e-3c400f69d0c1",
+  "before": "Mikvah, Hadera",
+  "after": "Mikvah Olga (Givat Olga), Hadera"
+ },
+ {
+  "id": "7d41b27c-5b40-41cd-80f5-9d2c14471e1a",
+  "before": "Mikvah, Hadera",
+  "after": "Mikvah Givat Olga, Hadera"
+ },
+ {
+  "id": "b846a23e-938c-44fb-83e1-3b50006ff2db",
+  "before": "Mikvah, Hadera",
+  "after": "Mikvah Merkazi, Hadera"
+ },
+ {
+  "id": "bd6ffbf7-aa27-44cf-8ffa-c1dc47c976c9",
+  "before": "Mikvah, Hadera",
+  "after": "Mikvah Merkazi (2), Hadera"
+ },
+ {
+  "id": "227c5f98-9678-4f02-8b50-7383db89332a",
+  "before": "Mikvah, Eshbol",
+  "after": "Mikvah, Moshav Eshbol"
+ },
+ {
+  "id": "2f20f6b6-8d38-462c-9a63-ad13afe94344",
+  "before": "Mikvah, Eshbol",
+  "after": "Mikvah, Moshav Eshbol"
+ },
+ {
+  "id": "b83b5f4d-1b6c-43e5-9785-f2ca11665584",
+  "before": "Mikvah, Bitcha",
+  "after": "Mikvah, Moshav Bitcha"
+ },
+ {
+  "id": "3c822ed3-2aa8-4031-8ed9-a6782ba87bf7",
+  "before": "Mikvah, Bitcha",
+  "after": "Mikvah, Moshav Bitcha"
+ },
+ {
+  "id": "f7a698c3-b05e-4616-997e-0b16b4a46286",
+  "before": "Mikvah, Maslul",
+  "after": "Mikvah, Moshav Maslul"
+ },
+ {
+  "id": "c956a688-d169-4c36-80a0-270cb9fa5c6d",
+  "before": "Mikvah, Maslul",
+  "after": "Mikvah, Moshav Maslul"
+ },
+ {
+  "id": "54686147-2962-4ee4-beb5-02e33b2b2c4e",
+  "before": "Mikvah, Nir Moshe",
+  "after": "Mikvah, Moshav Nir Moshe"
+ },
+ {
+  "id": "5c247cc3-75ca-4c68-892a-feff00674ff6",
+  "before": "Mikvah, Nir Moshe",
+  "after": "Mikvah, Moshav Nir Moshe"
+ },
+ {
+  "id": "ede88038-0c0e-4597-882e-5146ba1cb413",
+  "before": "Mikvah, Pduim",
+  "after": "Mikvah, Moshav Pduyim"
+ },
+ {
+  "id": "2374518e-3238-47a6-8e4e-3e354438bd49",
+  "before": "Mikvah, Pduim",
+  "after": "Mikvah, Moshav Pduyim"
+ },
+ {
+  "id": "7663493c-9acc-4d49-b102-457e0f2c96c0",
+  "before": "Mikvah, Patish",
+  "after": "Mikvah, Moshav Patish"
+ },
+ {
+  "id": "dd1b0018-e3b6-4747-a9e6-6328a57e797e",
+  "before": "Mikvah, Patish",
+  "after": "Mikvah, Moshav Patish"
+ },
+ {
+  "id": "afe9dc63-3bde-46c5-b488-c3c6412bf5eb",
+  "before": "Mikvah, Shavey Darom",
+  "after": "Mikvah, Moshav Shavei Darom"
+ },
+ {
+  "id": "e31a5d66-dece-4041-a3c1-851ca34c2344",
+  "before": "Mikvah, Shavey Darom",
+  "after": "Mikvah Shavei Darom"
+ },
+ {
+  "id": "909f29cb-5150-422c-b287-9a82c893e8b5",
+  "before": "Mikvah, Sde Zvi",
+  "after": "Mikvah, Moshav Sde Tzvi"
+ },
+ {
+  "id": "b39fd2fd-0a88-4414-8acf-5f2b0bfe0043",
+  "before": "Mikvah, Sde Zvi",
+  "after": "Mikvah, Moshav Sde Tzvi"
+ },
+ {
+  "id": "57759b7c-036d-4ad1-8cc4-0db3c5f7b3da",
+  "before": "Mikvah, Talmay Bilu",
+  "after": "Mikvah, Moshav Talmei Bilu"
+ },
+ {
+  "id": "2e03aa69-6004-442f-abc9-2eea85a56b05",
+  "before": "Mikvah, Talmay Bilu",
+  "after": "Mikvah Talmei Bilu"
+ },
+ {
+  "id": "d6994efe-250c-4b07-ba8e-ddee637c7967",
+  "before": "Mikvah, Tifrach",
+  "after": "Mikvah, Moshav Tifrach"
+ },
+ {
+  "id": "17a9e3eb-6032-43de-874c-ae38322c40f2",
+  "before": "Mikvah, Tifrach",
+  "after": "Mikvah, Moshav Tifrach"
+ },
+ {
+  "id": "4004f615-4825-46e8-a74a-09a9d5af858c",
+  "before": "Mikvah, Elyakim",
+  "after": "Mikvah Elyakim"
+ },
+ {
+  "id": "3e4b8b34-d889-4486-b077-afa9a5857b20",
+  "before": "Mikvah, Elyakim",
+  "after": "Mikvah, Moshav Elyakim"
+ },
+ {
+  "id": "e83ea5ce-8978-4eef-a6d0-208ee976d5dc",
+  "before": "Mikvah, Modiin-Maccabim-Reut",
+  "after": "Mikvah Kramim, Modi'in"
+ },
+ {
+  "id": "1e7f1f8c-fafb-48c9-8a1e-a00d7aae311e",
+  "before": "Mikvah, Modiin-Maccabim-Reut",
+  "after": "Mikvah Moriah Buchman, Modi'in"
+ },
+ {
+  "id": "c5c09692-1d88-4b86-8ecf-8ddffcb09806",
+  "before": "Mikvah, Modiin-Maccabim-Reut",
+  "after": "Mikvah Kaiser, Modi'in"
+ },
+ {
+  "id": "028f5efb-40b7-4abf-b90f-beb46d90f284",
+  "before": "Mikvah, Modiin-Maccabim-Reut",
+  "after": "Mikvah Shimshoni, Modi'in"
+ },
+ {
+  "id": "8c9eed15-03eb-4dc5-ba9a-8914e09ad94f",
+  "before": "Mikvah, Modiin-Maccabim-Reut",
+  "after": "Mikvah Emek Dotan, Modi'in"
+ },
+ {
+  "id": "b22b8c84-a7bb-42cc-8650-f56a33293d9a",
+  "before": "Mikvah, Modiin-Maccabim-Reut",
+  "after": "Mikvah Re'ut, Modi'in"
+ },
+ {
+  "id": "a187e719-f2f2-414d-8626-85fdca4a8ae6",
+  "before": "Mikvah, Zrua",
+  "after": "Mikvah Zru'a"
+ },
+ {
+  "id": "ea7f1d80-6a70-4911-a7ab-7cb49999a645",
+  "before": "Mikvah, Zrua",
+  "after": "Mikvah Mashmia Yeshua, Zru'a"
+ },
+ {
+  "id": "a65ca1bc-2ba2-4f3b-a75c-de323fadf4ac",
+  "before": "Mikvah, Melillot",
+  "after": "Mikvah Ohel Sarah, Melilot"
+ },
+ {
+  "id": "5e19f639-3295-4ddb-a51f-3aa0231b2fae",
+  "before": "Mikvah, Melillot",
+  "after": "Mikvah Melilot"
+ },
+ {
+  "id": "75b04e71-ea49-4abe-9ae3-db827d07f24d",
+  "before": "Mikvah, Maon",
+  "after": "Mikvah Avigayil, Ma'on"
+ },
+ {
+  "id": "eb14aa71-b353-4022-bcb5-b2a36e4fb59a",
+  "before": "Mikvah, Maon",
+  "after": "Mikvah Ma'on"
+ },
+ {
+  "id": "2e336266-f5b8-44e4-baa1-66af0eb38f91",
+  "before": "Mikvah, Susya",
+  "after": "Mikvah Mitzpe Yair, Susya"
+ },
+ {
+  "id": "1f53839d-81ab-48c4-8af2-127b8a9587cd",
+  "before": "Mikvah, Susya",
+  "after": "Mikvah Susya"
+ },
+ {
+  "id": "04a71136-5657-4498-95bf-e403c21f02c7",
+  "before": "מקווה עתניאל",
+  "after": "Mikvah Otniel"
+ },
+ {
+  "id": "a1eb1263-729b-480d-82c3-1630ed2085d3",
+  "before": "Mikvah, Tel-Aviv",
+  "after": "Mikvah Ichud Shivat Zion, Tel Aviv"
+ },
+ {
+  "id": "405698ad-a01c-42e6-85d2-ec73dc2106ed",
+  "before": "Mikvah, Tel-Aviv",
+  "after": "Mikvah Bitzaron, Tel Aviv"
+ },
+ {
+  "id": "27f4d728-a8a2-41fc-a8f9-8e53df2cc110",
+  "before": "Mikvah, Tel-Aviv",
+  "after": "Mikvah Bar Kochva, Tel Aviv"
+ },
+ {
+  "id": "34e0aedd-8326-41ab-9a1b-8b0a8eb7fc4a",
+  "before": "Mikvah, Tel-Aviv",
+  "after": "Mikvah Yavne, Tel Aviv"
+ },
+ {
+  "id": "9a5b586b-165e-4636-96dd-e2991735e95c",
+  "before": "Mikvah, Tel-Aviv",
+  "after": "Mikvah Jaffa, Tel Aviv"
+ },
+ {
+  "id": "b6548db5-ea08-4ef0-a3d9-f32372c1f99d",
+  "before": "Mikvah, Tel-Aviv",
+  "after": "Mikvah Neve Tzedek, Tel Aviv"
+ },
+ {
+  "id": "3ab4c9ef-b894-4435-a9e0-5be36b560c95",
+  "before": "Mikvah, Tel-Aviv",
+  "after": "Mikvah Neve Sharet, Tel Aviv"
+ },
+ {
+  "id": "95716096-ca1b-43e4-85e0-e2f86529585f",
+  "before": "Mikvah, Tel-Aviv",
+  "after": "Mikvah Sejera, Tel Aviv"
+ },
+ {
+  "id": "37a47824-2d19-403e-8d4d-d87dccdeb701",
+  "before": "Mikvah, Tel-Aviv",
+  "after": "Mikvah Ezra, Tel Aviv"
+ },
+ {
+  "id": "86b9de39-7807-4bb2-b74e-59a9c3406495",
+  "before": "Mikvah, Tel-Aviv",
+  "after": "Mikvah Peki'in, Tel Aviv"
+ },
+ {
+  "id": "9795cd74-3962-4cea-a804-42630220f60a",
+  "before": "Mikvah, Tel-Aviv",
+  "after": "Mikvah Tzirelson, Tel Aviv"
+ },
+ {
+  "id": "60e493ed-64d9-4244-ae22-d11ff4ce7441",
+  "before": "Mikvah, Tel-Aviv",
+  "after": "Mikvah Ramat HaHayal, Tel Aviv"
+ },
+ {
+  "id": "c69ff56a-3853-4944-b389-70cd283cebe9",
+  "before": "Mikvah, Tel-Aviv",
+  "after": "Mikvah Shapira, Tel Aviv"
+ },
+ {
+  "id": "a89ab254-0666-4266-ba9b-184f28d10428",
+  "before": "Mikvah, Tel-Aviv",
+  "after": "Mikvah Tel Kabir, Tel Aviv"
+ },
+ {
+  "id": "d60b39f2-bcae-40bf-be14-6bb2983c043b",
+  "before": "Mikvah, Lod",
+  "after": "Mikvah Alpha'al, Lod"
+ },
+ {
+  "id": "a4f2b875-3968-47a1-8eee-5dc2b91a3437",
+  "before": "Mikvah, Lod",
+  "after": "Mikvah Givat Zeitim, Lod"
+ },
+ {
+  "id": "4fb547f9-86e3-4e6e-b26e-79ef5cd4f5da",
+  "before": "Mikvah, Lod",
+  "after": "Mikvah Ganei Aviv, Lod"
+ },
+ {
+  "id": "f20223aa-dac1-457f-9fc2-6c35ab472559",
+  "before": "Mikvah, Lod",
+  "after": "Mikvah Ganei Yaar, Lod"
+ },
+ {
+  "id": "3bf5b2b0-e3d6-41cb-83b8-abb8314e79fe",
+  "before": "Mikvah, Lod",
+  "after": "Mikvah Neot Yitzhak, Lod"
+ },
+ {
+  "id": "7c3aa952-d757-4cab-b7ba-fa726cc904b1",
+  "before": "Mikvah, Raanana",
+  "after": "Mikvah Alfasi, Ra'anana"
+ },
+ {
+  "id": "4eb7fbb8-dfa5-4640-8699-c03cdc2a7d56",
+  "before": "Mikvah, Raanana",
+  "after": "Mikvah Herzl, Ra'anana"
+ },
+ {
+  "id": "286a8f80-6118-43f4-ae25-69cc8f462cc0",
+  "before": "Mikvah, Raanana",
+  "after": "Mikvah Peretz (Kiryat Sharet), Ra'anana"
+ },
+ {
+  "id": "83fdd361-4588-4eec-99c7-40f5641c77d3",
+  "before": "Mikvah, Raanana",
+  "after": "Mikvah Ravutski, Ra'anana"
+ },
+ {
+  "id": "40648da9-adfd-40c5-8372-23c0a770d82d",
+  "before": "Mikvah, Ramla",
+  "after": "Mikvah Ben Gurion - Be'er Miriam, Ramla"
+ },
+ {
+  "id": "1c2bcbdc-84ad-4bbf-abda-de0d809e1ca7",
+  "before": "Mikvah, Ramla",
+  "after": "Mikvah Motzkin, Ramla"
+ },
+ {
+  "id": "a426e5e1-7aee-4bd3-b328-beca04b93bc3",
+  "before": "Mikvah, Ramla",
+  "after": "Mikvah Kiryat HaOmanim, Ramla"
+ },
+ {
+  "id": "86c54bf1-ca70-45ba-9396-8ab2c1612075",
+  "before": "Mikvah, Ramla",
+  "after": "Mikvah Kiryat Menachem, Ramla"
+ },
+ {
+  "id": "52647b2f-5fe2-4337-b197-4729d61d9a56",
+  "before": "Mikvah, Ramla",
+  "after": "Mikvah Ramat Dan, Ramla"
+ },
+ {
+  "id": "0d6d2be8-918d-45ab-be4b-ec697abba5f9",
+  "before": "Mikvah, Kiryat Ata",
+  "after": "Mikvah Givat Ram, Kiryat Ata"
+ },
+ {
+  "id": "fea5d164-268d-4c96-9295-8952c6badf42",
+  "before": "Mikvah, Kiryat Ata",
+  "after": "Mikvah Ohel Sarah veLeah, Kiryat Ata"
+ },
+ {
+  "id": "51ed4428-2369-4b27-a71a-6a957e97c5e6",
+  "before": "Mikvah, Kiryat Ata",
+  "after": "Mikvah Prostig, Kiryat Ata"
+ },
+ {
+  "id": "10cfff5a-1016-46e5-9d3a-1fe35dd74eb5",
+  "before": "Mikvah, Hod HaSharon",
+  "after": "Mikvah Giora, Hod HaSharon"
+ },
+ {
+  "id": "33f4e649-146d-4ef5-ba9a-8dcce01f6c91",
+  "before": "Mikvah, Hod HaSharon",
+  "after": "Mikvah Gil Amal, Hod HaSharon"
+ },
+ {
+  "id": "6abc9d36-6438-4352-b3df-23bceea0c53c",
+  "before": "Mikvah, Hod HaSharon",
+  "after": "Mikvah Magdiel, Hod HaSharon"
+ },
+ {
+  "id": "28f25f80-f3b3-4ed7-9161-0251790eb22e",
+  "before": "Mikvah, Hod HaSharon",
+  "after": "Mikvah Neve Ne'eman, Hod HaSharon"
+ },
+ {
+  "id": "cfac3b19-b8f1-4817-affc-109c8f6d3ac4",
+  "before": "Mikvah, Hod HaSharon",
+  "after": "Mikvah Ramatayim, Hod HaSharon"
+ },
+ {
+  "id": "b8f01178-4c82-4115-be8a-6570510b6e38",
+  "before": "Mikvah, Karmiel",
+  "after": "Mikvah Maale HaKramim (women), Karmiel"
+ },
+ {
+  "id": "9ad23029-152b-4687-a35c-e530bd0ef3f5",
+  "before": "Mikvah, Karmiel",
+  "after": "Mikvah Irisim, Karmiel"
+ },
+ {
+  "id": "287e7f55-2fd1-4922-8c8b-65f4ff8897be",
+  "before": "Mikvah, Karmiel",
+  "after": "Mikvah Givat Ram, Karmiel"
+ },
+ {
+  "id": "e0a93c03-a8ab-450d-8e2a-93394609745d",
+  "before": "Mikvah, Karmiel",
+  "after": "Mikvah Migdim, Karmiel"
+ },
+ {
+  "id": "8e609a9f-df21-4e5b-b1fa-6c2af27eb4ac",
+  "before": "Mikvah, Karmiel",
+  "after": "Mikvah Rabin, Karmiel"
+ },
+ {
+  "id": "2ab5ecc4-de30-4e30-a688-353317db0997",
+  "before": "Mikvah, Rosh HaAyin",
+  "after": "Mikvah HaTayas, Rosh HaAyin"
+ },
+ {
+  "id": "dbf7c945-4d53-4d9e-bcef-3f7a4585afed",
+  "before": "Mikvah, Rosh HaAyin",
+  "after": "Mikvah HaRashash, Rosh HaAyin"
+ },
+ {
+  "id": "16d56535-cd1e-4358-8df0-006d4755d0c3",
+  "before": "Mikvah, Rosh HaAyin",
+  "after": "Mikvah Mivtza Dani, Rosh HaAyin"
+ },
+ {
+  "id": "623843c2-86c1-4441-bedc-03caf29073b2",
+  "before": "Mikvah, Rosh HaAyin",
+  "after": "Mikvah Rashi, Rosh HaAyin"
+ },
+ {
+  "id": "23e9151b-c3d6-416b-bd5e-cce9c97a0d09",
+  "before": "Mikvah, Nof HaGalil",
+  "after": "Mikvah South, Nof HaGalil"
+ },
+ {
+  "id": "da639311-65cf-4e0c-b877-a70ad0e4e35d",
+  "before": "Mikvah, Nof HaGalil",
+  "after": "Mikvah Malchut David, Nof HaGalil"
+ },
+ {
+  "id": "e61fd297-7cc2-40e4-9ec1-82b11727c8d9",
+  "before": "Mikvah, Nof HaGalil",
+  "after": "Mikvah South, Nof HaGalil"
+ },
+ {
+  "id": "c27fb1b0-7d7a-40ec-9145-21b8774ebca6",
+  "before": "Mikvah, Nof HaGalil",
+  "after": "Mikvah Malchut David, Nof HaGalil"
+ },
+ {
+  "id": "d754408a-ae23-427c-b3a4-20d9ca548b0c",
+  "before": "Mikvah, Nof HaGalil",
+  "after": "Mikvah North, Nof HaGalil"
+ },
+ {
+  "id": "23208155-5497-461a-8424-683bb0b37fb6",
+  "before": "Mikvah, Nof HaGalil",
+  "after": "Mikvah North, Nof HaGalil"
+ },
+ {
+  "id": "49fb9f54-191d-4843-9052-c0cc5f2a9587",
+  "before": "Mikvah, Kiryat Motzkin",
+  "after": "Mikvah Ein Dor, Kiryat Motzkin"
+ },
+ {
+  "id": "22b88046-d223-4110-b04d-c0f2557f8b9e",
+  "before": "Mikvah, Kiryat Motzkin",
+  "after": "Mikvah Ein Yeshayahu, Kiryat Motzkin"
+ },
+ {
+  "id": "25c179fa-4938-452b-ac8f-c0682b88392d",
+  "before": "Mikvah, Be’er-Sheva",
+  "after": "Mikvah Gimel, Be'er Sheva"
+ },
+ {
+  "id": "9a789e99-cee8-4eca-a948-ba755d84f9eb",
+  "before": "Mikvah, Be’er-Sheva",
+  "after": "Mikvah Hei, Be'er Sheva"
+ },
+ {
+  "id": "6636ccb1-bb5e-430c-b9f9-41b6f2b3005c",
+  "before": "Mikvah, Be’er-Sheva",
+  "after": "Mikvah Heichal Shlomo, Be'er Sheva"
+ },
+ {
+  "id": "4d3db654-c391-4813-b6ec-b9baa3fae7e8",
+  "before": "Mikvah, Be’er-Sheva",
+  "after": "Mikvah Hatzerim, Be'er Sheva"
+ },
+ {
+  "id": "2d727e93-dd2f-4d01-9cb5-78036f4543b2",
+  "before": "Mikvah, Be’er-Sheva",
+  "after": "Mikvah Kalaniyot, Be'er Sheva"
+ },
+ {
+  "id": "c605510e-b54b-4fb1-90af-7df8d70c16bd",
+  "before": "Mikvah, Be’er-Sheva",
+  "after": "Mikvah Mei Marom, Be'er Sheva"
+ },
+ {
+  "id": "b7a835d7-acce-4112-b5b9-30624e6759b9",
+  "before": "Mikvah, Be’er-Sheva",
+  "after": "Mikvah Neot Lon, Be'er Sheva"
+ },
+ {
+  "id": "1f5aebec-dac8-43f4-9e12-811c0c505ed6",
+  "before": "Mikvah, Be’er-Sheva",
+  "after": "Mikvah Sigaliyot, Be'er Sheva"
+ },
+ {
+  "id": "cb06ac0d-95df-4b0a-8b3c-2a917fa1dedb",
+  "before": "Mikvah, Be’er-Sheva",
+  "after": "Mikvah Be'er Sheva"
+ },
+ {
+  "id": "5ce11f24-e449-4821-875e-7d4d94337803",
+  "before": "Mikvah, Be’er-Sheva",
+  "after": "Mikvah Shaul HaMelech, Be'er Sheva"
+ },
+ {
+  "id": "3abb11e2-d996-4f2f-9372-14380af90345",
+  "before": "Mikvah, Be’er-Sheva",
+  "after": "Mikvah Be'er Sheva"
+ },
+ {
+  "id": "4b3ba0d1-b32c-4aef-8b77-866aba4ee48a",
+  "before": "Mikvah, Kiryat Bialik",
+  "after": "Mikvah Tzur Shalom, Kiryat Bialik"
+ },
+ {
+  "id": "3e1fe84e-8c78-4c3c-8bd9-383f2981e2d4",
+  "before": "Mikvah, Kiryat Bialik",
+  "after": "Mikvah Reuven, Kiryat Bialik"
+ },
+ {
+  "id": "a303496c-a5e0-45d3-b34a-2036f70bc816",
+  "before": "Mikvah, Maale Adumim",
+  "after": "Mikvah Ma'ale Adumim"
+ },
+ {
+  "id": "6478ce11-af34-49c7-add3-6add72460afc",
+  "before": "Mikvah, Maale Adumim",
+  "after": "Mikvah HaNechalim, Ma'ale Adumim"
+ },
+ {
+  "id": "a7a8f4bc-39cb-4908-8e7a-d82554d01d26",
+  "before": "Mikvah, Maale Adumim",
+  "after": "Mikvah Mitzpe Nevo, Ma'ale Adumim"
+ },
+ {
+  "id": "269069e8-311a-43bb-a134-c2dbc14b6273",
+  "before": "Mikvah, Maale Adumim",
+  "after": "Mikvah Nofei HaSela, Ma'ale Adumim"
+ },
+ {
+  "id": "1a48dd65-17fb-4488-9a09-47f366d2f6b8",
+  "before": "Mikvah, Maale Adumim",
+  "after": "Mikvah Pri Megadim, Ma'ale Adumim"
+ },
+ {
+  "id": "4f867937-583a-4bf0-ad25-064ada835ebb",
+  "before": "Mikvah, Dimona",
+  "after": "Mikvah Hadas, Dimona"
+ },
+ {
+  "id": "6518e7a4-8518-4ca7-98ab-29c11760bbbf",
+  "before": "Mikvah, Dimona",
+  "after": "Mikvah HaShachar, Dimona"
+ },
+ {
+  "id": "90a61352-5134-4d33-89d1-25b20897cdca",
+  "before": "Mikvah, Dimona",
+  "after": "Mikvah Mamshit, Dimona"
+ },
+ {
+  "id": "59a4f11a-2cdf-48fc-8f98-97049521258b",
+  "before": "Mikvah, Dimona",
+  "after": "Mikvah Kedma, Dimona"
+ },
+ {
+  "id": "b31c1074-aa65-4fa2-b87c-305154bf806c",
+  "before": "Mikvah, Safed",
+  "after": "Mikvah Canaan, Safed"
+ },
+ {
+  "id": "8becb309-4210-42ae-816a-da88f9c75288",
+  "before": "Mikvah, Safed",
+  "after": "Mikvah Nof Kinneret, Safed"
+ },
+ {
+  "id": "10ce7296-aadc-4ec2-9045-39c87ecbe506",
+  "before": "Mikvah, Safed",
+  "after": "Mikvah Ramat Razim, Safed"
+ },
+ {
+  "id": "b1208292-81f3-48b7-acf5-ad7ad65fe45a",
+  "before": "Mikvah, Yehud Monosson",
+  "after": "Mikvah Sapir (Neve Monosson), Yehud"
+ },
+ {
+  "id": "decad41b-baec-4dde-89e5-17c058c7a202",
+  "before": "Mikvah, Yehud Monosson",
+  "after": "Mikvah Tzvi Yishai, Yehud"
+ },
+ {
+  "id": "eaf5c725-ed05-4d23-83e6-4f417e2b12a4",
+  "before": "Mikvah, Rishon LeZion",
+  "after": "Mikvah Ohr HaChaim (Ganei Esther), Rishon LeZion"
+ },
+ {
+  "id": "7a8b8e87-9330-4441-af0e-7dcc6b22b0da",
+  "before": "Mikvah, Rishon LeZion",
+  "after": "Mikvah Ben Ish Chai (Nachalat), Rishon LeZion"
+ },
+ {
+  "id": "d987d115-7a33-4519-95c9-17d27af49967",
+  "before": "Mikvah, Rishon LeZion",
+  "after": "Mikvah HaBaal Shem Tov (Ashlim), Rishon LeZion"
+ },
+ {
+  "id": "cec14689-ca0a-40a5-923a-a508321122f8",
+  "before": "Mikvah, Rishon LeZion",
+  "after": "Mikvah HaChida (Herzl), Rishon LeZion"
+ },
+ {
+  "id": "1b939729-648b-4026-b575-ec1054276156",
+  "before": "Mikvah, Rishon LeZion",
+  "after": "Mikvah Tehorim (Kramim), Rishon LeZion"
+ },
+ {
+  "id": "c6c0f1db-1faf-436b-8133-ee3dd6e4a43c",
+  "before": "Mikvah, Rishon LeZion",
+  "after": "Mikvah Rabbi Akiva (Orfali), Rishon LeZion"
+ },
+ {
+  "id": "86852f9d-960d-45d9-b1e6-67b1c648a3ce",
+  "before": "Mikvah, Rishon LeZion",
+  "after": "Mikvah Shikma (Buba), Rishon LeZion"
+ },
+ {
+  "id": "3d15fd18-7b43-41e9-87df-ec584220cc26",
+  "before": "Mikvah, Gedera",
+  "after": "Mikvah Yasmin, Gedera"
+ },
+ {
+  "id": "47dca3ae-e17b-484a-aa3b-1e36ecccc298",
+  "before": "Mikvah, Gedera",
+  "after": "Mikvah Lilienblum, Gedera"
+ },
+ {
+  "id": "39f856b8-f295-4ed6-8500-2ff6da3c31e7",
+  "before": "Mikvah, Ofakim",
+  "after": "Mikvah Bet, Ofakim"
+ },
+ {
+  "id": "d26925a4-d303-45db-a84a-1359a35af1b0",
+  "before": "Mikvah, Ofakim",
+  "after": "Mikvah Gimel, Ofakim"
+ },
+ {
+  "id": "7ba39561-7d94-46ae-8eb7-4da888d3be17",
+  "before": "Mikvah, Ofakim",
+  "after": "Mikvah Dalet, Ofakim"
+ },
+ {
+  "id": "37999836-9fdc-4fd8-9c82-ed67f73b1d33",
+  "before": "Mikvah, Migdal HaEmek",
+  "after": "Mikvah Aviv, Migdal HaEmek"
+ },
+ {
+  "id": "608b0619-17d7-423e-b5f9-76619ea565e5",
+  "before": "Mikvah, Migdal HaEmek",
+  "after": "Mikvah Merkaz, Migdal HaEmek"
+ },
+ {
+  "id": "6bea6f37-c631-483a-a246-52dfc2efc2e1",
+  "before": "Mikvah, Mevaseret Zion",
+  "after": "Mikvah HaBustanim (HaCastel), Mevaseret Zion"
+ },
+ {
+  "id": "598241ae-1a90-4ee3-ba9c-a926122d5a4c",
+  "before": "Mikvah, Mevaseret Zion",
+  "after": "Mikvah Sde Chemed, Mevaseret Zion"
+ },
+ {
+  "id": "55fa16c1-cadb-4795-932f-0eccdc8e389e",
+  "before": "Mikvah, Arad",
+  "after": "Mikvah HaKana'im, Arad"
+ },
+ {
+  "id": "137a728e-5d5a-4eb8-97d4-484c66a0718d",
+  "before": "Mikvah, Arad",
+  "after": "Mikvah Yehuda, Arad"
+ },
+ {
+  "id": "bc5a9e90-7c07-4cd4-b274-10a5f350fd0e",
+  "before": "Mikvah, Arad",
+  "after": "Mikvah Ma'of, Arad"
+ },
+ {
+  "id": "a091dc18-d597-410f-9c9d-7182f1420f1a",
+  "before": "Mikvah, Nesher",
+  "after": "Mikvah Devora, Nesher"
+ },
+ {
+  "id": "6a0b1458-effc-448b-a91b-bdf16e9d5112",
+  "before": "Mikvah, Nesher",
+  "after": "Mikvah Miriam, Nesher"
+ },
+ {
+  "id": "dcd944ed-0872-4f8f-a596-534356335c8e",
+  "before": "Mikvah, Gan Yavne",
+  "after": "Mikvah Argaman, Gan Yavne"
+ },
+ {
+  "id": "c2aca662-30ab-4814-948f-d56ddcef7804",
+  "before": "Mikvah, Gan Yavne",
+  "after": "Mikvah HaKad, Gan Yavne"
+ },
+ {
+  "id": "e148b877-f597-4c73-bf75-23d0d0b00a35",
+  "before": "Mikvah, Gan Yavne",
+  "after": "Mikvah Rabbi Akiva, Gan Yavne"
+ },
+ {
+  "id": "ce00b27f-c419-424b-80a0-5941c886504b",
+  "before": "Mikvah, Yokneam Ilit",
+  "after": "Mikvah Gagot Yerukim, Yokneam Illit"
+ },
+ {
+  "id": "9906df4b-1e56-4270-a016-8d0e21053e90",
+  "before": "Mikvah, Yokneam Ilit",
+  "after": "Mikvah Sachlavim, Yokneam Illit"
+ },
+ {
+  "id": "050ab8e9-223c-435d-bd63-0c0e341bf5d1",
+  "before": "Mikvah, Tirat Karmel",
+  "after": "Mikvah Dakar, Tirat Carmel"
+ },
+ {
+  "id": "b293e38a-043b-4dae-89a6-f24f291d497b",
+  "before": "Mikvah, Tirat Karmel",
+  "after": "Mikvah Shchunat Cohen, Tirat Carmel"
+ },
+ {
+  "id": "73aaa8f7-5e4c-457b-8e06-c1a04bcfbe28",
+  "before": "Mikvah, Beit Shean",
+  "after": "Mikvah Be'er Rachamim uMiriam (Kiryat Rabin), Beit She'an"
+ },
+ {
+  "id": "7e882446-8e53-4607-8928-1bb78f3bc023",
+  "before": "Mikvah, Beit Shean",
+  "after": "Mikvah Taharat Yehoshua (Shchunat Eliyahu), Beit She'an"
+ },
+ {
+  "id": "552be0ee-d472-42e1-94a6-f502b931912d",
+  "before": "Mikvah, Beit Shean",
+  "after": "Mikvah Yisrael (Shikun Gimel), Beit She'an"
+ },
+ {
+  "id": "ca79b6c0-58f4-447d-a68a-1721ece316cc",
+  "before": "Mikvah, Giv'at Ze'ev",
+  "after": "Mikvah Neve Menachem, Giv'at Ze'ev"
+ },
+ {
+  "id": "fc1291eb-bc69-4fd4-8203-8ff6701bf8bc",
+  "before": "Mikvah, Giv'at Ze'ev",
+  "after": "Mikvah Emek Ayalon, Giv'at Ze'ev"
+ },
+ {
+  "id": "53dd7a43-e0bc-402a-8eda-3ac73e057ef0",
+  "before": "Mikvah, Efrat",
+  "after": "Mikvah Dekel, Efrat"
+ },
+ {
+  "id": "b67d1a52-655a-46f0-891c-156e1e57d210",
+  "before": "Mikvah, Efrat",
+  "after": "Mikvah Zayit, Efrat"
+ },
+ {
+  "id": "6e3c1515-40ae-4406-a557-8787e44aa018",
+  "before": "Mikvah, Efrat",
+  "after": "Mikvah Rimon, Efrat"
+ },
+ {
+  "id": "82a47825-dc4e-42f5-b0ea-c5f7964a1978",
+  "before": "Mikvah, Holon",
+  "after": "Mikvah Neve Arazim, Holon"
+ },
+ {
+  "id": "f25bb276-6dcf-41f0-8b1d-0b07a6af873d",
+  "before": "Mikvah, Holon",
+  "after": "Mikvah Tzvi Shatz, Holon"
+ },
+ {
+  "id": "f69a2d2c-f779-485b-955e-01b41d6b85dc",
+  "before": "Mikvah, Holon",
+  "after": "Mikvah Kiryat Ben Gurion, Holon"
+ },
+ {
+  "id": "6f563559-895e-4ebc-b47a-15ce90498903",
+  "before": "Mikvah, Holon",
+  "after": "Mikvah Kiryat Sharet, Holon"
+ }
+]

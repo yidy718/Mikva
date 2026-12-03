@@ -221,6 +221,13 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   (dataset 'mikve', ~640 mikvaot, yes/no for women and men per row) - not imported yet. Its 'both' rows give no men's
   hours. ~15 addresses in the research notes look wrong (e.g. Stamford Hill = 25 Margaret Road) - not fixed yet.
   Men / Women switch (map): unclassified mikvahs show under Women, never under Men (Yidy 2026-12-03).
+  Israel ministry import 2026-12-03 (scripts/import-gov-il-mikvaot.py, data/mikvah-gov-il/): data.gov.il 'mikve'
+  CSV (the datastore API returns 0 rows; the CSV download works with a browser User-Agent). 648 rows -> 504 added
+  (source 'gov_il', place_sources row each), 33 matched to ours (type only if unknown, phone only if empty), 110 not
+  pinned (street unknown to OSM and Mapbox, in towns with 3+ mikvaot: listed in the .plan.json). Geocoding: Nominatim
+  with countrycodes il,ps (Judea and Samaria settlements are 'ps' in OSM), Mapbox fallback only when street and town
+  match; a village with 1-2 mikvaot gets the village centre (directions_parking says so). English names: hand list,
+  2026-12-03-names-en.applied.json (re-import would bring back "Mikvah, <city>" for new rows).
   Supermarket kosher sections (Yidy 2026-12-03): shown only from agency lists (supervised meat/dairy/fish counters:
   MK IGA counters, Ralphs Kosher Experience, cRc Jewel/Mariano's...). OSM-only sections: 333 hidden, and
   import-osm-places.py no longer imports diet:kosher=yes shops unless the name says kosher. Israeli chains that are

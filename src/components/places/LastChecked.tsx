@@ -34,6 +34,7 @@ export function LastChecked({ place }: { place: Mikvah }) {
         </p>
       )}
       {place.source === 'osm' && <p className="text-xs text-muted-foreground">{t('places.fromOsm')}</p>}
+      {place.source === 'gov_il' && <p className="text-xs text-muted-foreground">{t('places.fromGovIl')}</p>}
       {old && place.source !== 'osm' && <p className="text-xs text-muted-foreground">{t('places.checked.confirm')}</p>}
     </div>
   )
