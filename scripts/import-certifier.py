@@ -1,0 +1,320 @@
+#!/usr/bin/env python3
+"""Bring in a kashrus agency's own list of certified places, one agency (= one city) at a time.
+
+Usage: python3 scripts/import-certifier.py mk [--dry-run] [--refetch]
+Reads NEXT_PUBLIC_SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY from .env.local.
+
+What it does (decided 2026-12-03):
+- Reads the agency's site (cached in ~/.cache/mikva-certifiers/<agency>/; --refetch reads it again).
+- Each listed place is matched to a place we already have (same phone, or close by with a similar name),
+  else it is added. Either way it goes live (status approved), gets the agency's hechsher, and its
+  last_verified_at is set to now; a place_sources row keeps the agency page link and the date it was seen.
+- Places we show with this agency's hechsher in its area that the agency no longer lists are NOT changed:
+  they are printed in the report for a person to check.
+- A report goes to ~/.cache/mikva-certifiers/<agency>/report-<date>.md.
+
+Adding an agency: write a fetch_<agency>() that returns a list of dicts like fetch_mk() does, and add it to AGENCIES.
+"""
+import html, json, math, re, sys, time, urllib.error, urllib.parse, urllib.request
+from datetime import datetime, timezone
+from difflib import SequenceMatcher
+from pathlib import Path
+
+ENV = dict(l.split("=", 1) for l in Path(".env.local").read_text().splitlines() if "=" in l and not l.startswith("#"))
+SB, KEY = ENV["NEXT_PUBLIC_SUPABASE_URL"], ENV["SUPABASE_SERVICE_ROLE_KEY"]
+ARGS = sys.argv[1:]
+DRY, REFETCH = "--dry-run" in ARGS, "--refetch" in ARGS
+UA = {"User-Agent": "Mozilla/5.0 (kosher-places directory; checks certification lists, a few requests a month)"}
+HDR = {"apikey": KEY, "Authorization": f"Bearer {KEY}", "Content-Type": "application/json"}
+NOW = datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+def http(url, data=None, headers=None, method=None, timeout=60):
+    body = urllib.parse.urlencode(data).encode() if isinstance(data, dict) else data
+    req = urllib.request.Request(url, data=body, headers={**UA, **(headers or {})}, method=method)
+    return urllib.request.urlopen(req, timeout=timeout).read()
+
+
+def text_of(fragment):
+    t = re.sub(r"<script.*?</script>|<style.*?</style>", "", fragment, flags=re.S)
+    t = html.unescape(re.sub(r"<[^>]+>", "\n", t)).replace("\xa0", " ")
+    return [l.strip() for l in t.splitlines() if l.strip()]
+
+
+# ---------- MK (Montreal) ----------
+MK_AJAX = "https://mk.ca/wp-admin/admin-ajax.php"
+
+
+def fetch_mk(cache):
+    """mk.ca/montreal-dining: WordPress list, 8 per page through admin-ajax, plus one page per place."""
+    first = json.loads(http(MK_AJAX, {"action": "dining_ajax_filter_search"}))
+    query, pages, total = first["posts"], first["max_page"], first["found_posts"]
+    by_url = {}
+    for n in range(1, pages + 1):
+        chunk = first["content"] if n == 1 else json.loads(
+            http(MK_AJAX, {"action": "more_post_ajax", "query": query, "page": n - 1}))["content"]
+        for card in chunk.split("class='col'")[1:]:
+            m = re.search(r'<h4><a href="([^"]+)">(.*?)</a>', card)
+            if m:
+                by_url.setdefault(m.group(1), html.unescape(m.group(2)).strip())
+        time.sleep(0.5)
+    print(f"  mk: {len(by_url)} of {total} listed places found", flush=True)
+
+    out = []
+    for i, (url, name) in enumerate(sorted(by_url.items())):
+        slug = url.rstrip("/").rsplit("/", 1)[-1]
+        f = cache / "pages" / f"{slug}.html"
+        if REFETCH or not f.exists():
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_bytes(http(url))
+            time.sleep(0.7)
+        page = f.read_text(errors="replace")
+        b, k, m = page.find("Business Info"), page.find("Kashrus Info"), page.find(">Map<")
+        info = text_of(page[b:k])[1:] if b >= 0 and k > b else []
+        kash = text_of(page[k:m if m > k else k + 4000])[1:] if k >= 0 else []
+        fields, label = {}, None
+        for l in kash:
+            if l.endswith(":"):
+                label = l[:-1].strip(); fields[label] = []
+            elif label:
+                fields[label].append(l)
+        phone = next((l for l in info if re.search(r"\d{3}\D{0,2}\d{3}\D?\d{4}", l) and "@" not in l and "http" not in l), "")
+        address = next((l for l in info if l != phone and "@" not in l and "http" not in l and
+                        (re.search(r"[A-Z]\d[A-Z] ?\d[A-Z]\d", l) or re.search(r"\b(QC|Qu[ée]bec|Montr[ée]al)\b", l))), "")
+        site = next((l for l in info if l.startswith("http") and not re.search(r"ubereats|doordash|google|facebook|instagram", l)), None)
+        lat, lon = re.search(r"\blat = (-?[\d.]+)", page), re.search(r"\blon = (-?[\d.]+)", page)
+        pdf = re.search(r'href="([^"]+\.pdf)"', page[k:k + 6000]) if k >= 0 else None
+        out.append({
+            "agency_id": slug, "url": url, "name": name, "address": address, "phone": phone, "website": site,
+            "lat": float(lat.group(1)) if lat else None, "lon": float(lon.group(1)) if lon else None,
+            "business_type": ", ".join(fields.get("Business Type", [])),
+            "kashrus_type": ", ".join(fields.get("Kashrus Type", [])),
+            "certificate": pdf.group(1) if pdf else None,
+        })
+        if (i + 1) % 25 == 0:
+            print(f"  mk: {i + 1}/{len(by_url)} place pages read", flush=True)
+    return out
+
+
+def withdrawn_mk():
+    """Names in MK news titles like 'MK Certification Withdrawn from Deli Boyz' (the list itself can lag behind)."""
+    page = http("https://mk.ca/news-alerts/").decode(errors="replace")
+    names = []
+    for t in re.findall(r"<h[2-5][^>]*>\s*(?:<a[^>]*>)?([^<]{8,160})", page):
+        m = re.search(r"(?:withdrawn|revoked|removed|no longer)\b.*?\b(?:from|for)\s+(.+)", html.unescape(t), re.I)
+        if m: names.append(m.group(1).strip(" .!"))
+    return names
+
+
+AGENCIES = {
+    # hechsher_name: name in the hechshers table. area: lat/lon box the agency covers (for "no longer listed").
+    "mk": {"fetch": fetch_mk, "withdrawn": withdrawn_mk, "label": "MK (Montreal Kosher)", "hechsher_name": "Montreal Kosher (Va'ad Ha'ir)",
+           "area": (45.30, 45.80, -74.10, -73.35), "geocode_hint": "Montreal, Quebec, Canada"},
+}
+
+# ---------- mapping ----------
+# by business type: not a place a traveler walks into to eat or shop
+SKIP = re.compile(r"hospital|nursing|rehab|\bhomes?\b|shul|synagogue|party planner|reception hall|hotel|venue|school|camp|residence", re.I)
+KINDS = [  # first hit wins for the main kind; all hits are kept
+    (r"pizz", "pizza"), (r"restaurant|resto|bistro|grill|sushi bar|steakhouse|dining", "restaurant"),
+    (r"take ?-?out|takeaway|ready.?made|sushi|fast food|chicken|shawarma|burger", "takeout"),
+    (r"cafe|café|coffee|ice cream|gelato|frozen yogurt", "cafe"), (r"\bdeli\b", "deli"),
+    (r"bak|boulang|p[aâ]tiss|cake|chocolat|cand|sweets|confectio|gift", "bakery"),
+    (r"butcher|boucher|meat market", "butcher"),
+    (r"cater|traiteur|reception|hall|banquet|event", "caterer"),
+    (r"grocer|[ée]picerie|supermarket|fish (store|market|counter)|poisson|counter", "grocery"),
+]
+
+
+def food_types(btype, name=""):
+    """Kinds in the order the agency wrote them (the first one is the pin); the name helps when the type is blank."""
+    hits = {}
+    for text in (btype, name) if btype.strip() else (name,):
+        for rx, kind in KINDS:
+            m = re.search(rx, text, re.I)
+            if m and kind not in hits:
+                hits[kind] = m.start() + (1000 if text is name else 0)
+        if hits: break
+    return sorted(hits, key=hits.get) or ["restaurant"]
+
+
+def meat_dairy(ktype):
+    k = {w.strip().lower() for w in re.split(r"[,/&]| and ", ktype) if w.strip()}
+    meat, dairy = "meat" in k, "dairy" in k
+    if meat and dairy: return "mixed"
+    if meat: return "meat"
+    if dairy: return "dairy"
+    if "pareve" in k or "parve" in k: return "pareve"
+    if "fish" in k: return "fish"
+    return None
+
+
+def digits(phone):
+    d = re.sub(r"\D", "", phone or "")
+    return d[-10:] if len(d) >= 10 else ""
+
+
+def norm_name(s):
+    s = re.sub(r"@.*|\(.*?\)", "", (s or "").lower())
+    return re.sub(r"[^a-z0-9א-ת]", "", s.replace("&", "and"))
+
+
+def meters(a, b, c, d):
+    dl, dn = math.radians(c - a), math.radians(d - b)
+    h = math.sin(dl / 2) ** 2 + math.cos(math.radians(a)) * math.cos(math.radians(c)) * math.sin(dn / 2) ** 2
+    return 6371000 * 2 * math.asin(math.sqrt(h))
+
+
+def geocode(address, hint):
+    """Photon (OSM) for the few places the agency gives no coordinates for."""
+    q = address if "quebec" in address.lower() or "qc" in address.lower() else f"{address}, {hint}"
+    try:
+        r = json.loads(http("https://photon.komoot.io/api/?" + urllib.parse.urlencode({"q": q, "limit": 1})))
+        lon, lat = r["features"][0]["geometry"]["coordinates"]
+        return lat, lon
+    except Exception:
+        return None, None
+
+
+# ---------- database ----------
+def db(path, method="GET", body=None, prefer=None):
+    h = {**HDR, **({"Prefer": prefer} if prefer else {})}
+    try:
+        raw = http(f"{SB}/rest/v1/{path}", data=json.dumps(body).encode() if body is not None else None,
+                   headers=h, method=method, timeout=120)
+        return json.loads(raw) if raw else None
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"{method} {path.split('?')[0]} -> {e.code}: {e.read().decode()[:400]}")
+
+
+def has_place_sources():
+    try:
+        db("place_sources?select=id&limit=1"); return True
+    except RuntimeError:
+        return False
+
+
+def main():
+    agency = next((a for a in ARGS if not a.startswith("--")), None)
+    if agency not in AGENCIES:
+        sys.exit(f"usage: import-certifier.py {{{'|'.join(AGENCIES)}}} [--dry-run] [--refetch]")
+    A = AGENCIES[agency]
+    cache = Path.home() / ".cache" / "mikva-certifiers" / agency
+    cache.mkdir(parents=True, exist_ok=True)
+    listed = A["fetch"](cache)
+    withdrawn = A["withdrawn"]() if A.get("withdrawn") else []
+    (cache / "listed.json").write_text(json.dumps(listed, ensure_ascii=False, indent=1))
+
+    hid = db(f"hechshers?select=id&name=eq.{urllib.parse.quote(A['hechsher_name'])}")
+    if not hid: sys.exit(f"hechsher {A['hechsher_name']!r} not in the hechshers table")
+    hid = hid[0]["id"]
+    s, n, w, e = A["area"]
+    ours = db(f"places?select=id,name_en,address,phone,latitude,longitude,source,external_id,food_types,meat_dairy,"
+              f"hechsher_ids,kosher_tags,website&category=eq.food&latitude=gte.{s}&latitude=lte.{n}"
+              f"&longitude=gte.{w}&longitude=lte.{e}")
+    by_phone = {}
+    for p in ours:
+        if digits(p["phone"]): by_phone.setdefault(digits(p["phone"]), []).append(p)
+    sources_ok = has_place_sources()
+
+    report = {"added": [], "updated": [], "skipped": [], "gone": [], "unsure": [], "withdrawn": []}
+    seen_ids = set()
+    for x in listed:
+        if SKIP.search(x["business_type"]):
+            report["skipped"].append(x); continue
+        if any(norm_name(w) and norm_name(w) in norm_name(x["name"]) for w in withdrawn):
+            report["withdrawn"].append(x); continue
+        if x["lat"] is None:
+            if x["address"]: x["lat"], x["lon"] = geocode(x["address"], A["geocode_hint"]); time.sleep(1)
+        # match: same external id > same phone + similar name > within 150 m + similar name
+        match, why = None, ""
+        for p in ours:
+            if p["source"] == agency and p["external_id"] == x["agency_id"]:
+                match, why = p, "already from this list"
+        if not match:
+            for p in by_phone.get(digits(x["phone"]), []):
+                if SequenceMatcher(None, norm_name(p["name_en"]), norm_name(x["name"])).ratio() > 0.5 or \
+                   (x["lat"] and meters(x["lat"], x["lon"], p["latitude"], p["longitude"]) < 150):
+                    match, why = p, "same phone"
+        if not match and x["lat"]:
+            near = [(SequenceMatcher(None, norm_name(p["name_en"]), norm_name(x["name"])).ratio(), p) for p in ours
+                    if meters(x["lat"], x["lon"], p["latitude"], p["longitude"]) < 150]
+            near.sort(key=lambda t: -t[0])
+            if near and near[0][0] >= 0.75:
+                match, why = near[0][1], f"same spot, name {near[0][0]:.0%} alike"
+            elif near and near[0][0] >= 0.45:
+                report["unsure"].append({"listed": x, "ours": near[0][1], "score": near[0][0]})
+        if not x["lat"]:
+            report["skipped"].append({**x, "why": "no address on the agency page"}); continue
+        if not (s <= x["lat"] <= n and w <= x["lon"] <= e):
+            report["skipped"].append({**x, "why": f"located outside the agency's area ({x['lat']:.3f},{x['lon']:.3f})"}); continue
+
+        ft = food_types(x["business_type"], x["name"])
+        md = meat_dairy(x["kashrus_type"]) or meat_dairy(" , ".join(re.findall(r"\b(meat|dairy|parve|pareve|fish)\b", (x["business_type"] + " " + x["name"]).lower())))
+        if match:
+            seen_ids.add(match["id"])
+            patch = {"hechsher_ids": sorted(set(match["hechsher_ids"] or []) | {hid}), "last_verified_at": NOW,
+                     "status": "approved", "is_operational": True}
+            if md and not match["meat_dairy"]: patch["meat_dairy"] = md
+            if not match["phone"] and x["phone"]: patch["phone"] = x["phone"]
+            # a store the agency certifies as a whole is a kosher store, not a regular store with a kosher section
+            if "kosher_section" in (match["kosher_tags"] or []) and "@" not in x["name"] and "counter" not in x["business_type"].lower():
+                patch["kosher_tags"] = [t for t in match["kosher_tags"] if t != "kosher_section"]
+                patch["food_types"] = ft
+            if not DRY: db(f"places?id=eq.{match['id']}", "PATCH", patch, "return=minimal")
+            report["updated"].append({"listed": x, "ours": match, "why": why, "patch": patch})
+            place_id = match["id"]
+        else:
+            row = {"category": "food", "status": "approved", "source": agency, "external_id": x["agency_id"],
+                   "name_en": x["name"], "address": x["address"], "phone": x["phone"] or None, "website": x["website"],
+                   "latitude": round(x["lat"], 7), "longitude": round(x["lon"], 7),
+                   "food_types": ft, "meat_dairy": md, "kosher_tags": [], "hechsher_ids": [hid],
+                   "last_verified_at": NOW, "is_operational": True}
+            if "@" in x["name"] or "counter" in x["business_type"].lower():
+                row["kosher_tags"] = ["kosher_section"]
+            place_id = None
+            if not DRY:
+                r = db("places?on_conflict=source,external_id", "POST", [row],
+                       "resolution=merge-duplicates,return=representation")
+                place_id = r[0]["id"]
+            report["added"].append({"listed": x, "row": row})
+        if sources_ok and place_id and not DRY:
+            db("place_sources?on_conflict=place_id,source", "POST", [{
+                "place_id": place_id, "source": agency, "external_id": x["agency_id"], "url": x["url"],
+                "certificate_url": x["certificate"], "seen_at": NOW,
+                "details": {"business_type": x["business_type"], "kashrus_type": x["kashrus_type"]}}],
+               "resolution=merge-duplicates,return=minimal")
+
+    for p in ours:
+        if hid in (p["hechsher_ids"] or []) and p["id"] not in seen_ids and not (p["source"] == agency and any(
+                a["row"]["external_id"] == p["external_id"] for a in report["added"])):
+            report["gone"].append(p)
+
+    write_report(agency, A, listed, report, sources_ok)
+
+
+def write_report(agency, A, listed, r, sources_ok):
+    day = NOW[:10]
+    L = [f"# {A['label']} check, {day}{' (dry run, nothing saved)' if DRY else ''}", "",
+         f"Listed by the agency: {len(listed)}. Added: {len(r['added'])}. Updated: {len(r['updated'])}. "
+         f"Skipped: {len(r['skipped'])}. Possibly the same place (check by hand): {len(r['unsure'])}. "
+         f"Shown with this hechsher but no longer listed: {len(r['gone'])}.", ""]
+    if not sources_ok:
+        L += ["**place_sources table missing**: the agency link and certificate were not saved. Apply the migration and run again.", ""]
+    L += ["## Still on the list but the agency announced a withdrawal (left out)"] + [f"- {x['name']} - {x['address']}" for x in r["withdrawn"]] + [""]
+    L += ["## No longer listed (we did not change these)"] + [f"- {p['name_en']} - {p['address']} ({p['id']})" for p in r["gone"]] + [""]
+    L += ["## Possibly the same place (we added the agency's one; merge by hand if it is a duplicate)"] + [
+        f"- {u['listed']['name']} ({u['listed']['address']}) vs ours {u['ours']['name_en']} ({u['ours']['address']}), names {u['score']:.0%} alike"
+        for u in r["unsure"]] + [""]
+    L += ["## Updated"] + [f"- {u['ours']['name_en']} <- {u['listed']['name']} ({u['why']}): {', '.join(u['patch'])}" for u in r["updated"]] + [""]
+    L += ["## Added"] + [f"- {a['listed']['name']} - {a['listed']['business_type']} / {a['listed']['kashrus_type']} -> "
+                         f"{','.join(a['row']['food_types'])} {a['row']['meat_dairy'] or ''}{' (kosher section)' if a['row']['kosher_tags'] else ''}"
+                         for a in r["added"]] + [""]
+    L += ["## Skipped"] + [f"- {x['name']} - {x['business_type']}{' - ' + x['why'] if x.get('why') else ''}" for x in r["skipped"]]
+    f = Path.home() / ".cache" / "mikva-certifiers" / agency / f"report-{day}.md"
+    f.write_text("\n".join(L) + "\n")
+    print("\n".join(L[:3]), f"\nreport: {f}", flush=True)
+
+
+if __name__ == "__main__":
+    main()
