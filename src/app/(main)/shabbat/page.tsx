@@ -37,12 +37,16 @@ export default function ShabbatPage() {
     const lat = parseFloat(q.get('lat') || ''), lng = parseFloat(q.get('lng') || '')
     const z = parseFloat(q.get('z') || '') || 14
     setPt(Number.isFinite(lat) && Number.isFinite(lng) && Math.abs(lat) <= 90 && Math.abs(lng) <= 180 ? { lat, lng, z } : null)
+    setAtName(q.get('at')?.slice(0, 120) || null)
   }, [])
+  const [atName, setAtName] = useState<string | null>(null) // the hotel picked as the walk-from point
   // walking times are measured from this point: move it and the page follows (and the link keeps it)
-  const movePoint = (p: { lat: number; lng: number }) => {
+  const movePoint = (p: { lat: number; lng: number }, name?: string) => {
     setPt(cur => ({ lat: p.lat, lng: p.lng, z: Math.max(cur?.z || 15, 15) }))
+    setAtName(name || null)
     setAllShops(false)
-    window.history.replaceState(null, '', `/shabbat?lat=${p.lat}&lng=${p.lng}&z=${Math.max(pt?.z || 15, 15)}`)
+    const at = name ? `&at=${encodeURIComponent(name)}` : ''
+    window.history.replaceState(null, '', `/shabbat?lat=${p.lat}&lng=${p.lng}&z=${Math.max(pt?.z || 15, 15)}${at}`)
   }
   const tz = pt ? placeTimeZone(pt.lat, pt.lng) : null
   const viewerTz = typeof Intl !== 'undefined' ? Intl.DateTimeFormat().resolvedOptions().timeZone : tz
@@ -213,8 +217,10 @@ export default function ShabbatPage() {
 
       <WalkFromPicker
         pt={pt}
+        placeName={atName}
         onChange={movePoint}
         shuls={lists.shuls.map(s => ({ id: s.id, lat: Number(s.latitude), lng: Number(s.longitude) }))}
+        allShuls={near.filter(p => p.category === 'shul').map(s => ({ id: s.id, lat: Number(s.latitude), lng: Number(s.longitude) }))}
       />
 
       <CommunityLinks lat={pt.lat} lng={pt.lng} />

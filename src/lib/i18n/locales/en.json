@@ -538,7 +538,7 @@
     "showOthers_other": "Show {{count}} more nearby",
     "from": {
       "label": "Walking times from",
-      "mapHint": "Tap the map or drag the pin to where you are staying. Blue dots are shuls.",
+      "mapHint": "Tap the map or drag the pin to where you are staying. Blue dots are shuls, purple squares hotels.",
       "searchHint": "Where are you staying? Hotel or address",
       "search": "Search",
       "myLocation": "Use my location",
@@ -610,5 +610,15 @@
     "hidden": "Not showing now",
     "delete": "Delete",
     "confirmDelete": "Delete this group?"
+  },
+  "hotels": {
+    "nearby": "Hotels nearby",
+    "pick": "Staying at a hotel? Pick it",
+    "shulWalk": "shul {{min}} min",
+    "noShulWalk": "no shul in walking distance",
+    "more": "{{count}} more hotels",
+    "none": "No hotels found on the map near here.",
+    "error": "Could not load hotels.",
+    "tapHint": "Tap a hotel to see shuls, food and Shabbat times from there."
   }
 }

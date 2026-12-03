@@ -5,21 +5,37 @@ import { useQuery } from '@tanstack/react-query'
 import { useTranslation } from 'react-i18next'
 import Map, { Marker, NavigationControl } from 'react-map-gl'
 import { toast } from 'sonner'
-import { Crosshair, MapPin, Search, Loader2 } from 'lucide-react'
+import { Crosshair, MapPin, Search, Loader2, BedDouble } from 'lucide-react'
 import { Card, CardContent } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
-import { geocodingService, type GeocodingResult } from '@/lib/geocoding'
+import { geocodingService, metersBetween, type GeocodingResult } from '@/lib/geocoding'
+import { useHotelsNear } from '@/lib/hooks/useHotelsNear'
+import { walkMinutes, WALKABLE_MIN } from '@/lib/shabbat'
 
 type Pt = { lat: number; lng: number }
 type Dot = { id: string; lat: number; lng: number }
 
 /**
  * "Walking times from": the exact point the Shabbat page measures from, as a street address and a pin on a small
- * map. Move it with my location, a typed address (where I'm staying), a tap on the map or by dragging the pin.
+ * map. Move it with my location, a typed address (where I'm staying), a tap on the map, by dragging the pin, or by
+ * picking one of the hotels around (listed by how far the nearest shul is; purple squares on the map).
  */
-export function WalkFromPicker({ pt, onChange, shuls = [] }: { pt: Pt; onChange: (p: Pt) => void; shuls?: Dot[] }) {
+export function WalkFromPicker({ pt, placeName, onChange, shuls = [], allShuls = shuls }: {
+  pt: Pt; placeName?: string | null; onChange: (p: Pt, name?: string) => void
+  shuls?: Dot[] // shown as blue dots
+  allShuls?: Dot[] // every shul around, to find each hotel's nearest
+}) {
   const { t } = useTranslation()
+  const [allHotels, setAllHotels] = useState(false)
+  const { data: hotelsRaw = [], isLoading: hotelsLoading } = useHotelsNear(pt.lat, pt.lng)
+  // each hotel with its walk to the nearest shul, closest-to-a-shul first
+  const hotels = hotelsRaw
+    .map(h => {
+      const m = allShuls.length ? Math.min(...allShuls.map(s => metersBetween(h.lat, h.lng, s.lat, s.lng))) : Infinity
+      return { ...h, shulMin: Number.isFinite(m) ? walkMinutes(m) : null }
+    })
+    .sort((a, b) => (a.shulMin ?? 999) - (b.shulMin ?? 999) || a.distance_m - b.distance_m)
   const [view, setView] = useState({ latitude: pt.lat, longitude: pt.lng, zoom: 14 })
   const [query, setQuery] = useState('')
   const [results, setResults] = useState<GeocodingResult[]>([])
@@ -40,7 +56,7 @@ export function WalkFromPicker({ pt, onChange, shuls = [] }: { pt: Pt; onChange:
     },
   })
 
-  const move = (p: Pt) => { setResults([]); onChange({ lat: +p.lat.toFixed(5), lng: +p.lng.toFixed(5) }) }
+  const move = (p: Pt, name?: string) => { setResults([]); onChange({ lat: +p.lat.toFixed(5), lng: +p.lng.toFixed(5) }, name) }
 
   const myLocation = () => {
     if (!navigator.geolocation) { toast.error(t('shabbat.from.noLocation')); return }
@@ -67,7 +83,10 @@ export function WalkFromPicker({ pt, onChange, shuls = [] }: { pt: Pt; onChange:
           <p className="text-xs text-muted-foreground">{t('shabbat.from.label')}</p>
           <p className="font-medium flex items-start gap-1.5" dir="auto">
             <MapPin className="h-4 w-4 mt-0.5 text-red-600 shrink-0" />
-            <span className="min-w-0">{address || `${pt.lat.toFixed(4)}, ${pt.lng.toFixed(4)}`}</span>
+            <span className="min-w-0">
+              {placeName || address || `${pt.lat.toFixed(4)}, ${pt.lng.toFixed(4)}`}
+              {placeName && address && <span className="block text-xs font-normal text-muted-foreground">{address}</span>}
+            </span>
           </p>
         </div>
 
@@ -83,6 +102,12 @@ export function WalkFromPicker({ pt, onChange, shuls = [] }: { pt: Pt; onChange:
             style={{ width: '100%', height: '100%' }}
           >
             <NavigationControl position="top-right" showCompass={false} />
+            {hotels.map(h => (
+              <Marker key={h.id} latitude={h.lat} longitude={h.lng}
+                onClick={e => { e.originalEvent.stopPropagation(); move(h, h.name) }}>
+                <span title={h.name} className="block h-3 w-3 rounded-sm bg-purple-600 border border-white shadow cursor-pointer" />
+              </Marker>
+            ))}
             {shuls.map(s => (
               <Marker key={s.id} latitude={s.lat} longitude={s.lng}>
                 <span className="block h-2.5 w-2.5 rounded-full bg-blue-600 border border-white shadow" />
@@ -95,6 +120,30 @@ export function WalkFromPicker({ pt, onChange, shuls = [] }: { pt: Pt; onChange:
           </Map>
         </div>
         <p className="text-xs text-muted-foreground">{t('shabbat.from.mapHint')}</p>
+
+        {(hotelsLoading || hotels.length > 0) && (
+          <div className="space-y-1">
+            <p className="text-sm font-medium flex items-center gap-1.5"><BedDouble className="h-4 w-4 text-purple-600" /> {t('hotels.pick')}</p>
+            {hotelsLoading ? <Loader2 className="h-4 w-4 animate-spin text-muted-foreground" /> : (
+              <ul className="rounded-md border divide-y text-sm">
+                {(allHotels ? hotels : hotels.slice(0, 5)).map(h => (
+                  <li key={h.id}>
+                    <button type="button" onClick={() => { setView(v => ({ ...v, zoom: Math.max(v.zoom, 15) })); move(h, h.name) }}
+                      className={`w-full flex items-baseline justify-between gap-2 px-3 py-2 text-start hover:bg-muted ${h.name === placeName ? 'bg-muted font-medium' : ''}`}>
+                      <span dir="auto" className="min-w-0 truncate">{h.name}</span>
+                      <span className="shrink-0 text-xs text-muted-foreground">
+                        {h.shulMin !== null && h.shulMin <= WALKABLE_MIN ? t('hotels.shulWalk', { min: h.shulMin }) : t('hotels.noShulWalk')}
+                      </span>
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            )}
+            {!allHotels && hotels.length > 5 && (
+              <button type="button" className="text-sm text-primary" onClick={() => setAllHotels(true)}>{t('hotels.more', { count: hotels.length - 5 })}</button>
+            )}
+          </div>
+        )}
 
         <div className="flex gap-2">
           <Input

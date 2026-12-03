@@ -145,6 +145,47 @@ class GeocodingService {
       return null
     }
   }
+
+  /**
+   * Hotels within radiusM of a point, nearest first. Mapbox Search Box category "hotel" ("lodging" also brings in
+   * flats and odd shops). Billed per request: callers cache by a rounded point and only ask when shown. Names only.
+   */
+  async hotelsNear(lat: number, lng: number, radiusM = 2000): Promise<Hotel[]> {
+    const dLat = radiusM / 111320, dLng = radiusM / (111320 * Math.cos((lat * Math.PI) / 180))
+    const params = new URLSearchParams({
+      access_token: this.mapboxToken,
+      proximity: `${lng},${lat}`,
+      bbox: [lng - dLng, lat - dLat, lng + dLng, lat + dLat].map(n => n.toFixed(5)).join(','),
+      limit: '25',
+      language: 'en',
+    })
+    const res = await fetch(`https://api.mapbox.com/search/searchbox/v1/category/hotel?${params}`)
+    if (!res.ok) throw new Error(`Hotel search error: ${res.status}`)
+    const data = await res.json()
+    const seen = new Set<string>()
+    return (data.features || [])
+      .map((f: any): Hotel => {
+        const [hLng, hLat] = f.geometry.coordinates
+        return {
+          id: f.properties.mapbox_id, name: f.properties.name, address: f.properties.address || '',
+          lat: hLat, lng: hLng, distance_m: metersBetween(lat, lng, hLat, hLng),
+        }
+      })
+      .filter((h: Hotel) => h.name && !GENERIC_HOTEL.test(h.name.trim()) && h.distance_m <= radiusM && !seen.has(h.name) && seen.add(h.name))
+      .sort((a: Hotel, b: Hotel) => a.distance_m - b.distance_m)
+  }
+}
+
+// map entries named only "Hotel" / "Hoteles" etc. are not a place anyone can pick
+const GENERIC_HOTEL = /^(hotels?|hoteles|hôtels?|motels?|hostels?|lodging)$/i
+
+export type Hotel = { id: string; name: string; address: string; lat: number; lng: number; distance_m: number }
+
+/** Straight-line meters between two points (haversine) */
+export function metersBetween(lat1: number, lng1: number, lat2: number, lng2: number) {
+  const r = Math.PI / 180, dLat = (lat2 - lat1) * r, dLng = (lng2 - lng1) * r
+  const a = Math.sin(dLat / 2) ** 2 + Math.cos(lat1 * r) * Math.cos(lat2 * r) * Math.sin(dLng / 2) ** 2
+  return 2 * 6371000 * Math.asin(Math.sqrt(a))
 }
 
 export const geocodingService = new GeocodingService()

@@ -268,11 +268,16 @@ Supports Hebrew (RTL) and English with:
   Shabbat-morning minyanim, Shabbat meals (`places.shabbat_meals` text, set in the admin edit dialog; plus Chabad
   houses), Friday shopping with Friday hours (`lib/shabbat.ts` reads OSM hour strings), nearest mikvahs
   Walking times are measured from one point, shown as a street address + pin (`components/shabbat/WalkFromPicker`);
-  the visitor moves it with My location, a typed hotel/address, a tap on the map or by dragging the pin (URL follows)
+  the visitor moves it with My location, a typed hotel/address, a tap on the map, by dragging the pin, or by picking a
+  hotel ("Staying at a hotel?" list, sorted by walk to the nearest shul; purple squares on the small map). A picked
+  hotel's name rides in the URL as `&at=`
 - `/map?lat=..&lng=..&z=..` starts the map there
 - Place window "Within walking distance" (`components/places/WalkingNearby.tsx`): nearest shul, kosher food (one of
   My hechsherim if any is near) and mikvah from `nearby_places()`, walking minutes, link to the Shabbat page there.
-  No hotels / booking links yet (Yidy is deciding, maybe Expedia TAAP)
+  "Hotels nearby" (asked only when tapped) lists hotels with walk minutes; a hotel opens the Shabbat page from there.
+- Hotels = names only, from Mapbox Search Box category `hotel` (`geocodingService.hotelsNear`, `hooks/useHotelsNear`,
+  cached a day per ~100 m; billed per request, so never fetch on map pan). NOT from Expedia TAAP or other agent tools
+  (agent-only data, terms forbid showing it). No prices / booking yet (Yidy decides later)
 - Owners claim a place ("I run this place", `place_claims`): admin calls the phone and approves in Admin > Owners;
   then the owner edits directly (AdminEditDialog `limited`). Database rule `places_owner_guard` lets owners change
   only `owner_editable_columns()` (never hechsher / meat-dairy / tags / address / position / status / photos) and logs

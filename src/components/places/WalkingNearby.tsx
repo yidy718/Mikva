@@ -1,12 +1,14 @@
 'use client'
 
 import Link from 'next/link'
+import { useState } from 'react'
 import { useQuery } from '@tanstack/react-query'
 import { useTranslation } from 'react-i18next'
-import { Footprints, Flame } from 'lucide-react'
+import { Footprints, Flame, BedDouble, Loader2 } from 'lucide-react'
 import { createClient } from '@/lib/supabase/client'
 import { walkMinutes, WALKABLE_MIN } from '@/lib/shabbat'
 import { useMyHechshers } from '@/lib/hooks/useMyHechshers'
+import { useHotelsNear, shabbatFromHotel } from '@/lib/hooks/useHotelsNear'
 import type { Database } from '@/lib/supabase/database.types'
 import type { Mikvah } from '@/lib/types'
 
@@ -70,6 +72,42 @@ export function WalkingNearby({ place }: { place: Mikvah }) {
       <Link href={`/shabbat?lat=${lat.toFixed(5)}&lng=${lng.toFixed(5)}&z=15`} className="inline-flex items-center gap-1 text-primary text-sm pt-0.5">
         <Flame className="h-3.5 w-3.5 text-amber-600" /> {t('places.nearby.shabbat')}
       </Link>
+      <HotelsHere lat={lat} lng={lng} />
+    </div>
+  )
+}
+
+/** "Hotels nearby": asked only when opened (each ask is a billed map request). A hotel opens Shabbat from there. */
+function HotelsHere({ lat, lng }: { lat: number; lng: number }) {
+  const { t } = useTranslation()
+  const [open, setOpen] = useState(false)
+  const { data: hotels, isLoading, isError } = useHotelsNear(lat, lng, open)
+
+  if (!open) return (
+    <button type="button" onClick={() => setOpen(true)} className="flex items-center gap-1 text-primary text-sm">
+      <BedDouble className="h-3.5 w-3.5" /> {t('hotels.nearby')}
+    </button>
+  )
+  return (
+    <div className="border-t pt-2 mt-1 space-y-1">
+      <p className="font-medium flex items-center gap-1.5"><BedDouble className="h-4 w-4 text-primary" /> {t('hotels.nearby')}</p>
+      {isLoading ? <Loader2 className="h-4 w-4 animate-spin text-muted-foreground" />
+        : isError ? <p className="text-muted-foreground">{t('hotels.error')}</p>
+        : !hotels?.length ? <p className="text-muted-foreground">{t('hotels.none')}</p> : (
+          <>
+            <ul className="space-y-1">
+              {hotels.slice(0, 6).map(h => (
+                <li key={h.id}>
+                  <Link href={shabbatFromHotel(h)} className="flex w-full items-baseline justify-between gap-2 hover:underline">
+                    <span dir="auto" className="min-w-0 truncate">{h.name}</span>
+                    <span className="shrink-0 text-xs text-muted-foreground">{t('shabbat.walk', { min: walkMinutes(h.distance_m) })}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <p className="text-xs text-muted-foreground">{t('hotels.tapHint')}</p>
+          </>
+        )}
     </div>
   )
 }
