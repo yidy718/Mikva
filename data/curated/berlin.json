@@ -1,0 +1,664 @@
+{
+ "city": "Berlin",
+ "country": "Germany",
+ "checked": "2026-12-04",
+ "area": [
+  52.33,
+  52.68,
+  13.08,
+  13.77
+ ],
+ "hechshers": [
+  {
+   "name": "Chabad Berlin (Rabbi Yehuda Teichtal)",
+   "short_name": "Chabad Berlin",
+   "website": "https://chabadberlin.de/en/food/"
+  },
+  {
+   "name": "Rabbinat der Jüdischen Gemeinde zu Berlin (Rabbiner Yitshak Ehrenberg)",
+   "short_name": "JGzB Rabbinat",
+   "website": "https://jg-berlin.org/religion/rabbiner/"
+  },
+  {
+   "name": "Israelitische Synagogen-Gemeinde Adass Jisroel zu Berlin",
+   "short_name": "Adass Jisroel",
+   "website": "https://adassjisroel.de/"
+  },
+  {
+   "name": "Kahal Adass Jisroel Berlin (Rabbiner Roberts)",
+   "short_name": "KAJ Berlin",
+   "website": "https://kaj-berlin.de/"
+  },
+  {
+   "name": "Rabbiner Shlomo Afanasev",
+   "short_name": "Rabbi Afanasev",
+   "website": null
+  }
+ ],
+ "places": [
+  {
+   "name": "L'Chaim Restaurant (Chabad Center)",
+   "address": "Münstersche Straße 6, 10709 Berlin",
+   "phone": "+49 162 7741478",
+   "website": "https://chabadberlin.de/en/food/390/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Chabad Berlin (Rabbi Yehuda Teichtal)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadberlin.de/en/food/",
+     "kind": "agency",
+     "says": "L'Chaim Restaurant: meat and fish; 'Kosher Certification: Under the supervision of the Chief Rabbi of Berlin, Rabbi Yehuda Teichtal'; Münstersche Str. 6; 5-10 PM; reservations +49 162 7741478",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadberlin.de/food/386/",
+     "kind": "agency",
+     "says": "Hebrew page: meat restaurant (בשרי/פרווה), Sun-Thu 17:00-22:00, Münstersche Straße 6, sit-down",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://easykoshertravel.com/kosher-restaurants-in-berlin/",
+     "kind": "secondary",
+     "says": "Münstersche Str. 6, 10709; meat; 'Mahadrin Rav Teichtel, Chabad Berlin'",
+     "date": "page updated March 2026"
+    }
+   ],
+   "notes": "Restaurant in the Chabad center (same location formerly 'Milo', 'King David', 'Gadya'). Also does catering. Mehadrin only per a secondary source."
+  },
+  {
+   "name": "Balaboosta",
+   "address": "Waitzstraße 13, 10629 Berlin",
+   "phone": "+49 30 23134938",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery",
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Chabad Berlin (Rabbi Yehuda Teichtal)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadberlin.de/en/food/",
+     "kind": "agency",
+     "says": "Balaboosta Bakery: hummus, shakshuka, bourekas, breakfast; 'Under the supervision of the Chief Rabbi of Berlin, Rabbi Yehuda Teichtal'; Waitzstraße 13, 10629 Berlin",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadberlin.de/food/604/",
+     "kind": "agency",
+     "says": "Bakery, tagged dairy and parve (חלבי, פרווה); Mon-Fri 08:00-17:00; 13 Waitzstraße; phone +49-30-23134938",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://sites.google.com/site/berlinjewish/kosher-berlin",
+     "kind": "secondary",
+     "says": "Same owners as Kosher4All; bakery/café connected to the Kosher4All grocery; phone +49-30-23134938",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Chabad tags it both dairy and parve; one guide says everything is parve. Shares the address with the Kosher4All grocery."
+  },
+  {
+   "name": "Kosher Good Morning Café",
+   "address": "Brandenburgische Straße 22, 10707 Berlin",
+   "phone": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel"
+   ],
+   "hechsher": "Chabad Berlin (Rabbi Yehuda Teichtal)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadberlin.de/en/food/",
+     "kind": "agency",
+     "says": "Good Morning Café: coffee with Chalav Yisrael milk, fresh cheeses, pastries, light dairy meals; 'Under the supervision of the Chief Rabbi of Berlin, Rabbi Yehuda Teichtal'; Brandenburgische Str. 22, 10707 Berlin; 8:30 AM-6 PM, Sunday from 11",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadberlin.de/food/643/",
+     "kind": "agency",
+     "says": "Café, 22 Brandenburgische Straße",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosherlife.de/koscheres-berlin/",
+     "kind": "secondary",
+     "says": "Kosher Good Morning Cafe - Aufsicht Rav Teichtel, 'Parve, Cholov Isroel' (list dated 22/01/2026)",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Also sells fresh chalav Yisrael dairy products. No website; the only phone found is a mobile in a tour guide's list, so left out."
+  },
+  {
+   "name": "Kosher4All",
+   "address": "Waitzstraße 13, 10629 Berlin",
+   "phone": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Chabad Berlin (Rabbi Yehuda Teichtal)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadberlin.de/en/food/",
+     "kind": "agency",
+     "says": "Listed under 'Kosher Grocery Stores in Berlin' - West Berlin: Kosher4All, Waitzstraße 13, 10629 Berlin",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosherlife.de/koscheres-berlin/",
+     "kind": "secondary",
+     "says": "Kosher4all - large range of Israeli and kosher products (list dated 22/01/2026)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://sites.google.com/site/berlinjewish/kosher-berlin",
+     "kind": "secondary",
+     "says": "Kosher4all, Waitzstr. 13: biggest selection of Israeli products in Berlin; connected to Balaboosta bakery",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Kosher grocery listed by Chabad Berlin; the Chabad page does not say whether the store itself is supervised (packaged goods carry their own hechsherim). Same address as Balaboosta."
+  },
+  {
+   "name": "Lampari",
+   "address": "Damaschkestraße 31, 10711 Berlin",
+   "phone": "+49 30 33930220",
+   "website": "https://lampari.de/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Chabad Berlin (Rabbi Yehuda Teichtal)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadberlin.de/en/food/",
+     "kind": "agency",
+     "says": "Listed under 'Kosher Grocery Stores in Berlin' - West Berlin: Lampari, Damaschkestraße 31, 10711 Berlin",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadberlin.de/food/484/",
+     "kind": "agency",
+     "says": "Grocery (מכולת), 31 Damaschkestraße, West Berlin",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://lampari.de/",
+     "kind": "address",
+     "says": "Lampari Vertriebs GmbH - Kosher Food Berlin; Damaschkestraße 31, 10711 Berlin; 030 33930220; Mon-Thu 9-18, Fri 9-16 (winter until 15), Sat-Sun closed",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Kosher grocery and importer (meat, dairy, wine). Store-level supervision not stated by Chabad."
+  },
+  {
+   "name": "KosherLife",
+   "address": "Brunnenstraße 31a, 10119 Berlin",
+   "phone": "+49 179 6745908",
+   "website": "https://kosherlife.de/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Chabad Berlin (Rabbi Yehuda Teichtal)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadberlin.de/en/food/",
+     "kind": "agency",
+     "says": "Listed under 'Kosher Grocery Stores in Berlin' - East Berlin: KosherLife, Fehrbelliner Str. 40, 10119 Berlin, +49 179 6745908 (text); the place card on the same page says 31 Brunnenstraße",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadberlin.de/food/527/",
+     "kind": "agency",
+     "says": "Grocery (מכולת), 31 Brunnenstraße, East Berlin",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosherlife.de/",
+     "kind": "own_site",
+     "says": "KosherLife, Brunnenstr. 31a, 10119 Berlin (U Bernauer Straße); Mon-Thu 08:00-19:00, Fri 08:00-14:00, Sat/Sun closed",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosherlife.de/impressum-2/",
+     "kind": "address",
+     "says": "KosherLife, Brunnenstr. 31A, 10119 Berlin; Telefon +491796745908",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Kosher supermarket: meat, dairy, bread, Judaica. Fehrbelliner Str. in the Chabad text is its old address (moved to Brunnenstraße). A tour guide also names a second branch at Konstanzer Str. 58, not shown on the store's own site."
+  },
+  {
+   "name": "Bobbe Speisesalon",
+   "address": "Motzstraße 91, 10779 Berlin",
+   "phone": "+49 30 21966922",
+   "website": "https://bobbe.berlin/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt",
+    "pas_yisroel"
+   ],
+   "hechsher": "Rabbinat der Jüdischen Gemeinde zu Berlin (Rabbiner Yitshak Ehrenberg)",
+   "mehadrin": true,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://bobbe.com/wp-content/uploads/2026/11/Bobbe_koscher_Zertifikate_2026-2027.pdf",
+     "kind": "certificate",
+     "says": "Rabbinat der JGzB, Rabbiner Y. Ehrenberg, 24.11.2026: restaurant 'Bobbe', Motzstr. 91, is 'koscher glatt le mehadrin'; all bakery products Pat Israel; valid until 23.11.2027",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://bobbe.berlin/",
+     "kind": "own_site",
+     "says": "Kosher-certified restaurant & bar, Motzstraße 91, 10779 Berlin, +49 30 21 96 69 22; Sunday regular service 17:30-21:30; Mon-Sat private events and special reservations",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosherlife.de/koscheres-berlin/",
+     "kind": "secondary",
+     "says": "Bobbe Speisesalon - Aufsicht von Rav Ehrenberg, 'Fleischig' (list dated 22/01/2026)",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Regular walk-in service only on Sunday evenings; other days by reservation/private events. Same certificate covers its catering (Bobbe Group / KosherBerlin.com)."
+  },
+  {
+   "name": "Patisserie Avnon",
+   "address": "Schlüterstraße 71, 10625 Berlin",
+   "phone": "+49 30 28654513",
+   "website": "https://www.patisserie-avnon.de/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery",
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "kosher_section"
+   ],
+   "hechsher": "Rabbinat der Jüdischen Gemeinde zu Berlin (Rabbiner Yitshak Ehrenberg)",
+   "mehadrin": false,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.patisserie-avnon.de/zertifikat",
+     "kind": "certificate",
+     "says": "Rabbinat der JGzB, Rabbiner Y. Ehrenberg, 02.05.2025: all products marked KOSHER made and sold by Patisserie Avnon, Schlüterstr. 71, are kosher; Chalav Nochri, not Pat Israel; valid until 01.05.2027",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.patisserie-avnon.de/",
+     "kind": "own_site",
+     "says": "Modern kosher patisserie; Schlüterstraße 71, Berlin 10625; +49 (30) 28 65 45 13; Wed-Fri 12-18, Sat/Sun/holidays 10-17, Mon-Tue closed",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Only products marked kosher are certified (chalav stam, pas palter); kosher_section used for that. Open on Saturday."
+  },
+  {
+   "name": "Beth Café and Kolbo shop (Adass Jisroel)",
+   "address": "Tucholskystraße 40, 10117 Berlin",
+   "phone": "+49 30 2813135",
+   "website": "https://adassjisroel.de/heute/beth-cafe/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe",
+    "grocery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Israelitische Synagogen-Gemeinde Adass Jisroel zu Berlin",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://adassjisroel.de/heute/beth-cafe/",
+     "kind": "agency",
+     "says": "Beth Café is an institution of the Adass Jisroel community; all food kosher and made under ritual supervision; the community's KOLBO shop (kosher wine, foods, Judaica) is in the same building",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://adassjisroel.de/",
+     "kind": "address",
+     "says": "Community address Tucholskystr. 40, 10117 Berlin",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://easykoshertravel.com/kosher-restaurants-in-berlin/",
+     "kind": "secondary",
+     "says": "Beth Café, Tucholskystraße 40, 10117; dairy; Rav Arnberg, Adass Israel Berlin; Mon-Thu 12:00-16:00",
+     "date": "page updated March 2026"
+    },
+    {
+     "url": "https://sites.google.com/site/berlinjewish/kosher-berlin",
+     "kind": "secondary",
+     "says": "Beth Cafe, Tucholskystraße 40, phone +49-30-2813135; dairy; also sells a few kosher groceries",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Community page is undated; hours (Mon-Thu lunch) only from a secondary guide. Phone from a tour guide's list."
+  },
+  {
+   "name": "King David Garden",
+   "address": "Münstersche Straße 11, 10709 Berlin",
+   "phone": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Chabad Berlin (Rabbi Yehuda Teichtal)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://easykoshertravel.com/kosher-restaurants-in-berlin/",
+     "kind": "secondary",
+     "says": "King David Garden Restaurant, Münstersche Str. 11, 10709; meat; 'Mahadrin Rav Teichtel, Chabad Berlin'; Sun-Thu 9:00-22:00, Fri 9:00-14:30",
+     "date": "page updated March 2026"
+    },
+    {
+     "url": "https://sites.google.com/site/berlinjewish/kosher-berlin",
+     "kind": "secondary",
+     "says": "King David Garden, Münstersche Straße 11: Israeli-oriental cuisine, fleischig, nice garden",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Restaurant in a small kosher hotel (villa). Not on Chabad Berlin's own food page; supervision only per secondary sources. Its listed website kingdavidgarden.com did not load."
+  },
+  {
+   "name": "Balabait Eatery & Deli",
+   "address": "Gleimstraße 42, 10437 Berlin",
+   "phone": "+49 30 54807406",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "deli"
+   ],
+   "meat_dairy": "pareve",
+   "kosher_tags": [],
+   "hechsher": "Chabad Berlin (Rabbi Yehuda Teichtal)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://easykoshertravel.com/kosher-restaurants-in-berlin/",
+     "kind": "secondary",
+     "says": "Balabait Eatery & Deli, Gleimstraße 42, 10437; 'Mahadrin Rav Teichtel, Chabad Berlin'; Sun 10-21, Mon-Fri 11-21",
+     "date": "page updated March 2026"
+    },
+    {
+     "url": "https://sites.google.com/site/berlinjewish/kosher-berlin",
+     "kind": "secondary",
+     "says": "Balabait Eatery & Deli, Gleimstraße 42 (Prenzlauer Berg), +49-30-54807406; everything parve; same owners as Balaboosta and Kosher4All",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Not on Chabad Berlin's own food page; supervision only per secondary sources."
+  },
+  {
+   "name": "Bäckerei Kädtler",
+   "address": "Danziger Straße 135, 10407 Berlin",
+   "phone": "+49 30 4233233",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": "pareve",
+   "kosher_tags": [],
+   "hechsher": "Kahal Adass Jisroel Berlin (Rabbiner Roberts)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://kosherlife.de/koscheres-berlin/",
+     "kind": "secondary",
+     "says": "Bäckerei Kädtler - koschere Backwaren; Aufsicht Rav Roberts 'KAJ'; 'Parve, Cholov Stam' (list dated 22/01/2026)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://sites.google.com/site/berlinjewish/kosher-berlin",
+     "kind": "secondary",
+     "says": "Kädtler Bakery, Danziger Straße 135 (Prenzlauer Berg), +49-30-4233233",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.juedische-allgemeine.de/gemeinden/koscher-aus-tradition-2/",
+     "kind": "secondary",
+     "says": "Older article: kosher under Rabbiner Ehrenberg plus a yeshiva (search-result snippet; not read in full)",
+     "date": null
+    }
+   ],
+   "notes": "Long-running family bakery, certified since 2002. Current supervisor per KosherLife (Jan 2026) is Rabbi Roberts (Kahal Adass Jisroel); older sources say Rabbi Ehrenberg. Its old website redirects to Facebook."
+  },
+  {
+   "name": "EIVGI'S",
+   "address": "Belziger Straße 75, 10827 Berlin",
+   "phone": "+49 177 5034310",
+   "website": "https://eivgis.com/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://eivgis.com/",
+     "kind": "own_site",
+     "says": "Kosher restaurant and catering, Belziger Straße 75, 10827 Berlin-Schöneberg, Tel. +49 177 5034310; owner names Rabbiner Zvi Aloni as the source of his kashrut certificate (page undated)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://easykoshertravel.com/kosher-restaurants-in-berlin/",
+     "kind": "secondary",
+     "says": "EIVGI'S, Belziger Str. 75, 10827; meat; 'Rav Jacobov, Tiferet Israel synagogue'; Sun-Thu 12-19, Fri 12-15",
+     "date": "page updated March 2026"
+    }
+   ],
+   "notes": "Sources name different supervisors (own undated site: Rabbi Zvi Aloni; guide: Rav Jacobov), so no hechsher is set."
+  },
+  {
+   "name": "Hummus & Friends",
+   "address": "Oranienburger Straße 27, 10117 Berlin",
+   "phone": "+49 30 55471454",
+   "website": "http://hummus-and-friends.com/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "pareve",
+   "kosher_tags": [],
+   "hechsher": "Rabbiner Shlomo Afanasev",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "http://hummus-and-friends.com/",
+     "kind": "own_site",
+     "says": "'Frisch, vegetarisch & koscher'; Oranienburger Straße 27, 10117 Berlin; 0049.(0).30.55471454; open Mon-Sun 12-22",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosherlife.de/koscheres-berlin/",
+     "kind": "secondary",
+     "says": "Hummus&Friends - Aufsicht Rav Afanasev, 'Parve' (list dated 22/01/2026)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://easykoshertravel.com/kosher-restaurants-in-berlin/",
+     "kind": "secondary",
+     "says": "Hummus & Friends: 'No kosher certificate'; approved by the Israeli community; a non-Jewish partner runs it on Shabbat",
+     "date": "page updated March 2026"
+    }
+   ],
+   "notes": "Open on Shabbat (non-Jewish partner). Guides disagree on whether it holds a certificate."
+  },
+  {
+   "name": "Golcca Kosher Deli",
+   "address": "Meiningenallee 1, Berlin",
+   "phone": "+49 30 80588843",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "butcher",
+    "deli"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://sites.google.com/site/berlinjewish/kosher-berlin",
+     "kind": "secondary",
+     "says": "Golcca, Meiningenallee 1 (Charlottenburg, U Neu-Westend), +49-30-80588843: kosher butcher with a small deli; Instagram golcca.kosher.deli.berlin",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Only one secondary source (tour guide's list, undated); supervisor not named; postcode not confirmed."
+  }
+ ],
+ "not_kosher_or_closed": [
+  {
+   "name": "Bleibergs",
+   "address": "Nürnberger Straße 45A, 10789 Berlin",
+   "reason": "permanently closed (announced after 7 Oct 2023; OpenTable and the tour guide list mark it closed)",
+   "url": "https://www.juedische-allgemeine.de/kultur/endgueltig-geschlossen"
+  },
+  {
+   "name": "Brammibal's Donuts",
+   "address": "several Berlin branches (e.g. Maybachufer 8, Alte Potsdamer Straße 7)",
+   "reason": "kosher only per a ~2021 blog post (Rav Shlomo Afanasev) and a tour guide; its own site says nothing about kosher; no current certificate found",
+   "url": "https://yeahthatskosher.com/?p=27448"
+  },
+  {
+   "name": "Kiez Vegan (Kreuzberg)",
+   "address": "Körtestraße 22, Berlin",
+   "reason": "kosher only per a tour guide's list (non-Jewish owners, open Shabbat); its own site does not mention kosher and no certifier was found",
+   "url": "https://sites.google.com/site/berlinjewish/kosher-berlin"
+  },
+  {
+   "name": "Unser Café",
+   "address": "Dänenstraße 14 / Weisestraße 15, Berlin",
+   "reason": "tour guide says only listed bakery products are certified (non-Jewish owners, open Shabbat); no certifier named; its site did not load",
+   "url": "https://sites.google.com/site/berlinjewish/kosher-berlin"
+  },
+  {
+   "name": "Süßfein (ice cream)",
+   "address": "Brunnenstraße 156 / Rykestraße 50, Berlin",
+   "reason": "an older article says a rabbi certifies some flavours (KP/KM); no current certifier found; its website refused us (403)",
+   "url": "https://www.juedische-allgemeine.de/unsere-woche/18-sorten-glueck/"
+  },
+  {
+   "name": "KosherLife (Konstanzer Straße branch)",
+   "address": "Konstanzer Straße 58, Berlin",
+   "reason": "second branch named only by a tour guide; KosherLife's own site shows only Brunnenstraße 31a",
+   "url": "https://sites.google.com/site/berlinjewish/kosher-berlin"
+  },
+  {
+   "name": "Wilson's (Crowne Plaza Berlin City Centre)",
+   "address": "Nürnberger Straße 65, Berlin",
+   "reason": "hotel restaurant is not kosher; pre-ordered kosher catering only, and the guide says this is currently not offered",
+   "url": "https://sites.google.com/site/berlinjewish/kosher-berlin"
+  },
+  {
+   "name": "Top Kosher & Gourmet",
+   "address": null,
+   "reason": "caterer under Rabbiner Ehrenberg (press report); no shop or restaurant",
+   "url": "https://www.juedische-allgemeine.de/gemeinden/koscher-mit-finesse/"
+  },
+  {
+   "name": "Summer Grill at the Joachimstaler Straße synagogue",
+   "address": "Joachimstaler Straße 13, Berlin",
+   "reason": "seasonal synagogue grill, listed as currently closed",
+   "url": "https://sites.google.com/site/berlinjewish/kosher-berlin"
+  },
+  {
+   "name": "It's Gabriel's",
+   "address": "Fasanenstraße 80, Berlin",
+   "reason": "permanently closed",
+   "url": "https://sites.google.com/site/berlinjewish/kosher-berlin"
+  },
+  {
+   "name": "Best Daily Dishes / Daily Markt / Best Oriental",
+   "address": "Waitzstraße 11 / Wilmersdorfer Straße 70, Berlin",
+   "reason": "permanently closed",
+   "url": "https://sites.google.com/site/berlinjewish/kosher-berlin"
+  },
+  {
+   "name": "Lev Tov, Shiloh, Café Rado, The Kosher Classroom, Kosher Deli, Café Elfenbein, Smokey Greens",
+   "address": "Karlsbader Str. 16 / Torstraße 159 / Brunnenstraße 26 / Auguststraße 11-13 / Goethestraße 61 / Kastanienallee 64 / Oderberger Str. 41, Berlin",
+   "reason": "permanently closed (tour guide's list of closed places)",
+   "url": "https://sites.google.com/site/berlinjewish/kosher-berlin"
+  },
+  {
+   "name": "Hofpfisterei bread",
+   "address": null,
+   "reason": "regular bakery chain; Chabad Berlin lists only certain bread types as kosher (product list, not a kosher shop)",
+   "url": "https://chabadberlin.de/en/food/"
+  }
+ ]
+}

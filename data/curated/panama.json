@@ -1,0 +1,2080 @@
+{
+ "city": "Panama City",
+ "country": "Panama",
+ "checked": "2026-12-04",
+ "area": [
+  8.9,
+  9.1,
+  -79.65,
+  -79.35
+ ],
+ "hechshers": [
+  {
+   "name": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "short_name": "Shevet Ahim",
+   "website": "https://kosher.com.pa/establecimientos-certificados/"
+  }
+ ],
+ "places": [
+  {
+   "name": "Adama",
+   "address": "Calle 51 Este, Bella Vista, Panamá",
+   "phone": "+507 6251-8491",
+   "website": "https://www.adamapanama.com/",
+   "lat": 8.979905,
+   "lon": -79.526848,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt",
+    "pas_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/adama/",
+     "kind": "agency",
+     "says": "Listed: meat, grill and sushi, Bellavista, Calle 51 este; Bishul Israel Sefaradi in production; Pat Israel on bread baked on site",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: Adama (Food Service, carne), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadpanama.com/es/food/6610/",
+     "kind": "agency",
+     "says": "Listed as meat restaurant, Calle 51 Este, +50762518491",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.adamapanama.com/",
+     "kind": "own_site",
+     "says": "Calle 51, Bella Vista, Panamá; +507 6251-8491",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Glatt per Chabad's general statement on Panama meat places."
+  },
+  {
+   "name": "Adele's Coffee Shop",
+   "address": "Street Mall, San Francisco, Panamá",
+   "phone": "+507 6652-7697",
+   "website": null,
+   "lat": 8.984091,
+   "lon": -79.513859,
+   "food_types": [
+    "cafe",
+    "bakery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/adele-s/",
+     "kind": "agency",
+     "says": "Listed: coffee shop and bakery, San Francisco, Street Mall; Lácteo Jalav Stam and parve; cheese fried in the same oil as fish",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: Adele´s Coffee Shop (Food Service, lácteo), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Dairy is cholov stam (cholov Yisroel only in some products)."
+  },
+  {
+   "name": "Aria",
+   "address": "Calle 56 Este and Calle Abel Bravo (opposite Sortis Hotel), Obarrio, Panamá",
+   "phone": "+507 387-9999",
+   "website": "https://ariapanama.com/",
+   "lat": 8.987572,
+   "lon": -79.52108,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt",
+    "pas_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/aria/",
+     "kind": "agency",
+     "says": "Listed: meat, grill and sushi, Obarrio, Calle Abel Bravo; distinctions Pat Israel, Bishul Israel, Glatt Beit Yosef",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: Aria (Food Service, carne), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadpanama.com/es/food/6571/",
+     "kind": "agency",
+     "says": "Listed as meat restaurant, Calle Juan Ramón Poll C., +50762593055",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://ariapanama.com/",
+     "kind": "own_site",
+     "says": "Obarrio, calle 56 Este - opposite the Sortis Hotel, Panama City",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Agency gives Calle Abel Bravo, own site Calle 56 Este opposite Sortis Hotel (same corner). Chabad gives a mobile +507 6259-3055."
+  },
+  {
+   "name": "Aroma Gourmet",
+   "address": "Calle 56 D Este, Punta Paitilla, Panamá",
+   "phone": "+507 393-3662",
+   "website": null,
+   "lat": 8.97791,
+   "lon": -79.512583,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "pas_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/aroma-gourmet/",
+     "kind": "agency",
+     "says": "Listed: dairy (Lácteo Jalav Stam), Punta Paitilla; Pat Israel on bread baked on site; cholov Yisroel in some products; cheese fried in the same oil as fish",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadpanama.com/es/food/7050/",
+     "kind": "agency",
+     "says": "Listed as dairy restaurant 'dairy Cholov Yisroel', Aroma Gourmet Calle 56 D Este, +5073933662",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Sources differ on cholov Yisroel: Chabad says cholov Yisroel, Shevet Ahim says cholov stam with some cholov Yisroel products; the agency is followed."
+  },
+  {
+   "name": "Bagel Spot",
+   "address": "Clayton Mall, piso 1, Clayton, Panamá",
+   "phone": null,
+   "website": null,
+   "lat": 9.003912,
+   "lon": -79.573087,
+   "food_types": [
+    "bakery",
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel",
+    "pas_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/bagel-spot/",
+     "kind": "agency",
+     "says": "Listed: bakery, Clayton, Clayton Mall piso 1; Lácteo Jalav Israel and parve; Pat Israel, Bishul Israel; closed Saturday",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: Bagel Spot (Food Service, Jalav Israel), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "name": "Be Shack",
+   "address": "Avenida Italia, Punta Paitilla, Panamá",
+   "phone": "+507 6843-1929",
+   "website": null,
+   "lat": 8.977029,
+   "lon": -79.513717,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt",
+    "pas_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/burger-shack/",
+     "kind": "agency",
+     "says": "Listed: meat, fast food, Paitilla, Ave. Italia; 'Únicamente sucursal Paitilla'; Glatt Beit Yosef; Pat Israel on bread baked on site; certificate PDF signed to 2027",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadpanama.com/es/food/6642/",
+     "kind": "agency",
+     "says": "Listed as 'Be Shack Kosher', meat restaurant, +50768431929",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Only the Paitilla branch is certified."
+  },
+  {
+   "name": "Blondie",
+   "address": "The Towers, Punta Paitilla, Panamá",
+   "phone": "+507 6370-6469",
+   "website": null,
+   "lat": 8.9725,
+   "lon": -79.515161,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt",
+    "pas_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/blondie/",
+     "kind": "agency",
+     "says": "Listed: 'Pool Club', meat, sushi and grill, Paitilla, The towers; Glatt Beit Yosef; Pat Israel on bread baked on site",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: Blondie (The towers) (Food Service, carne), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Restaurant at a pool club in The Towers building; check whether non-members can walk in."
+  },
+  {
+   "name": "Breadz",
+   "address": "Punta Paitilla, Panamá",
+   "phone": "+507 6422-7771",
+   "website": null,
+   "lat": 8.977205,
+   "lon": -79.514139,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": "pareve",
+   "kosher_tags": [],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/establecimientos-kosher/breadz/",
+     "kind": "agency",
+     "says": "Listed: artisan gluten-free bakery, parve, Paitilla (street given only as 'Panama')",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: Breadz (Food Service, parve), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadpanama.com/es/food/8790/",
+     "kind": "agency",
+     "says": "Listed as 'Breadz Gluten Free Bakery', WhatsApp +507 6422-7771",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "No street address published; the agency map pin is in Paitilla."
+  },
+  {
+   "name": "Cafe con Teclas",
+   "address": "Wanders & Yoo building, Avenida Balboa, Panamá",
+   "phone": null,
+   "website": null,
+   "lat": 8.980914,
+   "lon": -79.516934,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "pas_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/cafe-con-teclas/",
+     "kind": "agency",
+     "says": "Listed: dairy cafe (Jalav Stam), Avenida Balboa, 'Ubicado en el Wanders Yoo'; Pat Israel on bread baked on site; cheese fried in the same oil as fish",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: Café Con Teclas (Food Service, lácteo), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "A travel guide (yeahthatskosher) once listed it under Kosher LA; Shevet Ahim now lists and certifies it."
+  },
+  {
+   "name": "Cafein",
+   "address": "Plaza Bal Harbour, Punta Paitilla, Panamá",
+   "phone": null,
+   "website": null,
+   "lat": 8.977183,
+   "lon": -79.514622,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/establecimientos-kosher/cafein/",
+     "kind": "agency",
+     "says": "Listed: cafe, dairy (Jalav Stam) and parve, Paitilla, Bal Harbour; 'Únicamente sucursal Paitilla'; cholov Yisroel in some products",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: Caféin (Food Service, Jalav Israel), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Only the Paitilla (Bal Harbour) branch is certified."
+  },
+  {
+   "name": "Chef Jeff",
+   "address": "Plaza Galerías Paitilla, piso 2, local 17, Punta Paitilla, Panamá",
+   "phone": "+507 6533-3324",
+   "website": null,
+   "lat": 8.976572,
+   "lon": -79.515636,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "pareve",
+   "kosher_tags": [],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/chef-jeff/",
+     "kind": "agency",
+     "says": "Listed: parve, Asian and sushi, Paitilla, Plaza Galerías Paitilla piso 2 local 17",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: CHEF JEFF (Food Service, parve), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "name": "Cinnabon Multiplaza",
+   "address": "Multiplaza Mall, Punta Pacífica, Panamá",
+   "phone": null,
+   "website": null,
+   "lat": 8.985446,
+   "lon": -79.510699,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/cinnabon/",
+     "kind": "agency",
+     "says": "Listed: dairy (Jalav Stam) bakery, Punta Pacífica, Multiplaza Mall; 'Únicamente sucursal Multiplaza'",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: Cinnabon (Food Service, lácteo), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Only the Multiplaza branch is certified."
+  },
+  {
+   "name": "Con Olor a Pan",
+   "address": "Plaza Bal Harbour, Punta Paitilla, Panamá",
+   "phone": "+507 6357-6419",
+   "website": "https://conolorapan.com/",
+   "lat": 8.977247,
+   "lon": -79.513345,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "pas_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/establecimientos-kosher/olor-a-pan/",
+     "kind": "agency",
+     "says": "Listed: artisan bakery, dairy (Jalav Stam) and parve, Paitilla, Plaza Bal Harbour; 'Únicamente sucursal Paitilla'; Pat Israel",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: Con Olor a Pan (Food Service, parve), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Only the Paitilla branch is certified. Own website refused our request (403)."
+  },
+  {
+   "name": "Deli K Market",
+   "address": "Multicentro (parking level), Avenida Balboa, Punta Paitilla, Panamá",
+   "phone": "+507 208-2818",
+   "website": "http://www.delimarket.net/",
+   "lat": 8.97634,
+   "lon": -79.517334,
+   "food_types": [
+    "grocery",
+    "butcher",
+    "takeout"
+   ],
+   "meat_dairy": "mixed",
+   "kosher_tags": [],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/supermercados-kosher/deli-k-market/",
+     "kind": "agency",
+     "says": "Listed: kosher supermarket, Paitilla, Multicentro",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadpanama.com/es/food/6261/",
+     "kind": "agency",
+     "says": "Kosher products store on the parking floor of Multicentro: fresh meat and chicken, fish, bakery, restaurant, takeout, wine",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Its meat restaurant and dairy cafe are listed separately (Delik Restaurante, Delik Cafe). Own website refused our request (403)."
+  },
+  {
+   "name": "Delik Restaurante (Deli K)",
+   "address": "Deli K Market, Multicentro, Punta Paitilla, Panamá",
+   "phone": "+507 208-2818",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/establecimientos-kosher/delik-restaurante/",
+     "kind": "agency",
+     "says": "Listed: meat, grill; zone 'Por definir'; Bishul Israel Sefaradi only on request",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: DELI K RESTAURANTE Y CATERING (Food Service, carne), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadpanama.com/es/food/6261/",
+     "kind": "agency",
+     "says": "Deli K at Multicentro includes a restaurant and takeout",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Shevet Ahim gives no location ('Por definir'); placed inside Deli K Market at Multicentro per Chabad. Phone is the market's."
+  },
+  {
+   "name": "Delik Cafe (Deli K)",
+   "address": "Deli K Market, Multicentro, Punta Paitilla, Panamá",
+   "phone": "+507 208-2818",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe",
+    "pizza",
+    "bakery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/establecimientos-kosher/delik-cafe/",
+     "kind": "agency",
+     "says": "Listed: Lácteo Jalav Israel and parve, cafe, pizza and bakery; zone 'Por definir'; cheese fried in the same oil as fish",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadpanama.com/es/food/6261/",
+     "kind": "agency",
+     "says": "Deli K at Multicentro includes a restaurant and takeout",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Shevet Ahim gives no location ('Por definir'); placed inside Deli K Market at Multicentro by name only - confirm on site. Phone is the market's."
+  },
+  {
+   "name": "Don Shawarma",
+   "address": "Avenida Italia, Punta Paitilla, Panamá",
+   "phone": "+507 6995-7471",
+   "website": null,
+   "lat": 8.976512,
+   "lon": -79.515564,
+   "food_types": [
+    "restaurant",
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt",
+    "pas_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/don-shawarma/",
+     "kind": "agency",
+     "says": "Listed: meat, Israeli and Mediterranean, Paitilla, Ave. Italia; Glatt Beit Yosef; Pat Israel on bread baked on site",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: DON SHAWARMA (Food Service, carne), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "name": "El Nacional by Chef Ayelet",
+   "address": "Sunset Strip Mall, planta baja, Vía Israel, Panamá",
+   "phone": "+507 6888-3974",
+   "website": null,
+   "lat": 8.98063,
+   "lon": -79.51574,
+   "food_types": [
+    "restaurant",
+    "pizza"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel",
+    "pas_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/el-nacional/",
+     "kind": "agency",
+     "says": "Listed: Lácteo Jalav Israel, pizza and Italian, Vía Brasil, Sunset strip; Pat Israel, Bishul Israel; cheese fried in the same oil as fish",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadpanama.com/es/food/8736/",
+     "kind": "agency",
+     "says": "Listed as dairy restaurant, Chalav Yisrael, Sunset Strip Mall, Planta Baja, Vía Israel; closed Friday after 15:30 until Saturday 20:00",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "name": "El Restaurante Super Kosher",
+   "address": "Super Kosher, Pacific Center, Calle Ramón H. Jurado, Punta Paitilla, Panamá",
+   "phone": "+507 263-2061",
+   "website": null,
+   "lat": 8.978659,
+   "lon": -79.511078,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/establecimientos-kosher/el-restaurante-super-kosher/",
+     "kind": "agency",
+     "says": "Listed: meat, grill; zone 'Por definir'; Bishul Israel Sefaradi only on request",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadpanama.com/es/food/6329/",
+     "kind": "agency",
+     "says": "Super Kosher at Pacific Center has meat and dairy restaurants and takeout",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Inside the Super Kosher supermarket (Chabad); Shevet Ahim gives no separate location. Map point and phone are the supermarket's."
+  },
+  {
+   "name": "El Café Super Kosher",
+   "address": "Super Kosher, Pacific Center, Calle Ramón H. Jurado, Punta Paitilla, Panamá",
+   "phone": "+507 263-2061",
+   "website": null,
+   "lat": 8.978659,
+   "lon": -79.511078,
+   "food_types": [
+    "cafe",
+    "bakery",
+    "pizza"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/establecimientos-kosher/el-cafe-super-kosher/",
+     "kind": "agency",
+     "says": "Listed: dairy (Jalav Stam) and parve cafe, pizza, bakery, ice cream; Bishul Israel only on request; cheese fried in the same oil as fish",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: EL CAFÉ (Food Service, lácteo), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadpanama.com/es/food/7428/",
+     "kind": "agency",
+     "says": "'Super Kosher bakery': inside Super Kosher, parve and dairy not cholov Yisroel",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Dairy cafe and bakery inside the Super Kosher supermarket; cholov stam. Map point and phone are the supermarket's."
+  },
+  {
+   "name": "Emilia Gelato",
+   "address": "Pacific Center, Punta Pacífica, Panamá",
+   "phone": null,
+   "website": null,
+   "lat": 8.978468,
+   "lon": -79.511369,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "pas_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/establecimientos-kosher/emilia-gelato/",
+     "kind": "agency",
+     "says": "Listed: ice cream, dairy (Jalav Stam) and parve, Punta Pacífica, Pacific Center; Pat Israel; certificate PDF signed to 2027",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: Emilia Gelato (Food Service, lácteo), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Gelato shop."
+  },
+  {
+   "name": "Fresh Kosher by Organik (Tocumen Airport)",
+   "address": "Aeropuerto Internacional de Tocumen, Terminal 2, opposite gates 217-218, Panamá",
+   "phone": null,
+   "website": null,
+   "lat": 9.067043,
+   "lon": -79.387151,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": "mixed",
+   "kosher_tags": [
+    "kosher_section"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/establecimientos-kosher/fresh-kosher-by-organik/",
+     "kind": "agency",
+     "says": "Listed: supermarket at Tocumen T2 opposite gates 217-218; only sealed products bearing the kosher seal are supervised, nothing else",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: Fresh Kosher by Organik (Food Service), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Airside shop by the gates (passengers only). Only sealed products with the kosher seal; the rest of the shop is not supervised."
+  },
+  {
+   "name": "Fresko Market",
+   "address": "Galería Punta Paitilla, Punta Paitilla, Panamá",
+   "phone": null,
+   "website": null,
+   "lat": 8.97654,
+   "lon": -79.515986,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": "pareve",
+   "kosher_tags": [],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/establecimientos-kosher/fresko-market/",
+     "kind": "agency",
+     "says": "Listed: parve, healthy and vegan, Paitilla, Galeria Punta Paitilla",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Healthy food shop; not on the agency's current-certificate list - confirm before relying."
+  },
+  {
+   "name": "Frozen",
+   "address": "Multicentro, Avenida Balboa, Punta Paitilla, Panamá",
+   "phone": "+507 6178-9146",
+   "website": "https://thisisfrozen.com/",
+   "lat": 8.976908,
+   "lon": -79.518323,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": "pareve",
+   "kosher_tags": [
+    "pas_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/establecimientos-kosher/frozen/",
+     "kind": "agency",
+     "says": "Listed: artisan ice cream, parve, Paitilla, Multicentro; Pat Israel; certificate PDF signed to 2027",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: Frozen (Food Service), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Dairy-free ice cream shop. Own website refused our request (403)."
+  },
+  {
+   "name": "Fuego Bar & Bistro",
+   "address": "Calle Ramón H. Jurado, Punta Paitilla, Panamá",
+   "phone": "+507 6876-6025",
+   "website": "http://www.fuegobarandbistro.com/",
+   "lat": 8.978234,
+   "lon": -79.512545,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt",
+    "yoshon"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/fuego/",
+     "kind": "agency",
+     "says": "Listed: meat, grill, Paitilla, Ramon H Jurado; Bishul Israel, Yashan",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: Fuego (Food Service, carne), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadpanama.com/es/food/6530/",
+     "kind": "agency",
+     "says": "Listed as meat restaurant 'Fuego bar & bistro', +50768766025",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Glatt per Chabad's general statement on Panama meat places."
+  },
+  {
+   "name": "Grila",
+   "address": "Calle 59 Este, Obarrio, Panamá",
+   "phone": "+507 310-2953",
+   "website": "http://grila.pidepaya.com/",
+   "lat": 8.987876,
+   "lon": -79.518449,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt",
+    "pas_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/falafel-grill-house/",
+     "kind": "agency",
+     "says": "Listed: meat, Israeli and grill, Obarrio, Calle 59 Este; Pat Israel, Bishul Israel",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: Grila (Food Service, carne), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadpanama.com/es/food/6710/",
+     "kind": "agency",
+     "says": "Listed as meat restaurant 'Restaurante GRILA', +50767625987",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Glatt per Chabad's general statement on Panama meat places."
+  },
+  {
+   "name": "Jeffrey's Bakery",
+   "address": "Calle Ramón H. Jurado (opposite the Delta station), Punta Paitilla, Panamá",
+   "phone": "+507 235-4591",
+   "website": "https://www.jeffreysbakery.com/",
+   "lat": 8.977901,
+   "lon": -79.51383,
+   "food_types": [
+    "bakery",
+    "cafe",
+    "pizza"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel",
+    "pas_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/jeffreys-bakery-panama/",
+     "kind": "agency",
+     "says": "Listed: bakery and cafe, Paitilla; 'Restaurante: todo Jalav Israel. Repostería: Jalav Israel disponible en algunos productos'; Pat Israel",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadpanama.com/es/food/7126/",
+     "kind": "agency",
+     "says": "Listed as bakery: dairy (not cholov Yisroel), pizza cholov Yisroel; parve bakery +50762910404",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.jeffreysbakery.com/contact-us",
+     "kind": "own_site",
+     "says": "Calle Ramón H. Jurado, frente a estación Delta, Paitilla; Teléfono +507 2354591",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Restaurant is all cholov Yisroel; pastries only partly (agency)."
+  },
+  {
+   "name": "Kava",
+   "address": "Calle 59 Este, Downtown Plaza, Obarrio, Panamá",
+   "phone": "+507 203-1855",
+   "website": "https://kavapanama.com/",
+   "lat": 8.98811,
+   "lon": -79.518241,
+   "food_types": [
+    "restaurant",
+    "pizza"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "pas_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/kava/",
+     "kind": "agency",
+     "says": "Listed: dairy (Jalav Stam), pizza and Italian, Obarrio; Pat Israel, Bishul Israel; cheese fried in the same oil as fish",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: Kava (Food Service, lácteo), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadpanama.com/es/food/7238/",
+     "kind": "agency",
+     "says": "Listed as dairy restaurant (not cholov Yisroel), Calle 59 este, Downtown plaza, Obarrio",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kavapanama.com/",
+     "kind": "own_site",
+     "says": "Calle 59 este, Downtown Plaza, Obarrio",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "name": "King Bakery",
+   "address": "Río Abajo, Panamá",
+   "phone": "+507 215-1516",
+   "website": null,
+   "lat": 9.022558,
+   "lon": -79.491431,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": "pareve",
+   "kosher_tags": [
+    "pas_yisroel",
+    "yoshon"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/establecimientos-kosher/king-bakery/",
+     "kind": "agency",
+     "says": "Listed: parve bakery, Río Abajo; Pat Israel, Yashan; certificate PDF signed to 2027",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: King Bakery (Food Service, parve), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Only the neighbourhood is published; map pin from the agency."
+  },
+  {
+   "name": "La Finka",
+   "address": "Plaza Bal Harbour, Avenida Italia, Punta Paitilla, Panamá",
+   "phone": "+507 373-0300",
+   "website": null,
+   "lat": 8.977102,
+   "lon": -79.515071,
+   "food_types": [
+    "butcher",
+    "deli",
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt",
+    "pas_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/la-finka/",
+     "kind": "agency",
+     "says": "Listed: 'Butcher Shop & Deli | Carnes Importadas', meat, Plaza Bal Harbour, Av Italia; Pat Israel, Bishul Israel, Glatt Beit Yosef",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: La Finka (Food Service, carne), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadpanama.com/es/food/6674/",
+     "kind": "agency",
+     "says": "Listed as meat restaurant, +50767525056",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "name": "La Praline",
+   "address": "Av. Belisario Porras, Torres Altos del Golf, planta baja, San Francisco, Panamá",
+   "phone": "+507 374-3890",
+   "website": null,
+   "lat": 8.99713,
+   "lon": -79.50587,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/establecimientos-kosher/la-praline/",
+     "kind": "agency",
+     "says": "Listed: chocolates and sweets, dairy (Jalav Stam) and parve, San Francisco, Av Belisario Porras next to La Casa de las Baterías, Torres Altos del Golf; Mon-Fri 9-18",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: La Praline (Food Service), expires 2027-09-19",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Chocolate shop."
+  },
+  {
+   "name": "La Spezia",
+   "address": "Sunset Strip Mall, Vía Israel, Panamá",
+   "phone": "+507 396-9816",
+   "website": null,
+   "lat": 8.980354,
+   "lon": -79.51551,
+   "food_types": [
+    "restaurant",
+    "pizza"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel",
+    "pas_yisroel",
+    "yoshon"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": true,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/la-spezia/",
+     "kind": "agency",
+     "says": "Listed: 'Restaurant Mehadrin, Wood Fire Pizza & More', Lácteo Jalav Israel; Pat Israel, Bishul Israel, Yashan, Mehadrín; mehadrin certificate PDF signed to 2027",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadpanama.com/es/food/6987/",
+     "kind": "agency",
+     "says": "Listed as dairy restaurant, Cholov Yisroel, La Spezia Restaurante, Sunset Strip Mall, Vía Israel",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Cheese fried in the same oil as fish (agency note)."
+  },
+  {
+   "name": "Likeat",
+   "address": "Calle Winston Churchill, Punta Paitilla, Panamá",
+   "phone": "+507 6150-1206",
+   "website": null,
+   "lat": 8.973207,
+   "lon": -79.514681,
+   "food_types": [
+    "takeout"
+   ],
+   "meat_dairy": "mixed",
+   "kosher_tags": [
+    "glatt"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/establecimientos-kosher/likeat/",
+     "kind": "agency",
+     "says": "Listed: 'Rico, Fácil y Listo', meat, Lácteo Jalav Israel and parve, fast food and catering, Paitilla, Winston Churchill; Glatt Beit Yosef",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificates listed: Like Eat and 'Miljig Jalaveat (de Likeat)', expire 2027-10-01",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Ready-made food shop with separate meat and cholov Yisroel dairy lines."
+  },
+  {
+   "name": "Lula Casco",
+   "address": "PH University Club, Calle 1, Casco Viejo, Panamá",
+   "phone": "+507 209-4820",
+   "website": null,
+   "lat": 8.952701,
+   "lon": -79.537742,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt",
+    "pas_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/lula-by-darna/",
+     "kind": "agency",
+     "says": "Listed: 'LULA', Israeli street food, meat, Casco Antiguo; Pat Israel, Bishul Israel, Glatt Beit Yosef",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: Lula Casco (Food Service, carne), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadpanama.com/es/food/6466/",
+     "kind": "agency",
+     "says": "Listed as meat restaurant, Lula Casco, PH University Club, Calle 1, +50764563140",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "name": "Mamba by Diana",
+   "address": "Plaza Bal Harbour, Avenida Italia, Punta Paitilla, Panamá",
+   "phone": "+507 6781-3447",
+   "website": "https://mambabydiana.com/",
+   "lat": 8.977021,
+   "lon": -79.514152,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/mamba/",
+     "kind": "agency",
+     "says": "Listed: healthy food, Lácteo Jalav Israel and parve, Paitilla, Plaza Bal Harbour; Bishul Israel",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadpanama.com/es/food/6941/",
+     "kind": "agency",
+     "says": "Listed as parve fast food, Mamba by Diana, Plaza Bal Harbour",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://mambabydiana.com/",
+     "kind": "own_site",
+     "says": "+507 66781 3447",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "name": "Miznon",
+   "address": "Pacific Center, local 307, Punta Paitilla, Panamá",
+   "phone": null,
+   "website": null,
+   "lat": 8.978253,
+   "lon": -79.511374,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt",
+    "pas_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/miznon/",
+     "kind": "agency",
+     "says": "Listed: 'Restaurant by Chef Eyal Shani', meat, Israeli; Centro Comercial Pacific Center local 307; Glatt Beit Yosef; Pat Israel on bread baked on site",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Not on the agency's current-certificate page, but on its establishment list."
+  },
+  {
+   "name": "Museo Casa Coronel",
+   "address": "Calle 13 Oeste 887, Casco Antiguo, Panamá",
+   "phone": "+507 6796-4001",
+   "website": "http://www.museocasacoronel.com/",
+   "lat": 8.951236,
+   "lon": -79.538801,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/establecimientos-kosher/museo-casa-coronel/",
+     "kind": "agency",
+     "says": "Listed: cacao and chocolate museum, dairy (Jalav Stam), Casco Antiguo, C. 13 Oeste 887; 'Las fresas no están certificadas'; certificate PDF signed to 2027",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: Museo casa Coronel (Food Service), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Chocolate museum shop/cafe; strawberries are not certified."
+  },
+  {
+   "name": "Olivetta",
+   "address": "Plaza Centro Mall, Obarrio, Panamá",
+   "phone": "+507 6994-0206",
+   "website": null,
+   "lat": 8.987244,
+   "lon": -79.516153,
+   "food_types": [
+    "restaurant",
+    "pizza"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/olivetta/",
+     "kind": "agency",
+     "says": "Listed: Italian, dairy (Jalav Stam), Obarrio, Plaza Centro Mall; cholov Yisroel in some products; cheese fried in the same oil as fish",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: 'Olivetta nuevo 2026', expires 2027-10-01",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "name": "Paola Kassab Desserts",
+   "address": "Display Plaza (entrance by Alfombras Mundiales), Vía Brasil, Panamá",
+   "phone": "+507 223-0350",
+   "website": null,
+   "lat": 8.987343,
+   "lon": -79.514132,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "pas_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/establecimientos-kosher/paola-kassab/",
+     "kind": "agency",
+     "says": "Listed: 'Desserts by Paola Kassab', dairy (Jalav Stam) and parve bakery, Vía Brasil, Display Plaza; Pat Israel",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Not on the agency's current-certificate page, but on its establishment list."
+  },
+  {
+   "name": "Pinkberry Balboa Boutiques",
+   "address": "Balboa Boutiques, Avenida Balboa, Panamá",
+   "phone": "+507 271-5690",
+   "website": null,
+   "lat": 8.975964,
+   "lon": -79.520515,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/establecimientos-kosher/pinkberry/",
+     "kind": "agency",
+     "says": "Listed: frozen yogurt, dairy (Jalav Stam) and parve; 'Supervisado solo en la sucursal de Balboa Boutiques. Las fresas no están certificadas.'",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: Pinkberry (Food Service), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Only the Balboa Boutiques branch; strawberries not certified."
+  },
+  {
+   "name": "Pita Pan",
+   "address": "Plaza Bal Harbour, Avenida Italia, Punta Paitilla, Panamá",
+   "phone": "+507 264-2786",
+   "website": null,
+   "lat": 8.977368,
+   "lon": -79.514267,
+   "food_types": [
+    "restaurant",
+    "bakery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/pita-pan/",
+     "kind": "agency",
+     "says": "Listed: 'restaurante kosher lácteo y una panadería y repostería parve', Lácteo Jalav Israel and parve, Plaza Bal Harbour, Av Italia",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadpanama.com/es/food/7182/",
+     "kind": "agency",
+     "says": "Dairy restaurant (not cholov Yisroel) and parve bakery, Avenida Italia",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Sources differ on cholov Yisroel (agency: Jalav Israel; Chabad: not); the agency is followed. Own website refused our request (403)."
+  },
+  {
+   "name": "Pita Plus",
+   "address": "Plaza Bal Harbour, Avenida Italia, Punta Paitilla, Panamá",
+   "phone": "+507 209-6770",
+   "website": "https://www.pitapluspanama.com/",
+   "lat": 8.977358,
+   "lon": -79.514612,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt",
+    "pas_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/pita-plus/",
+     "kind": "agency",
+     "says": "Listed: meat, Mediterranean, Plaza Bal Harbour, Av Italia; Glatt Beit Yosef; Pat Israel on bread baked on site",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadpanama.com/es/food/6498/",
+     "kind": "agency",
+     "says": "Listed as meat restaurant, 8339 Italia",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.pitapluspanama.com/",
+     "kind": "own_site",
+     "says": "Av. Italia, Plaza Bal Harbour, Panamá City Tel. +507 209-6770",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "name": "Shaki's Pizza",
+   "address": "Vía Brasil, Panamá",
+   "phone": "+507 372-6409",
+   "website": null,
+   "lat": 8.986616,
+   "lon": -79.514043,
+   "food_types": [
+    "pizza"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel",
+    "pas_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/shaki-s-pizza/",
+     "kind": "agency",
+     "says": "Listed: Lácteo Jalav Israel pizza, Vía Brasil; Pat Israel, Bishul Israel",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: shakis pizza (Food Service), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Only 'Via Brasil' is published as the address; map pin from the agency."
+  },
+  {
+   "name": "Spice Market",
+   "address": "City Mall, Vía Brasil, Panamá",
+   "phone": "+507 6464-8833",
+   "website": null,
+   "lat": 8.988409,
+   "lon": -79.514431,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/spice-market/",
+     "kind": "agency",
+     "says": "Listed: dairy (Jalav Stam), Asian and sushi, Vía Brasil, City Mall; Bishul Israel; cheese fried in the same oil as fish",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: Spice Market (Food Service, lácteo), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "name": "Super Kosher",
+   "address": "Pacific Center, Calle Ramón H. Jurado, Punta Paitilla, Panamá",
+   "phone": "+507 263-2061",
+   "website": "http://www.skosher.com/",
+   "lat": 8.978659,
+   "lon": -79.511078,
+   "food_types": [
+    "grocery",
+    "butcher",
+    "bakery"
+   ],
+   "meat_dairy": "mixed",
+   "kosher_tags": [],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/supermercados-kosher/super-kosher/",
+     "kind": "agency",
+     "says": "Listed: kosher supermarket, Paitilla, Pacific Center; 'No todos los productos están autorizados'",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadpanama.com/es/food/6329/",
+     "kind": "agency",
+     "says": "Kosher supermarket in Pacific Center (C. Ramon H. Jurado): fresh meat and chicken, fish, bakery, meat and dairy restaurants, takeout, wine",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Not every product sold is approved (agency). Its meat restaurant and dairy cafe are listed separately. Website did not respond."
+  },
+  {
+   "name": "The Coffee Bean & Tea Leaf (Avenida Balboa)",
+   "address": "Avenida Balboa, Panamá",
+   "phone": null,
+   "website": "http://www.coffeebean.com.pa/",
+   "lat": 8.975785,
+   "lon": -79.520483,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/establecimientos-kosher/the-coffee-bean-tea-leaf/",
+     "kind": "agency",
+     "says": "Listed: cafe, dairy (Jalav Stam) and parve, Avenida Balboa; cholov Yisroel in some products",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Listing names the Avenida Balboa branch only; other branches are not listed."
+  },
+  {
+   "name": "Vitali",
+   "address": "Plaza Bal Harbour, Avenida Italia, Punta Paitilla, Panamá",
+   "phone": "+507 386-3902",
+   "website": "https://linktr.ee/eatvitali",
+   "lat": 8.977281,
+   "lon": -79.514676,
+   "food_types": [
+    "restaurant",
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/verde/",
+     "kind": "agency",
+     "says": "Listed: healthy food, Lácteo Jalav Israel and parve, Paitilla, Plaza Bal Harbour, Av Italia; Bishul Israel",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: Vitali (Food Service), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadpanama.com/es/food/6909/",
+     "kind": "agency",
+     "says": "Listed as dairy/parve restaurant 'Viatli', +507 386-3902",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Only the Paitilla (Bal Harbour) branch is supervised (agency lists only it)."
+  },
+  {
+   "name": "Yogen Fruz Paitilla",
+   "address": "Punta Paitilla, Panamá",
+   "phone": null,
+   "website": null,
+   "lat": 8.977878,
+   "lon": -79.51465,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/establecimientos-kosher/yogen-fruz/",
+     "kind": "agency",
+     "says": "Listed: frozen yogurt, dairy (Jalav Stam), 'Únicamente sucursal Paitilla'; certificate PDF signed to 2027",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosher.com.pa/certificados-vigentes/",
+     "kind": "agency",
+     "says": "Current certificate listed: Yogen Fruz (Food Service), expires 2027-10-01",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Only the Paitilla branch; street not published, map pin from the agency."
+  },
+  {
+   "name": "Yoss Bakery",
+   "address": "Paitilla Mall, local 2, Calle Ramón H. Jurado, Punta Paitilla, Panamá",
+   "phone": "+507 6217-6666",
+   "website": null,
+   "lat": 8.978315,
+   "lon": -79.512566,
+   "food_types": [
+    "bakery",
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel",
+    "pas_yisroel"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/yoss-bakery/",
+     "kind": "agency",
+     "says": "Listed: bakery, Lácteo Jalav Israel and parve, Paitilla mall local 2; Pat Israel",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadpanama.com/es/food/7367/",
+     "kind": "agency",
+     "says": "Listed as bakery, parve and dairy cholov Yisroel, Calle Ramon H. Jurado",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "name": "Yoss Burger Bar",
+   "address": "Paitilla Mall, Calle Ramón H. Jurado, Punta Paitilla, Panamá",
+   "phone": "+507 373-3801",
+   "website": null,
+   "lat": 8.97816,
+   "lon": -79.512382,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt",
+    "pas_yisroel",
+    "yoshon"
+   ],
+   "hechsher": "Kosher Panamá - Sociedad Israelita Shevet Ahim",
+   "mehadrin": true,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://kosher.com.pa/listing/restaurantes-kosher/yoss-burguer-bar/",
+     "kind": "agency",
+     "says": "Listed: meat, grill, Paitilla Mall; Pat Israel, Bishul Israel, Yashan, Mehadrín, Glatt Beit Yosef",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadpanama.com/es/food/6426/",
+     "kind": "agency",
+     "says": "Listed as meat restaurant, +50762870059",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "not_kosher_or_closed": [
+  {
+   "name": "Shawarmax",
+   "address": "Condominio Antonato, Calle Juan XXIII, Panamá",
+   "reason": "On Chabad's list, but not on Shevet Ahim's current establishment list (Chabad says all Panama meat places are under Shevet Ahim): may have closed or lost certification",
+   "url": "https://chabadpanama.com/es/food/6742/"
+  },
+  {
+   "name": "Tostados 24",
+   "address": "Cinta Costera 186, Panamá (per Chabad)",
+   "reason": "Shevet Ahim lists it as 'Solo Delivery' (delivery only)",
+   "url": "https://kosher.com.pa/listing/restaurantes-kosher/tostados-24/"
+  },
+  {
+   "name": "Fonda Mi Reinita",
+   "address": "Calle 57 Este, Panamá (per Chabad)",
+   "reason": "Shevet Ahim lists it as 'Solo Delivery' (delivery only)",
+   "url": "https://kosher.com.pa/listing/restaurantes-kosher/fonda-mi-reinita/"
+  },
+  {
+   "name": "Sushi Rocket",
+   "address": null,
+   "reason": "delivery only (Shevet Ahim and Chabad)",
+   "url": "https://kosher.com.pa/listing/restaurantes-kosher/sushi-rocket/"
+  },
+  {
+   "name": "The Chief BBQ",
+   "address": null,
+   "reason": "delivery only (Shevet Ahim and Chabad)",
+   "url": "https://kosher.com.pa/listing/restaurantes-kosher/the-chief/"
+  },
+  {
+   "name": "Muzka",
+   "address": null,
+   "reason": "delivery only (Shevet Ahim)",
+   "url": "https://kosher.com.pa/listing/restaurantes-kosher/muzka/"
+  },
+  {
+   "name": "Kosher Express",
+   "address": null,
+   "reason": "delivery only (Shevet Ahim)",
+   "url": "https://kosher.com.pa/listing/restaurantes-kosher/kosher-express/"
+  },
+  {
+   "name": "Meatme",
+   "address": null,
+   "reason": "delivery only (Shevet Ahim)",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/meatme/"
+  },
+  {
+   "name": "Henry's (cured and smoked fish)",
+   "address": null,
+   "reason": "delivery only (Shevet Ahim)",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/henry-s/"
+  },
+  {
+   "name": "Joey's Chocolates",
+   "address": null,
+   "reason": "delivery only (Shevet Ahim)",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/joey-s-chocolates/"
+  },
+  {
+   "name": "Nicky's",
+   "address": null,
+   "reason": "delivery only (Shevet Ahim)",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/nicky-s/"
+  },
+  {
+   "name": "Fitbar Co (Fitology)",
+   "address": null,
+   "reason": "delivery only (Shevet Ahim)",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/fitology-fitbar-co/"
+  },
+  {
+   "name": "D'Aidi",
+   "address": null,
+   "reason": "delivery-only catering (Shevet Ahim)",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/daida/"
+  },
+  {
+   "name": "Blossom",
+   "address": null,
+   "reason": "delivery-only catering (Shevet Ahim)",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/blossom/"
+  },
+  {
+   "name": "La Panaderia",
+   "address": "Vía Brasil",
+   "reason": "address given as 'Solo Delivery' on the Shevet Ahim listing",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/la-panaderia/"
+  },
+  {
+   "name": "Oh Oui",
+   "address": "Bellavista",
+   "reason": "address given as 'Solo Delivery' on the Shevet Ahim listing",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/oh-oui/"
+  },
+  {
+   "name": "Beit Chabad (catering)",
+   "address": "Calle Gil Colunge, Paitilla",
+   "reason": "Chabad house meals/catering, not a restaurant",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/beit-chabad/"
+  },
+  {
+   "name": "Shabat en una caja (Chabad)",
+   "address": null,
+   "reason": "Shabbat meal boxes ordered in advance from Chabad, no shop",
+   "url": "https://chabadpanama.com/es/food/7484/"
+  },
+  {
+   "name": "Candies Bazaar",
+   "address": "Punta Paitilla",
+   "reason": "caterer",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/candies-bazaar/"
+  },
+  {
+   "name": "Club Hebreo de Panamá",
+   "address": "Calle Eduardo L. Maduro Lindo 8, Coco del Mar",
+   "reason": "club catering and events, not a public restaurant",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/club-hebreo/"
+  },
+  {
+   "name": "Delicias Shoshana",
+   "address": "Bellavista",
+   "reason": "caterer",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/delicias-shoshana/"
+  },
+  {
+   "name": "Food To Go",
+   "address": "Calle 44, Bellavista",
+   "reason": "caterer ('Catering Gourmet Kosher')",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/food-to-go/"
+  },
+  {
+   "name": "RIMONIM",
+   "address": "San Francisco",
+   "reason": "caterer",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/rimonim-catering/"
+  },
+  {
+   "name": "La Bombonniere",
+   "address": "Calle Juan XXIII, Paitilla",
+   "reason": "caterer (catering and Syrian sweets to order); no shop confirmed",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/la-bombonniere/"
+  },
+  {
+   "name": "Not so Martha",
+   "address": "Marbella",
+   "reason": "boutique caterer",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/not-so-martha/"
+  },
+  {
+   "name": "Sweet Temptations",
+   "address": "Calle Winston Churchill",
+   "reason": "caterer",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/sweet-temptations/"
+  },
+  {
+   "name": "Eventos Inolvidables",
+   "address": "Ave 31 Sur, San Francisco",
+   "reason": "event sweets caterer",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/eventos-inolvidables/"
+  },
+  {
+   "name": "Boquitas Exquisitas de Diamante",
+   "address": null,
+   "reason": "caterer / factory, no street address",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/boquitas-exquisitas-de-diamante/"
+  },
+  {
+   "name": "Yesod Haolam",
+   "address": null,
+   "reason": "charity kitchen (chesed), no public shop",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/yesod-haolam/"
+  },
+  {
+   "name": "Taco Bar",
+   "address": "Plaza Bal Harbour",
+   "reason": "listed as a food products manufacturer / catering",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/tacobar/"
+  },
+  {
+   "name": "El taller de cocina",
+   "address": null,
+   "reason": "kitchen rental and cooking workshops, no location",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/el-taller-de-cocina/"
+  },
+  {
+   "name": "Nicky's Baking Studio",
+   "address": "Bal Harbour",
+   "reason": "baking studio rental and workshops ('Alquiler y Talleres')",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/nicky-s-baking-studio/"
+  },
+  {
+   "name": "Lindashe",
+   "address": "Paitilla",
+   "reason": "sweets from a residential address (house number); home business",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/lindashe/"
+  },
+  {
+   "name": "Sweet Patisserie",
+   "address": null,
+   "reason": "home baker; no address (agency gives only a default city pin)",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/sweet-patisserie/"
+  },
+  {
+   "name": "Sugar Rush",
+   "address": null,
+   "reason": "no street address (agency gives only a default city pin)",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/sugar-rush/"
+  },
+  {
+   "name": "Mukis",
+   "address": null,
+   "reason": "product (dips) sold in supermarkets, not a shop",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/mukis/"
+  },
+  {
+   "name": "Rosquitas y Más",
+   "address": null,
+   "reason": "product sold in supermarkets, not a shop",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/rosquitas-y-mas/"
+  },
+  {
+   "name": "Mr Maíz",
+   "address": null,
+   "reason": "product (corn empanadas) under supervision, no shop",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/mr-maiz/"
+  },
+  {
+   "name": "Cinemark",
+   "address": null,
+   "reason": "only the popcorn is certified; no branch given",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/cinemark/"
+  },
+  {
+   "name": "Starbucks (Multiplaza / Street Mall)",
+   "address": "Calle Isaac Hanono Missri, Vía Israel",
+   "reason": "only some listed drinks are supervised, not the cafe",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/starbucks-multiplaza-y-street-mall/"
+  },
+  {
+   "name": "Biotea House",
+   "address": "Multiplaza",
+   "reason": "only some listed drinks are supervised",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/biotea-house/"
+  },
+  {
+   "name": "Krispy Kreme",
+   "address": "Punta Pacífica",
+   "reason": "only authorized branches and listed donuts are supervised",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/krispy-kreme/"
+  },
+  {
+   "name": "Krume",
+   "address": "Calle 68, Plaza Corner, San Francisco",
+   "reason": "only some breads and desserts; 'La cafetería no está certificada'",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/krume/"
+  },
+  {
+   "name": "Paletta América",
+   "address": "Obarrio",
+   "reason": "only some listed popsicles are supervised",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/paletta-america/"
+  },
+  {
+   "name": "The Cookie Jaar",
+   "address": "Punta Pacífica",
+   "reason": "only the cookies are supervised",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/the-cookie-jaar/"
+  },
+  {
+   "name": "Granclement",
+   "address": "Calle 9a Este 1305, Casco Antiguo",
+   "reason": "only listed products are supervised",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/granclement/"
+  },
+  {
+   "name": "Frost",
+   "address": "Calle Rubén Darío, Edificio Albrook Comercial, oficina 15",
+   "reason": "only listed products are supervised; office address",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/frost/"
+  },
+  {
+   "name": "Nua",
+   "address": "Sinagoga Beth El, Paitilla",
+   "reason": "inside a synagogue (visitors need prior security registration); not a public storefront",
+   "url": "https://kosher.com.pa/listing/establecimientos-kosher/nua/"
+  },
+  {
+   "name": "Nice Slice",
+   "address": "Canchas de Ahavat Sion, Paitilla",
+   "reason": "at a Jewish community sports facility (visitors need prior security registration); not a public storefront",
+   "url": "https://kosher.com.pa/listing/restaurantes-kosher/nice-slice/"
+  },
+  {
+   "name": "Milk & Honey",
+   "address": "Bajo Boquete, Chiriquí",
+   "reason": "outside Panama City (Boquete)",
+   "url": "https://kosher.com.pa/listing/restaurantes-kosher/milk-honey/"
+  },
+  {
+   "name": "Morton's Bakehouse",
+   "address": "San Francisco Plaza, Alto Boquete, Chiriquí",
+   "reason": "outside Panama City (Boquete)",
+   "url": "https://kosher.com.pa/listing/restaurantes-kosher/morton-s-bakehouse/"
+  },
+  {
+   "name": "Metsuyan",
+   "address": "Paitilla",
+   "reason": "only on a travel-agency list (gobeyond.pa); not on Shevet Ahim's current list",
+   "url": "https://gobeyond.pa/panama/restaurants"
+  },
+  {
+   "name": "Soho Market",
+   "address": "Paitilla",
+   "reason": "only on a travel-agency list (gobeyond.pa); not on Shevet Ahim's current list",
+   "url": "https://gobeyond.pa/panama/restaurants"
+  }
+ ]
+}

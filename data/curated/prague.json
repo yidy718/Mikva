@@ -1,0 +1,616 @@
+{
+ "city": "Prague",
+ "country": "Czech Republic",
+ "checked": "2026-12-04",
+ "area": [
+  49.94,
+  50.18,
+  14.22,
+  14.71
+ ],
+ "hechshers": [
+  {
+   "name": "Rabinát Židovské obce v Praze (Rabbinate of the Jewish Community of Prague)",
+   "short_name": "Prague Rabbinate",
+   "website": "https://www.kehilaprag.cz/cs/stranka/koser/koser-seznam-2020_314"
+  },
+  {
+   "name": "Rabbanut Chabad Prague",
+   "short_name": "Chabad Prague",
+   "website": "https://chabadprague.cz/en/restaurants-2/"
+  },
+  {
+   "name": "MK Kashrus Supervision Service (Rabbi Menashe Kliment, Brno)",
+   "short_name": "MK Brno",
+   "website": null
+  }
+ ],
+ "places": [
+  {
+   "name": "The Chabad Grill",
+   "address": "U Milosrdných 849/6, 110 00 Praha 1 - Staré Město",
+   "phone": null,
+   "website": "https://chabadprague.cz/en/food/the-chabad-grill-2/",
+   "lat": 50.0916481,
+   "lon": 14.4211006,
+   "food_types": [
+    "restaurant",
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt"
+   ],
+   "hechsher": "Rabbanut Chabad Prague",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadprague.cz/en/restaurants-2/",
+     "kind": "agency",
+     "says": "'The following restaurants are under the Kashrut supervision of Rabbanut Chabad Prague': The Chabad Grill, U Milo, Shelanu",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadprague.cz/en/food/the-chabad-grill-2/",
+     "kind": "agency",
+     "says": "Glatt kosher grill restaurant; dine in, take out, delivery, catering, Shabbat meals; Sun-Thu 12:30-22:00, Fri 10:00-15:00; U Milosrdných 849/6, 110 00 Staré Město (page updated Aug 2026)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "kind": "address",
+     "says": "pin from OpenStreetMap for this street address",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "In the Chabad Maharal Center, which also has a small kosher shop (snacks, cakes, wine, dairy) per Chabad's kosher page."
+  },
+  {
+   "name": "U Milo Kosher Italian Dairy",
+   "address": "U Milosrdných 848/4, 110 00 Praha 1 - Staré Město",
+   "phone": null,
+   "website": "https://chabadprague.cz/en/food/u-milo-kosher-italian-dairy/",
+   "lat": 50.0916568,
+   "lon": 14.4209317,
+   "food_types": [
+    "restaurant",
+    "pizza"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel",
+    "pas_yisroel"
+   ],
+   "hechsher": "Rabbanut Chabad Prague",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadprague.cz/en/restaurants-2/",
+     "kind": "agency",
+     "says": "Listed under the Kashrut supervision of Rabbanut Chabad Prague",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadprague.cz/en/food/u-milo-kosher-italian-dairy/",
+     "kind": "agency",
+     "says": "Chalav Yisrael, Pat Yisrael kosher Italian restaurant under the strict supervision of Chabad; daily 8:30-22:00, Fri 8:30-15:00, Saturday night after Shabbat to 23:30; U Milosrdných 848/4",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "kind": "address",
+     "says": "pin from OpenStreetMap for this street address",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Next door to the Chabad center."
+  },
+  {
+   "name": "Shelanu Pizzeria",
+   "address": "Břehová 208/8, 110 00 Praha 1 - Josefov",
+   "phone": null,
+   "website": "https://chabadprague.cz/en/food/the-shelanu-pizzerie/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "pizza",
+    "restaurant",
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel",
+    "pas_yisroel"
+   ],
+   "hechsher": "Rabbanut Chabad Prague",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadprague.cz/en/restaurants-2/",
+     "kind": "agency",
+     "says": "Listed under the Kashrut supervision of Rabbanut Chabad Prague",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadprague.cz/en/food/the-shelanu-pizzerie/",
+     "kind": "agency",
+     "says": "Chalav Yisrael, Pat Yisrael kosher vegetarian restaurant: pizza, falafel, sandwiches, trdelník; daily 11:00-21:30, Fri 11:00-15:00; Břehová 208/8, Josefov (page updated Aug 2026)",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Restaurace Šalom (Jewish Town Hall)",
+   "address": "Maiselova 250/18, 110 01 Praha 1 - Josefov",
+   "phone": "+420 224 800 808",
+   "website": "https://www.kehilaprag.cz/cs/stranka/salom_restaurace_369",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt"
+   ],
+   "hechsher": "Rabinát Židovské obce v Praze (Rabbinate of the Jewish Community of Prague)",
+   "mehadrin": false,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.kehilaprag.cz/docs/2799-kosher_CR_11_2026.pdf",
+     "kind": "agency",
+     "says": "Under the Prague Rabbinate: Restaurace Šalom (Maiselova 18, Praha 1) - meat, standard kosher, glatt meat only",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.kehilaprag.cz/cs/stranka/salom_restaurace_369",
+     "kind": "agency",
+     "says": "Community restaurant: weekday lunch without booking for members, guests, visitors and tourists; Shabbat/holiday meals must be booked (tel. 224 800 808); also takeaway",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Weekday lunch only (Mon-Fri); Shabbat meals by advance reservation. Inside the Jewish Town Hall; expect a security check."
+  },
+  {
+   "name": "Košer prodejna (Jewish Community kosher shop)",
+   "address": "Maiselova 250/18, 110 01 Praha 1 - Josefov",
+   "phone": null,
+   "website": "https://www.kehilaprag.cz/cs/stranka/stravovani/koser-prodejna_315",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery",
+    "butcher"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabinát Židovské obce v Praze (Rabbinate of the Jewish Community of Prague)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.kehilaprag.cz/cs/stranka/stravovani/koser-prodejna_315",
+     "kind": "agency",
+     "says": "Community kosher shop: frozen beef, chicken, turkey, cheeses, wines, pickles, snacks; on the first-floor balcony of the Town Hall; Mon-Thu 12-18, Fri 10-15",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.kehilaprag.cz/docs/2799-kosher_CR_11_2026.pdf",
+     "kind": "agency",
+     "says": "Kosher meat, chalav Yisrael cheeses, wines etc. available only/also at the kosher shop Maiselova 18, Praha 1",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Only shop in Prague selling kosher meat per the Rabbinate list. Friday barches can be picked up here (order by Thursday)."
+  },
+  {
+   "name": "Hotel King David Restaurant",
+   "address": "Hybernská 1674/42, 110 00 Praha 1 - Nové Město",
+   "phone": "+420 224 100 100",
+   "website": "https://www.hotelkingdavid.cz/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "cafe"
+   ],
+   "meat_dairy": "mixed",
+   "kosher_tags": [
+    "glatt"
+   ],
+   "hechsher": "Rabinát Židovské obce v Praze (Rabbinate of the Jewish Community of Prague)",
+   "mehadrin": true,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.kehilaprag.cz/docs/2799-kosher_CR_11_2026.pdf",
+     "kind": "agency",
+     "says": "Under the Prague Rabbinate: restaurant of hotel King David (Hybernská 42, Praha 1) - dairy restaurant in the lobby; meat restaurant, glatt kosher",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.hotelkingdavid.cz/",
+     "kind": "own_site",
+     "says": "Five-star kosher 'Le Mehadrin' hotel under the supervision of Rabbi Eliyahu Rotenberg (Jerusalem) together with the kosher department of the Jewish community in Prague; 24/7 reception +420 224 100 100",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://prague.eu/en/objevujte/kosher-restaurant-king-david/",
+     "kind": "address",
+     "says": "Kosher Restaurant King David, Hybernská 42, 110 00 Nové Město: buffet breakfast daily, glatt kosher dinner Sun-Thu 18-21, Shabbat meals (reservation recommended); Café & Lobby Bar all day",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Hotel restaurant open to non-guests (Prague City Tourism lists it). Dairy café/lobby bar plus meat buffet dinner."
+  },
+  {
+   "name": "Mizlala",
+   "address": "Hybernská 26, 110 00 Praha 1 - Nové Město",
+   "phone": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt"
+   ],
+   "hechsher": "Rabinát Židovské obce v Praze (Rabbinate of the Jewish Community of Prague)",
+   "mehadrin": false,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.kehilaprag.cz/docs/2799-kosher_CR_11_2026.pdf",
+     "kind": "agency",
+     "says": "Under the Prague Rabbinate: Restaurace Mizlala (Hybernská 26, Praha 1) - meat, standard kosher, glatt meat only",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://easykoshertravel.com/kosher-restaurants-in-prague/",
+     "kind": "secondary",
+     "says": "Mizlala, Hybernská 26, 110 00 Nové Město; meat; Prague Rabbinate; Sun-Thu 12:00-21:30, Fri 12:00-14:00",
+     "date": "page updated June 2026"
+    }
+   ],
+   "notes": "Israeli-style (schnitzel, kebab, hummus). Its listed website mizlala.cz did not load."
+  },
+  {
+   "name": "Trdelník & Coffee",
+   "address": "U Starého hřbitova 42/2, 110 00 Praha 1 - Josefov",
+   "phone": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery",
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "pas_yisroel"
+   ],
+   "hechsher": "Rabinát Židovské obce v Praze (Rabbinate of the Jewish Community of Prague)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.kehilaprag.cz/docs/2799-kosher_CR_11_2026.pdf",
+     "kind": "agency",
+     "says": "Prague Rabbinate 2026 list: Terpet s.r.o. (TRDELNÍK & COFFEE, U Starého hřbitova 42/2, Praha 1) - trdelník (P) with sugar/cinnamon, with Nutella (M), with ice cream (M), fruit and cream (M), 'pat Jisrael', kosher mulled wine",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://easykoshertravel.com/kosher-restaurants-in-prague/",
+     "kind": "secondary",
+     "says": "Crepes (Palačinky Crepes & Coffee), U Starého hřbitova 42: sweet and savory crepes, ice cream; chalav and pat Yisrael under Rabbi Menachem Mendel Barash, Chabad Prague; Sun-Thu 11-19, Fri 11-15",
+     "date": "page updated June 2026"
+    }
+   ],
+   "notes": "A guide lists a crepe shop at the same address under Chabad supervision; probably the same stand, so the supervisor is unclear between the two. The Rabbinate list (Nov 2026) is used here."
+  },
+  {
+   "name": "Mansson Danish Bakery & Café",
+   "address": "Bílkova 8, Praha 1 - Staré Město",
+   "phone": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery",
+    "cafe"
+   ],
+   "meat_dairy": "pareve",
+   "kosher_tags": [
+    "pas_yisroel",
+    "kosher_section"
+   ],
+   "hechsher": "Rabinát Židovské obce v Praze (Rabbinate of the Jewish Community of Prague)",
+   "mehadrin": false,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.kehilaprag.cz/docs/2799-kosher_CR_11_2026.pdf",
+     "kind": "agency",
+     "says": "Prague Rabbinate 2026 list (Pekárny): Mansson Danish Bakery & Café (Bílkova 8, Praha 1) - breads, sandwich and breakfast pastry (P), 'pat Jisrael', hechsher with the list of kosher breads displayed in the shop",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Only the breads/pastries on the list displayed in the shop are certified; the café as a whole is not."
+  },
+  {
+   "name": "Le Caveau (bakery)",
+   "address": "Náměstí Jiřího z Poděbrad 9, Praha 3",
+   "phone": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "pas_yisroel",
+    "kosher_section"
+   ],
+   "hechsher": "Rabinát Židovské obce v Praze (Rabbinate of the Jewish Community of Prague)",
+   "mehadrin": false,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.kehilaprag.cz/docs/2799-kosher_CR_11_2026.pdf",
+     "kind": "agency",
+     "says": "Prague Rabbinate 2026 list: Le Caveau (Nám. J. z Poděbrad 9, Praha 3) - breads and baguettes 'pat Jisrael' (P), other pastry 'pat palter', sweet pastry (M); hechsher and list of kosher breads displayed in the shop",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Only listed breads and pastries are certified; see the list in the shop. Not in the Jewish Quarter."
+  },
+  {
+   "name": "Mamacoffee Vodičkova",
+   "address": "Vodičkova 6, Praha 1",
+   "phone": null,
+   "website": "https://www.mamacoffee.cz/kavarny/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe",
+    "bakery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "pas_yisroel",
+    "kosher_section"
+   ],
+   "hechsher": "Rabinát Židovské obce v Praze (Rabbinate of the Jewish Community of Prague)",
+   "mehadrin": false,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.kehilaprag.cz/docs/2799-kosher_CR_11_2026.pdf",
+     "kind": "agency",
+     "says": "Prague Rabbinate 2026 list (Kavárny): all products from the Mamacoffee production at Krásova 37 are kosher, dairy 'chalav stam', bread 'pat Jisrael', available at Vodičkova 6, Praha 1",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.mamacoffee.cz/kavarny/",
+     "kind": "own_site",
+     "says": "Mamacoffee cafés: Vodičkova, Londýnská, Jaromírova, Podolská, Náměstí Jiřího z Poděbrad",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Regular café chain: only the items from its own Krásova 37 bakery/kitchen are certified (chalav stam, pas Yisroel); ask before ordering."
+  },
+  {
+   "name": "Mamacoffee Londýnská",
+   "address": "Londýnská 49, Praha 2",
+   "phone": null,
+   "website": "https://www.mamacoffee.cz/kavarny/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe",
+    "bakery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "pas_yisroel",
+    "kosher_section"
+   ],
+   "hechsher": "Rabinát Židovské obce v Praze (Rabbinate of the Jewish Community of Prague)",
+   "mehadrin": false,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.kehilaprag.cz/docs/2799-kosher_CR_11_2026.pdf",
+     "kind": "agency",
+     "says": "Prague Rabbinate 2026 list (Kavárny): all products from the Mamacoffee production at Krásova 37 are kosher, dairy 'chalav stam', bread 'pat Jisrael', available at Londýnská 49, Praha 2",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.mamacoffee.cz/kavarny/",
+     "kind": "own_site",
+     "says": "Mamacoffee cafés: Vodičkova, Londýnská, Jaromírova, Podolská, Náměstí Jiřího z Poděbrad",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Regular café chain: only the items from its own Krásova 37 bakery/kitchen are certified (chalav stam, pas Yisroel); ask before ordering."
+  },
+  {
+   "name": "Mamacoffee Podolská",
+   "address": "Podolská 23, Praha 4",
+   "phone": null,
+   "website": "https://www.mamacoffee.cz/kavarny/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe",
+    "bakery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "pas_yisroel",
+    "kosher_section"
+   ],
+   "hechsher": "Rabinát Židovské obce v Praze (Rabbinate of the Jewish Community of Prague)",
+   "mehadrin": false,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.kehilaprag.cz/docs/2799-kosher_CR_11_2026.pdf",
+     "kind": "agency",
+     "says": "Prague Rabbinate 2026 list (Kavárny): all products from the Mamacoffee production at Krásova 37 are kosher, dairy 'chalav stam', bread 'pat Jisrael', available at Podolská 23, Praha 4",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.mamacoffee.cz/kavarny/",
+     "kind": "own_site",
+     "says": "Mamacoffee cafés: Vodičkova, Londýnská, Jaromírova, Podolská, Náměstí Jiřího z Poděbrad",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Regular café chain: only the items from its own Krásova 37 bakery/kitchen are certified (chalav stam, pas Yisroel); ask before ordering."
+  },
+  {
+   "name": "Mamacoffee Jaromírova",
+   "address": "Jaromírova 576, Praha 2",
+   "phone": null,
+   "website": "https://www.mamacoffee.cz/kavarny/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe",
+    "bakery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "pas_yisroel",
+    "kosher_section"
+   ],
+   "hechsher": "Rabinát Židovské obce v Praze (Rabbinate of the Jewish Community of Prague)",
+   "mehadrin": false,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.kehilaprag.cz/docs/2799-kosher_CR_11_2026.pdf",
+     "kind": "agency",
+     "says": "Prague Rabbinate 2026 list (Kavárny): all products from the Mamacoffee production at Krásova 37 are kosher, dairy 'chalav stam', bread 'pat Jisrael', available at Jaromírova 576, Praha 2",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.mamacoffee.cz/kavarny/",
+     "kind": "own_site",
+     "says": "Mamacoffee cafés: Vodičkova, Londýnská, Jaromírova, Podolská, Náměstí Jiřího z Poděbrad",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Regular café chain: only the items from its own Krásova 37 bakery/kitchen are certified (chalav stam, pas Yisroel); ask before ordering."
+  },
+  {
+   "name": "Mamacoffee Jiřího z Poděbrad",
+   "address": "nám. Jiřího z Poděbrad 12, Praha 3",
+   "phone": null,
+   "website": "https://www.mamacoffee.cz/kavarny/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe",
+    "bakery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "pas_yisroel",
+    "kosher_section"
+   ],
+   "hechsher": "Rabinát Židovské obce v Praze (Rabbinate of the Jewish Community of Prague)",
+   "mehadrin": false,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.kehilaprag.cz/docs/2799-kosher_CR_11_2026.pdf",
+     "kind": "agency",
+     "says": "Prague Rabbinate 2026 list (Kavárny): all products from the Mamacoffee production at Krásova 37 are kosher, dairy 'chalav stam', bread 'pat Jisrael', available at nám. Jiřího z Poděbrad 12, Praha 3",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.mamacoffee.cz/kavarny/",
+     "kind": "own_site",
+     "says": "Mamacoffee cafés: Vodičkova, Londýnská, Jaromírova, Podolská, Náměstí Jiřího z Poděbrad",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Regular café chain: only the items from its own Krásova 37 bakery/kitchen are certified (chalav stam, pas Yisroel); ask before ordering."
+  },
+  {
+   "name": "5th District Restaurant & Café by King Solomon (Pátá čtvrť)",
+   "address": "Široká 8, 110 00 Praha 1 - Josefov",
+   "phone": "+420 224 818 752",
+   "website": "https://www.patactvrt.cz/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt"
+   ],
+   "hechsher": "MK Kashrus Supervision Service (Rabbi Menashe Kliment, Brno)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://www.patactvrt.cz/en/certification/",
+     "kind": "own_site",
+     "says": "'certified glatt kosher by the MK Kashrus Supervision Service Rabbi Menashe Kliment Chief Rabbi of Brno'; only a logo shown, no dated certificate",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.patactvrt.cz/",
+     "kind": "own_site",
+     "says": "Široká 8, 110 00 Praha 1 - Josefov; +420 224 818 752; Sun-Fri 11:00-22:00, Saturday only for reservations; footer © 2022",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Not on the Prague Rabbinate or Chabad lists; own site looks dated (© 2022) and a Foursquare listing marks the old King Solomon as closed. Check it is open before relying on it."
+  }
+ ],
+ "not_kosher_or_closed": [
+  {
+   "name": "Dinitz",
+   "address": "Bílkova 12/869, 110 00 Praha 1",
+   "reason": "not on the Prague Rabbinate's 2026 list (it used to claim Chief Rabbinate supervision); a guide says it became 'Bissli'; current status unknown",
+   "url": "https://www.kehilaprag.cz/docs/2799-kosher_CR_11_2026.pdf"
+  },
+  {
+   "name": "Ebel Cafe",
+   "address": "Kaprova 11, Praha 1",
+   "reason": "only its 100% roasted coffee is certified by the Prague Rabbinate (product certificate, not a kosher café)",
+   "url": "https://www.kehilaprag.cz/docs/2799-kosher_CR_11_2026.pdf"
+  },
+  {
+   "name": "Choco Café",
+   "address": "Liliová 250/4, Praha 1",
+   "reason": "only its chocolate products are certified by the Prague Rabbinate (product certificate, not a kosher café)",
+   "url": "https://www.kehilaprag.cz/docs/2799-kosher_CR_11_2026.pdf"
+  },
+  {
+   "name": "Penam, United Bakeries, PITA CHLÉB, Hadrous and other certified producers",
+   "address": null,
+   "reason": "factory/product certificates on the Prague Rabbinate list, not places to eat",
+   "url": "https://www.kehilaprag.cz/docs/2799-kosher_CR_11_2026.pdf"
+  },
+  {
+   "name": "Chabad Prague catering and banquet room",
+   "address": "U Milosrdných 6, Praha 1",
+   "reason": "events and group meals by reservation only",
+   "url": "https://chabadprague.cz/en/kosher-prague-2/"
+  }
+ ]
+}

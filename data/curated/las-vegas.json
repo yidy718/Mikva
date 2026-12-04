@@ -1,0 +1,537 @@
+{
+ "city": "Las Vegas",
+ "country": "USA",
+ "checked": "2026-12-04",
+ "area": [
+  35.95,
+  36.35,
+  -115.4,
+  -114.95
+ ],
+ "hechshers": [
+  {
+   "name": "Va'ad HaKashrus of Las Vegas (Chabad of Southern Nevada)",
+   "short_name": "LV Vaad",
+   "website": "https://chabadlv.org/las-vegas-visitors-guide/kosher-las-vegas-dining-supermarkets/"
+  }
+ ],
+ "places": [
+  {
+   "name": "Casa Mia Pizzeria",
+   "address": "7365 W Sahara Ave, Las Vegas, NV 89117",
+   "phone": "702-665-6546",
+   "website": null,
+   "lat": 36.1430478,
+   "lon": -115.2535213,
+   "food_types": [
+    "pizza",
+    "restaurant"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel"
+   ],
+   "hechsher": "Va'ad HaKashrus of Las Vegas (Chabad of Southern Nevada)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadlv.org/las-vegas-visitors-guide/kosher-las-vegas-dining-supermarkets/",
+     "kind": "agency",
+     "says": "DAIRY Casa Mia Pizzeria, 7365 W Sahara Ave, Las Vegas, NV 89117, 702-665-6546, Cholov Yisroel (also listed under catering)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.google.com/maps/d/kml?mid=1e7WzcdIo3Mmho23chG62R6utHv9OvEk&forcekml=1",
+     "kind": "agency",
+     "says": "On the Vaad's 'Kosher in Las Vegas' map under Dairy Restaurants as 'Casa Mia'",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadlv.org/wp-content/uploads/2025/04/Restaurant-Guide-4-28-25.pdf",
+     "kind": "agency",
+     "says": "Restaurants under Chabad supervision: Casa Mia (Dairy), 7365 W. Sahara Ave",
+     "date": "May 2025"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "name": "LV New York Pizza",
+   "address": "7595 W Washington Ave #120, Las Vegas, NV 89128",
+   "phone": "725-204-0380",
+   "website": null,
+   "lat": 36.1811734,
+   "lon": -115.2593648,
+   "food_types": [
+    "pizza"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel"
+   ],
+   "hechsher": "Va'ad HaKashrus of Las Vegas (Chabad of Southern Nevada)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadlv.org/las-vegas-visitors-guide/kosher-las-vegas-dining-supermarkets/",
+     "kind": "agency",
+     "says": "DAIRY LV New York Pizza, 7595 W Washington Ave #120, Las Vegas, NV 89128, 725-204-0380, Cholov Yisroel",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.google.com/maps/d/kml?mid=1e7WzcdIo3Mmho23chG62R6utHv9OvEk&forcekml=1",
+     "kind": "agency",
+     "says": "Map entry 'LV NY Pizza': 'LV New York Pizza - Cholov Yisroel, 7595 W Washington Ave #120, Las Vegas, NV 89128, (725) 204-0380'",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Same address as the former Italo / Ariela's kosher pizza listings in third-party directories."
+  },
+  {
+   "name": "Cafe Express",
+   "address": "2521 S Fort Apache Rd, Suite 100, Las Vegas, NV 89117",
+   "phone": "725-780-4329",
+   "website": null,
+   "lat": 36.1433424,
+   "lon": -115.2981583,
+   "food_types": [
+    "cafe",
+    "restaurant"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel"
+   ],
+   "hechsher": "Va'ad HaKashrus of Las Vegas (Chabad of Southern Nevada)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadlv.org/las-vegas-visitors-guide/kosher-las-vegas-dining-supermarkets/",
+     "kind": "agency",
+     "says": "DAIRY Cafe Express Las Vegas, 2521 S Fort Apache Rd, Suite 100, Las Vegas, NV 89117, 725-780-4329, Cholov Yisroel",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.google.com/maps/d/kml?mid=1e7WzcdIo3Mmho23chG62R6utHv9OvEk&forcekml=1",
+     "kind": "agency",
+     "says": "Map entry 'Cafe Express Las Vegas' under Dairy Restaurants",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadlv.org/wp-content/uploads/2025/04/Restaurant-Guide-4-28-25.pdf",
+     "kind": "agency",
+     "says": "Café Express (Dairy), 2521 S. Ft. Apache (Sahara & Ft. Apache)",
+     "date": "May 2025"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "name": "Jerusalem Chef's Table",
+   "address": "4825 W Flamingo Rd #9, Las Vegas, NV",
+   "phone": "702-341-5555",
+   "website": null,
+   "lat": 36.1145775,
+   "lon": -115.2067927,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Va'ad HaKashrus of Las Vegas (Chabad of Southern Nevada)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadlv.org/las-vegas-visitors-guide/kosher-las-vegas-dining-supermarkets/",
+     "kind": "agency",
+     "says": "MEAT Jerusalem Chef's Table, 4825 W Flamingo Rd, Las Vegas, NV, 702-341-5555, close to the Strip, beer & wine",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.google.com/maps/d/kml?mid=1e7WzcdIo3Mmho23chG62R6utHv9OvEk&forcekml=1",
+     "kind": "agency",
+     "says": "Map entry under Meat Restaurants",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadlv.org/wp-content/uploads/2025/04/Restaurant-Guide-4-28-25.pdf",
+     "kind": "agency",
+     "says": "Jerusalem Chef's Table (Meat), 4825 W. Flamingo Rd. #9 (Flamingo & Decatur)",
+     "date": "May 2025"
+    }
+   ],
+   "notes": "Suite #9 from the 2025 printable guide; ZIP not given by the Vaad."
+  },
+  {
+   "name": "Galilee Mediterranean Grill",
+   "address": "2101 S Decatur Blvd #10, Las Vegas, NV 89102",
+   "phone": "702-476-9931",
+   "website": null,
+   "lat": 36.1487348,
+   "lon": -115.2099431,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Va'ad HaKashrus of Las Vegas (Chabad of Southern Nevada)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadlv.org/las-vegas-visitors-guide/kosher-las-vegas-dining-supermarkets/",
+     "kind": "agency",
+     "says": "MEAT Galilee Mediterranean Grill, 2101 S Decatur Blvd #10, Las Vegas, NV 89102, 702-476-9931",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.google.com/maps/d/kml?mid=1e7WzcdIo3Mmho23chG62R6utHv9OvEk&forcekml=1",
+     "kind": "agency",
+     "says": "Map entry 'Galilee Grill' under Meat Restaurants (pin on S Decatur Blvd)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadlv.org/wp-content/uploads/2025/04/Restaurant-Guide-4-28-25.pdf",
+     "kind": "agency",
+     "says": "Same phone 702-476-9931 listed for 'Tikva Grill (Meat), 2110 S. Decatur Blvd #10' in May 2025",
+     "date": "May 2025"
+    }
+   ],
+   "notes": "Replaces Tikva Grill (same phone and suite). Older directories place a Galilee Grill on Banburry Cross Dr (marked closed); the Vaad's current page and map use S Decatur."
+  },
+  {
+   "name": "Burnt Offerings",
+   "address": "3909 W Sahara Ave, Suite 10, Las Vegas, NV 89102",
+   "phone": "702-848-2876",
+   "website": "https://www.burntofferingslv.com/",
+   "lat": 36.1439898,
+   "lon": -115.1936865,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Va'ad HaKashrus of Las Vegas (Chabad of Southern Nevada)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadlv.org/las-vegas-visitors-guide/kosher-las-vegas-dining-supermarkets/",
+     "kind": "agency",
+     "says": "MEAT Burnt Offerings, 3909 W Sahara Ave, Suite 10, Las Vegas, NV 89102, 702-848-2876",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.google.com/maps/d/kml?mid=1e7WzcdIo3Mmho23chG62R6utHv9OvEk&forcekml=1",
+     "kind": "agency",
+     "says": "Map entry 'Burnt Offerings - Where Foodies Dine!' under Meat Restaurants",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadlv.org/wp-content/uploads/2025/04/Restaurant-Guide-4-28-25.pdf",
+     "kind": "agency",
+     "says": "Burnt Offerings (Meat), 3909 W. Sahara Ave #10",
+     "date": "May 2025"
+    },
+    {
+     "url": "https://www.burntofferingslv.com/",
+     "kind": "own_site",
+     "says": "Kosher sit-down restaurant; 3909 West Sahara Ave. Suite 10 Las Vegas, NV, 89102; (702) 848-2876",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "name": "Shawarma Paradise",
+   "address": "4850 W Flamingo Rd #50, Las Vegas, NV 89103",
+   "phone": "702-780-8338",
+   "website": null,
+   "lat": 36.11585,
+   "lon": -115.2060984,
+   "food_types": [
+    "restaurant",
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Va'ad HaKashrus of Las Vegas (Chabad of Southern Nevada)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadlv.org/las-vegas-visitors-guide/kosher-las-vegas-dining-supermarkets/",
+     "kind": "agency",
+     "says": "MEAT Shawarma Paradise, 4850 W Flamingo Rd #50, Las Vegas, NV 89103, 702-780-8338",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.google.com/maps/d/kml?mid=1e7WzcdIo3Mmho23chG62R6utHv9OvEk&forcekml=1",
+     "kind": "agency",
+     "says": "Map entry 'Shawarma Paradise Las Vegas' under Meat Restaurants",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadlv.org/wp-content/uploads/2025/04/Restaurant-Guide-4-28-25.pdf",
+     "kind": "agency",
+     "says": "Schwarma Paradise (Meat), 4850 W. Flamingo Rd. #50",
+     "date": "May 2025"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "name": "Hamsa Mediterranean Grill",
+   "address": "9010 W Flamingo Rd, Las Vegas, NV 89147",
+   "phone": "725-217-1977",
+   "website": null,
+   "lat": 36.1154754,
+   "lon": -115.2884957,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt"
+   ],
+   "hechsher": "Va'ad HaKashrus of Las Vegas (Chabad of Southern Nevada)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadlv.org/las-vegas-visitors-guide/kosher-las-vegas-dining-supermarkets/",
+     "kind": "agency",
+     "says": "MEAT Hamsa Mediterranean Grill, 9010 W Flamingo Rd, Las Vegas, NV 89147, 725-217-1977",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.google.com/maps/d/kml?mid=1e7WzcdIo3Mmho23chG62R6utHv9OvEk&forcekml=1",
+     "kind": "agency",
+     "says": "Map entry 'Hamsa Mediterranean Grill - Glatt Kosher' under Meat Restaurants",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "A local news site reported a second Hamsa location planned at 2101 S Decatur Blvd; only 9010 W Flamingo is on the Vaad list."
+  },
+  {
+   "name": "Shawarma Vegas",
+   "address": "8470 W Desert Inn Rd, Las Vegas, NV 89117",
+   "phone": "702-703-7700",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Va'ad HaKashrus of Las Vegas (Chabad of Southern Nevada)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://chabadlv.org/las-vegas-visitors-guide/kosher-las-vegas-dining-supermarkets/",
+     "kind": "agency",
+     "says": "MEAT Shawarma Vegas, 8470 W Desert Inn Rd, Las Vegas, NV 89117, 702-703-7700",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.google.com/maps/d/kml?mid=1e7WzcdIo3Mmho23chG62R6utHv9OvEk&forcekml=1",
+     "kind": "agency",
+     "says": "Map entry 'Shawarma Vegas' under Meat Restaurants, but the pin is on W Flamingo Rd near S Durango (36.11435, -115.28105), not on Desert Inn Rd",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadlv.org/wp-content/uploads/2025/04/Restaurant-Guide-4-28-25.pdf",
+     "kind": "agency",
+     "says": "Shwarma Vegas (Meat), 2521 S. Ft. Apache Rd (Ft. Apache & Sahara)",
+     "date": "May 2025"
+    },
+    {
+     "url": "https://www.mapquest.com/us/nevada/shawarma-vegas-346284113",
+     "kind": "secondary",
+     "says": "Search snippet: a 2025 review says Shawarma Vegas relocated to 8665 W Flamingo Rd, Las Vegas, NV 89147",
+     "date": null
+    }
+   ],
+   "notes": "Address conflict: the Vaad page says 8470 W Desert Inn Rd, its own map pin and a 2025 review point to 8665 W Flamingo Rd, the 2025 guide said 2521 S Fort Apache Rd. Call before going; coordinates left empty."
+  },
+  {
+   "name": "Main Kitchen",
+   "address": "10100 Banburry Cross Dr, Las Vegas, NV 89144",
+   "phone": "702-858-4800",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Va'ad HaKashrus of Las Vegas (Chabad of Southern Nevada)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadlv.org/las-vegas-visitors-guide/kosher-las-vegas-dining-supermarkets/",
+     "kind": "agency",
+     "says": "MEAT Main Kitchen, 10100 Banburry Cross Dr, Las Vegas, NV 89144, 702-858-4800, 'Delivery & takeout only'",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "No dining room: delivery and takeout only. Not on the Vaad's map."
+  },
+  {
+   "name": "One Stop Kosher Market (365 Mountain Market)",
+   "address": "3655 S Rainbow Blvd #104-105, Las Vegas, NV 89103",
+   "phone": "702-405-7724",
+   "website": null,
+   "lat": 36.1225448,
+   "lon": -115.2448069,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": "mixed",
+   "kosher_tags": [],
+   "hechsher": "Va'ad HaKashrus of Las Vegas (Chabad of Southern Nevada)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadlv.org/las-vegas-visitors-guide/kosher-las-vegas-dining-supermarkets/",
+     "kind": "agency",
+     "says": "MARKET One Stop Kosher Market, 3655 S Rainbow Blvd #104-105, Las Vegas, NV 89103, 702-405-7724, Central",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.google.com/maps/d/kml?mid=1e7WzcdIo3Mmho23chG62R6utHv9OvEk&forcekml=1",
+     "kind": "agency",
+     "says": "Map entry 'One Stop Kosher Market' under Kosher Supermarkets",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadlv.org/wp-content/uploads/2025/04/Restaurant-Guide-4-28-25.pdf",
+     "kind": "agency",
+     "says": "Mountain Market - www.365Kosher.com, 3655 S. Rainbow Blvd, 702-405-7724",
+     "date": "May 2025"
+    }
+   ],
+   "notes": "Abba's Kitchen 365 (catering) uses the same address and phone."
+  },
+  {
+   "name": "Albertsons (Fort Apache, kosher section)",
+   "address": "2550 S Fort Apache Rd, Las Vegas, NV 89117",
+   "phone": "702-242-1138",
+   "website": null,
+   "lat": 36.1433682,
+   "lon": -115.2959052,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [
+    "kosher_section"
+   ],
+   "hechsher": "Va'ad HaKashrus of Las Vegas (Chabad of Southern Nevada)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadlv.org/las-vegas-visitors-guide/kosher-las-vegas-dining-supermarkets/",
+     "kind": "agency",
+     "says": "MARKET Albertsons, 2550 S Fort Apache Rd, Las Vegas, NV 89117, 702-242-1138, 'Large kosher section', Westside",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.google.com/maps/d/kml?mid=1e7WzcdIo3Mmho23chG62R6utHv9OvEk&forcekml=1",
+     "kind": "agency",
+     "says": "Map entry 'Albertsons' under Kosher Supermarkets ('Supermarkets with Large Kosher selections ... under the Vaad Hakashrus')",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadlv.org/wp-content/uploads/2025/04/Restaurant-Guide-4-28-25.pdf",
+     "kind": "agency",
+     "says": "Supermarkets with large kosher selections: Albertson's - 2550 S. Fort Apache",
+     "date": "May 2025"
+    }
+   ],
+   "notes": "Regular supermarket with a large kosher section; only that section."
+  },
+  {
+   "name": "Smith's Food and Drug (Rampart, Kosher Experience)",
+   "address": "2211 N Rampart Blvd, Las Vegas, NV 89128",
+   "phone": "702-256-5200",
+   "website": null,
+   "lat": 36.2017164,
+   "lon": -115.283508,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [
+    "kosher_section"
+   ],
+   "hechsher": "Va'ad HaKashrus of Las Vegas (Chabad of Southern Nevada)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadlv.org/las-vegas-visitors-guide/kosher-las-vegas-dining-supermarkets/",
+     "kind": "agency",
+     "says": "MARKET Smith's Food and Drug, 2211 N Rampart Blvd, Las Vegas, NV 89128, 702-256-5200, 'Large kosher section', Westside",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.google.com/maps/d/kml?mid=1e7WzcdIo3Mmho23chG62R6utHv9OvEk&forcekml=1",
+     "kind": "agency",
+     "says": "Map entry \"Smith's Kosher Experience\" under Kosher Supermarkets",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://chabadlv.org/wp-content/uploads/2025/04/Restaurant-Guide-4-28-25.pdf",
+     "kind": "agency",
+     "says": "Supermarkets with large kosher selections: Smith's - 2211 N. Rampart blvd.",
+     "date": "May 2025"
+    }
+   ],
+   "notes": "Regular supermarket with a large kosher section ('Kosher Experience'); only that section."
+  }
+ ],
+ "not_kosher_or_closed": [
+  {
+   "name": "Rafi's Place Catering",
+   "address": null,
+   "reason": "caterer, delivery only (Vaad page)",
+   "url": "https://chabadlv.org/las-vegas-visitors-guide/kosher-las-vegas-dining-supermarkets/"
+  },
+  {
+   "name": "Abba's Kitchen 365",
+   "address": "3655 S Rainbow Blvd #104-105, Las Vegas, NV 89103",
+   "reason": "catering; same address as One Stop Kosher Market, which is listed",
+   "url": "https://chabadlv.org/las-vegas-visitors-guide/kosher-las-vegas-dining-supermarkets/"
+  },
+  {
+   "name": "D's Catering",
+   "address": null,
+   "reason": "delivery-only caterer in the May 2025 guide; not on the current page",
+   "url": "https://chabadlv.org/wp-content/uploads/2025/04/Restaurant-Guide-4-28-25.pdf"
+  },
+  {
+   "name": "Prime Nosh Butcher Shop",
+   "address": null,
+   "reason": "delivery by phone/email only (May 2025 guide); not on the current page",
+   "url": "https://chabadlv.org/wp-content/uploads/2025/04/Restaurant-Guide-4-28-25.pdf"
+  },
+  {
+   "name": "Tikva Grill",
+   "address": "2110 S Decatur Blvd #10, Las Vegas, NV",
+   "reason": "May 2025 guide only; same phone and suite now listed as Galilee Mediterranean Grill",
+   "url": "https://chabadlv.org/wp-content/uploads/2025/04/Restaurant-Guide-4-28-25.pdf"
+  }
+ ]
+}

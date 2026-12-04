@@ -1,0 +1,434 @@
+{
+ "city": "Orlando",
+ "country": "USA",
+ "checked": "2026-12-04",
+ "area": [
+  28.2,
+  28.7,
+  -81.8,
+  -81.15
+ ],
+ "hechshers": [
+  {
+   "name": "Rabbinate of Central and North Florida (RCF)",
+   "short_name": "RCF",
+   "website": null
+  },
+  {
+   "name": "Orthodox Vaad of Orlando (OVO)",
+   "short_name": "OVO",
+   "website": "https://orlandovaad.com/"
+  },
+  {
+   "name": "Kosher Orlando community guide (no certifier named)",
+   "short_name": "Kosher Orlando list",
+   "website": "https://www.kosherorlando.org/kosher-food-2/"
+  }
+ ],
+ "places": [
+  {
+   "name": "Kosher Grill",
+   "address": "5615 International Dr, Orlando, FL 32819",
+   "phone": "407-392-2292",
+   "website": "https://www.koshergrillorlando.com/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Rabbinate of Central and North Florida (RCF)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.kosherorlando.org/kosher-food-2/",
+     "kind": "agency",
+     "says": "Kosher Grill, Meat restaurant, Catering Available, RCF Hashgacha, 5615 International Drive Orlando, FL 32819, (407) 392-2292; Sun-Thu 1-10 PM, Fri 1-3 PM",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.koshergrillorlando.com/",
+     "kind": "own_site",
+     "says": "5615 International Dr, Orlando, FL 32819; page links a 'Hashgaha' certificate",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Secondary sources mention glatt, Chassidishe shechita and pas Yisroel, not confirmed by the guide."
+  },
+  {
+   "name": "Kosher Eatery",
+   "address": "13401 Blue Heron Beach Dr #100, Orlando, FL 32821",
+   "phone": "407-354-1296",
+   "website": "http://koshereateryorlando.com/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "takeout",
+    "restaurant"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Rabbinate of Central and North Florida (RCF)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.kosherorlando.org/kosher-food-2/",
+     "kind": "agency",
+     "says": "Kosher Eatery, Dairy Restaurant, 'Dining room closed for renovations. Takeout and delivery available.', RCF Hashgacha, 13401 Blue Heron Beach Drive #100, Orlando, FL 32821, 407-354-1296",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "http://koshereateryorlando.com/",
+     "kind": "own_site",
+     "says": "13401 Blue Heron Beach Drive #100, Orlando, FL 32821; 'Under Kosher Supervision by RCF; Rabbinate of Central and North Florida'",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Dining room closed for renovations; takeout and delivery only for now."
+  },
+  {
+   "name": "Krembo",
+   "address": "8015 Turkey Lake Rd, Orlando, FL 32819",
+   "phone": "407-225-2944",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery",
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel"
+   ],
+   "hechsher": "Rabbinate of Central and North Florida (RCF)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.kosherorlando.org/kosher-food-2/",
+     "kind": "agency",
+     "says": "KREMBO, Bakery & Dairy Café, RCF Hashgacha, Cholov Yisroel, 8015 Turkey Lake Road, Orlando, FL 32819, 407-225-2944",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "A web search summary reported RCF briefly removed and then reinstated its certification in spring 2025; the guide lists it with RCF now."
+  },
+  {
+   "name": "Holy Smokes",
+   "address": "6807 Visitors Cir, Suite C, Orlando, FL 32819",
+   "phone": "689-265-5698",
+   "website": "https://holysmoke.msorders.com/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Rabbinate of Central and North Florida (RCF)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.kosherorlando.org/kosher-food-2/",
+     "kind": "agency",
+     "says": "Holy Smokes, Meat Restaurant, RCF Hashgacha, 6807 Visitors Cir. Suite C, Orlando, FL 32819, 689-265-5698",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://holysmoke.msorders.com/",
+     "kind": "own_site",
+     "says": "Holy Smokes, Kosher BBQ & Grill in Orlando; 6807 Visitors Cir C, Orlando",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Next door to Orlando Kosher Market (Suite D)."
+  },
+  {
+   "name": "Krispy Kreme (W Irlo Bronson 7930)",
+   "address": "7930 W Irlo Bronson Memorial Hwy, Kissimmee, FL 34746",
+   "phone": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Orthodox Vaad of Orlando (OVO)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.kosherorlando.org/kosher-food-2/",
+     "kind": "agency",
+     "says": "'There are three Kosher Krispy Kremes', OVO Hechsher, dairy products are cholov stam, drive-through open 24 hours; Kissimmee: 7930 W. Irlo Bronson Memorial Hwy, Kissimmee, FL 34746",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Cholov stam. The guide gives one phone for all three stores (407-730-7922), so no phone is set here."
+  },
+  {
+   "name": "Krispy Kreme (W Irlo Bronson 5310)",
+   "address": "5310 W Irlo Bronson Memorial Hwy, Kissimmee, FL 34746",
+   "phone": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Orthodox Vaad of Orlando (OVO)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.kosherorlando.org/kosher-food-2/",
+     "kind": "agency",
+     "says": "'There are three Kosher Krispy Kremes', OVO Hechsher, dairy products cholov stam; Kissimmee: 5310 W Irlo Bronson Memorial Hwy, Kissimmee, FL 34746",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Cholov stam. Other Krispy Kreme branches are not covered."
+  },
+  {
+   "name": "Krispy Kreme Millenia",
+   "address": "4080 Millenia Blvd, Orlando, FL 32819",
+   "phone": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Orthodox Vaad of Orlando (OVO)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.kosherorlando.org/kosher-food-2/",
+     "kind": "agency",
+     "says": "'There are three Kosher Krispy Kremes', OVO Hechsher, dairy products cholov stam; Orlando - Millenia: 4080 Millenia Blvd, Orlando, FL 32819",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Cholov stam. Other Krispy Kreme branches are not covered."
+  },
+  {
+   "name": "Orlando Kosher Market",
+   "address": "6807 Visitors Cir, Suite D, Orlando, FL 32819",
+   "phone": "407-270-1233",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": "mixed",
+   "kosher_tags": [],
+   "hechsher": "Kosher Orlando community guide (no certifier named)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.kosherorlando.org/kosher-food-2/",
+     "kind": "agency",
+     "says": "'Orlando now has a full fledged Kosher supermarket in Orlando Kosher Market', 6807 Visitors Cir, Ste D, Orlando, FL 32819, 407-270-1233; 10 AM-8 PM (Fri 9 AM-4 PM)",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "The guide names no certifier for the store itself (packaged products carry their own hechsherim)."
+  },
+  {
+   "name": "Kosher Kaddy Express Market",
+   "address": "331 Lady Alice Dr, Kissimmee, FL 34747",
+   "phone": "813-643-9796",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery",
+    "takeout"
+   ],
+   "meat_dairy": "mixed",
+   "kosher_tags": [],
+   "hechsher": "Kosher Orlando community guide (no certifier named)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://www.kosherorlando.org/kosher-food-2/",
+     "kind": "agency",
+     "says": "Kosher grocery (Tampa store's express location in Eden Gardens Resort): groceries, baked goods, dairy, meat, ice cream, prepared Shabbos food on Fridays; 331 Lady Alice Dr, Kissimmee, FL 34747; 9:30 AM-7 PM (Fri till 2 PM)",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Inside the Eden Gardens Resort community. The guide names no certifier for its prepared Shabbos food."
+  },
+  {
+   "name": "Winn-Dixie (Apopka Vineland, kosher section)",
+   "address": "11957 S Apopka Vineland Rd, Orlando, FL 32836",
+   "phone": "407-465-8600",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [
+    "kosher_section"
+   ],
+   "hechsher": "Kosher Orlando community guide (no certifier named)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.kosherorlando.org/kosher-food-2/",
+     "kind": "agency",
+     "says": "Regular grocery store with kosher products in the back right corner: about three small aisles, cholov Yisroel dairy, frozen pizza, meat/chicken; no takeout; 11957 South Apopka Vineland Rd Orlando, FL 32836, 407-465-8600",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Packaged kosher section only; no kosher counter or takeout."
+  }
+ ],
+ "not_kosher_or_closed": [
+  {
+   "name": "Eat'n Gardens (food truck)",
+   "address": "Eden Gardens Resort, 111 Fuji Way, Kissimmee, FL 34747",
+   "reason": "food truck inside a resort community; 'hours and dates may vary'",
+   "url": "https://www.kosherorlando.org/kosher-food-2/"
+  },
+  {
+   "name": "Paradise Bites (food truck)",
+   "address": "Eden Gardens Resort, 111 Fuji Way, Kissimmee, FL 34747",
+   "reason": "food truck inside a resort community; 'hours and dates may vary'",
+   "url": "https://www.kosherorlando.org/kosher-food-2/"
+  },
+  {
+   "name": "The Glass Jar (ice cream truck)",
+   "address": null,
+   "reason": "mobile ice cream truck, times and locations vary",
+   "url": "https://www.kosherorlando.org/kosher-food-2/"
+  },
+  {
+   "name": "Crafted Gourmet",
+   "address": null,
+   "reason": "caterer (OVO), no shop",
+   "url": "https://www.kosherorlando.org/kosher-food-2/"
+  },
+  {
+   "name": "Catering by Motti",
+   "address": null,
+   "reason": "caterer (RCF), no shop",
+   "url": "https://www.kosherorlando.org/kosher-food-2/"
+  },
+  {
+   "name": "Chef Aryeh",
+   "address": null,
+   "reason": "caterer (RCF/ORB), no shop",
+   "url": "https://www.kosherorlando.org/kosher-food-2/"
+  },
+  {
+   "name": "Kosher in Style",
+   "address": null,
+   "reason": "Pesach-only caterer",
+   "url": "https://www.kosherorlando.org/kosher-food-2/"
+  },
+  {
+   "name": "Richter Caterers",
+   "address": null,
+   "reason": "caterer (Tarnopol Kashrus), no shop",
+   "url": "https://www.kosherorlando.org/kosher-food-2/"
+  },
+  {
+   "name": "Batya's Kitchen",
+   "address": null,
+   "reason": "caterer (Tarnopol Kashrus), no shop",
+   "url": "https://www.kosherorlando.org/kosher-food-2/"
+  },
+  {
+   "name": "Private chefs (3 listed)",
+   "address": null,
+   "reason": "private chefs, not places",
+   "url": "https://www.kosherorlando.org/kosher-food-2/"
+  },
+  {
+   "name": "Shayna's Challahs",
+   "address": null,
+   "reason": "OVO, pas Yisroel and cholov Yisroel baked goods, but no shop address published (order by phone)",
+   "url": "https://www.kosherorlando.org/kosher-food-2/"
+  },
+  {
+   "name": "Shayna's Kugels & Dips",
+   "address": null,
+   "reason": "homemade food, no shop",
+   "url": "https://www.kosherorlando.org/kosher-food-2/"
+  },
+  {
+   "name": "Smoke It Up",
+   "address": null,
+   "reason": "meat boards delivered, no shop",
+   "url": "https://www.kosherorlando.org/kosher-food-2/"
+  },
+  {
+   "name": "Orlando Kosher Shopper",
+   "address": null,
+   "reason": "concierge / personal shopper service",
+   "url": "https://www.kosherorlando.org/kosher-food-2/"
+  },
+  {
+   "name": "Costco Business Center",
+   "address": "2101 Waterbridge Blvd, Orlando, FL 32837",
+   "reason": "membership warehouse with some packaged kosher products; no kosher section",
+   "url": "https://www.kosherorlando.org/kosher-food-2/"
+  },
+  {
+   "name": "Walmart Neighborhood Market (Windermere)",
+   "address": "8801 Conroy Windermere Rd, Orlando, FL 32835",
+   "reason": "regular store with some packaged kosher products",
+   "url": "https://www.kosherorlando.org/kosher-food-2/"
+  },
+  {
+   "name": "Trader Joe's",
+   "address": "8323 Sand Lake Rd, Orlando, FL 32819",
+   "reason": "regular store; kosher meat is mixed in with non-kosher",
+   "url": "https://www.kosherorlando.org/kosher-food-2/"
+  },
+  {
+   "name": "Publix",
+   "address": "7640 West Sand Lake Road, Orlando, FL 32819",
+   "reason": "regular store with a packaged kosher aisle only",
+   "url": "https://www.kosherorlando.org/kosher-food-2/"
+  },
+  {
+   "name": "Wild Fork",
+   "address": "7585 W Sand Lake Rd, Orlando, FL 32819",
+   "reason": "frozen-food store carrying some packaged kosher items",
+   "url": "https://www.kosherorlando.org/kosher-food-2/"
+  },
+  {
+   "name": "KC Market / South Florida Kosher Meats / The Grove Kosher Market",
+   "address": null,
+   "reason": "delivery from South Florida only",
+   "url": "https://www.kosherorlando.org/kosher-food-2/"
+  },
+  {
+   "name": "Disney, SeaWorld and Universal kosher meals",
+   "address": null,
+   "reason": "sealed or frozen meals on request or by advance order inside paid parks; the guide says this section is not updated regularly",
+   "url": "https://www.kosherorlando.org/kosher-food-2/"
+  }
+ ]
+}

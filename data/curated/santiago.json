@@ -1,0 +1,310 @@
+{
+ "city": "Santiago",
+ "country": "Chile",
+ "checked": "2026-12-04",
+ "area": [
+  -33.65,
+  -33.25,
+  -70.85,
+  -70.4
+ ],
+ "hechshers": [
+  {
+   "name": "Chile Kosher (Vaad Harabanim Aish Chile)",
+   "short_name": "Chile Kosher",
+   "website": "https://chilekosher.cl/restaurantes-y-locales-2/"
+  },
+  {
+   "name": "Rab Menashe Perman (private supervision, as named by Chile Kosher)",
+   "short_name": "Rab Perman",
+   "website": null
+  }
+ ],
+ "places": [
+  {
+   "name": "The Kosher GrillHouse",
+   "address": "Camino Los Refugios del Arrayán 15740, Lo Barnechea, Santiago",
+   "phone": "+56 9 3921 1475",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Chile Kosher (Vaad Harabanim Aish Chile)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chilekosher.cl/restaurantes-y-locales-2/",
+     "kind": "agency",
+     "says": "Supervisado por Chile Kosher (Restaurant de carne); Dirección: Cam. los Refugios del Arrayan 15.740",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.gokosher.com/en/f95260",
+     "kind": "secondary",
+     "says": "Search snippet: supervised by Chile Kosher (Vaad Harabanim Aish Chile), Bet Yosef meat standards, on-site supervision; Cam. los Refugios del Arrayan 15740, Lo Barnechea (page itself refused our request, 403)",
+     "date": null
+    }
+   ],
+   "notes": "Shares the address with Oki Sushi and ITApizza."
+  },
+  {
+   "name": "Oki Sushi",
+   "address": "Camino Los Refugios del Arrayán 15740, Lo Barnechea, Santiago",
+   "phone": "+56 9 7762 5484",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Chile Kosher (Vaad Harabanim Aish Chile)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chilekosher.cl/restaurantes-y-locales-2/",
+     "kind": "agency",
+     "says": "Supervisado por Chile Kosher (Restaurant lácteo); Dirección: Cam. los Refugios del Arrayan 15.740",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE66206-oki_sushi-Reviews-chile_south_america.html",
+     "kind": "secondary",
+     "says": "Search snippet: Oki Sushi, Cam. los Refugios del Arrayan 15740, Lo Barnechea",
+     "date": null
+    }
+   ],
+   "notes": "Same address as The Kosher GrillHouse and ITApizza."
+  },
+  {
+   "name": "ITApizza",
+   "address": "Camino Los Refugios del Arrayán 15740, Lo Barnechea, Santiago",
+   "phone": "+56 9 9087 1557",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "pizza"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Chile Kosher (Vaad Harabanim Aish Chile)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chilekosher.cl/restaurantes-y-locales-2/",
+     "kind": "agency",
+     "says": "Supervisado por Chile Kosher (Restaurant lácteo); Dirección: Cam. los Refugios del Arrayan 15.740",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE66952-ita_pizza-Reviews-santiago_chile.html",
+     "kind": "secondary",
+     "says": "Search snippet: dairy, supervised by Chile Kosher Vaad Harabanim Aish Chile, Cam. los Refugios del Arrayan, Lo Barnechea",
+     "date": null
+    }
+   ],
+   "notes": "Same address as The Kosher GrillHouse and Oki Sushi."
+  },
+  {
+   "name": "Kosh",
+   "address": "Av. Las Condes 14141, locales 6 y 7, Las Condes, Santiago",
+   "phone": "+56 9 3271 7942",
+   "website": null,
+   "lat": -33.368767,
+   "lon": -70.5017735,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Chile Kosher (Vaad Harabanim Aish Chile)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chilekosher.cl/restaurantes-y-locales-2/",
+     "kind": "agency",
+     "says": "Supervisado por Chile Kosher (Restaurant lácteo); Dirección: Av. Las Condes 14.141 local 6 y 7",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE54479-kosh_restaurant-Reviews-santiago_chile.html",
+     "kind": "secondary",
+     "says": "Search snippet: dairy, supervised by Chile Kosher Vaad Harabanim Aish Chile, Las Condes",
+     "date": null
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "kind": "address",
+     "says": "pin from OpenStreetMap for this street address",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "name": "Kosher Market",
+   "address": "Las Brumas 20, 7710118 Lo Barnechea, Santiago",
+   "phone": "+56 2 2215 7895",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "butcher",
+    "deli",
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Chile Kosher (Vaad Harabanim Aish Chile)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chilekosher.cl/restaurantes-y-locales-2/",
+     "kind": "agency",
+     "says": "Supervisado por Chile Kosher (Carne - embutidos - Venta de comida para llevar); Teléfono (+2) 2215 7895; Las Brumas 20, 7710118 Lo Barnechea",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.gokosher.com/en/f95258",
+     "kind": "secondary",
+     "says": "Search snippet: kosher grocery 'Kosher Market' in Lo Barnechea (page refused our request, 403)",
+     "date": null
+    }
+   ],
+   "notes": "Meat, cold cuts and takeout food."
+  },
+  {
+   "name": "Kocoa",
+   "address": "La Niebla 4/7, local 14, Lo Barnechea, Santiago",
+   "phone": "+56 9 9234 6362",
+   "website": null,
+   "lat": -33.3680225,
+   "lon": -70.5026366,
+   "food_types": [
+    "takeout",
+    "caterer"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Chile Kosher (Vaad Harabanim Aish Chile)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chilekosher.cl/restaurantes-y-locales-2/",
+     "kind": "agency",
+     "says": "Supervisado por Chile Kosher (Venta de comida para llevar - Catering); Dirección: La Niebla 4/7 - Local 14 Lo Barnechea",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE66953-kocoa_cafe_-Reviews-santiago_chile.html",
+     "kind": "secondary",
+     "says": "Search result title: 'Kocoa Cafe', Santiago",
+     "date": null
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "kind": "address",
+     "says": "pin from OpenStreetMap for this street address (street only, no house number found)",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Takeout shop with catering; meat/dairy status not stated."
+  },
+  {
+   "name": "Las Tías Gourmet",
+   "address": "Av. Las Condes 14141, local 14, 7591431 Las Condes, Santiago",
+   "phone": "+56 9 9239 1939",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "takeout",
+    "caterer"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Chile Kosher (Vaad Harabanim Aish Chile)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chilekosher.cl/restaurantes-y-locales-2/",
+     "kind": "agency",
+     "says": "Supervisado por Chile Kosher (Venta de comida para llevar - Catering); Av. Las Condes 14141, Local 14, 7591431 Las Condes",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.gokosher.com/en/f95257",
+     "kind": "secondary",
+     "says": "Search result: 'Las tias gourmet - Fresh and frozen Take away' (page refused our request, 403)",
+     "date": null
+    }
+   ],
+   "notes": "Fresh and frozen takeout; same building as Kosh. Meat/dairy status not stated."
+  },
+  {
+   "name": "Detroit",
+   "address": "Av. La Dehesa 1844, local 108, Lo Barnechea, Santiago",
+   "phone": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "butcher"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Rab Menashe Perman (private supervision, as named by Chile Kosher)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chilekosher.cl/restaurantes-y-locales-2/",
+     "kind": "agency",
+     "says": "Listed on Chile Kosher's page as 'Supervisado por Rab Menashe Perman (Restaurant de carne - venta de carne - pollo - embutidos entre otros)'; Av la dehesa 1844 local 108, lo barnechea",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Not under Chile Kosher itself: Chile Kosher's page names a private rabbinic supervisor. No phone published. Address not confirmed elsewhere."
+  }
+ ],
+ "not_kosher_or_closed": [
+  {
+   "name": "Leib Portman's Kosher Food",
+   "address": "La Luna 14000, Lo Barnechea",
+   "reason": "takeout/catering on Chile Kosher's list, but could not confirm La Luna 14000 is a shop and not a home kitchen (a directory says groceries and catering, no deliveries)",
+   "url": "https://chilekosher.cl/restaurantes-y-locales-2/"
+  },
+  {
+   "name": "Basar",
+   "address": null,
+   "reason": "meat sales by email/phone only, no address (delivery)",
+   "url": "https://chilekosher.cl/restaurantes-y-locales-2/"
+  },
+  {
+   "name": "Mastica",
+   "address": "Av. Las Condes 14891, Las Condes",
+   "reason": "not on Chile Kosher's list; only a directory (gokosher, which refused our request) says it is a supervised dairy cafe - unverified",
+   "url": "https://www.gokosher.com/en/f96852"
+  },
+  {
+   "name": "El Fogón (Hotel Mercure Santiago Centro)",
+   "address": null,
+   "reason": "only one directory listing, which contradicts itself on location (downtown hotel vs San Bernardo); unverified",
+   "url": "https://www.gokosher.com/en/f95283"
+  }
+ ]
+}
