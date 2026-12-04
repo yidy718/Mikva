@@ -82,6 +82,15 @@ export function MapView({
     }).catch(() => {})
   }, [])
   const [selectedMikvah, setSelectedMikvah] = useState<Mikvah | null>(null)
+  // sm and up (640px): zoom buttons top-right; phones get the space back (old iPhones were crowded)
+  const [wide, setWide] = useState(true)
+  useEffect(() => {
+    const mq = window.matchMedia('(min-width: 640px)')
+    const on = () => setWide(mq.matches)
+    on()
+    mq.addEventListener?.('change', on)
+    return () => mq.removeEventListener?.('change', on)
+  }, [])
   const [searchQuery, setSearchQuery] = useState('')
   const [showDetailsModal, setShowDetailsModal] = useState(false)
   const [viewMode, setViewMode] = useState<'map' | 'list'>('map')
@@ -377,7 +386,7 @@ export function MapView({
 
       {/* Kind legend / quick filter (map mode) */}
       {viewMode === 'map' && (
-        <div className="absolute bottom-8 left-2 right-2 sm:left-4 sm:right-auto z-10 flex gap-1.5 overflow-x-auto pb-1" aria-label={t('map.legend')}>
+        <div className="absolute bottom-12 sm:bottom-8 left-2 right-2 sm:left-4 sm:right-auto z-10 flex gap-1.5 overflow-x-auto pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" aria-label={t('map.legend')}>
           <button
             type="button"
             onClick={() => {
@@ -475,8 +484,10 @@ export function MapView({
           mapboxAccessToken={mapboxToken}
           style={{ width: '100%', height: '100%' }}
         >
-          <NavigationControl position="top-right" />
-          <GeolocateControl position="top-right" />
+          {/* phones: no zoom / compass buttons (pinch and two-finger rotate do it) so the tabs and search get the
+              full width; "find me" sits above the bottom row instead */}
+          {wide && <NavigationControl position="top-right" />}
+          <GeolocateControl key={wide ? 'wide' : 'narrow'} position={wide ? 'top-right' : 'bottom-right'} />
 
           <MapMarkers
             category={category}

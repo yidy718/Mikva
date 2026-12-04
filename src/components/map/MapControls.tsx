@@ -57,7 +57,7 @@ export function MapControls({
   const OtherIcon = otherMode === 'map' ? MapIcon : List
 
   return (
-    <div className="absolute top-3 left-3 right-14 sm:top-4 sm:left-4 sm:right-auto z-30 flex flex-col sm:flex-row sm:items-start gap-2 animate-slide-down">
+    <div className="absolute top-3 left-3 right-3 sm:top-4 sm:left-4 sm:right-auto z-30 flex flex-col sm:flex-row sm:items-start gap-2 animate-slide-down">
       {/* sm+: map / list toggle */}
       <div className="hidden sm:block shrink-0">
         <div className="bg-card/95 backdrop-blur-xl border border-border/60 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 p-1">

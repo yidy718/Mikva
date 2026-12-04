@@ -449,6 +449,11 @@
     height: 44px;
   }
 
+  /* phones: "find me" bottom-right, above the bottom filter row (MapView) */
+  .mapboxgl-ctrl-bottom-right .mapboxgl-ctrl-group {
+    margin-bottom: 6.5rem;
+  }
+
   .mapboxgl-ctrl-icon {
     transform: scale(1.3);
   }
