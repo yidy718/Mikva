@@ -242,6 +242,10 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   pins are often the city centre). Pins: its own, or the Census geocoder for US entries with none / a stacked
   city-centre pin (Lakewood, Jackson). New ones are type 'unknown' (shown under Women). data/mikvah-org/ has the plan
   and before-values. Re-run with --fetch for new entries.
+- `import-chabad.py [--fetch|--refetch] [--dry-run]`: Chabad.org centers (API cache ~/.cache/mikva-chabad). Shul-like
+  types + type Mikveh; skips approximate pins / no street. A center within 30 m of one of our shuls that it can't match
+  by name is NOT added (action near_existing in the plan: same building, other name - fix by hand). Re-running refreshes
+  place_sources for already-imported ones. 2026-12-04: 1,955 shuls + 36 mikvahs added, 334 matched.
 - `import-mikvah-usa.py [--fetch] [--dry-run]`: Mikvah USA's built/renovated mikvaos (wp-sitemap-posts-mikvaos-1.xml,
   ~190 pages: name, Affiliated Congregation, Grand Opening year, address, phone, completed/ongoing). Matched by phone,
   Census pin (150 m) or town (only mikvah there / name agrees); fills phone / street address only where missing and

@@ -14,14 +14,14 @@ How each importer works is in claude.md ("Data imports"). Agency directory (who 
 | Israel Religious Services Ministry, data.gov.il dataset `mikve` | in use | scripts/import-gov-il-mikvaot.py | ~640 mikvaot, women/men yes/no, hours; CSV download (datastore API returns 0 rows) |
 | mikvah.org directory (Mivtza Taharas Hamishpacha) | in use (2026-12-03: 1,042 added, 23 matched) | scripts/import-mikvah-org.py | ~1,190 worldwide, sitemap-mikvahs.xml; JSON-LD with lat/long, phone; construction type, supervising rabbi; no hours |
 | Mikvah USA (mikvahusa.org) built/renovated projects | in use (2026-12-04: 122 matched, 6 added) | scripts/import-mikvah-usa.py | ~190 pages (158 completed, 31 ongoing); congregation, year opened, address, phone; photos are theirs (ask first); booking button dead, its search links to mikvah.org |
-| Chabad.org centers of type "Mikveh" | importing (2026-12-03) | scripts/import-chabad.py | 86 |
+| Chabad.org centers of type "Mikveh" | in use (2026-12-04: 36 added, 47 matched) | scripts/import-chabad.py | 86 |
 
 ## Shuls
 
 | Source | Status | Where | Notes |
 |---|---|---|---|
 | OpenStreetMap | in use | scripts/import-osm-places.py | |
-| Chabad.org center directory | importing (2026-12-03) | scripts/import-chabad.py | `/api/v2/chabadorg/centers/` (robots.txt allows exactly this path); ~4,250 centers, full record per id: address, phone, site, Hebrew name, services (Synagogue, Mikveh (for men), Shabbat/Holiday Hospitality, Kosher Meal Plan...). Public chabad.org pages are behind Cloudflare. |
+| Chabad.org center directory | in use (2026-12-04: 1,955 shuls added, 287 matched, 47 left as same building as one of ours) | scripts/import-chabad.py | `/api/v2/chabadorg/centers/` (robots.txt allows exactly this path); ~4,250 centers, full record per id: address, phone, site, Hebrew name, services (Synagogue, Mikveh (for men), Shabbat/Holiday Hospitality, Kosher Meal Plan...). Public chabad.org pages are behind Cloudflare. |
 
 ## Kosher food: agency lists in use
 

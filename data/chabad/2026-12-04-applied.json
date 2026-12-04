@@ -1,0 +1,6 @@
+{
+ "matched_updated": [],
+ "added": 0,
+ "sources": 2325,
+ "note": "Applied in three runs on 2026-12-04. Run 1 added 1,600 shuls and made the matched-place updates, then stopped on a PostgREST 400 (rows of one POST had different keys) before writing this file, so its before-values are not here. Those updates only filled fields that were empty (nusach, phone, website, name_he, mens_mikvah, accessibility_info) and replaced generated OSM names ('Shul, <area>', 'Synagogue') with the Chabad.org name. Run 2 added the other 391; run 3 wrote the missing place_sources rows. Totals: 1,991 added (1,955 shuls, 36 mikvahs), 334 matched."
+}
