@@ -39,8 +39,8 @@ Amsterdam, Switzerland, Dallas, rest of Mexico. All via scripts/import-certifier
 | Baltimore (+NJ, NY) | Star-K | in use (2026-12-04: 60 added, 1 matched, Crown Market West Hartford merged; a market's departments joined into one place; caterers, gift baskets, senior homes left out) | star-k.org/retail-establishments, one HTML page | 95 (MD 50) | address, phone, site, type; M/D and CY/PY as text |
 | NYC / LA | OK | next | wp-json/wp/v2/cpt_restaurant + admin-ajax `load-all-restaurants` | 88 | M/D via taxonomy; lat/long maybe via `filter_posts_by_bounds` (untested); robots Crawl-delay 10 |
 | Sydney | Kashrut Authority (KA) | next | ka.org.au/establishments, Drupal view, one page | 60 | lat/lng, M/D/P, CY/PY |
-| Crown Heights | CHK | next | chkosher.org/wp-json/wp/v2/rtcl_listing?per_page=100 + detail pages | 53 | lat/lng on detail pages, Meat/Dairy category, PY tag |
-| Philadelphia | Keystone K | next | keystone-k.org/establishments (or wp-json avada_portfolio) | ~53 | address, phone, Glatt/CY/PY text |
+| Crown Heights | CHK | blocked (2026-12-04: answers 403 to our importer's own User-Agent; not disguising it - ask them, or add by hand) | chkosher.org/wp-json/wp/v2/rtcl_listing?per_page=100 + detail pages | 53 | lat/lng on detail pages, Meat/Dairy category, PY tag |
+| Philadelphia | Keystone K | blocked (2026-12-04: 403 to our importer's User-Agent) | keystone-k.org/establishments (or wp-json avada_portfolio) | ~53 | address, phone, Glatt/CY/PY text |
 | Houston | Houston Kashruth Association | next | kosherhouston.org/kosher-in-houston, one page | 28 | address, phone, hours |
 | Detroit | K-COR (Council of Orthodox Rabbis) | next | cordetroit.com/k-cor/retail/all, one page | 27 | CY/PY notes |
 | St. Louis | Vaad Hoeir (OV) | next | ovkosher.org/food, one page | ~25 | duplicates across categories |
@@ -60,7 +60,7 @@ Amsterdam, Switzerland, Dallas, rest of Mexico. All via scripts/import-certifier
 |---|---|---|---|---|---|
 | Jersey Shore | JSOR | in use (2026-12-04: 63 added, 13 matched; wholesale, camps, caterers and home kitchens left out) | public Google Sheet the site reads: docs.google.com/spreadsheets/d/14fTcMJO6tTH-ajXl6R6qHYijht-Jn-_tBv0N-WaXUvI/gviz/tq?tqx=out:csv&headers=1 | 117 | lat/lng, M/D, CY/PY, Bet Yosef, Yashan, certificate, seasonal flag; 2026 certificates |
 | Five Towns / Far Rockaway | Vaad Hakashrus of the Five Towns | in use (2026-12-04: 83 added, none on the map there before; caterers without a shop, yeshiva kitchens, nursing homes left out) | vaadhakashrus.org/wp-json/wp/v2/listings?per_page=100 (2 pages) + /listing/<slug>/ pages | 104 | API: name, category, M/D; page: address, CY/PY, Yoshon, certificate PDF; updated 2026-11 |
-| DC / Silver Spring | Capitol K (vaadgw.org) | next | vaadgw.org/directory, one page, data-category per entry | 46 | addr, phone, hours, M/D, CY/PY/Yoshon |
+| DC / Silver Spring | Capitol K (vaadgw.org) | in use (2026-12-04: 24 added, 2 matched; caterers, hotels, online-only left out; no e-mails kept) | vaadgw.org/directory, one page, data-category per entry | 46 | addr, phone, hours, M/D, CY/PY/Yoshon |
 | CT (Stamford, Fairfield Co., New Haven) + New Rochelle, Port Chester | VKFC | next | ctvaad.org/establishments.html, one page by town | ~30 | some entries stale |
 | Cincinnati | Cincinnati Kosher | next | cincinnatikosher.org/kosher-directory/ (parse HTML) | 21 | M/D, CY/PY, valid-until date, certificate PDF; "checked Oct 6, 2026" |
 | Minneapolis | Minnesota Kosher | next (gently) | mplscommunity.org/minnesotakosher (Wix) | 22 | addr, certificate; no M/D; Wix bot check sometimes |

@@ -724,6 +724,147 @@ def fetch_bdp(cache):
 CURATED_DIR = Path(__file__).resolve().parent.parent / "data" / "curated"
 
 
+# ---------- CHK (Crown Heights Kashrus, chkosher.org) ----------
+CHK_SITE = "https://chkosher.org"
+CHK_KINDS = {"dairy-restaurant": "restaurant", "restaurant": "restaurant", "parve-restaurant": "restaurant",
+             "sushi": "restaurant", "pizza": "pizza", "bakery": "bakery", "ice-cream": "cafe", "take-out": "takeout",
+             "meat-and-poultry": "butcher", "poultry": "butcher", "fish": "grocery", "catering": "caterer"}
+
+
+def fetch_chk(cache):
+    """WP REST rtcl_listing (name, category, tags) + each listing page (address, phone, lat/lng)."""
+    items = json.loads(http(f"{CHK_SITE}/wp-json/wp/v2/rtcl_listing?per_page=100"))
+    out = []
+    for x in items:
+        f = cache / "pages" / f"{x['slug']}.html"
+        if REFETCH or not f.exists():
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_bytes(http(x["link"]))
+            time.sleep(0.7)
+        raw = f.read_text(errors="replace")
+        lines = text_of(re.sub(r"(?s)<(nav|header|footer)[^>]*>.*?</\1>", "", raw))
+        def field(label):
+            for j, l in enumerate(lines):
+                if l == label and j + 1 < len(lines):
+                    return lines[j + 1]
+            return ""
+        cl = x["class_list"]
+        cats = [c.removeprefix("rtcl_category-") for c in cl if c.startswith("rtcl_category-")]
+        tags = [c.removeprefix("rtcl_tag-") for c in cl if c.startswith("rtcl_tag-")]
+        kinds = list(dict.fromkeys(CHK_KINDS[c] for c in cats if c in CHK_KINDS))
+        lat = re.search(r'data-latitude="(-?[\d.]+)"', raw)
+        lon = re.search(r'data-longitude="(-?[\d.]+)"', raw)
+        street, zipc, loc = field("Address"), field("Zip/Post Code"), field("Location")
+        town = loc.split(",")[-1].strip() if loc else ""
+        state = loc.split(",")[0].strip() if loc else ""
+        address = ", ".join(p for p in (street, town, f"{state} {zipc}".strip()) if p and p not in ("Phone", "Website"))
+        phone = field("Phone") if re.search(r"\d{3}", field("Phone")) else ""
+        site = field("Website") if field("Website").startswith("http") else None
+        ktype = ("Dairy" if "dairy-restaurant" in cats else "Pareve" if "parve-restaurant" in cats else
+                 "Meat" if "meat-and-poultry" in cats or "chassidishe-shechita" in tags else "")
+        why = ("factory / wholesale" if not kinds else
+               "unclear evidence: no street address" if not re.search(r"\d", street) else
+               "unclear evidence: caterer" if kinds == ["caterer"] else "")
+        out.append({
+            "agency_id": x["slug"], "url": x["link"], "name": html.unescape(x["title"]["rendered"]).strip(),
+            "address": address, "phone": phone, "website": site,
+            "lat": float(lat.group(1)) if lat and float(lat.group(1)) else None,
+            "lon": float(lon.group(1)) if lon and float(lon.group(1)) else None,
+            "business_type": (why + ": " if why else "") + ", ".join(cats), "kashrus_type": ktype,
+            "food_types": kinds or ["restaurant"], "certificate": None, "kosher_section": False,
+            "kosher_tags": [t for t, tag in (("cholov_yisroel", "cholov-yisroel"), ("pas_yisroel", "pas-yisroel"))
+                            if tag in tags],
+            "details": {"tags": tags},
+        })
+    print(f"  chk: {len(out)} listed places", flush=True)
+    return out
+
+
+# ---------- Capitol K (Vaad HaRabanim of Greater Washington, vaadgw.org/directory, one page) ----------
+GW_URL = "https://vaadgw.org/directory"
+GW_KINDS = {"Restaurants": "restaurant", "Bakeries": "bakery", "Caterers": "caterer", "Supermarkets": "grocery"}
+STATE_ZIP = re.compile(r"\b([A-Z]{2}|Maryland|Virginia|Delaware|New Jersey)\.?,?\s+\d{5}\b")
+
+
+def fetch_gw(cache):
+    f = cache / "directory.html"
+    if REFETCH or not f.exists():
+        f.write_bytes(http(GW_URL))
+    t = f.read_text(errors="replace")
+    out = []
+    for b in re.findall(r'<details class="directory-item"(.*?)</details>', t, re.S):
+        name = html.unescape(re.search(r"<h2>(.*?)</h2>", b, re.S).group(1)).strip()
+        cat = html.unescape(re.search(r'data-category="([^"]+)"', b).group(1))
+        para = re.search(r'<div class="paragraph">(.*?)</div>', b, re.S)
+        lines = [html.unescape(re.sub(r"<[^>]+>", "", l)).replace("\u200b", "").replace("\xa0", " ").strip()
+                 for l in re.split(r"<br\s*/?>|\n", para.group(1) if para else "")]
+        lines = [l for l in lines if l]
+        street = city = phone = site = ""
+        desc, hours = [], []
+        for i, l in enumerate(lines):
+            low = l.lower()
+            if low.startswith(("email", "fax")) or "@" in l:
+                continue                                   # no e-mail addresses (often personal)
+            if not street and re.match(r"^\d+[A-Za-z]?\b", l) and not re.match(r"^\(?\d{3}\)?[\s.-]\d{3}", l):
+                street = l
+                if STATE_ZIP.search(l):
+                    city = "-"
+                continue
+            if street and not city and STATE_ZIP.search(l):
+                city = l
+                continue
+            m = re.search(r"\(?\d{3}\)?[\s.-]*\d{3}[\s.-]\d{4}", l)
+            if m and not phone and not low.startswith("hours"):
+                phone = m.group(0)
+                continue
+            w = re.search(r"(https?://\S+|www\.\S+)", l)
+            if w and not site:
+                site = w.group(1) if w.group(1).startswith("http") else "https://" + w.group(1)
+                continue
+            if low.startswith("hours") or hours:
+                hours.append(l)
+                continue
+            if i == 0 and " - " in l:
+                desc.append(l.split(" - ", 1)[1])
+            elif i > 0 and not street:
+                desc.append(l)
+        address = street if city == "-" else ", ".join(p for p in (street, city) if p)
+        kind = GW_KINDS.get(cat)
+        kinds = [kind] if kind else []
+        if kind == "restaurant":
+            kinds = [k for k in food_types("", name) if k != "restaurant"] + ["restaurant"]
+        text = " ".join(desc)
+        why = ("camp / school / institution" if cat.startswith("Hotels") else
+               "unclear evidence: no street address (online or delivery)" if not street else
+               "unclear evidence: caterer" if kinds == ["caterer"] else "")
+        ktype = ", ".join(w for w in ("Meat", "Dairy", "Pareve") if re.search(rf"\b{w}\b", text, re.I))
+        if "non-cholov" in text.lower():
+            text = text.lower().replace("non-cholov yisroel", "")
+        out.append({
+            "agency_id": re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-"), "url": GW_URL, "name": name,
+            "address": address, "phone": phone, "website": site or None, "lat": None, "lon": None,
+            "business_type": (why + ": " if why else "") + cat, "kashrus_type": ktype,
+            "food_types": kinds or ["restaurant"], "certificate": None, "kosher_section": False,
+            "kosher_tags": [t for t, rx in (("cholov_yisroel", r"cholov yisroel"), ("pas_yisroel", r"pas yisroel"),
+                                             ("yoshon", r"yoshon")) if re.search(rx, text, re.I)],
+            "details": {"notes": "; ".join(desc) or None, "hours": " ".join(hours) or None},
+        })
+    # one shop listed under two headings (Goldberg's: Restaurants and Bakeries): one place, kinds joined
+    seen = {}
+    for x in out:
+        k = (x["name"], x["address"])
+        if k in seen:
+            m = seen[k]
+            m["food_types"] = list(dict.fromkeys(x["food_types"] + m["food_types"]))
+            m["kosher_tags"] = list(dict.fromkeys(m["kosher_tags"] + x["kosher_tags"]))
+            m["kashrus_type"] = m["kashrus_type"] or x["kashrus_type"]
+        else:
+            seen[k] = x
+    out = list(seen.values())
+    print(f"  gw: {len(out)} listed places", flush=True)
+    return out
+
+
 # ---------- Star-K (Baltimore + other states; star-k.org/retail-establishments, one HTML page) ----------
 STARK_URL = "https://www.star-k.org/retail-establishments"
 STARK_KINDS = [("Pizza Shop", "pizza"), ("Restaurant", "restaurant"), ("Delicatessen", "deli"),
@@ -982,6 +1123,11 @@ AGENCIES = {
     "orb": {"fetch": fetch_orb, "label": "ORB (Orthodox Rabbinical Board)",
             "hechsher_name": "Orthodox Rabbinical Board (Broward & Palm Beach)",
             "area": (24.4, 31.1, -87.7, -79.8), "geocode_hint": "Florida, USA"},  # Florida
+    "chk": {"fetch": fetch_chk, "label": "CHK (Crown Heights Kashrus)", "hechsher_name": "Crown Heights Kashrus (CHK)",
+            "area": (40.0, 41.6, -75.8, -73.0), "geocode_hint": "Brooklyn, New York, USA"},   # Crown Heights + NJ / upstate
+    "gw": {"fetch": fetch_gw, "label": "Capitol K (Vaad HaRabanim of Greater Washington)",
+           "hechsher_name": "Capitol K (Vaad HaRabanim of Greater Washington)", "area": (38.2, 39.7, -77.8, -76.3),
+           "geocode_hint": "Silver Spring, Maryland, USA"},   # DC, Silver Spring, Rockville, Baltimore-Washington
     "stark": {"fetch": fetch_stark, "label": "STAR-K", "hechsher_name": "Star-K",
               "area": (24.0, 50.0, -125.0, -66.0), "geocode_hint": "USA"},   # Baltimore mostly, plus other states
     "ft": {"fetch": fetch_ft, "label": "Vaad Hakashrus of the Five Towns & Far Rockaway",
