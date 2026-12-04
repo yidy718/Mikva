@@ -1,0 +1,25 @@
+{
+ "id": "331aee2e-53fc-4aa4-9411-3b441f72b21d",
+ "place_id": "dd52ffdd-8f73-4dc0-a726-e04cff4b3641",
+ "source": "curated",
+ "external_id": "osm-review:dd52ffdd-8f73-4dc0-a726-e04cff4b3641",
+ "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE16824-shop_murray_avenue_kosher-Reviews-pittsburgh_pennsylvania.html",
+ "certificate_url": null,
+ "details": {
+  "notes": "Consumer alert (health) posted at store, still operating",
+  "review": "osm",
+  "checked": "2026-12-03",
+  "evidence": [
+   {
+    "url": "https://www.totallyjewishtravel.com/Kosher_Restaurant-TE16824-shop_murray_avenue_kosher-Reviews-pittsburgh_pennsylvania.html",
+    "date": null,
+    "says": "Kosher grocery/butcher under Vaad Harabanim of Greater Pittsburgh"
+   }
+  ],
+  "hechsher": "Vaad Harabanim of Greater Pittsburgh",
+  "confidence": "likely",
+  "hechsher_short": "Vaad Harabanim of Greater Pittsburgh"
+ },
+ "seen_at": "2026-12-03T15:53:12.404191+00:00",
+ "created_at": "2026-12-03T15:53:12.737517+00:00"
+}

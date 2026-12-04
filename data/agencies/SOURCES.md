@@ -13,6 +13,7 @@ How each importer works is in claude.md ("Data imports"). Agency directory (who 
 | OpenStreetMap | in use | scripts/import-osm-mikvahs.py | worldwide, often no type (women/men) |
 | Israel Religious Services Ministry, data.gov.il dataset `mikve` | in use | scripts/import-gov-il-mikvaot.py | ~640 mikvaot, women/men yes/no, hours; CSV download (datastore API returns 0 rows) |
 | mikvah.org directory (Mivtza Taharas Hamishpacha) | in use (2026-12-03: 1,042 added, 23 matched) | scripts/import-mikvah-org.py | ~1,190 worldwide, sitemap-mikvahs.xml; JSON-LD with lat/long, phone; construction type, supervising rabbi; no hours |
+| Mikvah USA (mikvahusa.org) built/renovated projects | in use (2026-12-04: 122 matched, 6 added) | scripts/import-mikvah-usa.py | ~190 pages (158 completed, 31 ongoing); congregation, year opened, address, phone; photos are theirs (ask first); booking button dead, its search links to mikvah.org |
 | Chabad.org centers of type "Mikveh" | importing (2026-12-03) | scripts/import-chabad.py | 86 |
 
 ## Shuls

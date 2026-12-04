@@ -242,6 +242,15 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   pins are often the city centre). Pins: its own, or the Census geocoder for US entries with none / a stacked
   city-centre pin (Lakewood, Jackson). New ones are type 'unknown' (shown under Women). data/mikvah-org/ has the plan
   and before-values. Re-run with --fetch for new entries.
+- `import-mikvah-usa.py [--fetch] [--dry-run]`: Mikvah USA's built/renovated mikvaos (wp-sitemap-posts-mikvaos-1.xml,
+  ~190 pages: name, Affiliated Congregation, Grand Opening year, address, phone, completed/ongoing). Matched by phone,
+  Census pin (150 m) or town (only mikvah there / name agrees); fills phone / street address only where missing and
+  adds a place_sources row. 2026-12-04: 122 matched, 6 added, 31 ongoing skipped, Israel left to the ministry. Their
+  photos are theirs: ask Mikvah USA before using. The place window's mikvah box (components/places/MikvahFacts.tsx)
+  shows run by / opened / renovated / supervision / construction from mikvah_org + mikvah_usa place_sources.
+- Admin edit dialog > Sources (components/admin/AdminSourcesEditor.tsx): lists a place's place_sources; the research
+  row ('curated') can be edited (link, hechsher, confirmed / likely, note) or added, any row removed. Confirmed =
+  green "Certified by" box, likely = amber. Murray Avenue Kosher fixed this way 2026-12-04 (vaadpgh.org list).
 - Every source we've looked at (in use, next, saved, on hold, no list): data/agencies/SOURCES.md - update it when
   checking a new agency. NY State kosher registry snapshot: data/nys-kosher-registry/2026-12-03.csv.
 - Who certifies where: data/agencies/kosherquest-2026-12-03.{md,json} = KosherQuest's agency directory (~390 agencies

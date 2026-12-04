@@ -9,6 +9,7 @@ import type { Mikvah } from '@/lib/types'
 import { useTranslation } from 'react-i18next'
 import { MIKVAH_TYPES, MIKVAH_TYPE_LABEL_KEY } from '@/lib/mikvah-types'
 import { AdminPhotoEditor } from './AdminPhotoEditor'
+import { AdminSourcesEditor } from './AdminSourcesEditor'
 import { FOOD_KINDS, NUSACHS } from '@/lib/place-categories'
 import { HechsherPicker } from '@/components/food/HechsherPicker'
 import { MinyanEditor, toDrafts, toSchedule, draftsValid, type MinyanDraft } from '@/components/minyanim/MinyanEditor'
@@ -356,6 +357,8 @@ export function AdminEditDialog({ mikvah, open, onOpenChange, onSave, limited = 
               </SelectContent>
             </Select>
           </div>
+
+          {mikvah && <AdminSourcesEditor placeId={mikvah.id} category={editForm.category} />}
 
           {mikvah && (
             <AdminPhotoEditor
