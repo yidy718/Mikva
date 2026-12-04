@@ -236,6 +236,11 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   Vienna = IKG Wien Drink & Dine map (place list with lat/lng in the page's `:initial-places`, no supervisor per
   place: hechsher "IKG Wien list") + kosherwien.com (Komitee Kosher Wien); Krakow = kosherkrakow.com only
   (chabadkrakow.org refuses automated requests). Vienna's OSM supermarket "kosher sections" have no evidence: reported, not changed.
+- Who certifies where: data/agencies/kosherquest-2026-12-03.{md,json} = KosherQuest's agency directory (~390 agencies
+  by US state / country, website, symbol; ✓ = a hechsher we already have, matched by hand). Use it to find a city's
+  agencies (e.g. Toronto: COR and Badatz Toronto), then look for each agency's establishment list. Agency contacts
+  (rabbis, phones, emails) are not in the public repo: ~/.cache/mikva-certifiers/kosherquest-2026-12-03-full.json on
+  ge66, or kosherquest.org/kosher-symbols/ (all on one page, `const CERTS = {...}` in the HTML).
 - `apply-migration.py supabase/migrations/<file>.sql`: runs a migration on the project through the Supabase Management
   API (`SUPABASE_ACCESS_TOKEN` in `.env.local`, git-ignored). No Supabase CLI link here. Applied so far: all in `supabase/migrations/`.
 
