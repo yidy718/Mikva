@@ -246,6 +246,8 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   types + type Mikveh; skips approximate pins / no street. A center within 30 m of one of our shuls that it can't match
   by name is NOT added (action near_existing in the plan: same building, other name - fix by hand). Re-running refreshes
   place_sources for already-imported ones. 2026-12-04: 1,955 shuls + 36 mikvahs added, 334 matched.
+  Offices with no 'Synagogue' service (Aleph Institute, Merkos L'inyonei Chinuch) were hidden by hand
+  (data/chabad/2026-12-04-hidden-offices.json); watch for more when people report them.
 - `import-mikvah-usa.py [--fetch] [--dry-run]`: Mikvah USA's built/renovated mikvaos (wp-sitemap-posts-mikvaos-1.xml,
   ~190 pages: name, Affiliated Congregation, Grand Opening year, address, phone, completed/ongoing). Matched by phone,
   Census pin (150 m) or town (only mikvah there / name agrees); fills phone / street address only where missing and

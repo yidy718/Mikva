@@ -1,0 +1,522 @@
+{
+ "city": "Pittsburgh",
+ "country": "USA",
+ "checked": "2026-12-04",
+ "area": [
+  40.3,
+  40.55,
+  -80.15,
+  -79.8
+ ],
+ "hechshers": [
+  {
+   "name": "Vaad Harabanim of Greater Pittsburgh",
+   "short_name": "Pittsburgh Vaad",
+   "website": "https://www.vaadpgh.org/kashrus/our-establishments"
+  }
+ ],
+ "places": [
+  {
+   "name": "Bunny Bakes",
+   "address": "1926 Murray Avenue, Pittsburgh, PA 15217",
+   "phone": "412-224-4441",
+   "website": "https://bunnybakes.org/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery",
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel",
+    "pas_yisroel"
+   ],
+   "hechsher": "Vaad Harabanim of Greater Pittsburgh",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.vaadpgh.org/kashrus/our-establishments",
+     "kind": "agency",
+     "says": "Cholov Yisroel/ Pas Yisroel",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://bunnybakes.org/",
+     "kind": "address",
+     "says": "Location 1926 Murray Ave Pittsburgh, PA 15217; hours Sun-Fri from 7:30am, Saturday closed",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Inclusive bakery & café run by Friendship Circle; closed Saturday"
+  },
+  {
+   "name": "Nothing Bundt Cakes East Liberty",
+   "address": "5824 Penn Avenue, Pittsburgh, PA 15206",
+   "phone": "412-844-2115",
+   "website": "https://www.nothingbundtcakes.com/find-a-bakery/pa/pittsburgh/bakery-468.html",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Vaad Harabanim of Greater Pittsburgh",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.vaadpgh.org/kashrus/our-establishments",
+     "kind": "agency",
+     "says": "Cholov Stam",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.nothingbundtcakes.com/find-a-bakery/pa/pittsburgh/bakery-468.html",
+     "kind": "address",
+     "says": "Contact 5824 Penn Avenue, Pittsburgh, PA 15206 (412) 844-2115",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Only this East Liberty branch is under the Vaad"
+  },
+  {
+   "name": "Pigeon Bagels",
+   "address": "5613 Hobart Street, Pittsburgh, PA 15217",
+   "phone": "412-224-2073",
+   "website": "https://pigeonbagels.com/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery",
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel",
+    "pas_yisroel"
+   ],
+   "hechsher": "Vaad Harabanim of Greater Pittsburgh",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.vaadpgh.org/kashrus/our-establishments",
+     "kind": "agency",
+     "says": "Cholov Yisroel/ Pas Yisroel",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://pigeonbagels.com/",
+     "kind": "address",
+     "says": "Location 5613 Hobart Street Pittsburgh, PA. Contact (412) 224-2073",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Bruster's Real Ice Cream Squirrel Hill",
+   "address": "4584 Browns Hill Road, Pittsburgh, PA 15217",
+   "phone": "412-251-5558",
+   "website": "http://www.brusters.com/squirrelhill",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Vaad Harabanim of Greater Pittsburgh",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.vaadpgh.org/kashrus/our-establishments",
+     "kind": "agency",
+     "says": "Cholov Stam | Pareve options made with dairy equipment (DE)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://brusters.com/find-locations/",
+     "kind": "address",
+     "says": "Bruster's store locator (store 390, Squirrel Hill): 4584 Browns Hill Road, Pittsburgh 15217, (412) 251-5558",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Pareve options made on dairy equipment"
+  },
+  {
+   "name": "Bruster's Real Ice Cream Shadyside",
+   "address": "4815 Centre Ave Suite 101, Pittsburgh, PA 15213",
+   "phone": "412-702-0990",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Vaad Harabanim of Greater Pittsburgh",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.vaadpgh.org/kashrus/our-establishments",
+     "kind": "agency",
+     "says": "Bruster's Real Ice Cream – Shadyside, 4815 Centre Ave, Pittsburgh, PA 15213: Cholov Stam | Pareve options made with dairy equipment (DE)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://brusters.com/find-locations/",
+     "kind": "address",
+     "says": "Bruster's store locator (store 455, Shadyside): 4815 Centre Ave Suite 101, Pittsburgh 15213, (412) 702-0990",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Pareve options made on dairy equipment"
+  },
+  {
+   "name": "Cafe Eighteen @ Pinskers",
+   "address": "2028 Murray Avenue, Pittsburgh, PA 15217",
+   "phone": "412-421-3033",
+   "website": "https://cafeeighteen.com/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "cafe"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt",
+    "pas_yisroel"
+   ],
+   "hechsher": "Vaad Harabanim of Greater Pittsburgh",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.vaadpgh.org/kashrus/our-establishments",
+     "kind": "agency",
+     "says": "Glatt Kosher Meat / Pas Yisroel",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://cafeeighteen.com/",
+     "kind": "address",
+     "says": "eighteen – the cafe at pinskers 2028 Murray Avenue, Pittsburgh | (412) 421-3033",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Inside Pinsker's Judaica"
+  },
+  {
+   "name": "Zebra Lounge",
+   "address": "4914 Frew Street, Pittsburgh, PA 15213",
+   "phone": null,
+   "website": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/Concept/84",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel",
+    "pas_yisroel"
+   ],
+   "hechsher": "Vaad Harabanim of Greater Pittsburgh",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.vaadpgh.org/kashrus/our-establishments",
+     "kind": "agency",
+     "says": "Zebra Lounge, College of Fine Arts, Carnegie Mellon University: Cholov Yisroel and Pas Yisroel, with pre packaged non CY and non PY to-go options",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/Concept/84",
+     "kind": "address",
+     "says": "ZEBRA LOUNGE Location: College of Fine Arts, First Floor (Great Hall)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/27591225",
+     "kind": "address",
+     "says": "College of Fine Arts (CMU building): 4914 Frew Street, Pittsburgh, PA 15213 (OSM building address tags)",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Coffeehouse in the Great Hall of CMU's College of Fine Arts; some pre-packaged to-go items are not CY/PY"
+  },
+  {
+   "name": "Milky Way",
+   "address": "2120 Murray Ave, Pittsburgh, PA 15217",
+   "phone": "412-421-3121",
+   "website": "https://www.milkywaypgh.com/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "pizza"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel",
+    "pas_yisroel"
+   ],
+   "hechsher": "Vaad Harabanim of Greater Pittsburgh",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.vaadpgh.org/kashrus/our-establishments",
+     "kind": "agency",
+     "says": "Cholov Yisroel/ Pas Yisroel",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.milkywaypgh.com/",
+     "kind": "address",
+     "says": "2120 Murray Ave Pittsburgh PA 15217, 412.421.3121",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "The Edge by Elegant Edge",
+   "address": "5125 Margaret Morrison Street, Pittsburgh, PA 15213",
+   "phone": "412-268-9410",
+   "website": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/Concept/178",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe",
+    "pizza"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel",
+    "pas_yisroel"
+   ],
+   "hechsher": "Vaad Harabanim of Greater Pittsburgh",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.vaadpgh.org/kashrus/our-establishments",
+     "kind": "agency",
+     "says": "Cholov Yisroel/ Pas Yisroel",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/Concept/178",
+     "kind": "address",
+     "says": "THE EDGE CAFE & MARKET Location: Resnik House; Vaad-certified kosher cafe and market, in Tartans Pavilion",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/27591352",
+     "kind": "address",
+     "says": "Resnik House (CMU building): 5125 Margaret Morrison Street, Pittsburgh, PA 15213 (OSM building address tags)",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Inside CMU's Resnik House (Tartans Pavilion) Dairy side of the Resnik House kosher dining (CMU)"
+  },
+  {
+   "name": "Rita's Squirrel Hill",
+   "address": "5880 Forbes Avenue, Pittsburgh, PA 15217",
+   "phone": "412-421-1941",
+   "website": "https://www.ritasice.com/location/ritas-of-squirrel-hill-pa/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Vaad Harabanim of Greater Pittsburgh",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.vaadpgh.org/kashrus/our-establishments",
+     "kind": "agency",
+     "says": "Cholov Stam | The Ices are Parve if asked to use a clean scooper",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.ritasice.com/location/ritas-of-squirrel-hill-pa/",
+     "kind": "address",
+     "says": "Rita's of Squirrel Hill PA, 5880 Forbes Avenue Pittsburgh, PA 15217, 412-421-1941 (Closed for the season)",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Ices are pareve if you ask for a clean scooper; seasonal (closed in winter)"
+  },
+  {
+   "name": "Murray Avenue Kosher",
+   "address": "1916 Murray Avenue, Pittsburgh, PA 15217",
+   "phone": "412-421-1015",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery",
+    "butcher"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt",
+    "cholov_yisroel",
+    "pas_yisroel"
+   ],
+   "hechsher": "Vaad Harabanim of Greater Pittsburgh",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.vaadpgh.org/kashrus/our-establishments",
+     "kind": "agency",
+     "says": "Glatt Kosher Meat/ Cholov Yisroel/ Pas Yisroel",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.openstreetmap.org/node/3371314193",
+     "kind": "address",
+     "says": "Murray Avenue Kosher, 1916 Murray Avenue 15217, diet:kosher=yes (no phone tag)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.yellowpages.com/pittsburgh-pa/mip/murray-avenue-kosher-7516523",
+     "kind": "address",
+     "says": "Murray Avenue Kosher, 1916 Murray Ave, Pittsburgh, PA 15217, (412) 421-1015",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Kosher supermarket and butcher"
+  },
+  {
+   "name": "Tahini / Fire & Stone (CMU Resnik)",
+   "address": "5125 Margaret Morrison Street, Pittsburgh, PA 15213",
+   "phone": "412-268-9410",
+   "website": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/Concept/202",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt",
+    "pas_yisroel"
+   ],
+   "hechsher": "Vaad Harabanim of Greater Pittsburgh",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.vaadpgh.org/kashrus/our-establishments",
+     "kind": "agency",
+     "says": "Meat Restaurant",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/Concept/82",
+     "kind": "address",
+     "says": "TAHINI Location: Resnik House, Tartans Pavilion; certified kosher by the Vaad Harabonim of Greater Pittsburgh",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/27591352",
+     "kind": "address",
+     "says": "Resnik House (CMU building): 5125 Margaret Morrison Street, Pittsburgh, PA 15213 (OSM building address tags)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.vaadpgh.org/kashrus/our-establishments",
+     "kind": "agency",
+     "says": "Fire & Stone – Resnik Dining Hall (CMU): Glatt Kosher Meat / Pas Yisroel",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/Concept/202",
+     "kind": "address",
+     "says": "FIRE AND STONE Location: Resnik House; steaks, fresh fish, sandwiches and wings",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.cmu.edu/dining/nutrition/kosher-dining-guide-2025.pdf",
+     "kind": "address",
+     "says": "Fire & Stone by Elegant Edge Catering Company – Resnick House – The Eatery | Grubhub Only",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/27591352",
+     "kind": "address",
+     "says": "Resnik House (CMU building): 5125 Margaret Morrison Street, Pittsburgh, PA 15213 (OSM building address tags)",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Carnegie Mellon dining at Resnik House, run by Elegant Edge: Tahini (meat) and Fire & Stone (glatt, Pas Yisroel); Sweet Plantain lunch pop-up via Grubhub"
+  }
+ ],
+ "not_kosher_or_closed": [
+  {
+   "name": "Giant Eagle Bakery Squirrel Hill",
+   "address": "4250 Murray Avenue, Pittsburgh, PA 15217 (by phone) or 1901 Murray Avenue (by name) - unresolved",
+   "reason": "no verified address: the Vaad's phone 412-421-6472 matches OSM's Giant Eagle #63 at 4250 Murray Ave (branch 'Greenfield'), but the name says Squirrel Hill, which is Giant Eagle #38 at 1901 Murray Ave (OSM phone 412-421-8161). Supermarket bakery counter; add as kosher_section once the store is confirmed",
+   "url": "https://www.openstreetmap.org/way/309856812"
+  },
+  {
+   "name": "The Pop Cakery LLC",
+   "address": null,
+   "reason": "no verified address (no phone on the Vaad list, no public listing found; likely a home baker)",
+   "url": "https://www.vaadpgh.org/kashrus/our-establishments"
+  },
+  {
+   "name": "Mondays Brewery",
+   "address": "563 Greenfield Avenue, Pittsburgh, PA / 1055 Waterdam Plaza, McMurray, PA",
+   "reason": "only Mondays-brand beer is certified; food and other beers served on site are not",
+   "url": "https://mondays.beer/"
+  },
+  {
+   "name": "Creative Kosher / Deena's Dishes",
+   "address": "310 Electric Ave, East Pittsburgh, PA 15112",
+   "reason": "caterer (events by consultation, online Shabbox orders); no walk-in storefront",
+   "url": "https://www.deenasdishes.com/"
+  },
+  {
+   "name": "Elegant Edge Catering",
+   "address": null,
+   "reason": "caterer without a walk-in shop; its public outlets are the CMU venues listed separately (Tahini, The Edge, Fire & Stone, Manna, Sweet Plantain)",
+   "url": "https://www.elegantedgecatering.com/"
+  },
+  {
+   "name": "Jewish Community Center of Greater Pittsburgh (J Cafe)",
+   "address": "5738 Forbes Avenue, Pittsburgh, PA 15217",
+   "reason": "On the Vaad list, but the J Cafe lunch is only for registered AgeWell members 60+, booked a day ahead: not a public cafe",
+   "url": "https://www.vaadpgh.org/kashrus/our-establishments"
+  },
+  {
+   "name": "Manna by Elegant Edge",
+   "address": "5125 Margaret Morrison Street, Pittsburgh, PA 15213",
+   "reason": "On the Vaad list, but not on CMU Dining's current locations; only a 2025 kosher guide places it at Resnik",
+   "url": "https://www.vaadpgh.org/kashrus/our-establishments"
+  },
+  {
+   "name": "Sweet Plantain",
+   "address": "5125 Margaret Morrison Street, Pittsburgh, PA 15213",
+   "reason": "CMU Grubhub-only lunch pop-up in the Tahini space at Resnik; mentioned in the Tahini/Fire & Stone entry",
+   "url": "https://www.vaadpgh.org/kashrus/our-establishments"
+  }
+ ]
+}

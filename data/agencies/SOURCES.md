@@ -67,7 +67,7 @@ Amsterdam, Switzerland, Dallas, rest of Mexico. All via scripts/import-certifier
 | Las Vegas | Va'ad of Las Vegas (Chabad of Southern Nevada) | next | chabadlv.org/las-vegas-visitors-guide/kosher-las-vegas-dining-supermarkets/ + Google My Maps KML (mid=1e7WzcdIo3Mmho23chG62R6utHv9OvEk) | 16 | M/D, CY; lat/lng from KML; certifier not per entry |
 | SF Bay Area | Sunrise Kosher (Vaad of Northern California) | next | sunrisekosher.org /restaurants /kosher-caterers /markets (Drupal) | ~15 | certificate links; Crawl-delay 10; nothing in Sacramento |
 | Orlando | kosherorlando.org (community guide) | next | kosherorlando.org/kosher-food-2/ | ~20 | names certifier per place (RCF / OVO); also orlandovaad.com/local/ (~3) |
-| Pittsburgh | Vaad Harabonim of Greater Pittsburgh | next | vaadpgh.org/kashrus/our-establishments | ~25 | few addresses: needs geocoding; ©2024 |
+| Pittsburgh | Vaad Harabonim of Greater Pittsburgh | in use (2026-12-04: 11 added, Murray Avenue Kosher confirmed) | vaadpgh.org/kashrus/our-establishments -> data/curated/pittsburgh.json | 22 | phones only: addresses researched by hand; CMU venues at Resnik combined into a meat and a dairy pin; left out: caterers, home bakers, Mondays Brewery (beer only), JCC lunch (members 60+), Manna (maybe gone), Giant Eagle bakery (which store unclear: phone is #63 4250 Murray Ave) |
 | Kansas City | Vaad HaKashruth of KC | later | vaadkc.org/eat (Squarespace; robots disallows ?format=json) | ~10 | |
 | San Diego | Vaad Harabonim of San Diego | later | adatyeshurun.org/kosherfood (needs browser Accept header) | ~15 | some places under KSA / Star-K |
 | Columbus | Buckeye Kosher | later | buckeyekosher.org/establishments/ | ~35 | names + M/D only, no addresses |
