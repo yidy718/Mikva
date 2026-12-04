@@ -724,6 +724,84 @@ def fetch_bdp(cache):
 CURATED_DIR = Path(__file__).resolve().parent.parent / "data" / "curated"
 
 
+# ---------- Five Towns / Far Rockaway (Vaad Hakashrus of the Five Towns, vaadhakashrus.org) ----------
+FT_SITE = "https://vaadhakashrus.org"
+FT_BTYPE = {"Restaurant": "restaurant", "Steakhouse": "restaurant", "Sushi": "restaurant", "Chinese Food": "restaurant",
+            "Cafe": "cafe", "Coffee Store": "cafe", "Ice Cream": "cafe", "Bagels": "bakery", "Bakery": "bakery",
+            "Pizza": "pizza", "Supermarket": "grocery", "Mini Market": "grocery", "Cheese": "grocery",
+            "Butcher": "butcher", "Takeout": "takeout", "Caterer": "caterer", "Candy Store": "grocery", "Chocolate": "grocery"}
+FT_NOT_FOOD = {"Yeshiva", "Nursing Home", "Memory Care Assisted Living", "Cooking Classes"}
+FT_KINDS = {"dairy-eateries": "restaurant", "meat-eateries": "restaurant", "restaurant": "restaurant",
+            "steakhouse": "restaurant", "catering": "caterer", "takeout": "takeout", "cafe": "cafe", "butcher": "butcher",
+            "bakery": "bakery", "grocery-stores": "grocery", "pizza": "pizza"}
+
+
+def fetch_ft(cache):
+    """WP REST listings (name, categories) + each /listing/<slug>/ page (address, Pas Yisroel, Yoshon, certificate)."""
+    items = []
+    for page in (1, 2, 3):
+        try:
+            r = json.loads(http(f"{FT_SITE}/wp-json/wp/v2/listings?per_page=100&page={page}"))
+        except urllib.error.HTTPError:
+            break
+        items += r
+        if len(r) < 100:
+            break
+    out = []
+    for i, x in enumerate(items):
+        slug = x["slug"]
+        f = cache / "pages" / f"{slug}.html"
+        if REFETCH or not f.exists():
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_bytes(http(x["link"]))
+            time.sleep(0.7)
+        raw = f.read_text(errors="replace")
+        lines = text_of(raw)
+        def field(label):
+            for j, l in enumerate(lines):
+                if l == label and j + 1 < len(lines):
+                    return lines[j + 1]
+            return ""
+        cats = [c.removeprefix("listing_cat-") for c in x["class_list"] if c.startswith("listing_cat-")]
+        btype = field("Business Type:")
+        btype = "" if btype == "-" else btype
+        tokens = [t.strip() for t in btype.split(",") if t.strip()]
+        kinds = []
+        for k in [FT_BTYPE.get(t) for t in tokens] + [FT_KINDS.get(c) for c in cats]:
+            if k and k not in kinds:
+                kinds.append(k)
+        if "grocery" in kinds:          # a supermarket with a deli / bakery counter is a store, not a restaurant
+            kinds = [k for k in kinds if k != "restaurant"]
+        name = html.unescape(x["title"]["rendered"]).strip()
+        m = re.search(r"google\.com/maps/search/([^\"']+)", raw)
+        address = urllib.parse.unquote(m.group(1)).removesuffix(", USA") if m else ""
+        ktype = field("Kashrus Type:") if field("Kashrus Type:") not in ("-", "") else \
+            ("Meat" if "meat-eateries" in cats or "steakhouse" in cats else "Dairy" if "dairy-eateries" in cats else "")
+        tel = re.search(r'href="tel:([^"]+)"', raw)
+        cert = re.search(r'href="([^"]+\.pdf)"', raw)
+        why = ("camp / school / institution" if FT_NOT_FOOD & set(tokens) else
+               "unclear evidence: no food category" if not kinds else
+               "unclear evidence: no street address (home business, caterer or delivery)"
+               if not re.search(r"\d|\b(street|st|avenue|ave|road|rd|blvd|boulevard|turnpike|tpke|lane)\b", address, re.I) else
+               "unclear evidence: caterer" if kinds == ["caterer"] else "")
+        yes = lambda label: field(label).strip().lower() == "yes"
+        out.append({
+            "agency_id": slug, "url": x["link"], "name": name.title() if name.isupper() else name,
+            "address": address, "phone": urllib.parse.unquote(tel.group(1)) if tel else "", "website": None,
+            "lat": None, "lon": None,
+            "business_type": (why + ": " if why else "") + ", ".join(cats + ([btype] if btype not in ("", "-") else [])),
+            "kashrus_type": ktype, "food_types": kinds or ["restaurant"], "certificate": cert.group(1) if cert else None,
+            "kosher_section": False,
+            "kosher_tags": [t for t, label in (("cholov_yisroel", "Cholov Yisroel:"), ("pas_yisroel", "Pas Yisroel:"),
+                                                ("yoshon", "Yoshon:")) if yes(label)],
+            "details": {"categories": cats, "updated": x.get("modified", "")[:10]},
+        })
+        if (i + 1) % 25 == 0:
+            print(f"  ft: {i + 1}/{len(items)} listing pages read", flush=True)
+    print(f"  ft: {len(out)} listed places", flush=True)
+    return out
+
+
 # ---------- JSOR (Jersey Shore Orthodox Rabbinate: Deal, Long Branch, Oakhurst, Ocean + some Brooklyn) ----------
 JSOR_SHEET = ("https://docs.google.com/spreadsheets/d/14fTcMJO6tTH-ajXl6R6qHYijht-Jn-_tBv0N-WaXUvI/gviz/tq"
               "?tqx=out:csv&headers=1")  # the public sheet jsor.org's own directory reads
@@ -834,6 +912,9 @@ AGENCIES = {
     "orb": {"fetch": fetch_orb, "label": "ORB (Orthodox Rabbinical Board)",
             "hechsher_name": "Orthodox Rabbinical Board (Broward & Palm Beach)",
             "area": (24.4, 31.1, -87.7, -79.8), "geocode_hint": "Florida, USA"},  # Florida
+    "ft": {"fetch": fetch_ft, "label": "Vaad Hakashrus of the Five Towns & Far Rockaway",
+           "hechsher_name": "Vaad Hakashrus of the Five Towns", "area": (40.55, 40.70, -73.85, -73.60),
+           "geocode_hint": "Lawrence, New York, USA"},
     "jsor": {"fetch": fetch_jsor, "label": "JSOR (Jersey Shore Orthodox Rabbinate)",
              "hechsher_name": "Jersey Shore Orthodox Rabbinate", "area": (40.0, 40.9, -74.4, -73.7),
              "geocode_hint": "Monmouth County, New Jersey, USA"},   # the Shore + its Brooklyn / Manhattan places

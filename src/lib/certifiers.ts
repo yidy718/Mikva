@@ -20,6 +20,7 @@ export const CERTIFIERS: Record<string, Certifier> = {
   curated: { label: '', site: '' },
   km: { label: 'Kosher Miami', site: 'koshermiami.org', pageUrl: id => `https://koshermiami.org/establishments/${encodeURIComponent(id)}` },
   jsor: { label: 'JSOR', site: 'jsor.org', pageUrl: () => 'https://www.jsor.org/' },
+  ft: { label: 'Five Towns Vaad', site: 'vaadhakashrus.org', pageUrl: id => `https://vaadhakashrus.org/listing/${encodeURIComponent(id)}/` },
 }
 
 export const isCertifier = (source: string | null | undefined): source is string => !!source && source in CERTIFIERS

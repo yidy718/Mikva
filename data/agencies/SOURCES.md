@@ -59,7 +59,7 @@ Amsterdam, Switzerland, Dallas, rest of Mexico. All via scripts/import-certifier
 | Place | Source | Status | URL / how served | Count | Notes |
 |---|---|---|---|---|---|
 | Jersey Shore | JSOR | in use (2026-12-04: 63 added, 13 matched; wholesale, camps, caterers and home kitchens left out) | public Google Sheet the site reads: docs.google.com/spreadsheets/d/14fTcMJO6tTH-ajXl6R6qHYijht-Jn-_tBv0N-WaXUvI/gviz/tq?tqx=out:csv&headers=1 | 117 | lat/lng, M/D, CY/PY, Bet Yosef, Yashan, certificate, seasonal flag; 2026 certificates |
-| Five Towns / Far Rockaway | Vaad Hakashrus of the Five Towns | next | vaadhakashrus.org/wp-json/wp/v2/listings?per_page=100 (2 pages) + /listing/<slug>/ pages | 104 | API: name, category, M/D; page: address, CY/PY, Yoshon, certificate PDF; updated 2026-11 |
+| Five Towns / Far Rockaway | Vaad Hakashrus of the Five Towns | in use (2026-12-04: 83 added, none on the map there before; caterers without a shop, yeshiva kitchens, nursing homes left out) | vaadhakashrus.org/wp-json/wp/v2/listings?per_page=100 (2 pages) + /listing/<slug>/ pages | 104 | API: name, category, M/D; page: address, CY/PY, Yoshon, certificate PDF; updated 2026-11 |
 | DC / Silver Spring | Capitol K (vaadgw.org) | next | vaadgw.org/directory, one page, data-category per entry | 46 | addr, phone, hours, M/D, CY/PY/Yoshon |
 | CT (Stamford, Fairfield Co., New Haven) + New Rochelle, Port Chester | VKFC | next | ctvaad.org/establishments.html, one page by town | ~30 | some entries stale |
 | Cincinnati | Cincinnati Kosher | next | cincinnatikosher.org/kosher-directory/ (parse HTML) | 21 | M/D, CY/PY, valid-until date, certificate PDF; "checked Oct 6, 2026" |
@@ -94,7 +94,7 @@ Note: ShulCloud shul sites answer 406 unless the request sends a browser Accept 
 | Place | Source | Status | URL / how served | Count | Notes |
 |---|---|---|---|---|---|
 | Panama | Kosher Panamá (Shevet Ahim) | next (best) | kosher.com.pa/establecimientos-certificados/ + /listing/<cat>/<slug>/ pages | 99 | lat/lng on detail pages, meat / Jalav Stam / Jalav Israel / parve, glatt, Pat Israel |
-| South Africa (Johannesburg, Cape Town, Durban) | Kosher SA (UOS Beth Din) | next | koshersa.co.za/kosher-shopping-dining/; URLs in wp-sitemap-posts-shopping-dining-1.xml, one page each | 139 | address, phone, Google Maps link with lat/lng, M/D/CY. Public (the Food Services page asks for login, this directory does not) |
+| South Africa (Johannesburg, Cape Town, Durban) | Kosher SA (UOS Beth Din) | blocked for now (2026-12-04: listing pages now come back with only the name; the details load some other way) | koshersa.co.za/kosher-shopping-dining/; URLs in wp-sitemap-posts-shopping-dining-1.xml, one page each | 139 | address, phone, Google Maps link with lat/lng, M/D/CY. Public (the Food Services page asks for login, this directory does not) |
 | London | KF (Federation) | next | kfkosher.org/license/... (URLs in wp-sitemap-posts-license-1.xml) | 37 | mostly caterers and butchers; earlier our importer got 403, this pass got 200 |
 | London | Sephardi Kashrut Authority | next | ska.org.uk/licensees, one page | 28 (11 restaurants/delis) | all meat glatt, all dairy CY (agency-wide) |
 | Russia (Moscow, St Petersburg, Novosibirsk) | Chief Rabbinate of Russia kashrut dept. | next (check freshness) | kosher.ru/restaurants/moskva, /sankt-peterburg, /novosibirsk | ~15 | footer © 2022 |
