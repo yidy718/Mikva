@@ -780,6 +780,165 @@ def fetch_chk(cache):
     return out
 
 
+# ---------- K-COR (Council of Orthodox Rabbis of Greater Detroit, cordetroit.com/k-cor/retail/all, one page) ----------
+KCOR_URL = "https://cordetroit.com/k-cor/retail/all/"
+
+
+def fetch_kcor(cache):
+    """Boxes (fbox_<id>): <h3> name (maybe a link to the site), then address / phone / notes lines. No type given:
+    the kind comes from the name and notes."""
+    f = cache / "page.html"
+    if REFETCH or not f.exists():
+        f.write_bytes(http(KCOR_URL))
+    t = f.read_text(errors="replace")
+    out = []
+    for fid, b in re.findall(r'<div id="fbox_(\d+)" class="fbox[^"]*">(.*?)(?=<div id="fbox_|$)', t, re.S):
+        h = re.search(r"<h3>(.*?)</h3>", b, re.S)
+        if not h:
+            continue
+        name = html.unescape(re.sub(r"<[^>]+>", "", h.group(1))).strip()
+        link = re.search(r'<h3>\s*<a[^>]*href="([^"]+)"', b)
+        box = re.search(r'<div class="fboxtext">(.*?)</div>', b, re.S)
+        lines = text_of(box.group(1)) if box else []
+        street = next((l for l in lines if re.match(r"^\d+\s+\w", l) and not re.match(r"^\(?\d{3}\)?[\s–-]", l)), "")
+        city = next((l for l in lines if re.search(r",?\s*(MI|Michigan)\b|\b48\d{3}\b", l) and l != street), "")
+        phone = next((l for l in lines if re.search(r"\d{3}\s*[–-]\s*\d{4}", l) and l not in (street, city)), "")
+        notes = [l for l in lines if l not in (street, city, phone) and "@" not in l and l != "."]
+        text = " ".join([name] + notes)
+        kinds = [k for k in food_types("", name) if k != "restaurant"]
+        if re.search(r"\bbread\b", name, re.I):
+            kinds = ["bakery"]
+        if re.search(r"slurpee|icee", text, re.I):
+            kinds = ["cafe"]
+        if re.search(r"department", name, re.I):
+            kinds = ["grocery"]
+        kinds = kinds or ["restaurant"]
+        why = ("unclear evidence: no street address (order by phone or caterer)" if not street else
+               "unclear evidence: caterer" if kinds == ["caterer"] else "")
+        out.append({
+            "agency_id": fid, "url": KCOR_URL, "name": name,
+            "address": ", ".join(p for p in (street, city) if p), "phone": phone.replace("–", "-"),
+            "website": link.group(1) if link and "cordetroit" not in link.group(1) else None, "lat": None, "lon": None,
+            "business_type": (why + ": " if why else "") + ", ".join(kinds),   # notes stay out: "Bishul" is not a shul
+            "kashrus_type": "Dairy" if kinds[0] == "pizza" and re.search(r"cholov yisroel", text, re.I) else
+                            ", ".join(w for w in ("Meat", "Dairy", "Pareve") if re.search(rf"\b{w}\b", text, re.I)),
+            "food_types": kinds, "certificate": None, "kosher_section": bool(re.search(r"department", name, re.I)),
+            "kosher_tags": [t for t, rx in (("cholov_yisroel", r"cholov yisroel"), ("pas_yisroel", r"pas yisroel"),
+                                             ("yoshon", r"\byoshon\b")) if re.search(rx, text, re.I)
+                            and not (t == "cholov_yisroel" and re.search(r"non[- ]?cholov|not under supervision", text, re.I))],
+            "details": {"notes": "; ".join(notes) or None},
+        })
+    print(f"  kcor: {len(out)} listed places", flush=True)
+    return out
+
+
+# ---------- Houston Kashruth Association (kosherhouston.org/kosher-in-houston, one page by section) ----------
+HKA_URL = "https://kosherhouston.org/kosher-in-houston/"
+HKA_SECTIONS = {"Uncategorized": None, "Groceries": "grocery", "Restaurants/Dining": "restaurant",
+                "Other HKA Certified Institutions": None, "Bakeries": "bakery", "Caterers": "caterer", "Hotels": None,
+                "HKA Certified Stores": "grocery"}
+
+
+def fetch_hka(cache):
+    """Sections are <h3>, each place an <h4> followed by <strong>Phone:</strong> / Address / Hours / Website."""
+    f = cache / "page.html"
+    if REFETCH or not f.exists():
+        f.write_bytes(http(HKA_URL))
+    t = f.read_text(errors="replace")
+    seen = {}
+    for part in re.split(r"(?=<h3[^>]*>)", t):
+        sec = re.match(r"<h3[^>]*>(.*?)</h3>", part, re.S)
+        section = html.unescape(sec.group(1)).strip() if sec else None
+        if section not in HKA_SECTIONS:
+            continue
+        for block in re.split(r"<h4[^>]*>", part)[1:]:
+            name = html.unescape(re.sub(r"<[^>]+>", "", re.split(r"</h\d>", block, 1)[0])).strip()
+            fields = {}
+            for lab, val in re.findall(r"<strong>\s*(Phone|Address|Hours|Website):?\s*</strong>:?(.*?)(?=<strong>|<p>|</p>|$)",
+                                       block, re.S):
+                fields[lab] = " ".join(l.strip() for l in text_of(val))
+            addr = re.sub(r"^Retail location;\s*", "", fields.get("Address", ""))
+            addr = re.sub(r"\s+(Bellaire|Houston),?\s+(TX|Texas)", r", \1, \2", addr).strip(", ")
+            phone = (re.search(r"\(?\d{3}\)?[\s.-]*\d{3}[\s.-]\d{4}", fields.get("Phone", "")) or [""])[0]
+            site = (re.search(r"(https?://\S+|[\w.-]+\.(?:com|org|net)\S*)", fields.get("Website", "")) or [None, None])[1]
+            kind = HKA_SECTIONS.get(section)
+            guess = [k for k in food_types("", name) if k != "restaurant"]
+            kinds = list(dict.fromkeys(([kind] if kind and kind != "restaurant" else []) + guess +
+                                       (["restaurant"] if kind == "restaurant" else [])))
+            if re.search(r"\b(nut|pecan|coffee)\b", name, re.I) and section == "HKA Certified Stores":
+                kinds = []                        # nut / coffee companies: products, not a place to eat or shop for food
+            why = ("camp / school / institution" if section in ("Other HKA Certified Institutions", "Hotels") else
+                   "factory / wholesale" if not kinds else
+                   "unclear evidence: no street address" if not re.match(r"\d", addr) else
+                   "unclear evidence: caterer" if kinds == ["caterer"] else "")
+            key = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+            if key in seen:                       # Harova: under Groceries and Restaurants
+                seen[key]["food_types"] = list(dict.fromkeys(seen[key]["food_types"] + kinds))
+                continue
+            seen[key] = {
+                "agency_id": key, "url": HKA_URL, "name": name, "address": addr, "phone": phone,
+                "website": (site if site.startswith("http") else "https://" + site) if site else None,
+                "lat": None, "lon": None, "business_type": (why + ": " if why else "") + section,
+                "kashrus_type": "", "food_types": kinds or ["restaurant"], "certificate": None,
+                "kosher_section": bool(re.search(r"\b(HEB|H-E-B|Kroger|Randalls|Costco)\b", name)),
+                "kosher_tags": [], "details": {"hours": fields.get("Hours") or None},
+            }
+    out = list(seen.values())
+    print(f"  hka: {len(out)} listed places", flush=True)
+    return out
+
+
+# ---------- Scroll K (Denver, scrollk.org/kosher-food-establishments, one HTML table) ----------
+SCROLLK_URL = "https://scrollk.org/kosher-food-establishments/"
+SCROLLK_KINDS = [("Pizz", "pizza"), ("Restaurant", "restaurant"), ("Deli", "deli"), ("Bagel", "bakery"),
+                 ("Bakery", "bakery"), ("Ice Cream", "cafe"), ("Smoothie", "cafe"), ("Cider bar", "cafe"),
+                 ("Takeout", "takeout"), ("Grocery", "grocery"), ("Catering", "caterer")]
+
+
+def fetch_scrollk(cache):
+    f = cache / "page.html"
+    if REFETCH or not f.exists():
+        f.write_bytes(http(SCROLLK_URL))
+    t = f.read_text(errors="replace")
+    table = re.findall(r"<table.*?</table>", t, re.S)[0]
+    seen = {}
+    for r in re.findall(r"<tr.*?</tr>", table, re.S)[1:]:
+        c = [re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x)).replace("\xa0", " ")).strip()
+             for x in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", r, re.S)]
+        if len(c) < 8 or not c[0]:
+            continue
+        name, contact, addr, typ, md, cy, py, allc = c[:8]
+        addr = re.sub(r"\s*\((?:This location only|[^)]*@[^)]*)\)", "", addr).replace(" C0 ", " CO ").strip()
+        addr = re.sub(r"\s+(Denver|Boulder|Aurora|Edgewater),", r", \1,", addr)
+        kinds = [k for label, k in SCROLLK_KINDS if label.lower() in typ.lower()]
+        kinds = list(dict.fromkeys(kinds))
+        phone = (re.search(r"\(?\d{3}\)?\s*\d{3}-\d{4}", contact) or [""])[0]
+        site = re.search(r"(https?://\S+|www\.\S+|[a-z0-9-]+\.(?:com|org|net)\b)", contact)
+        key = (name, addr)
+        if key in seen:   # East Side Kosher Deli: restaurant, takeout and bakery & grocery rows
+            m = seen[key]
+            m["food_types"] = list(dict.fromkeys(m["food_types"] + kinds))
+            m["kashrus_type"] = ", ".join(dict.fromkeys((m["kashrus_type"] + ", " + md).split(", "))).strip(", ")
+            continue
+        why = ("unclear evidence: no street address (truck, caterer or home bakery)" if not re.search(r"\d", addr) else
+               "unclear evidence: caterer" if kinds == ["caterer"] else "factory / wholesale" if not kinds else "")
+        section = "department" in typ.lower()
+        seen[key] = {
+            "agency_id": re.sub(r"[^a-z0-9]+", "-", f"{name} {addr}".lower()).strip("-")[:80], "url": SCROLLK_URL,
+            "name": name, "address": addr, "phone": phone,
+            "website": (site.group(1) if site.group(1).startswith("http") else "https://" + site.group(1)) if site else None,
+            "lat": None, "lon": None, "business_type": (why + ": " if why else "") + typ,
+            "kashrus_type": ", ".join(w for w in ("Meat", "Dairy", "Pareve") if re.search(w[:4], md, re.I)) if "Parve" not in md
+                            else ", ".join(w for w in ("Meat", "Dairy", "Pareve") if re.search(w[:4] if w != "Pareve" else "Parve", md, re.I)),
+            "food_types": kinds or ["restaurant"], "certificate": None, "kosher_section": section,
+            "kosher_tags": [t for t, v in (("cholov_yisroel", cy), ("pas_yisroel", py)) if v.lower().startswith("yes")],
+            "details": {"all_items_certified": allc or None},
+        }
+    out = list(seen.values())
+    print(f"  scrollk: {len(out)} listed places", flush=True)
+    return out
+
+
 # ---------- Capitol K (Vaad HaRabanim of Greater Washington, vaadgw.org/directory, one page) ----------
 GW_URL = "https://vaadgw.org/directory"
 GW_KINDS = {"Restaurants": "restaurant", "Bakeries": "bakery", "Caterers": "caterer", "Supermarkets": "grocery"}
@@ -1125,6 +1284,14 @@ AGENCIES = {
             "area": (24.4, 31.1, -87.7, -79.8), "geocode_hint": "Florida, USA"},  # Florida
     "chk": {"fetch": fetch_chk, "label": "CHK (Crown Heights Kashrus)", "hechsher_name": "Crown Heights Kashrus (CHK)",
             "area": (40.0, 41.6, -75.8, -73.0), "geocode_hint": "Brooklyn, New York, USA"},   # Crown Heights + NJ / upstate
+    "kcor": {"fetch": fetch_kcor, "label": "K-COR (Council of Orthodox Rabbis of Greater Detroit)",
+             "hechsher_name": "Council of Orthodox Rabbis of Greater Detroit (K-COR)", "area": (42.0, 43.0, -83.8, -82.8),
+             "geocode_hint": "Oak Park, Michigan, USA"},
+    "hka": {"fetch": fetch_hka, "label": "Houston Kashruth Association", "hechsher_name": "Houston Kashruth Association (HKA)",
+            "area": (29.3, 30.3, -96.0, -94.9), "geocode_hint": "Houston, Texas, USA"},
+    "scrollk": {"fetch": fetch_scrollk, "label": "Scroll K (Vaad Hakashrus of Denver)",
+                "hechsher_name": "Scroll K (Vaad Hakashrus of Denver)", "area": (39.3, 40.3, -105.5, -104.5),
+                "geocode_hint": "Denver, Colorado, USA"},
     "gw": {"fetch": fetch_gw, "label": "Capitol K (Vaad HaRabanim of Greater Washington)",
            "hechsher_name": "Capitol K (Vaad HaRabanim of Greater Washington)", "area": (38.2, 39.7, -77.8, -76.3),
            "geocode_hint": "Silver Spring, Maryland, USA"},   # DC, Silver Spring, Rockville, Baltimore-Washington

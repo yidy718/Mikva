@@ -38,13 +38,13 @@ Amsterdam, Switzerland, Dallas, rest of Mexico. All via scripts/import-certifier
 | NYC / worldwide | OU | next | oukosher.org/wp-json/kosher-api/v1/restaurants/posts?page=N (JSON, 10 a page) | 107 | meat/dairy, CY/PY/glatt/yoshon flags; geo mostly empty |
 | Baltimore (+NJ, NY) | Star-K | in use (2026-12-04: 60 added, 1 matched, Crown Market West Hartford merged; a market's departments joined into one place; caterers, gift baskets, senior homes left out) | star-k.org/retail-establishments, one HTML page | 95 (MD 50) | address, phone, site, type; M/D and CY/PY as text |
 | NYC / LA | OK | next | wp-json/wp/v2/cpt_restaurant + admin-ajax `load-all-restaurants` | 88 | M/D via taxonomy; lat/long maybe via `filter_posts_by_bounds` (untested); robots Crawl-delay 10 |
-| Sydney | Kashrut Authority (KA) | next | ka.org.au/establishments, Drupal view, one page | 60 | lat/lng, M/D/P, CY/PY |
+| Sydney | Kashrut Authority (KA) | parked (2026-12-04: the page shows 20 at a time by distance; paging and search do nothing without the map's script) | ka.org.au/establishments, Drupal view, one page | 60 | lat/lng, M/D/P, CY/PY |
 | Crown Heights | CHK | blocked (2026-12-04: answers 403 to our importer's own User-Agent; not disguising it - ask them, or add by hand) | chkosher.org/wp-json/wp/v2/rtcl_listing?per_page=100 + detail pages | 53 | lat/lng on detail pages, Meat/Dairy category, PY tag |
 | Philadelphia | Keystone K | blocked (2026-12-04: 403 to our importer's User-Agent) | keystone-k.org/establishments (or wp-json avada_portfolio) | ~53 | address, phone, Glatt/CY/PY text |
-| Houston | Houston Kashruth Association | next | kosherhouston.org/kosher-in-houston, one page | 28 | address, phone, hours |
-| Detroit | K-COR (Council of Orthodox Rabbis) | next | cordetroit.com/k-cor/retail/all, one page | 27 | CY/PY notes |
+| Houston | Houston Kashruth Association | in use (2026-12-04: 14 added; hotels, school, nut / coffee companies, caterers left out) | kosherhouston.org/kosher-in-houston, one page | 28 | address, phone, hours |
+| Detroit | K-COR (Council of Orthodox Rabbis) | in use (2026-12-04: 22 added; no type on the site, kind from name and notes; Pizza Stop inside The Grove) | cordetroit.com/k-cor/retail/all, one page | 27 | CY/PY notes |
 | St. Louis | Vaad Hoeir (OV) | next | ovkosher.org/food, one page | ~25 | duplicates across categories |
-| Denver | Scroll K | next | scrollk.org/kosher-food-establishments, HTML table | 21 | best-structured: M/D/P, CY, PY columns |
+| Denver | Scroll K | in use (2026-12-04: 16 added; East Side Kosher Deli's 3 rows joined; King Soopers bakery counters marked kosher section) | scrollk.org/kosher-food-establishments, HTML table | 21 | best-structured: M/D/P, CY, PY columns |
 | Cleveland | Cleveland Kosher | next | clevelandkosher.org/establishments (Elementor tabs) | 20 | |
 | Seattle | Seattle Va'ad | next | seattlevaad.org/kosher-portfolio | ~10 | names + M/D only |
 | NYC | Kof-K | on hold | POST server.kof-k.org/api/Search/SearchRestaurants/ | ? | no street address: needs geocoding by name |

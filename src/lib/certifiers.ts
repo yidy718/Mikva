@@ -23,6 +23,9 @@ export const CERTIFIERS: Record<string, Certifier> = {
   ft: { label: 'Five Towns Vaad', site: 'vaadhakashrus.org', pageUrl: id => `https://vaadhakashrus.org/listing/${encodeURIComponent(id)}/` },
   stark: { label: 'STAR-K', site: 'star-k.org', pageUrl: id => `https://apiservice.star-k.org/api/Loc/LoadLoc/${encodeURIComponent(id)}` },
   gw: { label: 'Capitol K', site: 'vaadgw.org', pageUrl: () => 'https://vaadgw.org/directory' },
+  scrollk: { label: 'Scroll K', site: 'scrollk.org', pageUrl: () => 'https://scrollk.org/kosher-food-establishments/' },
+  hka: { label: 'HKA', site: 'kosherhouston.org', pageUrl: () => 'https://kosherhouston.org/kosher-in-houston/' },
+  kcor: { label: 'K-COR', site: 'cordetroit.com', pageUrl: () => 'https://cordetroit.com/k-cor/retail/all/' },
   chk: { label: 'CHK', site: 'chkosher.org', pageUrl: id => `https://chkosher.org/rtcl_listing/${encodeURIComponent(id)}/` },
 }
 
