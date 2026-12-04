@@ -1363,13 +1363,19 @@ def fetch_curated(city):
     """data/curated/<city>.json: places checked by hand / by a research agent, each with evidence URLs and a confidence."""
     d = json.loads((CURATED_DIR / f"{city}.json").read_text())
     short = {h["name"]: h.get("short_name") or h["name"] for h in d.get("hechshers", [])}
-    out = []
+    out, used = [], set()
     for x in d["places"]:
         ev = x.get("evidence") or []
+        # branches share a name ("Fonzie Burger (Ghetto)", "(Via Catanzaro)"): the first keeps the plain id, the next
+        # ones add their street, so they stay separate places instead of overwriting one another
+        aid = f"{city}:{norm_name(x['name'])[:40]}"
+        if aid in used:
+            aid += ":" + norm_name(x.get("address") or x["name"])[:24]
+        used.add(aid)
         best = next((e for e in ev if e.get("kind") in ("agency", "certificate", "own_site")), ev[0] if ev else {})
         cert = next((e["url"] for e in ev if e.get("kind") == "certificate"), None)
         out.append({
-            "agency_id": f"{city}:{norm_name(x['name'])[:40]}", "url": best.get("url"), "name": x["name"],
+            "agency_id": aid, "url": best.get("url"), "name": x["name"],
             "address": x.get("address") or "", "phone": x.get("phone") or "", "website": x.get("website"),
             "lat": x.get("lat"), "lon": x.get("lon"),
             "business_type": ", ".join(x.get("food_types") or []), "kashrus_type": "",
@@ -1636,6 +1642,9 @@ def main():
     taken = set()                                   # our places already matched in this run
     # best name match first, so "Hummus Elite" claims our Hummus Elite before "Pressed Elite" (same phone) can
     listed.sort(key=lambda x: -max([alike(p["name_en"], x["name"]) for p in by_phone.get(digits(x["phone"]), [])] or [0]))
+    listed_ids = {x["agency_id"] for x in listed}
+    def owned_by_other(p, x):   # a place from this list that is another listed branch's (Kosher Cakes 50 m apart)
+        return p["source"] == agency and p["external_id"] in listed_ids and p["external_id"] != x["agency_id"]
     for x in listed:
         if SKIP.search(x["business_type"]):
             report["skipped"].append(x); continue
@@ -1646,11 +1655,11 @@ def main():
         # match: same external id > same phone + similar name > within 150 m + similar name
         match, why = None, ""
         for p in ours:
-            if p["source"] == agency and p["external_id"] == x["agency_id"]:
+            if p["source"] == agency and p["external_id"] == x["agency_id"] and p["id"] not in taken:
                 match, why = p, "already from this list"
         if not match:
             for p in by_phone.get(digits(x["phone"]), []):
-                if p["id"] in taken: continue   # two listed businesses sharing a phone (Hummus Elite / Pressed Elite)
+                if p["id"] in taken or owned_by_other(p, x): continue   # two listed businesses sharing a phone
                 # branches of a chain share one phone number: same phone + far apart is another branch
                 if x["lat"] and meters(x["lat"], x["lon"], p["latitude"], p["longitude"]) > 1000: continue
                 if alike(p["name_en"], x["name"]) > 0.5 or \
@@ -1658,7 +1667,8 @@ def main():
                     match, why = p, "same phone"
         if not match and x["lat"]:
             near = [(alike(p["name_en"], x["name"]), p) for p in ours
-                    if p["id"] not in taken and meters(x["lat"], x["lon"], p["latitude"], p["longitude"]) < 150]
+                    if p["id"] not in taken and not owned_by_other(p, x)
+                    and meters(x["lat"], x["lon"], p["latitude"], p["longitude"]) < 150]
             near.sort(key=lambda t: -t[0])
             close = near and meters(x["lat"], x["lon"], near[0][1]["latitude"], near[0][1]["longitude"]) < 40
             if near and (near[0][0] >= 0.75 or close and near[0][0] >= 0.6):

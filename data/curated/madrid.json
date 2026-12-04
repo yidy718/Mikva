@@ -1,0 +1,388 @@
+{
+ "city": "Madrid",
+ "country": "Spain",
+ "checked": "2026-12-04",
+ "area": [
+  40.31,
+  40.56,
+  -3.84,
+  -3.52
+ ],
+ "hechshers": [
+  {
+   "name": "Comunidad Judía de Madrid - Rabinato (Madrid Kosher list)",
+   "short_name": "CJM Madrid",
+   "website": "https://www.cjmadrid.org/madrid-kosher"
+  }
+ ],
+ "places": [
+  {
+   "name": "Barganzo",
+   "address": "Calle de Colmenares 13, 28004 Madrid",
+   "phone": "+34 910 443 233",
+   "website": "https://www.barganzo.es/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Comunidad Judía de Madrid - Rabinato (Madrid Kosher list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.cjmadrid.org/madrid-kosher",
+     "kind": "agency",
+     "says": "Listed under Restaurantes Casher - JALAVÍ (lácteo): Barganzo, Calle Colmenares 13, Tel 910 443 233",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.barganzo.es/",
+     "kind": "address",
+     "says": "Calle de Colmenares, 13, 28004 Madrid; hummus / veggie, 'Kosher'; Mon-Thu 13-16 & 19:30-24, Fri 13-16, Sat closed, Sun 13-17:30 & 19:30-24",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://easykoshertravel.com/kosher-restaurants-in-madrid/",
+     "kind": "secondary",
+     "says": "Kosher vegetarian restaurant; Kosher: Rabbi Moshe Ben Dahan, Chief Rabbinate of Madrid",
+     "date": "March 2026"
+    }
+   ],
+   "notes": "Hummus and falafel, mostly vegetarian. Closed Saturday."
+  },
+  {
+   "name": "Pizzería Rimmon",
+   "address": "Calle Viriato 37, 28010 Madrid",
+   "phone": "+34 917 554 277",
+   "website": "https://www.pizzeriarimmon.com/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "pizza",
+    "restaurant"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Comunidad Judía de Madrid - Rabinato (Madrid Kosher list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.cjmadrid.org/madrid-kosher",
+     "kind": "agency",
+     "says": "Listed under JALAVÍ (lácteo): Pizzería Rimmon, Calle Viriato 37, Tel 917 554 277",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.pizzeriarimmon.com/",
+     "kind": "address",
+     "says": "Calle Viriato, 37, 28010 Madrid; Tel (+34) 917 554 277; 'Pizzeria Kosher'; Sun-Thu 10:30-00:00, Fri 11-16",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://easykoshertravel.com/kosher-restaurants-in-madrid/",
+     "kind": "secondary",
+     "says": "Chalav Yisrael, Rabbi Moshe Ben Dahan, Chief Rabbinate of Madrid",
+     "date": "March 2026"
+    }
+   ],
+   "notes": "Pizza and pasta near the Balmes synagogue. Chalav Yisrael per a secondary guide only, so no tag."
+  },
+  {
+   "name": "Carés Coffee Club",
+   "address": "Avenida de Machupichu 17, Madrid",
+   "phone": "+34 675 067 064",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [],
+   "hechsher": "Comunidad Judía de Madrid - Rabinato (Madrid Kosher list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.cjmadrid.org/madrid-kosher",
+     "kind": "agency",
+     "says": "Listed under JALAVÍ (lácteo): Carés Coffe Club, Avenida de Machupichu 17, Tel 675 067 064",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Only the community list was found; no own website, so the address could not be checked against a second source. Postcode not given."
+  },
+  {
+   "name": "Fuego Kosher Steak House",
+   "address": "Calle de San Lorenzo 9, 28004 Madrid",
+   "phone": "+34 910 237 962",
+   "website": "https://fuegosteakhousemadrid.es/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Comunidad Judía de Madrid - Rabinato (Madrid Kosher list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.cjmadrid.org/madrid-kosher",
+     "kind": "agency",
+     "says": "Listed under BASARÍ (cárnico): Fuego Steakhouse S.L., San Lorenzo 9, Tel 910 237 962",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://fuegosteakhousemadrid.es/",
+     "kind": "address",
+     "says": "Dirección: San Lorenzo 9, 28004, Madrid; Teléfono 910237962; Mon-Thu & Sun 11:30-23:00, Fri & Sat closed",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://easykoshertravel.com/kosher-restaurants-in-madrid/",
+     "kind": "secondary",
+     "says": "Mehadrin under the Chief Rabbinate of Madrid plus a Chabad emissary in Paris",
+     "date": "March 2026"
+    }
+   ],
+   "notes": "Mehadrin claimed only by a secondary guide, so mehadrin is left null."
+  },
+  {
+   "name": "Herzl Coffee & Market",
+   "address": "Paseo de Alcobendas 7, Alcobendas (La Moraleja)",
+   "phone": "+34 670 631 777",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe",
+    "grocery"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Comunidad Judía de Madrid - Rabinato (Madrid Kosher list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.cjmadrid.org/madrid-kosher",
+     "kind": "agency",
+     "says": "Listed under BASARÍ (cárnico): Herzl Coffe & Market, Paseo de Alcobendas 7, Tel 670 631 777",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Only the community list was found; no own website. The town (Alcobendas / La Moraleja) and the missing postcode are inferred from the street name, not from a source."
+  },
+  {
+   "name": "Kosher Sefarad (Carnicería Elías)",
+   "address": "Calle Viriato 35, 28010 Madrid",
+   "phone": "+34 914 467 847",
+   "website": "https://www.koshersefarad.es/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "butcher",
+    "grocery"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Comunidad Judía de Madrid - Rabinato (Madrid Kosher list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.cjmadrid.org/madrid-kosher",
+     "kind": "agency",
+     "says": "Listed under BASARÍ (cárnico): Kosher Sefarad (Carnicería Elías), Calle Viriato 35, Tel 914 467 847",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.koshersefarad.es/",
+     "kind": "address",
+     "says": "Kosher shop in Madrid, meats and kosher products; Calle Viriato, 35 Madrid, 28010; Teléfono +34 914 467 847; Saturday closed",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Kosher butcher and grocery next to Pizzería Rimmon; also does catering."
+  },
+  {
+   "name": "Gourmet Kosher",
+   "address": "Calle Añastro 9, 28033 Madrid",
+   "phone": "+34 913 831 186",
+   "website": "https://gourmetkosher.weebly.com/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery",
+    "butcher",
+    "caterer"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Comunidad Judía de Madrid - Rabinato (Madrid Kosher list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.cjmadrid.org/madrid-kosher",
+     "kind": "agency",
+     "says": "Listed under BASARÍ (cárnico) and Catering: Gourmet Kosher, Calle Añastro 9, Tel 913 831 186",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://gourmetkosher.weebly.com/",
+     "kind": "address",
+     "says": "'La tienda más grande de Madrid de productos kosher'; supermarket, butcher, catering; GOURMET KOSHER S.L. Calle Añastro, 9 Madrid; +34 913 83 11 86",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://easykoshertravel.com/kosher-restaurants-in-madrid/",
+     "kind": "secondary",
+     "says": "Calle Añastro, 9, 28033 Madrid",
+     "date": "March 2026"
+    }
+   ],
+   "notes": "Kosher supermarket with fresh meat. Postcode 28033 comes from a secondary guide."
+  },
+  {
+   "name": "Orio Boutique del Pan",
+   "address": "Calle Bravo Murillo 27, Madrid",
+   "phone": "+34 914 458 744",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": "pareve",
+   "kosher_tags": [
+    "kosher_section"
+   ],
+   "hechsher": "Comunidad Judía de Madrid - Rabinato (Madrid Kosher list)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://www.cjmadrid.org/madrid-kosher",
+     "kind": "agency",
+     "says": "Listed under PANADERÍAS: Orio 'Boutique del Pan', Calle Bravo Murillo 27, Tel 914 458 744; '* Solo el pan es Kosher' (English page: pastry products are not kosher)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.qdq.com/orio-481759",
+     "kind": "secondary",
+     "says": "(search snippet) directory lists an Orio bakery at Calle Eloy Gonzalo 38, 28010 - a different address",
+     "date": null
+    }
+   ],
+   "notes": "Ordinary bakery: only the bread is kosher, the pastries are not. Address could not be confirmed: a directory shows Orio at Eloy Gonzalo 38 instead. Check before going."
+  },
+  {
+   "name": "La Crujiente",
+   "address": "Calle San Germán 12, Madrid",
+   "phone": "+34 914 053 677",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": "pareve",
+   "kosher_tags": [
+    "kosher_section"
+   ],
+   "hechsher": "Comunidad Judía de Madrid - Rabinato (Madrid Kosher list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.cjmadrid.org/madrid-kosher",
+     "kind": "agency",
+     "says": "Listed under PANADERÍAS: La Crujiente, Calle San Germán 12, Tel 914 053 677; all breads parve except Vienna bread (jalaví); sliced bread is not kosher",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Ordinary artisan bakery: breads are kosher (Vienna bread is dairy), sliced bread and other items are not. Address matches search results (Time Out, Glovo) for La Crujiente at San Germán 12."
+  }
+ ],
+ "not_kosher_or_closed": [
+  {
+   "name": "Los Caprichos de Goya",
+   "address": "Calle Goya 50, Madrid and CC Moraleja Green",
+   "reason": "Party-supply and decoration shop that sells some kosher sugared almonds; not a food place. Its website returned 403",
+   "url": "https://www.cjmadrid.org/madrid-kosher"
+  },
+  {
+   "name": "Simon Brownies",
+   "address": null,
+   "reason": "Listed by CJM only with a link under 'points of sale'; website unreachable and no shop address given",
+   "url": "https://www.cjmadrid.org/madrid-kosher"
+  },
+  {
+   "name": "Aldovea Catering & Eventos",
+   "address": "Palacio de Aldovea",
+   "reason": "Event caterer, no shop",
+   "url": "https://www.cjmadrid.org/madrid-kosher"
+  },
+  {
+   "name": "La Kasher Catering",
+   "address": null,
+   "reason": "Community caterer, no shop (contact is a private email/phone)",
+   "url": "https://www.cjmadrid.org/madrid-kosher"
+  },
+  {
+   "name": "Reisa Catering",
+   "address": null,
+   "reason": "Caterer, 'exclusively for supervised events'",
+   "url": "https://www.cjmadrid.org/madrid-kosher"
+  },
+  {
+   "name": "Herzl-Guilia Kosher Wellness",
+   "address": null,
+   "reason": "Listed under Catering; no shop address (the café is listed separately as Herzl Coffee & Market)",
+   "url": "https://www.cjmadrid.org/madrid-kosher"
+  },
+  {
+   "name": "La Escudilla",
+   "address": "Calle de la Santísima Trinidad 16, Madrid",
+   "reason": "Not on the CJM list; its old domain restaurantelaescudilla.com now shows an unrelated gambling page, so it looks closed",
+   "url": "https://restaurantelaescudilla.com/"
+  },
+  {
+   "name": "De Pita Madre",
+   "address": "C/ Santa Isabel 4, 28012 Madrid",
+   "reason": "Not on the CJM list; own site shows a new address and no longer mentions kosher (a secondary guide still lists it as kosher at Colmenares 13)",
+   "url": "https://www.depitamadre.es/"
+  },
+  {
+   "name": "Hummus Kosher Food",
+   "address": "Calle de Alburquerque 5, 28010 Madrid",
+   "reason": "Only a secondary guide lists it; not on the CJM list; no own site found",
+   "url": "https://easykoshertravel.com/kosher-restaurants-in-madrid/"
+  },
+  {
+   "name": "Eli Pastrami",
+   "address": "Calle de Andrés Borrego 2, 28004 Madrid",
+   "reason": "Only a secondary guide lists it; not on the CJM list; website elipastrami.com does not respond",
+   "url": "https://easykoshertravel.com/kosher-restaurants-in-madrid/"
+  },
+  {
+   "name": "Skewers of the House",
+   "address": "Calle del Cardenal Cisneros 80, 28010 Madrid",
+   "reason": "Only a secondary guide lists it; not on the CJM list; no own site found",
+   "url": "https://easykoshertravel.com/kosher-restaurants-in-madrid/"
+  },
+  {
+   "name": "El Corte Inglés Castellana (kosher section)",
+   "address": "Paseo de la Castellana 79, 28003 Madrid",
+   "reason": "Only a secondary guide mentions a kosher food area; not on the CJM list; not verified",
+   "url": "https://easykoshertravel.com/kosher-restaurants-in-madrid/"
+  }
+ ]
+}

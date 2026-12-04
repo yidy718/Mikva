@@ -1,0 +1,1239 @@
+{
+ "city": "Rome",
+ "country": "Italy",
+ "checked": "2026-12-04",
+ "area": [
+  41.79,
+  41.99,
+  12.37,
+  12.62
+ ],
+ "hechshers": [
+  {
+   "name": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "short_name": "Rabbinato Roma",
+   "website": "https://www.romaebraica.it/kasherut/"
+  }
+ ],
+ "places": [
+  {
+   "name": "Ba'Ghetto",
+   "address": "Via del Portico d'Ottavia 57, 00186 Roma",
+   "phone": "+39 06 6889 2868",
+   "website": "https://www.baghetto.com/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt"
+   ],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": true,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/ristoranti/",
+     "kind": "agency",
+     "says": "Ba'Ghetto: Carne, Glatt Mehadrin, Via del Portico d'Ottavia 57, 06 68892868 (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.baghetto.com/",
+     "kind": "address",
+     "says": "Ba'Ghetto Roma, Via del Portico D'Ottavia, 57, +39 06 68892868",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Meat restaurant in the Ghetto."
+  },
+  {
+   "name": "Ba'Ghetto Milky",
+   "address": "Via del Portico d'Ottavia 2/A, 00186 Roma",
+   "phone": "+39 06 6830 0077",
+   "website": "https://www.baghetto.com/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel"
+   ],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/ristoranti/",
+     "kind": "agency",
+     "says": "Ba'Ghetto Milky: Latte, Chalav Israel, Via del Portico d'Ottavia 2/a, 06 68300077 (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.baghetto.com/",
+     "kind": "address",
+     "says": "Ba'Ghetto Milky Roma, Via del Portico d'Ottavia 2/A, +39 06 68300077",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Dairy restaurant."
+  },
+  {
+   "name": "Ba'Ghetto Bistrot",
+   "address": "Via del Portico d'Ottavia 3, 00186 Roma",
+   "phone": "+39 06 8530 3477",
+   "website": "https://www.baghettobistrot.com/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe",
+    "restaurant"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel"
+   ],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/fast-food/",
+     "kind": "agency",
+     "says": "Baghetto Bistrot: Latte, Chalav Israel, Via del Portico d'Ottavia 3, 06 85303477 (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.baghettobistrot.com/",
+     "kind": "address",
+     "says": "Via del Portico d'Ottavia, 3 - 00186 Rome; 06 8530 3477; Mon-Thu 07:30-0:00, Fri 07:30-16:00",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Dairy bistro, breakfast to dinner."
+  },
+  {
+   "name": "BellaCarne",
+   "address": "Via del Portico d'Ottavia 51, 00186 Roma",
+   "phone": "+39 06 683 3104",
+   "website": "https://www.bellacarne.it/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/ristoranti/",
+     "kind": "agency",
+     "says": "Bellacarne: Carne, Via del Portico d'Ottavia 51, 06 6833104 (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.bellacarne.it/",
+     "kind": "address",
+     "says": "Via del Portico d'Ottavia, 51 00186, Roma; +39 06 6833104",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Kosher Roman-Jewish meat restaurant."
+  },
+  {
+   "name": "BellaCarne StreetFood",
+   "address": "Via del Portico d'Ottavia 14, 00186 Roma",
+   "phone": "+39 06 3032 1239",
+   "website": "https://www.bcstreetfood.it/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "takeout",
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/fast-food/",
+     "kind": "agency",
+     "says": "Bellacarne StreetFood: Carne, Via del Portico d'Ottavia 14, 06 30321239 (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.bcstreetfood.it/",
+     "kind": "address",
+     "says": "Via del Portico d'Ottavia, 14 - 00186 Roma; Sun-Thu 12-23, Fri 12-16, Sat 20-23",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Meat street food."
+  },
+  {
+   "name": "Casalino Osteria Kosher",
+   "address": "Via del Portico d'Ottavia 1/E, 00186 Roma",
+   "phone": "+39 06 7978 1514",
+   "website": "https://casalinoosteriakosher.it/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel"
+   ],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/ristoranti/",
+     "kind": "agency",
+     "says": "Casalino Osteria: Latte, Chalav Israel, Via del Portico d'Ottavia 1/e, 06 79781514 (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://casalinoosteriakosher.it/",
+     "kind": "address",
+     "says": "Via del portico d'Ottavia 1e; +39 0679781514; Sun-Thu 10-24, Fri 10-15, Sat 18-24",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Dairy osteria."
+  },
+  {
+   "name": "Renato al Ghetto",
+   "address": "Via del Portico d'Ottavia 5, 00186 Roma",
+   "phone": "+39 06 4754 5830",
+   "website": "https://www.renatoalghetto.it/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/ristoranti/",
+     "kind": "agency",
+     "says": "Renato al Ghetto: Carne, Via Portico d'Ottavia 5, 06 47545830 (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.renatoalghetto.it/",
+     "kind": "address",
+     "says": "Via del Portico d'Ottavia, 5 00186 Roma; 06 4754 5830",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Meat restaurant."
+  },
+  {
+   "name": "Yotvata",
+   "address": "Piazza Cenci 70, 00186 Roma",
+   "phone": "+39 06 6813 4481",
+   "website": "https://www.yotvata.it/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel"
+   ],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": true,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/ristoranti/",
+     "kind": "agency",
+     "says": "Yotvata: Latte, Chalav Israel lemehadrin, Piazza Cenci 70, 06 68134481 (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.yotvata.it/",
+     "kind": "address",
+     "says": "Piazza Cenci 70, 00186, Roma; +39 (06)68134481",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Dairy restaurant; the Rabbinate marks it chalav Yisrael l'mehadrin."
+  },
+  {
+   "name": "Bona Pizza",
+   "address": "Via del Portico d'Ottavia 7, 00186 Roma",
+   "phone": "+39 06 6880 5820",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "pizza"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel"
+   ],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/fast-food/",
+     "kind": "agency",
+     "says": "Bona Pizza: Latte, Chalav Israel, Via del Portico d'Ottavia 7, 06 68805820 (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Pizza by the slice. No own website found; address only from the Rabbinate list."
+  },
+  {
+   "name": "Boccione",
+   "address": "Via del Portico d'Ottavia 1, 00186 Roma",
+   "phone": "+39 06 687 8637",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel"
+   ],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/pasticcerie/",
+     "kind": "agency",
+     "says": "Boccione: Latte e parve, parve and Chalav Israel, Via Portico d'Ottavia 1, 06 6878637 (page last updated 2024-12-21)",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Historic Ghetto pastry shop (Pasticceria Boccione). No own website; address only from the Rabbinate list. The Rabbinate notes parve products must be packed and sealed with its stamp."
+  },
+  {
+   "name": "Marlene's Gelateria",
+   "address": "Via del Portico d'Ottavia 1/B, 00186 Roma",
+   "phone": "+39 06 4423 3067",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel"
+   ],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/pasticcerie/",
+     "kind": "agency",
+     "says": "Gelateria - Marlene's gelateria: Latte, Chalav Israel, Via Portico d'Ottavia 1/b, 06 44233067 (page last updated 2024-12-21)",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Ice cream shop. No own website found; address only from the Rabbinate list."
+  },
+  {
+   "name": "Kosher Cakes (Portico d'Ottavia)",
+   "address": "Via del Portico d'Ottavia 1/A, 00186 Roma",
+   "phone": "+39 06 6830 9396",
+   "website": "https://www.koshercakes.it/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery",
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel"
+   ],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/pasticcerie/",
+     "kind": "agency",
+     "says": "Kosher Cakes: Latte e parve, Chalav Israel; Via del Portico d'Ottavia 1/a, 06 64761135 (page last updated 2024-12-21)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.koshercakes.it/contatti/",
+     "kind": "address",
+     "says": "Quartiere Ebraico, Via del Portico d'Ottavia 1A, 06 6830 9396",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Pastry shop and café. Phone from its own site; the Rabbinate page gives 06 64761135."
+  },
+  {
+   "name": "Kosher Cakes (Piazza Costaguti)",
+   "address": "Piazza Costaguti 21, 00186 Roma",
+   "phone": "+39 06 6830 9396",
+   "website": "https://www.koshercakes.it/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery",
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel"
+   ],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/pasticcerie/",
+     "kind": "agency",
+     "says": "Kosher Cakes: Latte e parve, Chalav Israel; Piazza Costaguti 21, 06 68309396 (page last updated 2024-12-21)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.koshercakes.it/contatti/",
+     "kind": "address",
+     "says": "Quartiere ebraico, Piazza Costaguti 21, 06 6830 9396",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Pastry shop."
+  },
+  {
+   "name": "Kosher Cakes (Marconi)",
+   "address": "Via Giuseppe Veronese 105-107, Roma",
+   "phone": "+39 393 563 4665",
+   "website": "https://www.koshercakes.it/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery",
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel"
+   ],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/pasticcerie/",
+     "kind": "agency",
+     "says": "Kosher Cakes: Latte e parve, Chalav Israel; Via Oderisi da Gubbio 56, 06 57098462 (page last updated 2024-12-21)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.koshercakes.it/contatti/",
+     "kind": "address",
+     "says": "Marconi, Via Giuseppe Veronese 105-107, +39 393 5634 665",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Address conflict: the Rabbinate page (last updated Dec 2024) gives Via Oderisi da Gubbio 56; the shop's own site gives Via Giuseppe Veronese 105-107 (same Marconi area; probably moved). Own-site address used."
+  },
+  {
+   "name": "Kosher Cakes Bar (Ospedale Israelitico)",
+   "address": "Via Fulda 14, Roma",
+   "phone": "+39 393 563 4665",
+   "website": "https://www.koshercakes.it/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel"
+   ],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/pasticcerie/",
+     "kind": "agency",
+     "says": "Kosher Cakes: Bar, Via Fulda 14, 06 65589307 / 393 5634665 (page last updated 2024-12-21)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.koshercakes.it/contatti/",
+     "kind": "address",
+     "says": "Ospedale Israelitico, Via Fulda 14, +39 393 5634 665",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Café-bar at the Jewish Hospital (Ospedale Israelitico)."
+  },
+  {
+   "name": "Dolce Kosher",
+   "address": "Via Fonteiana 18a/b, Roma",
+   "phone": "+39 06 580 9940",
+   "website": "http://www.dolcekosher.it/",
+   "lat": 41.8816509,
+   "lon": 12.4546502,
+   "food_types": [
+    "bakery",
+    "restaurant",
+    "pizza"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel"
+   ],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/ristoranti/",
+     "kind": "agency",
+     "says": "Dolce Kosher: Latte, Chalav Israel, Via Fonteiana 18a/b, 06 5809940 (also listed under Fast Food and Pasticcerie) (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.turismoroma.it/it/accoglienza/dolce-kosher",
+     "kind": "address",
+     "says": "DOLCE KOSHER, Via Fonteiana 18; tel 06 580 9940; POINT (12.4546502 41.8816509)",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Pastry shop with dairy restaurant/pizza in Monteverde. Its own website currently shows a database error."
+  },
+  {
+   "name": "C'è Pasta e Pizza",
+   "address": "Via Giuseppe Massari 4/10, Roma",
+   "phone": "+39 06 580 6517",
+   "website": "https://cepastaepizza.it/",
+   "lat": 41.88248513,
+   "lon": 12.45979429,
+   "food_types": [
+    "restaurant",
+    "pizza"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel"
+   ],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/ristoranti/",
+     "kind": "agency",
+     "says": "C'è Pasta e pizza: Latte, Chalav Israel, Via Giuseppe Massari 8, 06 5806517 (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://cepastaepizza.it/",
+     "kind": "address",
+     "says": "Ristorante kosher giudaico-romanesco a Monteverde; Via Giuseppe Massari 4/10, Roma",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://turismoroma.it/en/node/130943",
+     "kind": "address",
+     "says": "C'è Pasta e Pizza - Kosher, Via Giuseppe Massari 4; tel 06 580 6517; POINT (12.45979429 41.88248513)",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Rabbinate list says number 8; own site says 4/10. Own-site address used."
+  },
+  {
+   "name": "C'è Pasta... e Pasta",
+   "address": "Via Ettore Rolli 29/35, Roma",
+   "phone": "+39 06 5832 0125",
+   "website": "http://cepastaepasta.it/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "takeout",
+    "grocery"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel"
+   ],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/fast-food/",
+     "kind": "agency",
+     "says": "C'è pasta... e pasta: Latte, Chalav Israel, Via Ettore Rolli 29/35, 06 58320125 (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.romaebraica.it/prodotti-kasher/",
+     "kind": "agency",
+     "says": "C'è pasta... e pasta: production and sale of fresh egg pasta, Via Ettore Rolli 29/35 (page last updated 2024-12-21)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "http://cepastaepasta.it/",
+     "kind": "address",
+     "says": "Via Ettore Rolli 29/35; 0658320125; Saturday closed",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Fresh pasta shop with take-away food."
+  },
+  {
+   "name": "Flour Farina e Cucina",
+   "address": "Via Padova 78/80, Roma",
+   "phone": "+39 06 4423 6816",
+   "website": "https://www.flour-roma.com/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery",
+    "restaurant"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel",
+    "pas_yisroel"
+   ],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/fast-food/",
+     "kind": "agency",
+     "says": "Flour Farina e Cucina: Latte, Chalav Israel, Via Padova 78, 06 44236816 (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.romaebraica.it/panifici-pat-israel/",
+     "kind": "agency",
+     "says": "Listed as a Pat Israel bakery: Flour Farina e Cucina, Via Padova 78 (page last updated 2024-12-21)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.flour-roma.com/",
+     "kind": "address",
+     "says": "Flour, Farina e Cucina - Kosher, Via Padova 78/80, Roma; Cucina, Boulangerie, Pasticceria",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Dairy kitchen, bakery and pastry."
+  },
+  {
+   "name": "Fonzie Burger (Ghetto)",
+   "address": "Via di Santa Maria del Pianto 13, 00186 Roma",
+   "phone": "+39 338 285 5955",
+   "website": "https://www.fonzieburgers.com/",
+   "lat": 41.8933869,
+   "lon": 12.4762388,
+   "food_types": [
+    "restaurant",
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/fast-food/",
+     "kind": "agency",
+     "says": "Fonzie Burger: Carne, Via S. Maria del Pianto 13, 338 2855955 (also 65, Via Catanzaro 33, Via della Vite 53, Viale dei Colli Portuensi 157) (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.turismoroma.it/it/accoglienza/fonzie",
+     "kind": "address",
+     "says": "Fonzie, via Santa Maria del Pianto 13; 100% kosher burgers; other Rome addresses Via Catanzaro 33, Via della Vite 53, Viale dei Colli Portuensi 157; POINT (12.4762388 41.8933869)",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Main branch. Own site fonzieburgers.com did not respond."
+  },
+  {
+   "name": "Fonzie Oriental",
+   "address": "Via di Santa Maria del Pianto 65, 00186 Roma",
+   "phone": "+39 06 683 2673",
+   "website": "https://www.fonzieburgers.com/",
+   "lat": 41.8933196,
+   "lon": 12.4766148,
+   "food_types": [
+    "takeout",
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/fast-food/",
+     "kind": "agency",
+     "says": "Fonzie Oriental: Carne, Via S. Maria del Pianto 13, 338 2855955; Fonzie Burger also listed at Via S. Maria del Pianto 65, 06 6832673 (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.turismoroma.it/de/node/130618",
+     "kind": "address",
+     "says": "Oriental Fonzie, via Santa Maria del Pianto 65; kosher kebab; closed Friday evening and Saturday lunch; POINT (12.4766148 41.8933196)",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Kosher kebab. The Rabbinate page gives number 13 for Oriental and lists number 65 under Fonzie Burger; Turismo Roma puts Oriental at 65, which is used here, with the phone the Rabbinate gives for number 65."
+  },
+  {
+   "name": "Fonzie Burger (Via Catanzaro)",
+   "address": "Via Catanzaro 33, Roma",
+   "phone": "+39 06 4424 3654",
+   "website": "https://www.fonzieburgers.com/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/fast-food/",
+     "kind": "agency",
+     "says": "Fonzie Burger: Carne, Via Catanzaro 33, 06 44243654 (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.turismoroma.it/it/accoglienza/fonzie",
+     "kind": "address",
+     "says": "Other Fonzie address in Rome: via Catanzaro 33",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Piazza Bologna area branch."
+  },
+  {
+   "name": "Fonzie Burger (Via della Vite)",
+   "address": "Via della Vite 53, Roma",
+   "phone": "+39 348 459 1992",
+   "website": "https://www.fonzieburgers.com/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/fast-food/",
+     "kind": "agency",
+     "says": "Fonzie Burger: Carne, Via della Vite 53, 348 4591992 (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.turismoroma.it/it/accoglienza/fonzie",
+     "kind": "address",
+     "says": "Other Fonzie address in Rome: via della Vite 53",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Near the Spanish Steps."
+  },
+  {
+   "name": "Fonzie Burger (Colli Portuensi)",
+   "address": "Viale dei Colli Portuensi 157, Roma",
+   "phone": "+39 06 3107 3672",
+   "website": "https://www.fonzieburgers.com/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "takeout"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/fast-food/",
+     "kind": "agency",
+     "says": "Fonzie Burger: Carne, Viale dei Colli Portuensi 157, 06 31073672 (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.turismoroma.it/it/accoglienza/fonzie",
+     "kind": "address",
+     "says": "Other Fonzie address in Rome: viale dei Colli Portuensi 157",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "name": "Little Tripoli",
+   "address": "Via Cremona 42, Roma",
+   "phone": "+39 06 6422 0481",
+   "website": "https://littletripoli.wordpress.com/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [
+    "glatt"
+   ],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/ristoranti/",
+     "kind": "agency",
+     "says": "Little Tripoli: Glatt carne, Via Cremona 42, 06 64220481 (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.romaebraica.it/catering/",
+     "kind": "agency",
+     "says": "Little Tripoli catering: Glatt carne, Via Polesine 16, 06 64220481 (page last updated 2024-12-21)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://littletripoli.wordpress.com/",
+     "kind": "own_site",
+     "says": "Glatt kosher meat restaurant (Libyan / Middle Eastern and Italian); 'Orari & Info: Via Polesine, 16 00161 Roma'; site content mostly from 2015",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Address conflict: the current Rabbinate restaurant page (Sept 2026) says Via Cremona 42; the old own site and the catering page say Via Polesine 16. Rabbinate restaurant address used."
+  },
+  {
+   "name": "Kasher Roma 5778",
+   "address": "Via Avicenna 15/15a, 00146 Roma",
+   "phone": "+39 06 5184 2266",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery",
+    "pizza"
+   ],
+   "meat_dairy": "dairy",
+   "kosher_tags": [
+    "cholov_yisroel",
+    "pas_yisroel"
+   ],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/pasticcerie/",
+     "kind": "agency",
+     "says": "Kasher Roma 5778: panificio e pizzeria, Latte e parve, Chalav Israel, Via Avicenna 15/15a, 06 51842266 (page last updated 2024-12-21)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.romaebraica.it/panifici-pat-israel/",
+     "kind": "agency",
+     "says": "Listed as a Pat Israel bakery: Kasher Roma 5778, Via Avicenna 15, 06 30328965 (page last updated 2024-12-21)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.toogoodtogo.com/it/find/roma/kasherroma5778surprisebaggrande/bakedgoods/surprisebaggrande-192423872607280224",
+     "kind": "secondary",
+     "says": "(search snippet) Too Good To Go bag from Kasher Roma 5778, Via Avicenna 15/15a, 00146: bread, pizza, focaccia, sweets",
+     "date": null
+    }
+   ],
+   "notes": "Bakery and pizzeria; also supplies wholesale. Its Google business site is gone (404). Two phone numbers on the Rabbinate pages (06 51842266 and 06 30328965)."
+  },
+  {
+   "name": "Antico Forno del Ghetto",
+   "address": "Piazza Costaguti 30-32, 00186 Roma",
+   "phone": "+39 06 6880 3012",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [
+    "pas_yisroel"
+   ],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/panifici-pat-israel/",
+     "kind": "agency",
+     "says": "Antico Forno del Ghetto (only bread and pizza), Piazza Costaguti 30/31/32, 06 68803012 (page last updated 2024-12-21)",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Only the bread and pizza are covered ('solo pane pizza'). No own website found; address only from the Rabbinate list."
+  },
+  {
+   "name": "Il Mondo di Laura",
+   "address": "Via Tiburtina 263, 00162 Roma",
+   "phone": "+39 06 588 0966",
+   "website": "https://www.mondodilaura.com/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": "pareve",
+   "kosher_tags": [],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/pasticcerie/",
+     "kind": "agency",
+     "says": "Il mondo di Laura: Parve, Via Tiburtina 263, 06 5880966 (page last updated 2024-12-21)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.mondodilaura.com/",
+     "kind": "address",
+     "says": "Il Mondo di Laura Srl, Via Tiburtina 263 - 00162 Roma; Tel +39 06 5880966; biscottificio artigianale",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Artisan biscuit maker with an online shop; the page does not say whether Via Tiburtina 263 has a walk-in counter."
+  },
+  {
+   "name": "Macelleria Babani Ben David",
+   "address": "Via Lorenzo il Magnifico 70, Roma",
+   "phone": "+39 06 4424 3959",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "butcher"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/macellerie/",
+     "kind": "agency",
+     "says": "Babani Ben David, Via Lorenzo il Magnifico 70, 06 44243959 (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "No own website (Facebook only); address only from the Rabbinate list. The phone link on that page points to a different number (06 58320125, which belongs to C'è Pasta... e Pasta), so the displayed number is used."
+  },
+  {
+   "name": "Klotch - Da Zachino",
+   "address": "Via Cremona 48, Roma",
+   "phone": "+39 06 4429 0570",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "butcher"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/macellerie/",
+     "kind": "agency",
+     "says": "Klotch - Da Zachino, Via Cremona 48, 06 44290570 (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://www.romaebraica.it/prodotti-kasher/",
+     "kind": "agency",
+     "says": "Da Zakino, Via Cremona 48, 06 44290507 (page last updated 2024-12-21)",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "No own website found; address only from the Rabbinate list. The two Rabbinate pages differ in the last digits of the phone (…570 vs …507); the more recently updated butchers page is used."
+  },
+  {
+   "name": "Kosher Delight (Via Gherardi 18, butcher)",
+   "address": "Via Silvestro Gherardi 18, 00146 Roma",
+   "phone": "+39 06 556 5231",
+   "website": "https://kosherdelight.it/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "butcher"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/macellerie/",
+     "kind": "agency",
+     "says": "Kosher Delight, Via S. Gherardi 18, 06 5565231 (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosherdelight.it/macelleria/",
+     "kind": "address",
+     "says": "Macelleria Kosher Delight S.r.l, Via Silvestro Gherardi 18, 00146 Roma, Tel +39 06 5565231; Teudà granted by the Comunità Ebraica di Roma",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Flagship butcher."
+  },
+  {
+   "name": "Kosher Delight (Via Gherardi 44A, market)",
+   "address": "Via Silvestro Gherardi 44A, 00146 Roma",
+   "phone": "+39 06 557 2565",
+   "website": "https://kosherdelight.it/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery",
+    "butcher"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/macellerie/",
+     "kind": "agency",
+     "says": "Kosher Delight, Via S. Gherardi 44, 06 5572565 (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosherdelight.it/self-service-market/",
+     "kind": "address",
+     "says": "Self Service Market, Kosher Delight S.r.l, Via Silvestro Gherardi 44A, 00146 Roma, Tel +39 06 5572565",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Self-service kosher market."
+  },
+  {
+   "name": "Kosher Delight (Portico d'Ottavia, market)",
+   "address": "Via del Portico d'Ottavia 11, 00186 Roma",
+   "phone": "+39 06 6813 5002",
+   "website": "https://kosherdelight.it/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery",
+    "butcher"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/macellerie/",
+     "kind": "agency",
+     "says": "Kosher Delight, Via del Portico d'Ottavia 11, 06 68135002 (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosherdelight.it/self-service-market/",
+     "kind": "address",
+     "says": "Self Service Market, Kosher Delight S.r.l, Via Portico d'Ottavia 11, 00186 Roma, Tel +39 06 68135002",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Self-service kosher market in the Ghetto."
+  },
+  {
+   "name": "Kosher Delight (Via Boni, market)",
+   "address": "Via Giacomo Boni 18, 00162 Roma",
+   "phone": "+39 06 4425 4461",
+   "website": "https://kosherdelight.it/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery",
+    "butcher"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/macellerie/",
+     "kind": "agency",
+     "says": "Kosher Delight, Via G. Boni 18, 06 44254461 (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosherdelight.it/self-service-market/",
+     "kind": "address",
+     "says": "Self Service Market, Kosher Delight S.r.l, Via Giacomo Boni 18, 00162 Roma, Tel +39 06 44254461",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Self-service kosher market."
+  },
+  {
+   "name": "Pascarella Kasher",
+   "address": "Via Cesare Pascarella 22-32, Roma",
+   "phone": "+39 06 588 1698",
+   "website": "https://pascarellakosher.it/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "butcher"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/macellerie/",
+     "kind": "agency",
+     "says": "Pascarella Kasher, Via C. Pascarella 24/26/28, 06 5881698 (page updated 2026-09-02)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://pascarellakosher.it/",
+     "kind": "address",
+     "says": "Dove siamo: PASCARELLA CARNI KOSHER, Via Cesare Pascarella, 22/32 (also lists supermarkets that stock its products)",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Kosher butcher. The ordinary supermarkets listed on its site as points of sale are not included."
+  },
+  {
+   "name": "Bet Kosher",
+   "address": "Via Cesare Pascarella 36, Roma",
+   "phone": "+39 06 4543 4231",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Comunità Ebraica di Roma - Ufficio Rabbinico (Kasherut)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.romaebraica.it/prodotti-kasher/",
+     "kind": "agency",
+     "says": "Bet Kosher, Via Cesare Pascarella 36, 06 45434231 (page last updated 2024-12-21)",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Kosher products shop. No own website found; address only from the Rabbinate list (page last updated Dec 2024)."
+  }
+ ],
+ "not_kosher_or_closed": [
+  {
+   "name": "Le Torte di Giò",
+   "address": "Via Galla Placidia 83, Roma",
+   "reason": "Listed under pastry shops with only a mobile phone and email; no shop found, looks like an order-only home cake maker",
+   "url": "https://www.romaebraica.it/pasticcerie/"
+  },
+  {
+   "name": "Le Bon Ton Catering",
+   "address": "Via Casoria 19, Roma",
+   "reason": "Caterer, by reservation only; also supplies caterers and hotels",
+   "url": "https://www.romaebraica.it/catering/"
+  },
+  {
+   "name": "Èlite Kosher",
+   "address": "Via di Pietra Papa 1, Roma",
+   "reason": "Caterer, on request only",
+   "url": "https://www.romaebraica.it/catering/"
+  },
+  {
+   "name": "Gabriel 07 - Yotvata Cheese",
+   "address": "Piazza Cenci 70, Roma",
+   "reason": "Dairy producer supplying caterers and hotels; not a shop (the Yotvata restaurant at the same address is listed)",
+   "url": "https://www.romaebraica.it/prodotti-kasher/"
+  },
+  {
+   "name": "Kosher Delight production and distribution centre",
+   "address": "Via Guido Castelnuovo 68, Roma",
+   "reason": "Production / distribution centre, not a shop",
+   "url": "https://www.romaebraica.it/prodotti-kasher/"
+  },
+  {
+   "name": "Beth-El Pesach products distribution",
+   "address": "Via Padova 42, Roma",
+   "reason": "Seasonal Pesach product distribution at a synagogue, not a shop",
+   "url": "https://www.romaebraica.it/prodotti-kasher/"
+  },
+  {
+   "name": "Fonzie (Via Flaminia 585)",
+   "address": "Via Flaminia 585, Roma",
+   "reason": "Reported by a secondary site (romeing.it) as a newer branch but not on the Rabbinate list; not verified",
+   "url": "https://www.romeing.it/fonzie-burgers-kosher-rome/"
+  },
+  {
+   "name": "Kosher Cakes lab",
+   "address": "Via Michelangelo Pinto 10-16, Roma",
+   "reason": "Address shown in the Kosher Cakes site header, not listed as a shop by the Rabbinate or on its own contacts page; probably the production lab",
+   "url": "https://www.koshercakes.it/contatti/"
+  }
+ ]
+}

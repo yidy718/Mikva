@@ -1,0 +1,284 @@
+{
+ "city": "Barcelona",
+ "country": "Spain",
+ "checked": "2026-12-04",
+ "area": [
+  41.32,
+  41.47,
+  2.05,
+  2.23
+ ],
+ "hechshers": [
+  {
+   "name": "Chabad of Barcelona (kosher food list)",
+   "short_name": "Chabad Barcelona",
+   "website": "https://chabadbarcelona.org/en/food/"
+  },
+  {
+   "name": "Comunidad Israelita de Barcelona (CIB) rabbinate",
+   "short_name": "CIB Barcelona",
+   "website": "https://comunitatjueva.com/catering/certificacion-kosher/"
+  },
+  {
+   "name": "Barcelona rabbinate, unspecified (named only by secondary sources)",
+   "short_name": "Barcelona Rabbinate (unverified)",
+   "website": null
+  }
+ ],
+ "places": [
+  {
+   "name": "Taim",
+   "address": "Carrer del Taquígraf Garriga 87, 08029 Barcelona",
+   "phone": "+34 610 522 897",
+   "website": "https://taimcatering.com/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "takeout",
+    "caterer"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Chabad of Barcelona (kosher food list)",
+   "mehadrin": true,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadbarcelona.org/en/food/1053/",
+     "kind": "agency",
+     "says": "Kashrut: supervision of Rabbi David Libersohn, Rabbi of Chabad in Barcelona. 'Meat kosher Mehadrin'. Hours Sun 12-21, Mon-Thu 8-18, Fri 8-14",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://taimcatering.com/en/contact/",
+     "kind": "address",
+     "says": "Calle Taquígraf Garriga, 87, 08029 Barcelona; +34 610 522 897",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://taimcatering.com/",
+     "kind": "own_site",
+     "says": "Restaurant and take away; 'book your table'; Mon-Thu 8-18, Fri 8-15, Sun 12-21",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Chabad lists it under Catering, but its own site shows a restaurant with tables and store pick-up, so it is open to the public. Closed Saturday."
+  },
+  {
+   "name": "Kosher Babait",
+   "address": "Carrer de l'Avenir 22, 08021 Barcelona",
+   "phone": "+34 624 02 82 05",
+   "website": "https://kosherbabait.es/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Chabad of Barcelona (kosher food list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadbarcelona.org/en/food/1841/",
+     "kind": "agency",
+     "says": "Listed as 'Grocery store' KOSHER BABAIT Market, 22 Carrer de l'Avenir; hours Sun 10-14, Mon-Thu 10-19, Fri 10-14 (no supervisor stated)",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://kosherbabait.es/",
+     "kind": "address",
+     "says": "'Supermercado Kosher en Barcelona'; Carrer de l'Avenir, 22, Sarrià-Sant Gervasi, 08021 Barcelona; (34) 624 02 82 05",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Kosher supermarket selling certified packaged goods (meat, dairy, wine, Judaica). Chabad lists it but does not name a supervisor for the shop itself."
+  },
+  {
+   "name": "Ben Ben Kosher House",
+   "address": "Carrer d'Aribau 257, 08021 Barcelona",
+   "phone": "+34 932 00 33 75",
+   "website": null,
+   "lat": 41.3987774,
+   "lon": 2.1460512,
+   "food_types": [
+    "grocery",
+    "butcher"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Chabad of Barcelona (kosher food list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadbarcelona.org/en/food/1166/",
+     "kind": "agency",
+     "says": "Kosher Supermarket - European products, fresh meat, 'you can find a Bar Lamehadrin'; C/ d'Aribau 257, 08021; +34-932-00-33-75; Sun 10-14, Mon-Thu 9-19, Fri 9-14",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://easykoshertravel.com/kosher-restaurants-in-barcelona/",
+     "kind": "secondary",
+     "says": "Kosher Super 'Ben Ben' kosher House, Carrer d'Aribau 257, 08021 Barcelona; +34 932 003375; Google Maps link gives 41.3987774, 2.1460512",
+     "date": "May 2026"
+    }
+   ],
+   "notes": "Website benbenkosher.com (linked by Chabad) returns 404. Coordinates come from the Google Maps link in a secondary guide."
+  },
+  {
+   "name": "Call BCN Kosher Wine",
+   "address": "Carrer de Sant Honorat 9, 08002 Barcelona",
+   "phone": "+34 607 337 074",
+   "website": "https://www.instagram.com/callbcn/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Chabad of Barcelona (kosher food list)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://chabadbarcelona.org/en/food/987/",
+     "kind": "agency",
+     "says": "Kosher products store: Spanish and international kosher wines, Judaica; Carrer de Sant Honorat 9, 08002; tel 607337074",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://easykoshertravel.com/kosher-restaurants-in-barcelona/",
+     "kind": "secondary",
+     "says": "Chabad's kosher corner in the Gothic quarter, inside a Judaica store: bread, milk, preserves, cookies, wine; 9 Sant Honorat",
+     "date": "May 2026"
+    }
+   ],
+   "notes": "Mainly a wine and Judaica shop in the old Jewish quarter (Call) with a small corner of packaged kosher food. No own website besides Instagram (not checked)."
+  },
+  {
+   "name": "Shani's Falafel (La Boqueria)",
+   "address": "Mercat de la Boqueria, stalls 133-134, Barcelona",
+   "phone": "+34 692 967 297",
+   "website": "https://www.falafelboqueria.com/",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "takeout"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Barcelona rabbinate, unspecified (named only by secondary sources)",
+   "mehadrin": true,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://www.falafelboqueria.com/",
+     "kind": "own_site",
+     "says": "Vegan, gluten-free falafel stall at La Boqueria market, stall 133-134; says it has a mehadrin kashrut certificate ('basari'); open 11:00-19:00, closed Saturday and Sunday",
+     "date": "read 2026-12-04"
+    },
+    {
+     "url": "https://easykoshertravel.com/kosher-restaurants-in-barcelona/",
+     "kind": "secondary",
+     "says": "Vegan falafel stall at La Boqueria; Kosher: Mehadrin Rabbinate of Barcelona; hours Sun-Thu 11-17, Fri 11-15",
+     "date": "May 2026"
+    }
+   ],
+   "notes": "Not on the Chabad list; the CIB site cannot be read (robots.txt). Certifier named only by a secondary guide. Own site says certificate is 'basari' (meat-status kitchen) though the food is vegan, so meat_dairy is left null. Hours differ between sources."
+  },
+  {
+   "name": "Ilan's Burger Bar",
+   "address": "Carrer dels Tallers 6, Barcelona",
+   "phone": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": "meat",
+   "kosher_tags": [],
+   "hechsher": "Comunidad Israelita de Barcelona (CIB) rabbinate",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://easykoshertravel.com/kosher-restaurants-in-barcelona/",
+     "kind": "secondary",
+     "says": "ILAN'S, burger restaurant; Kosher: Rabbinate of Barcelona; Tallers 6",
+     "date": "May 2026"
+    },
+    {
+     "url": "https://yeahthatskosher.com/?p=20867",
+     "kind": "secondary",
+     "says": "(search snippet) certified kosher Mehadrin Basar under the Comunidad Israelita de Barcelona; Tallers 6",
+     "date": null
+    }
+   ],
+   "notes": "Not on the Chabad list; CIB list not readable. Sources disagree on the certifier name and are not clearly current; no own website found. Check it is still open before relying on it."
+  },
+  {
+   "name": "Jewish Community Restaurant (CIB)",
+   "address": "Carrer de l'Avenir 24, Barcelona",
+   "phone": null,
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant",
+    "takeout",
+    "caterer"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Comunidad Israelita de Barcelona (CIB) rabbinate",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://easykoshertravel.com/kosher-restaurants-in-barcelona/",
+     "kind": "secondary",
+     "says": "Restaurant owned by the Orthodox community of Barcelona; strictly kosher; also catering and take-away; Carrer de l'Avenir 24",
+     "date": "May 2026"
+    },
+    {
+     "url": "https://comunitatjueva.com/",
+     "kind": "agency",
+     "says": "CIB home page mentions 'catering kosher' and a kosher certification service; it does not show the restaurant's hours (robots.txt forbids crawling the rest of the site, so it was not read further)",
+     "date": "read 2026-12-04"
+    }
+   ],
+   "notes": "Only a secondary guide describes it as a restaurant open to the public; it may now be catering only. Confirm with CIB before relying on it."
+  }
+ ],
+ "not_kosher_or_closed": [
+  {
+   "name": "Maccabi Restaurant",
+   "address": "La Rambla 79, 08002 Barcelona",
+   "reason": "Own website says it has closed its doors ('Cerrado Permanente'); still listed in some secondary guides",
+   "url": "http://www.restaurantmaccabi.com/"
+  },
+  {
+   "name": "Delicias Kosher",
+   "address": null,
+   "reason": "Time Out search result is titled 'This venue is closed' (the page itself returned 403 and was not read); not on any current list",
+   "url": "https://www.timeout.com/barcelona/restaurants/delicias-kosher-closed"
+  },
+  {
+   "name": "Xerta (kosher dining room)",
+   "address": null,
+   "reason": "Ordinary non-kosher hotel restaurant; kosher meals only by advance booking, when a separate kitchen and supervisor are brought in. Not a walk-in kosher place",
+   "url": "https://www.jta.org/2022/07/15/global/barcelona-gets-worlds-first-michelin-starred-kosher-restaurant-amid-push-to-draw-jewish-tourists"
+  },
+  {
+   "name": "Kosher App Spain",
+   "address": null,
+   "reason": "A phone app for checking products, listed among Chabad's kosher stores; not a place",
+   "url": "https://chabadbarcelona.org/en/food/1747/"
+  }
+ ]
+}
