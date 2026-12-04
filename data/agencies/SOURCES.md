@@ -53,6 +53,41 @@ Amsterdam, Switzerland, Dallas, rest of Mexico. All via scripts/import-certifier
 | Melbourne | Kosher Australia | on hold | app / login only | | |
 | West Coast US + W. Canada | KIB "2022 West Coast Shopping and Dining" (kosherquest.org/uploads/2021/12/KIB-Eating-Out-2021-1.pdf) | leads only | PDF, 28 pages, Dec 2021 | hundreds | outdated; mixes supermarkets that only stock kosher products. Use for cities with no agency list, check each place first. KIB's 2026 issues are halacha only. |
 
+## Kosher food: US and Canada, second pass (2026-12-03)
+
+| Place | Source | Status | URL / how served | Count | Notes |
+|---|---|---|---|---|---|
+| Jersey Shore | JSOR | next (best) | public Google Sheet the site reads: docs.google.com/spreadsheets/d/14fTcMJO6tTH-ajXl6R6qHYijht-Jn-_tBv0N-WaXUvI/gviz/tq?tqx=out:csv&headers=1 | 117 | lat/lng, M/D, CY/PY, Bet Yosef, Yashan, certificate, seasonal flag; 2026 certificates |
+| Five Towns / Far Rockaway | Vaad Hakashrus of the Five Towns | next | vaadhakashrus.org/wp-json/wp/v2/listings?per_page=100 (2 pages) + /listing/<slug>/ pages | 104 | API: name, category, M/D; page: address, CY/PY, Yoshon, certificate PDF; updated 2026-11 |
+| DC / Silver Spring | Capitol K (vaadgw.org) | next | vaadgw.org/directory, one page, data-category per entry | 46 | addr, phone, hours, M/D, CY/PY/Yoshon |
+| CT (Stamford, Fairfield Co., New Haven) + New Rochelle, Port Chester | VKFC | next | ctvaad.org/establishments.html, one page by town | ~30 | some entries stale |
+| Cincinnati | Cincinnati Kosher | next | cincinnatikosher.org/kosher-directory/ (parse HTML) | 21 | M/D, CY/PY, valid-until date, certificate PDF; "checked Oct 6, 2026" |
+| Minneapolis | Minnesota Kosher | next (gently) | mplscommunity.org/minnesotakosher (Wix) | 22 | addr, certificate; no M/D; Wix bot check sometimes |
+| Las Vegas | Va'ad of Las Vegas (Chabad of Southern Nevada) | next | chabadlv.org/las-vegas-visitors-guide/kosher-las-vegas-dining-supermarkets/ + Google My Maps KML (mid=1e7WzcdIo3Mmho23chG62R6utHv9OvEk) | 16 | M/D, CY; lat/lng from KML; certifier not per entry |
+| SF Bay Area | Sunrise Kosher (Vaad of Northern California) | next | sunrisekosher.org /restaurants /kosher-caterers /markets (Drupal) | ~15 | certificate links; Crawl-delay 10; nothing in Sacramento |
+| Orlando | kosherorlando.org (community guide) | next | kosherorlando.org/kosher-food-2/ | ~20 | names certifier per place (RCF / OVO); also orlandovaad.com/local/ (~3) |
+| Pittsburgh | Vaad Harabonim of Greater Pittsburgh | next | vaadpgh.org/kashrus/our-establishments | ~25 | few addresses: needs geocoding; ©2024 |
+| Kansas City | Vaad HaKashruth of KC | later | vaadkc.org/eat (Squarespace; robots disallows ?format=json) | ~10 | |
+| San Diego | Vaad Harabonim of San Diego | later | adatyeshurun.org/kosherfood (needs browser Accept header) | ~15 | some places under KSA / Star-K |
+| Columbus | Buckeye Kosher | later | buckeyekosher.org/establishments/ | ~35 | names + M/D only, no addresses |
+| Memphis | Vaad Hakehilloth | later | vaadofmemphis.org/kosher.html | ~10 | ©2023 |
+| Highland Park / Edison | Vaad of Raritan Valley | later | agency site 403; copy at etzahaim.org/kosher | ~15 | copy undated |
+| Portland OR | Oregon Kosher | later | oregonkosher.org/locally-kosher-o/ (wp-json pages/222) | 5 | |
+| Westchester | shul page (Anshe Sholom New Rochelle) | leads | anshesholomnewrochelle.org/kosher-establishments.html | ~17 | third party, no agency named |
+| Norfolk | federation PDF (Tidewater Vaad + Chabad) | leads | cdn-assets.fedwebplatform.org/fed-151 PDF | ~20 | July 2024 |
+| Jacksonville, Tampa, Austin, Nashville, Omaha, Hamilton, Halifax, Hartford | shul / federation / Chabad pages | leads | jewishjacksonville.org/kosher-food; chabadsocialcircle.com/kosher/restaurants; tiferetaustin.org/kosher-in-austin.html; sherithisrael.com/keeping-kosher-in-nashville; orthodoxomaha.org/kashrut.html; jewishhamilton.org/growhamilton-finding-kosher-food-; thebethisrael.com/info/kosher/; hartfordkashrut.org | 2-10 each | small, partly stale |
+| Ottawa | Ottawa Vaad HaKashrut | later | ovhkosher.ca establishment guide (names) + 68-page 2024 PDF | ~11 | names only |
+| Vancouver | BCK (Kosher Check) | on hold | bckosher.org/consumer/foodservices.html | 7 | robots.txt disallows ClaudeBot and its Content-Signal says ai-train=no: do not fetch it with our tools; add by hand from a person's visit, or ask BCK |
+| Milwaukee | Kosher Supervisors of Wisconsin / KCW (Chabad) | on hold | kosherwisconsin.com/clients (Wix bot check, 403) | ? | KCW list "coming soon" |
+| Salt Lake City, Hawaii, Raleigh/Durham | Chabad sites | on hold | Cloudflare challenge | | |
+| Buffalo | BVK | no list | bvkkosher.com dead; yibuffalo.org/kosher 403 (2021 list) | | |
+
+No list online (second pass): South Shore Vaad (Long Beach, site down), Staten Island, Riverdale (in NY registry),
+Albany (vhcd.org unreachable), Rochester, Springfield MA, Elizabeth, Cherry Hill (Cherry-K), Scranton, Wilmington DE,
+Richmond, Charlotte, New Orleans (louisianakosher.com down), Indianapolis (IOBK), San Antonio, Orange County (Irvine
+Vaad), Calgary, Edmonton (ekollel.com unreachable), Winnipeg, London ON, Savannah, Providence (no restaurants).
+Note: ShulCloud shul sites answer 406 unless the request sends a browser Accept header (not bot protection).
+
 ## No list online (checked 2026-12-03)
 
 Vaad Harabonim of Flatbush, Kehilah Kashrus (Monsey), KCL Lakewood (kclkosher.org is a placeholder), Passaic-Clifton
