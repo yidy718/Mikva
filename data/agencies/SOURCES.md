@@ -45,7 +45,7 @@ Amsterdam, Switzerland, Dallas, rest of Mexico. All via scripts/import-certifier
 | Detroit | K-COR (Council of Orthodox Rabbis) | in use (2026-12-04: 22 added; no type on the site, kind from name and notes; Pizza Stop inside The Grove) | cordetroit.com/k-cor/retail/all, one page | 27 | CY/PY notes |
 | St. Louis | Vaad Hoeir (OV) | next | ovkosher.org/food, one page | ~25 | duplicates across categories |
 | Denver | Scroll K | in use (2026-12-04: 16 added; East Side Kosher Deli's 3 rows joined; King Soopers bakery counters marked kosher section) | scrollk.org/kosher-food-establishments, HTML table | 21 | best-structured: M/D/P, CY, PY columns |
-| Cleveland | Cleveland Kosher | next | clevelandkosher.org/establishments (Elementor tabs) | 20 | |
+| Cleveland | Cleveland Kosher | in use (2026-12-04: 14 added; nursing home, federation kitchen, delivery-only and Speedway slushies left out) | clevelandkosher.org/establishments (Elementor tabs) | 20 | |
 | Seattle | Seattle Va'ad | next | seattlevaad.org/kosher-portfolio | ~10 | names + M/D only |
 | NYC | Kof-K | on hold | POST server.kof-k.org/api/Search/SearchRestaurants/ | ? | no street address: needs geocoding by name |
 | Boston | KVH | on hold | kvhkosher.org/kosher-consumers/certified-providers/ | ? | Incapsula bot challenge; would need a real browser past their protection. Ask KVH, or decide. |
@@ -62,7 +62,7 @@ Amsterdam, Switzerland, Dallas, rest of Mexico. All via scripts/import-certifier
 | Five Towns / Far Rockaway | Vaad Hakashrus of the Five Towns | in use (2026-12-04: 83 added, none on the map there before; caterers without a shop, yeshiva kitchens, nursing homes left out) | vaadhakashrus.org/wp-json/wp/v2/listings?per_page=100 (2 pages) + /listing/<slug>/ pages | 104 | API: name, category, M/D; page: address, CY/PY, Yoshon, certificate PDF; updated 2026-11 |
 | DC / Silver Spring | Capitol K (vaadgw.org) | in use (2026-12-04: 24 added, 2 matched; caterers, hotels, online-only left out; no e-mails kept) | vaadgw.org/directory, one page, data-category per entry | 46 | addr, phone, hours, M/D, CY/PY/Yoshon |
 | CT (Stamford, Fairfield Co., New Haven) + New Rochelle, Port Chester | VKFC | next | ctvaad.org/establishments.html, one page by town | ~30 | some entries stale |
-| Cincinnati | Cincinnati Kosher | next | cincinnatikosher.org/kosher-directory/ (parse HTML) | 21 | M/D, CY/PY, valid-until date, certificate PDF; "checked Oct 6, 2026" |
+| Cincinnati | Cincinnati Kosher | in use (2026-12-04: 17 added; product-only certificates left out; Orange Spot Bistro's meat and dairy kitchens as one place) | cincinnatikosher.org/kosher-directory/ (parse HTML) | 21 | M/D, CY/PY, valid-until date, certificate PDF; "checked Oct 6, 2026" |
 | Minneapolis | Minnesota Kosher | next (gently) | mplscommunity.org/minnesotakosher (Wix) | 22 | addr, certificate; no M/D; Wix bot check sometimes |
 | Las Vegas | Va'ad of Las Vegas (Chabad of Southern Nevada) | next | chabadlv.org/las-vegas-visitors-guide/kosher-las-vegas-dining-supermarkets/ + Google My Maps KML (mid=1e7WzcdIo3Mmho23chG62R6utHv9OvEk) | 16 | M/D, CY; lat/lng from KML; certifier not per entry |
 | SF Bay Area | Sunrise Kosher (Vaad of Northern California) | next | sunrisekosher.org /restaurants /kosher-caterers /markets (Drupal) | ~15 | certificate links; Crawl-delay 10; nothing in Sacramento |

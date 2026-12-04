@@ -780,6 +780,135 @@ def fetch_chk(cache):
     return out
 
 
+# ---------- Cincinnati Kosher (Central Kosher, cincinnatikosher.org/kosher-directory, one page) ----------
+CK_URL = "https://cincinnatikosher.org/kosher-directory/"
+CK_KINDS = {"Dining": "restaurant", "Bakery": "bakery", "Desserts": "cafe", "Grocery": "grocery"}
+
+
+def fetch_ck(cache):
+    """Cards: '<Category> · Through <date>', name, address, conditions, 'Download LOC' (the certificate PDF)."""
+    f = cache / "page.html"
+    if REFETCH or not f.exists():
+        f.write_bytes(http(CK_URL))
+    t = f.read_text(errors="replace")
+    pdfs = re.findall(r'href="([^"]+\.pdf)"', t)
+    lines = text_of(re.sub(r"(?s)<(nav|header|footer)[^>]*>.*?</\1>", "", t))
+    seen, n = {}, 0
+    for i, l in enumerate(lines):
+        m = re.match(r"^(Dining|Bakery|Desserts|Grocery|Products) · Through (.+)$", l)
+        if not m or i + 3 >= len(lines):
+            continue
+        cat, until = m.groups()
+        name, addr, cond = lines[i + 1], lines[i + 2], lines[i + 3]
+        cert = pdfs[n] if n < len(pdfs) else None
+        n += 1
+        base = re.sub(r"\s*·\s*(Meat|Dairy) Kitchen$", "", name)   # Orange Spot Bistro: two kitchens, one place
+        kind = CK_KINDS.get(cat)
+        kinds = [k for k in food_types("", base) if k != "restaurant" and kind != "grocery"] + ([kind] if kind else [])
+        kinds = list(dict.fromkeys(kinds))
+        if not re.search(r",\s*(OH|KY|IN)\b", addr):
+            addr += ", OH"
+        text = f"{name} {cond}"
+        md = ", ".join(w for w in ("Meat", "Dairy", "Pareve") if re.search(rf"\b{w}\b", text, re.I)) or \
+            ("Meat" if re.search(r"glatt", text, re.I) else "")
+        why = "factory / wholesale" if not kinds or cat == "Products" else ""   # products: made there, not sold there
+        if base in seen:
+            x = seen[base]
+            x["kashrus_type"] = ", ".join(dict.fromkeys((x["kashrus_type"] + ", " + md).split(", "))).strip(", ")
+            x["details"]["conditions"] += " | " + cond
+            if re.search(r"all dairy is cholov yisroel", cond, re.I):
+                x["kosher_tags"] = list(dict.fromkeys(x["kosher_tags"] + ["cholov_yisroel"]))
+            continue
+        seen[base] = {
+            "agency_id": re.sub(r"[^a-z0-9]+", "-", base.lower()).strip("-"), "url": CK_URL, "name": base.replace(" · ", " - "),
+            "address": addr, "phone": "", "website": None, "lat": None, "lon": None,
+            "business_type": (why + ": " if why else "") + cat, "kashrus_type": md, "food_types": kinds or ["restaurant"],
+            "certificate": cert, "kosher_section": bool(re.search(r"\bKroger\b", name)),
+            "kosher_tags": [t for t, rx in (("cholov_yisroel", r"(?<!not )cholov yisroel(?! available)"),
+                                             ("pas_yisroel", r"pas yisroel(?! available)")) if re.search(rx, cond, re.I)
+                            and not (t == "cholov_yisroel" and re.search(r"cholov stam", cond, re.I) and
+                                     not re.search(r"(all|prepared foods are) .*cholov yisroel", cond, re.I))],
+            "details": {"conditions": cond, "valid_until": until},
+        }
+    out = list(seen.values())
+    print(f"  ck: {len(out)} listed places", flush=True)
+    return out
+
+
+# ---------- Cleveland Kosher (clevelandkosher.org/establishments, Elementor tabs) ----------
+CLK_URL = "https://www.clevelandkosher.org/establishments"
+CLK_KINDS = [("Restaurant", "restaurant"), ("Pizza", "pizza"), ("Take-out", "takeout"), ("To Go", "takeout"),
+             ("Butcher", "butcher"), ("Grocery", "grocery"), ("Market", "grocery"), ("Baked", "bakery"),
+             ("Bakery", "bakery"), ("Coffee", "cafe"), ("Cafe", "cafe"), ("Ice Cream", "cafe"), ("Breakfast", "cafe"), ("Catering", "caterer")]
+
+
+def fetch_clk(cache):
+    """Text after the tab list: name (twice), type, 'Address :', lines, 'Phone :', 'Website :', 'Kashrus Information :'."""
+    f = cache / "page.html"
+    if REFETCH or not f.exists():
+        f.write_bytes(http(CLK_URL))
+    lines = [l.replace("\u200b", "").strip() for l in
+             text_of(re.sub(r"(?s)<(nav|header|footer)[^>]*>.*?</\1>", "", f.read_text(errors="replace")))]
+    h = lines.index("Establishments Certified Under Cleveland Kosher", 1)
+    names = []
+    for l in lines[h + 1:]:
+        if l in names:
+            break
+        names.append(l)
+    starts = [i for i in range(h + len(names) + 1, len(lines) - 2) if lines[i] in names and lines[i + 2] != "Address :"
+              and (lines[i + 3] == "Address :" or lines[i + 2] == "Address :")]
+    out = []
+    for n, i in enumerate(starts):
+        block = lines[i:starts[n + 1] if n + 1 < len(starts) else len(lines)]
+        name = block[1] if block[2] != "Address :" and block[3] == "Address :" else block[0]
+        typ = block[2] if block[3] == "Address :" else ""
+        def between(a, b):
+            try:
+                j = block.index(a)
+                k = block.index(b, j)
+                return block[j + 1:k]
+            except ValueError:
+                return []
+        addr = " ".join(between("Address :", "Phone :")).replace(" ,", ",").strip(", ")
+        addr = re.sub(r",?\s*(Ohio|OH)\s+(\d{5})", r", OH \2", addr)
+        phone = " ".join(between("Phone :", "Website :"))
+        site = " ".join(between("Website :", "Kashrus Information :"))
+        notes = block[block.index("Kashrus Information :") + 1:] if "Kashrus Information :" in block else []
+        text = " ".join(notes)
+        pos = {}
+        for label, k in CLK_KINDS:          # in the order the type line names them: Unger's is a bakery first
+            at = typ.lower().find(label.lower())
+            if at >= 0 and (k not in pos or at < pos[k]):
+                pos[k] = at
+        kinds = sorted(pos, key=pos.get)
+        if re.search(r"rehab|long term|hospice|federation|gas station|convenience", typ + " " + name, re.I):
+            why = "camp / school / institution"
+        elif not re.match(r"\d", addr):
+            why = "unclear evidence: no street address (delivery or by order)"
+        elif not kinds:
+            why = "factory / wholesale"
+        elif kinds == ["caterer"]:
+            why = "unclear evidence: caterer"
+        else:
+            why = ""
+        md = ("Meat" if re.search(r"\bmeat\b", text, re.I) and not re.search(r"dairy", text, re.I) else
+              "Dairy" if re.search(r"\bdairy\b", text, re.I) and not re.search(r"\bmeat\b", text, re.I) else
+              "Pareve" if re.search(r"\bpar[e]?ve\b", text, re.I) and not re.search(r"\b(meat|dairy)\b", text, re.I) else "")
+        out.append({
+            "agency_id": re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-"), "url": CLK_URL, "name": name,
+            "address": addr, "phone": phone if re.search(r"\d{3}", phone) else "",
+            "website": (site if site.startswith("http") else "https://" + site) if "." in site and " " not in site else None,
+            "lat": None, "lon": None, "business_type": (why + ": " if why else "") + typ, "kashrus_type": md,
+            "food_types": kinds or ["restaurant"], "certificate": None, "kosher_section": False,
+            "kosher_tags": [t for t, rx in (("cholov_yisroel", r"(?<!not )cholov yisroel"), ("pas_yisroel", r"(?<!not )pas yisroel"),
+                                             ("yoshon", r"\byoshon\b")) if re.search(rx, text, re.I)
+                            and not re.search(r"(not|some items are|some) " + rx.split(")")[-1], text, re.I)],
+            "details": {"notes": "; ".join(notes)[:400] or None},
+        })
+    print(f"  clk: {len(out)} listed places", flush=True)
+    return out
+
+
 # ---------- K-COR (Council of Orthodox Rabbis of Greater Detroit, cordetroit.com/k-cor/retail/all, one page) ----------
 KCOR_URL = "https://cordetroit.com/k-cor/retail/all/"
 
@@ -1284,6 +1413,10 @@ AGENCIES = {
             "area": (24.4, 31.1, -87.7, -79.8), "geocode_hint": "Florida, USA"},  # Florida
     "chk": {"fetch": fetch_chk, "label": "CHK (Crown Heights Kashrus)", "hechsher_name": "Crown Heights Kashrus (CHK)",
             "area": (40.0, 41.6, -75.8, -73.0), "geocode_hint": "Brooklyn, New York, USA"},   # Crown Heights + NJ / upstate
+    "ck": {"fetch": fetch_ck, "label": "Cincinnati Kosher (CK)", "hechsher_name": "Cincinnati Kosher (Central Kosher)",
+           "area": (38.8, 40.0, -84.9, -83.9), "geocode_hint": "Cincinnati, Ohio, USA"},   # + Dayton, Newport KY
+    "clk": {"fetch": fetch_clk, "label": "Cleveland Kosher", "hechsher_name": "Cleveland Kosher",
+            "area": (41.2, 41.8, -82.0, -81.2), "geocode_hint": "Cleveland, Ohio, USA"},
     "kcor": {"fetch": fetch_kcor, "label": "K-COR (Council of Orthodox Rabbis of Greater Detroit)",
              "hechsher_name": "Council of Orthodox Rabbis of Greater Detroit (K-COR)", "area": (42.0, 43.0, -83.8, -82.8),
              "geocode_hint": "Oak Park, Michigan, USA"},

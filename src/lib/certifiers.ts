@@ -26,6 +26,8 @@ export const CERTIFIERS: Record<string, Certifier> = {
   scrollk: { label: 'Scroll K', site: 'scrollk.org', pageUrl: () => 'https://scrollk.org/kosher-food-establishments/' },
   hka: { label: 'HKA', site: 'kosherhouston.org', pageUrl: () => 'https://kosherhouston.org/kosher-in-houston/' },
   kcor: { label: 'K-COR', site: 'cordetroit.com', pageUrl: () => 'https://cordetroit.com/k-cor/retail/all/' },
+  ck: { label: 'Cincinnati Kosher', site: 'cincinnatikosher.org', pageUrl: () => 'https://cincinnatikosher.org/kosher-directory/' },
+  clk: { label: 'Cleveland Kosher', site: 'clevelandkosher.org', pageUrl: () => 'https://www.clevelandkosher.org/establishments' },
   chk: { label: 'CHK', site: 'chkosher.org', pageUrl: id => `https://chkosher.org/rtcl_listing/${encodeURIComponent(id)}/` },
 }
 
