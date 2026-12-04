@@ -24,27 +24,27 @@ BEGIN
   IF k.category IS DISTINCT FROM d.category THEN RAISE EXCEPTION 'both places must be the same kind (mikvah / food / shul)'; END IF;
 
   -- fields the kept place is missing
-  IF coalesce(k.name_he, '') = '' AND coalesce(d.name_he, '') <> '' THEN k.name_he := d.name_he; filled := filled || 'name_he'; END IF;
-  IF coalesce(k.phone, '') = '' AND coalesce(d.phone, '') <> '' THEN k.phone := d.phone; filled := filled || 'phone'; END IF;
-  IF coalesce(k.website, '') = '' AND coalesce(d.website, '') <> '' THEN k.website := d.website; filled := filled || 'website'; END IF;
-  IF coalesce(k.email, '') = '' AND coalesce(d.email, '') <> '' THEN k.email := d.email; filled := filled || 'email'; END IF;
-  IF k.address !~ '\d' AND d.address ~ '\d' THEN k.address := d.address; filled := filled || 'address'; END IF;
+  IF coalesce(k.name_he, '') = '' AND coalesce(d.name_he, '') <> '' THEN k.name_he := d.name_he; filled := array_append(filled, 'name_he'); END IF;
+  IF coalesce(k.phone, '') = '' AND coalesce(d.phone, '') <> '' THEN k.phone := d.phone; filled := array_append(filled, 'phone'); END IF;
+  IF coalesce(k.website, '') = '' AND coalesce(d.website, '') <> '' THEN k.website := d.website; filled := array_append(filled, 'website'); END IF;
+  IF coalesce(k.email, '') = '' AND coalesce(d.email, '') <> '' THEN k.email := d.email; filled := array_append(filled, 'email'); END IF;
+  IF k.address !~ '\d' AND d.address ~ '\d' THEN k.address := d.address; filled := array_append(filled, 'address'); END IF;
   IF (k.hours_of_operation IS NULL OR k.hours_of_operation IN ('{}'::jsonb, '""'::jsonb))
      AND d.hours_of_operation IS NOT NULL AND d.hours_of_operation NOT IN ('{}'::jsonb, '""'::jsonb) THEN
-    k.hours_of_operation := d.hours_of_operation; filled := filled || 'hours'; END IF;
-  IF coalesce(k.price_info, '') = '' AND coalesce(d.price_info, '') <> '' THEN k.price_info := d.price_info; filled := filled || 'price_info'; END IF;
-  IF coalesce(k.directions_parking, '') = '' AND coalesce(d.directions_parking, '') <> '' THEN k.directions_parking := d.directions_parking; filled := filled || 'directions'; END IF;
-  IF coalesce(k.accessibility_info, '') = '' AND coalesce(d.accessibility_info, '') <> '' THEN k.accessibility_info := d.accessibility_info; filled := filled || 'accessibility'; END IF;
-  IF k.nusach IS NULL AND d.nusach IS NOT NULL THEN k.nusach := d.nusach; filled := filled || 'nusach'; END IF;
-  IF coalesce(k.mikvah_type, 'unknown') = 'unknown' AND coalesce(d.mikvah_type, 'unknown') <> 'unknown' THEN k.mikvah_type := d.mikvah_type; filled := filled || 'mikvah_type'; END IF;
+    k.hours_of_operation := d.hours_of_operation; filled := array_append(filled, 'hours'); END IF;
+  IF coalesce(k.price_info, '') = '' AND coalesce(d.price_info, '') <> '' THEN k.price_info := d.price_info; filled := array_append(filled, 'price_info'); END IF;
+  IF coalesce(k.directions_parking, '') = '' AND coalesce(d.directions_parking, '') <> '' THEN k.directions_parking := d.directions_parking; filled := array_append(filled, 'directions'); END IF;
+  IF coalesce(k.accessibility_info, '') = '' AND coalesce(d.accessibility_info, '') <> '' THEN k.accessibility_info := d.accessibility_info; filled := array_append(filled, 'accessibility'); END IF;
+  IF k.nusach IS NULL AND d.nusach IS NOT NULL THEN k.nusach := d.nusach; filled := array_append(filled, 'nusach'); END IF;
+  IF coalesce(k.mikvah_type, 'unknown') = 'unknown' AND coalesce(d.mikvah_type, 'unknown') <> 'unknown' THEN k.mikvah_type := d.mikvah_type; filled := array_append(filled, 'mikvah_type'); END IF;
   IF k.mens_mikvah IS NULL AND d.mens_mikvah IS NOT NULL THEN
     k.mens_mikvah := d.mens_mikvah; k.mens_mikvah_when := d.mens_mikvah_when; k.mens_mikvah_notes := d.mens_mikvah_notes;
-    filled := filled || 'mens_mikvah'; END IF;
-  IF k.meat_dairy IS NULL AND d.meat_dairy IS NOT NULL THEN k.meat_dairy := d.meat_dairy; filled := filled || 'meat_dairy'; END IF;
-  IF coalesce(k.hechsher_other, '') = '' AND coalesce(d.hechsher_other, '') <> '' THEN k.hechsher_other := d.hechsher_other; filled := filled || 'hechsher_other'; END IF;
-  IF k.shabbat_meals IS NULL AND d.shabbat_meals IS NOT NULL THEN k.shabbat_meals := d.shabbat_meals; filled := filled || 'shabbat_meals'; END IF;
+    filled := array_append(filled, 'mens_mikvah'); END IF;
+  IF k.meat_dairy IS NULL AND d.meat_dairy IS NOT NULL THEN k.meat_dairy := d.meat_dairy; filled := array_append(filled, 'meat_dairy'); END IF;
+  IF coalesce(k.hechsher_other, '') = '' AND coalesce(d.hechsher_other, '') <> '' THEN k.hechsher_other := d.hechsher_other; filled := array_append(filled, 'hechsher_other'); END IF;
+  IF k.shabbat_meals IS NULL AND d.shabbat_meals IS NOT NULL THEN k.shabbat_meals := d.shabbat_meals; filled := array_append(filled, 'shabbat_meals'); END IF;
   IF coalesce(array_length(d.photos, 1), 0) > 0 THEN
-    k.photos := ARRAY(SELECT DISTINCT unnest(coalesce(k.photos, '{}') || d.photos)); filled := filled || 'photos'; END IF;
+    k.photos := ARRAY(SELECT DISTINCT unnest(coalesce(k.photos, '{}') || d.photos)); filled := array_append(filled, 'photos'); END IF;
   k.hechsher_ids := ARRAY(SELECT DISTINCT unnest(coalesce(k.hechsher_ids, '{}') || coalesce(d.hechsher_ids, '{}')));
   k.food_types := ARRAY(SELECT DISTINCT unnest(coalesce(k.food_types, '{}') || coalesce(d.food_types, '{}')));
   k.kosher_tags := ARRAY(SELECT DISTINCT unnest(coalesce(k.kosher_tags, '{}') || coalesce(d.kosher_tags, '{}')));

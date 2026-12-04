@@ -254,6 +254,13 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   adds a place_sources row. 2026-12-04: 122 matched, 6 added, 31 ongoing skipped, Israel left to the ministry. Their
   photos are theirs: ask Mikvah USA before using. The place window's mikvah box (components/places/MikvahFacts.tsx)
   shows run by / opened / renovated / supervision / construction from mikvah_org + mikvah_usa place_sources.
+- Duplicates: merge_places(keep, dup) (migration 20261204120000) fills the kept place's empty fields, moves reviews /
+  favorites / verifications / sources / Q&A..., hides the dup (status rejected, merged_into, merge_log) - never deletes.
+  Admin > Duplicates tab (AdminDuplicates.tsx, duplicate_candidates RPC, "not a duplicate" in place_not_duplicates)
+  and Edit > Nearby box (AdminMergeNearby.tsx). 2026-12-04: Kyiv Great Choral + 48 generated "Shul, <area>" pins
+  within 5 m merged automatically (keep the real name).
+- places.inside_place_id: a counter inside a supermarket (Fooderie Market Montreal: 6 MK counters), shown both ways in
+  the place window (places/PlaceInside.tsx; links open the other place via the 'mikva:open-place' window event).
 - Admin edit dialog > Sources (components/admin/AdminSourcesEditor.tsx): lists a place's place_sources; the research
   row ('curated') can be edited (link, hechsher, confirmed / likely, note) or added, any row removed. Confirmed =
   green "Certified by" box, likely = amber. Murray Avenue Kosher fixed this way 2026-12-04 (vaadpgh.org list).

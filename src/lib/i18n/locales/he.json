@@ -418,7 +418,11 @@
     "nearestIs": "הקרוב ביותר: {{name}}, במרחק {{dist}}",
     "showNearest": "הצג",
     "distM": "{{n}} מ׳",
-    "distKm": "{{n}} ק״מ"
+    "distKm": "{{n}} ק״מ",
+    "inside": {
+      "in": "בתוך",
+      "here": "בתוך המקום:"
+    }
   },
   "minyan": {
     "tefillah": "תפילה",

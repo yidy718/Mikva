@@ -48,6 +48,7 @@ import { useSavePlace } from '@/lib/hooks/useSavePlace'
 import { AdminEditDialog } from '@/components/admin/AdminEditDialog'
 import { LastChecked } from '@/components/places/LastChecked'
 import { MikvahFacts } from '@/components/places/MikvahFacts'
+import { PlaceInside } from '@/components/places/PlaceInside'
 import { LinkifiedText } from '@/components/ui/linkified-text'
 import { UtensilsCrossed, Banknote } from 'lucide-react'
 import { PlaceActions } from '@/components/places/PlaceActions'
@@ -273,6 +274,8 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
                 )}
 
                 {category === 'mikvah' && <MikvahFacts placeId={mikvah.id} />}
+
+                <PlaceInside place={mikvah} />
 
                 {/* Kosher food: kind, meat/dairy, hechsher */}
                 {category === 'food' && (() => {

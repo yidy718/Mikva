@@ -361,7 +361,7 @@ export function AdminEditDialog({ mikvah, open, onOpenChange, onSave, limited = 
 
           {mikvah && <AdminSourcesEditor placeId={mikvah.id} category={editForm.category} />}
           {mikvah && mikvah.latitude != null && mikvah.longitude != null && (
-            <AdminMergeNearby place={{ id: mikvah.id, category: mikvah.category, latitude: mikvah.latitude, longitude: mikvah.longitude, name_en: mikvah.name_en }} />
+            <AdminMergeNearby place={{ id: mikvah.id, category: mikvah.category, latitude: mikvah.latitude, longitude: mikvah.longitude, name_en: mikvah.name_en, inside_place_id: mikvah.inside_place_id }} />
           )}
 
           {mikvah && (

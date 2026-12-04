@@ -13,6 +13,8 @@ export function useSavePlace() {
     const {
       id: _id, created_at: _c, updated_at: _u, submitted_by: _s,
       location: _l, averageRating: _r, reviewCount: _n, distance: _d,
+      // set by their own admin buttons (merge / located inside), not by this form
+      inside_place_id: _i, merged_into: _m, merge_log: _ml,
       ...editable
     } = updates as Partial<Mikvah> & Record<string, unknown>
     // an admin going over the details counts as a check ("Last checked" in the place window)

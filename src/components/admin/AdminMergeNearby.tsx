@@ -9,7 +9,7 @@ import { Label } from '@/components/ui/label'
 import { createClient } from '@/lib/supabase/client'
 
 type Near = { id: string; name_en: string | null; name_he: string | null; address: string | null; source: string | null;
-  latitude: number; longitude: number; dist: number }
+  latitude: number; longitude: number; inside_place_id: string | null; dist: number }
 
 const RADIUS_M = 150
 const meters = (a: number, b: number, c: number, d: number) =>
@@ -21,18 +21,19 @@ const meters = (a: number, b: number, c: number, d: number) =>
  * missing plus the other's reviews / favorites / verifications / sources, and the other one is hidden, not deleted.
  */
 export function AdminMergeNearby({ place, onMerged }: {
-  place: { id: string; category?: string | null; latitude: number; longitude: number; name_en?: string | null }
+  place: { id: string; category?: string | null; latitude: number; longitude: number; name_en?: string | null; inside_place_id?: string | null }
   onMerged?: () => void
 }) {
   const qc = useQueryClient()
   const [busy, setBusy] = useState<string | null>(null)
+  const [insideOf, setInsideOf] = useState<string | null>(place.inside_place_id || null) // this place is inside...
   const dLat = RADIUS_M / 111000
   const dLon = dLat / Math.max(Math.cos(place.latitude * Math.PI / 180), 0.2)
   const { data: near = [], refetch } = useQuery({
     queryKey: ['admin-merge-nearby', place.id],
     queryFn: async (): Promise<Near[]> => {
       const { data, error } = await createClient().from('places')
-        .select('id,name_en,name_he,address,source,latitude,longitude')
+        .select('id,name_en,name_he,address,source,latitude,longitude,inside_place_id')
         .eq('category', place.category || 'mikvah').eq('status', 'approved').neq('id', place.id)
         .gte('latitude', place.latitude - dLat).lte('latitude', place.latitude + dLat)
         .gte('longitude', place.longitude - dLon).lte('longitude', place.longitude + dLon)
@@ -63,12 +64,25 @@ export function AdminMergeNearby({ place, onMerged }: {
     onMerged?.()
   }
 
+  // located inside: a counter inside a supermarket (Fooderie), a shul inside a community centre
+  const setInside = async (child: string, parent: string | null, msg: string) => {
+    setBusy(child)
+    const { error } = await createClient().from('places').update({ inside_place_id: parent } as never).eq('id', child)
+    setBusy(null)
+    if (error) { toast.error(error.message); return }
+    if (child === place.id) setInsideOf(parent)
+    toast.success(msg)
+    refetch()
+    qc.invalidateQueries({ queryKey: ['place-inside'] })
+  }
+
   return (
     <div className="space-y-2 rounded-lg border border-amber-300 bg-amber-50/50 dark:bg-amber-950/20 p-3">
       <div>
-        <Label>Possible duplicates nearby</Label>
+        <Label>Nearby: duplicates, or places inside one another</Label>
         <p className="text-xs text-muted-foreground">
-          Same kind of place within {RADIUS_M} m. If one is this same place, merge it here: this one stays, the other is hidden.
+          Same kind of place within {RADIUS_M} m. The same place twice: merge it here (this one stays, the other is
+          hidden). A counter inside a supermarket or a shul inside a centre: mark which one is inside which.
         </p>
       </div>
       {near.map(p => (
@@ -79,9 +93,25 @@ export function AdminMergeNearby({ place, onMerged }: {
               {Math.round(p.dist)} m · {p.address || 'no address'} · {p.source || 'added by hand'}
             </p>
           </div>
-          <Button type="button" size="sm" variant="outline" className="shrink-0 gap-1" disabled={busy !== null} onClick={() => merge(p)}>
-            <Merge className="h-3.5 w-3.5" /> {busy === p.id ? 'Merging...' : 'Merge into this place'}
-          </Button>
+          <div className="flex flex-col gap-1 shrink-0">
+            <Button type="button" size="sm" variant="outline" className="gap-1" disabled={busy !== null} onClick={() => merge(p)}>
+              <Merge className="h-3.5 w-3.5" /> {busy === p.id ? 'Working...' : 'Merge into this place'}
+            </Button>
+            {insideOf === p.id ? (
+              <Button type="button" size="sm" variant="ghost" disabled={busy !== null}
+                      onClick={() => setInside(place.id, null, 'No longer inside it')}>This is inside it ✓ (undo)</Button>
+            ) : (
+              <Button type="button" size="sm" variant="ghost" disabled={busy !== null}
+                      onClick={() => setInside(place.id, p.id, 'Marked as inside it')}>This is inside it</Button>
+            )}
+            {p.inside_place_id === place.id ? (
+              <Button type="button" size="sm" variant="ghost" disabled={busy !== null}
+                      onClick={() => setInside(p.id, null, 'No longer inside this place')}>It&apos;s inside this ✓ (undo)</Button>
+            ) : (
+              <Button type="button" size="sm" variant="ghost" disabled={busy !== null}
+                      onClick={() => setInside(p.id, place.id, 'Marked as inside this place')}>It&apos;s inside this</Button>
+            )}
+          </div>
         </div>
       ))}
     </div>

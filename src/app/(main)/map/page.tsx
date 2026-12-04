@@ -42,6 +42,17 @@ export default function MapPage() {
     if (isCategory(tab)) setCategory(tab)
     setOpenPlaceId(q.get('place'))
   }, [])
+  // a link inside a place's window ("Inside Fooderie Market"): open that place
+  useEffect(() => {
+    const on = (e: Event) => {
+      const id = (e as CustomEvent<{ id: string }>).detail?.id
+      if (!id) return
+      setOpenPlaceId(null)
+      requestAnimationFrame(() => setOpenPlaceId(id))
+    }
+    window.addEventListener('mikva:open-place', on)
+    return () => window.removeEventListener('mikva:open-place', on)
+  }, [])
   const changeCategory = (c: PlaceCategory) => {
     setCategory(c)
     const url = new URL(window.location.href)

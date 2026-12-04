@@ -429,7 +429,11 @@
     "nearestIs": "Nearest: {{name}}, {{dist}} away",
     "showNearest": "Show it",
     "distM": "{{n}} m",
-    "distKm": "{{n}} km"
+    "distKm": "{{n}} km",
+    "inside": {
+      "in": "Inside",
+      "here": "Inside here:"
+    }
   },
   "minyan": {
     "tefillah": "Tefillah",

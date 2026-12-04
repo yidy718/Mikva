@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
-import { MessageSquare, Users, BadgeCheck, Clock, Inbox, KeyRound, UsersRound, History } from 'lucide-react'
+import { MessageSquare, Users, BadgeCheck, Clock, Inbox, KeyRound, UsersRound, History, Copy } from 'lucide-react'
 import { LoadingScreen } from '@/components/ui/spinner'
 import { createClient } from '@/lib/supabase/client'
 import { AdminMikvahList } from '@/components/admin/AdminMikvahList'
@@ -16,6 +16,7 @@ import { AdminSuggestions } from '@/components/admin/AdminSuggestions'
 import { AdminOwners } from '@/components/admin/AdminOwners'
 import { AdminGroups } from '@/components/admin/AdminGroups'
 import { AdminQuickEdits } from '@/components/admin/AdminQuickEdits'
+import { AdminDuplicates } from '@/components/admin/AdminDuplicates'
 import { useQuickEditLog } from '@/lib/hooks/useQuickEdits'
 import { useAdminClaims } from '@/lib/hooks/useClaims'
 import { usePendingSuggestions } from '@/lib/hooks/useSuggestions'
@@ -110,6 +111,10 @@ export default function AdminPage() {
             <History className="h-4 w-4 mr-2" />
             {t('quickEdits.tab')} ({quickEdits.filter(e => !e.undone_at).length})
           </TabsTrigger>
+          <TabsTrigger value="duplicates">
+            <Copy className="h-4 w-4 mr-2" />
+            Duplicates
+          </TabsTrigger>
           <TabsTrigger value="owners">
             <KeyRound className="h-4 w-4 mr-2" />
             {t('admin.owners')} ({claims?.filter(c => c.status === 'pending').length ?? 0})
@@ -195,6 +200,10 @@ export default function AdminPage() {
 
         <TabsContent value="visitor-edits">
           <AdminQuickEdits userEmails={userEmails} />
+        </TabsContent>
+
+        <TabsContent value="duplicates">
+          <AdminDuplicates />
         </TabsContent>
 
         <TabsContent value="groups">

@@ -48,6 +48,8 @@ export interface Database {
           mens_mikvah: boolean | null // a shul with a men's mikvah (null = nobody said)
           mens_mikvah_when: string[] // weekday_mornings, weekdays_all_day, shabbat_morning, erev_shabbat, erev_yom_tov, by_arrangement
           mens_mikvah_notes: string | null
+          inside_place_id: string | null
+          merged_into: string | null
           source: string // 'user', 'osm', or a kashrus agency key such as 'mk' (src/lib/certifiers.ts)
           external_id: string | null
           website: string | null
@@ -84,6 +86,8 @@ export interface Database {
           mens_mikvah?: boolean | null // a shul with a men's mikvah (null = nobody said)
           mens_mikvah_when?: string[] // weekday_mornings, weekdays_all_day, shabbat_morning, erev_shabbat, erev_yom_tov, by_arrangement
           mens_mikvah_notes?: string | null
+          inside_place_id?: string | null
+          merged_into?: string | null
         }
         Update: {
           id?: string
@@ -115,6 +119,8 @@ export interface Database {
           mens_mikvah?: boolean | null // a shul with a men's mikvah (null = nobody said)
           mens_mikvah_when?: string[] // weekday_mornings, weekdays_all_day, shabbat_morning, erev_shabbat, erev_yom_tov, by_arrangement
           mens_mikvah_notes?: string | null
+          inside_place_id?: string | null
+          merged_into?: string | null
         }
       }
       hechshers: {

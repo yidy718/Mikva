@@ -282,7 +282,8 @@ export function MapView({
   const openedRef = useRef<string | null>(null)
   const [shabbatPick, setShabbatPick] = useState(false) // choosing the point for "Shabbat here"
   useEffect(() => {
-    if (!openPlaceId || openedRef.current === openPlaceId) return
+    if (!openPlaceId) { openedRef.current = null; return } // cleared: the same place can be opened again
+    if (openedRef.current === openPlaceId) return
     const m = (searchPlaces || mikvahs).find(x => x.id === openPlaceId)
     if (!m) return
     openedRef.current = openPlaceId
