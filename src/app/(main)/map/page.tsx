@@ -1,5 +1,6 @@
 'use client'
 
+import { createClient } from '@/lib/supabase/client'
 import { useEffect, useMemo, useState } from 'react'
 import dynamic from 'next/dynamic'
 import { useTranslation } from 'react-i18next'
@@ -79,6 +80,17 @@ export default function MapPage() {
     () => [...(mikvah.data || []), ...(food.data || []), ...(shul.data || [])],
     [mikvah.data, food.data, shul.data]
   )
+
+  // a link to a place that was merged into another (admin > Duplicates): open the one it became
+  const loaded = !!(mikvah.data && food.data && shul.data)
+  useEffect(() => {
+    if (!openPlaceId || !loaded || all.some(p => p.id === openPlaceId)) return
+    let live = true
+    createClient().rpc('place_redirect' as never, { p_id: openPlaceId } as never).then(({ data }) => {
+      if (live && typeof data === 'string' && data !== openPlaceId) setOpenPlaceId(data)
+    })
+    return () => { live = false }
+  }, [openPlaceId, loaded, all])
 
   if (active.error) {
     return (
