@@ -88,10 +88,41 @@ Richmond, Charlotte, New Orleans (louisianakosher.com down), Indianapolis (IOBK)
 Vaad), Calgary, Edmonton (ekollel.com unreachable), Winnipeg, London ON, Savannah, Providence (no restaurants).
 Note: ShulCloud shul sites answer 406 unless the request sends a browser Accept header (not bot protection).
 
+## Kosher food: rest of the world (2026-12-03)
+
+| Place | Source | Status | URL / how served | Count | Notes |
+|---|---|---|---|---|---|
+| Panama | Kosher Panamá (Shevet Ahim) | next (best) | kosher.com.pa/establecimientos-certificados/ + /listing/<cat>/<slug>/ pages | 99 | lat/lng on detail pages, meat / Jalav Stam / Jalav Israel / parve, glatt, Pat Israel |
+| South Africa (Johannesburg, Cape Town, Durban) | Kosher SA (UOS Beth Din) | next | koshersa.co.za/kosher-shopping-dining/; URLs in wp-sitemap-posts-shopping-dining-1.xml, one page each | 139 | address, phone, Google Maps link with lat/lng, M/D/CY. Public (the Food Services page asks for login, this directory does not) |
+| London | KF (Federation) | next | kfkosher.org/license/... (URLs in wp-sitemap-posts-license-1.xml) | 37 | mostly caterers and butchers; earlier our importer got 403, this pass got 200 |
+| London | Sephardi Kashrut Authority | next | ska.org.uk/licensees, one page | 28 (11 restaurants/delis) | all meat glatt, all dairy CY (agency-wide) |
+| Russia (Moscow, St Petersburg, Novosibirsk) | Chief Rabbinate of Russia kashrut dept. | next (check freshness) | kosher.ru/restaurants/moskva, /sankt-peterburg, /novosibirsk | ~15 | footer © 2022 |
+| Madrid | Comunidad Judía de Madrid | next | cjmadrid.org/madrid-kosher (Wix) | ~15 | M/D |
+| Rome | Comunità Ebraica di Roma | next | romaebraica.it/ristoranti/ (+ /macellerie/ /pasticcerie/ /catering/) | 9 restaurants + shops | M/D, glatt, CY; Content-Signal ai-train=no (we only read it, no training) |
+| Santiago | Chile Kosher (Aish) | next | chilekosher.cl/restaurantes-y-locales-2/ | 10 | M/D |
+| Chabad "Kosher Traveling" sites | Chabad houses on one WordPress multisite | next | <site>/food/ and /food/<id>/ (Hebrew): chabadberlin.de (5), chabadbarcelona.org (6), chabadprague.cz/en/kosher-prague-2/ (3), chabadpanama.com/es/food/ (28) | ~40 | one parser covers all; other cities on it not checked yet |
+| Warsaw, Porto, Florence, Munich, Lisbon, Istanbul | communities | later (small) | warszawa.jewish.org.pl/pl/kosher (5); comunidade-israelita-porto.org/kashrut/ (6, 4 suspended July 2026); firenzebraica.it/kasher/ (3); ikg-m.de/kultus-und-religion/koscheres-essen/ (2); cilisboa.org/home/casher/ (3); turkyahudileri.com/content-page.php?page=kosher-catering / kosher-marketler / kosher-kasaplar (~10 shops/caterers) | 2-10 each | |
+| São Paulo | BDK do Brasil | later | bdk.com.br/estabelecimentos | 12 | mostly shops, "partially kosher" flag |
+| Stockholm | Judiska Församlingen | later | jfst.se kosherrestauranger page | 4 | no addresses, mostly pre-order |
+| Cape Town | Cape Jewish Chronicle article | leads | cjc.org.za/2024/10/10/kosher-cape-town/ | ~10 | Sept 2024; Kosher SA covers it |
+| Frankfurt | Jüdische Gemeinde Frankfurt | on hold | jg-ffm.de/tipps-tools/koscher-essen | ~10 | robots.txt blocks AI crawlers: do not fetch with our tools; add by hand or ask the community |
+| Tokyo | Chabad Japan | on hold | chabadjapan.org | 1 | robots.txt blocks AI crawlers |
+| Most Chabad sites on the chabad.org platform (UAE, Thailand ~30 places, Japan, Beijing, India, Greece, Venice) | Chabad | on hold | Cloudflare challenge | | Chabad Thailand's guide exists but is blocked |
+| Hong Kong | Va'ad / JCC | on hold | jcc.org.hk bot challenge (403) | | |
+| Dubai / Abu Dhabi | EAKC (Chabad UAE) | no list | eakc.ae (Wix, no list in page) | | |
+
+No list online (rest of world): Kedassia (kedassia.co.uk parked), Gateshead, Leeds, Glasgow (contact page only), Edinburgh,
+Dublin (Deli 613 only), Berlin Jüdische Gemeinde, Hamburg (order form), Milan (product PDFs only), Brussels, Copenhagen
+and Oslo (product lists), Helsinki, Bucharest, Athens, Thessaloniki, Riga, Vilnius, Tbilisi, Baku, Kyiv, Odessa,
+Dnipro, Gibraltar, Montevideo, Punta del Este, Bogotá, Medellín, Lima, Caracas, Costa Rica, Córdoba, Rosario, Rio,
+Bahrain, Singapore (1 place), China, India, Nepal, Vietnam, Korea, Bali, Morocco, Djerba, Auckland (product list),
+Perth, Brisbane, Gold Coast, Adelaide. Germany's ORD koscherliste = products. Third-party directories
+(TotallyJewishTravel, GoKosher) exist for most of these: leads only.
+
 ## No list online (checked 2026-12-03)
 
 Vaad Harabonim of Flatbush, Kehilah Kashrus (Monsey), KCL Lakewood (kclkosher.org is a placeholder), Passaic-Clifton
-Kashrus, Phoenix Va'ad, UOS Beth Din Johannesburg (uos.co.za 403, kosher.co.za parked), Israeli rabbinates (no
+Kashrus, Phoenix Va'ad, Israeli rabbinates (no
 national or city business list; data.gov.il `kosherbusiness` is Yokneam Illit only; the gov.il Rabbinate list is
 imported products), Badatz Eida / Rubin / Landau, Kedassia and the Sephardi Kashrut Authority (London), KF
 (kfkosher.org answers 403), Florida K (flkosher.com down), RCF Orlando (refuses automated requests), KSA (manufacturers
