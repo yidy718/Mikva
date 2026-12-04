@@ -156,7 +156,7 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
     <Dialog open={isOpen} onOpenChange={onClose}>
       <DialogContent className="max-w-2xl max-h-[90vh] overflow-y-auto">
         <DialogHeader>
-          <div className="flex items-start justify-between gap-2 pr-8">
+          <div className="flex items-start justify-between gap-2 pe-8">
             <div className="flex-1 min-w-0">
               <DialogTitle dir="auto">
                 {mikvah.name_en || mikvah.name_he}

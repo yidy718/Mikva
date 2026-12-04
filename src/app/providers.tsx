@@ -1,6 +1,7 @@
 'use client'
 
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
+import { DirectionProvider } from '@radix-ui/react-direction'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { ReactQueryDevtools } from '@tanstack/react-query-devtools'
 import { I18nextProvider } from 'react-i18next'
@@ -33,11 +34,16 @@ const queryClient = new QueryClient({
 })
 
 export function Providers({ children }: { children: React.ReactNode }) {
+  // Radix parts (tabs, menus, selects) read direction from DirectionProvider, not from <html dir>:
+  // without it they force dir="ltr" and the place panel's tabs and details stayed left-to-right in Hebrew.
+  const [dir, setDir] = useState<'ltr' | 'rtl'>(i18n.language === 'he' ? 'rtl' : 'ltr')
+
   useEffect(() => {
     // Update HTML dir attribute based on language
     const updateDirection = () => {
       const dir = i18n.language === 'he' ? 'rtl' : 'ltr'
       document.documentElement.setAttribute('dir', dir)
+      setDir(dir)
     }
 
     updateDirection()
@@ -57,11 +63,13 @@ export function Providers({ children }: { children: React.ReactNode }) {
     <QueryClientProvider client={queryClient}>
       <ThemeProvider>
         <I18nextProvider i18n={i18n}>
-          <TooltipProvider delayDuration={300}>
-            {children}
-            <Toaster position="top-center" richColors closeButton />
-            <InstallPrompt />
-          </TooltipProvider>
+          <DirectionProvider dir={dir}>
+            <TooltipProvider delayDuration={300}>
+              {children}
+              <Toaster position="top-center" richColors closeButton />
+              <InstallPrompt />
+            </TooltipProvider>
+          </DirectionProvider>
         </I18nextProvider>
       </ThemeProvider>
       <ReactQueryDevtools initialIsOpen={false} />
