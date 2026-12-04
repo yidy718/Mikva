@@ -241,6 +241,23 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   agencies (e.g. Toronto: COR and Badatz Toronto), then look for each agency's establishment list. Agency contacts
   (rabbis, phones, emails) are not in the public repo: ~/.cache/mikva-certifiers/kosherquest-2026-12-03-full.json on
   ge66, or kosherquest.org/kosher-symbols/ (all on one page, `const CERTS = {...}` in the HTML).
+- Agency establishment lists checked 2026-12-03 (research, not imported yet; next agencies for import-certifier.py):
+  NY State Ag & Markets kosher registry apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html (one HTML
+  table, ~1,265 rows: Brooklyn 444, Manhattan 159, Monsey 88; certifier per row; self-registered, so a seed list to
+  cross-check; curl needs --http1.1); OU oukosher.org/wp-json/kosher-api/v1/restaurants/posts?page=N (JSON, 107,
+  CY/PY/glatt flags); Star-K star-k.org/retail-establishments (one page, 95, Baltimore 50); OK wp-json/wp/v2/cpt_restaurant
+  + admin-ajax load-all-restaurants (88, NYC/LA; Crawl-delay 10); KA Sydney ka.org.au/establishments (60, lat/lng);
+  CHK Crown Heights chkosher.org/wp-json/wp/v2/rtcl_listing (53, lat/lng on detail pages); Keystone K Philadelphia
+  keystone-k.org/establishments (~53); HKA Houston kosherhouston.org/kosher-in-houston (28); K-COR Detroit
+  cordetroit.com/k-cor/retail/all (27); OV St. Louis ovkosher.org/food (~25); Scroll K Denver
+  scrollk.org/kosher-food-establishments (21, table with M/D/CY/PY); Cleveland clevelandkosher.org/establishments (20);
+  Seattle seattlevaad.org/kosher-portfolio (~10). No list online: Vaad of Flatbush, Kehilah Kashrus Monsey, KCL
+  Lakewood, Passaic, Phoenix Va'ad, UOS Johannesburg, Israeli rabbinates/Badatzim. Kosher Australia (Melbourne) = app
+  login only. KVH Boston: Incapsula challenge. AKC Atlanta: Softr/Airtable embed. Ajdut Buenos Aires: API key in their JS
+  (not used). Kof-K's restaurant API has no street address.
+  KIB "West Coast Shopping and Dining" (kosherquest.org/uploads/2021/12/KIB-Eating-Out-2021-1.pdf, Dec 2021, 28 pages,
+  western US + western Canada) is the last place guide KIB published (the 2026 issues are halacha only): leads only,
+  check each place before using it.
 - `apply-migration.py supabase/migrations/<file>.sql`: runs a migration on the project through the Supabase Management
   API (`SUPABASE_ACCESS_TOKEN` in `.env.local`, git-ignored). No Supabase CLI link here. Applied so far: all in `supabase/migrations/`.
 
