@@ -651,6 +651,7 @@
     "notesPlaceholder": "שעות, מחיר, איך נכנסים",
     "whenOpts": {
       "weekday_mornings": "בוקר בימי חול",
+      "weekdays_all_day": "ימי חול, כל היום",
       "shabbat_morning": "שבת בבוקר",
       "erev_shabbat": "ערב שבת",
       "erev_yom_tov": "ערב יום טוב",

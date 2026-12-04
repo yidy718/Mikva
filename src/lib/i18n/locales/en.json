@@ -662,6 +662,7 @@
     "notesPlaceholder": "Hours, price, how to get in",
     "whenOpts": {
       "weekday_mornings": "Weekday mornings",
+      "weekdays_all_day": "Weekdays, all day",
       "shabbat_morning": "Shabbat morning",
       "erev_shabbat": "Erev Shabbat",
       "erev_yom_tov": "Erev Yom Tov",

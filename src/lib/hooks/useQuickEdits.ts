@@ -5,7 +5,7 @@ import { createClient } from '@/lib/supabase/client'
 
 // Small fixes a logged-in visitor makes right away (logged in place_quick_edits, so admins can undo them).
 
-export const MENS_MIKVAH_WHEN = ['weekday_mornings', 'shabbat_morning', 'erev_shabbat', 'erev_yom_tov', 'by_arrangement'] as const
+export const MENS_MIKVAH_WHEN = ['weekday_mornings', 'weekdays_all_day', 'shabbat_morning', 'erev_shabbat', 'erev_yom_tov', 'by_arrangement'] as const
 export type MensMikvahWhen = (typeof MENS_MIKVAH_WHEN)[number]
 export type MikvahFor = 'women_only' | 'men_only' | 'separate_hours'
 
