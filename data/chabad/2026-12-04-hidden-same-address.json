@@ -1,0 +1,65 @@
+[
+ {
+  "place_id": "f76fec7c-86dc-4f5f-912f-1bcacb7f31cf",
+  "name": "Mikvah Loubavitch - Flandre",
+  "address": "25 Rue Riquet, Paris, 75019, France",
+  "same_as": "6ce45f86-9035-457f-9358-1b5f6d37d6bb",
+  "same_as_name": "Mikva Chaya Mouchka",
+  "dist_m": 40,
+  "why": "same street address as one of ours"
+ },
+ {
+  "place_id": "b5d78d87-0ae4-49b0-ad40-82fd1466d716",
+  "name": "Mikve Tahara",
+  "address": "4 Rue du Ghana Ville Nouvelle, Meknes, Morocco",
+  "same_as": "209b20b1-3bb1-4a0a-ad47-7a9e222c1f05",
+  "same_as_name": "Mikvah Meknes",
+  "dist_m": 46,
+  "why": "same street address as one of ours"
+ },
+ {
+  "place_id": "97e65eef-2f9f-4e6e-abd5-0b9816f13286",
+  "name": "Mikvah Israel",
+  "address": "7015 Kildare Road, Côte St. Luc, QC H4W 1C1, Canada",
+  "same_as": "8de8fd82-acfd-4b1d-b596-cd1e58c1d5c9",
+  "same_as_name": "Mikveh Israel",
+  "dist_m": 137,
+  "why": "same street address as one of ours"
+ },
+ {
+  "place_id": "04fb820a-1f2b-4f49-ab4e-1dcb19b440b3",
+  "name": "The Shul",
+  "address": "8825 N Lake Dr, Milwaukee, WI 53217-1939, USA",
+  "same_as": "f0de6b53-bbc2-457c-b780-04420bc8c363",
+  "same_as_name": "The Shul Center",
+  "dist_m": 33,
+  "why": "same street address as one of ours"
+ },
+ {
+  "place_id": "961ce936-5f40-453f-98e7-be988d3fda99",
+  "name": "Lubavitch of Scotland",
+  "address": "222 Fenwick Road, Glasgow, G46 6UE, Scotland",
+  "same_as": "fd0e591a-dabc-4412-849c-c91e20ef9982",
+  "same_as_name": "Giffnock Newton Mearns Synagogue",
+  "dist_m": 56,
+  "why": "same street address as one of ours"
+ },
+ {
+  "place_id": "d834f0d0-07e6-4b39-899a-f5d88f598afd",
+  "name": "Beth Loubavitch Orléans",
+  "address": "14 Rue Robert de Courtenay, Orléans, 45000, France",
+  "same_as": "e32f61f8-cce9-49ba-8acb-281051ae9bc6",
+  "same_as_name": "Synagogue Georges Levy",
+  "dist_m": 39,
+  "why": "same street address as one of ours"
+ },
+ {
+  "place_id": "bb1603ac-1d04-4f17-ad8e-27d7f3ca7a5b",
+  "name": "Estonian Jewish Center",
+  "address": "16 Karu Street, Tallinn, 10124, Estonia",
+  "same_as": "824cba72-b7ab-4e4d-a14f-77008ff321d6",
+  "same_as_name": "Tallinn Synagogue",
+  "dist_m": 43,
+  "why": "same street address as one of ours"
+ }
+]
