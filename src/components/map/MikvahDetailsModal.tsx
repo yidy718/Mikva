@@ -49,7 +49,7 @@ import { AdminEditDialog } from '@/components/admin/AdminEditDialog'
 import { LastChecked } from '@/components/places/LastChecked'
 import { MikvahFacts } from '@/components/places/MikvahFacts'
 import { LinkifiedText } from '@/components/ui/linkified-text'
-import { UtensilsCrossed } from 'lucide-react'
+import { UtensilsCrossed, Banknote } from 'lucide-react'
 import { PlaceActions } from '@/components/places/PlaceActions'
 import { WalkingNearby } from '@/components/places/WalkingNearby'
 import { ClaimSection } from '@/components/places/ClaimSection'
@@ -222,6 +222,17 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
                   <div className="flex items-center gap-3">
                     <Phone className="h-5 w-5 text-muted-foreground" />
                     <p dir="ltr" className="font-medium">{mikvah.phone}</p>
+                  </div>
+                )}
+
+                {/* Price / how to book (mikvah) */}
+                {category === 'mikvah' && mikvah.price_info && (
+                  <div className="flex items-start gap-3">
+                    <Banknote className="h-5 w-5 text-muted-foreground mt-0.5 shrink-0" />
+                    <div className="min-w-0">
+                      <p className="font-medium">{t('mikvah.price')}</p>
+                      <p className="text-sm text-muted-foreground whitespace-pre-line break-words" dir="auto">{mikvah.price_info}</p>
+                    </div>
                   </div>
                 )}
 

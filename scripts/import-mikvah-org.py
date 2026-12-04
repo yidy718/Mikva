@@ -75,8 +75,11 @@ def parse(page, url):
     i = text.find(" Phone ")
     block = text[i:i + 1500] if i >= 0 else ""
     block = block.split(" More Mikvaos in ")[0]
-    for k, nxt in [("Contact", r"Shul|Supervision|Type|$"), ("Shul", r"Supervision|Type|$"),
-                   ("Supervision", r"Type|$"), ("Type", r"$")]:
+    # the block goes on with Email / Website / Handicap Access after Type: stop there (those emails are often
+    # personal, and they leaked into "type" for 907 mikvahs until 2026-12-04)
+    END = r"Email|Website|Handicap Access|$"
+    for k, nxt in [("Contact", rf"Shul|Supervision|Type|{END}"), ("Shul", rf"Supervision|Type|{END}"),
+                   ("Supervision", rf"Type|{END}"), ("Type", END)]:
         m = re.search(rf"\b{k} (.+?)(?= (?:{nxt}) |$)", block)
         if m:
             info[k.lower()] = m.group(1).strip()
