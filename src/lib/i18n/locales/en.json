@@ -691,5 +691,13 @@
     "notSet": "not set",
     "showUndone": "Show {{count}} undone",
     "hideUndone": "Hide undone"
+  },
+  "mikvahFacts": {
+    "runBy": "Run by",
+    "opened": "Opened",
+    "renovated": "Renovated",
+    "supervision": "Supervision",
+    "construction": "Built",
+    "onSite": "On {{site}}"
   }
 }

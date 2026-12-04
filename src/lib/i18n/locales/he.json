@@ -680,5 +680,13 @@
     "notSet": "לא צוין",
     "showUndone": "הצג {{count}} שבוטלו",
     "hideUndone": "הסתר שבוטלו"
+  },
+  "mikvahFacts": {
+    "runBy": "מופעל על ידי",
+    "opened": "נפתח",
+    "renovated": "שופץ",
+    "supervision": "השגחה",
+    "construction": "מבנה",
+    "onSite": "ב-{{site}}"
   }
 }
