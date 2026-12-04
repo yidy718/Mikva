@@ -236,6 +236,12 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   Vienna = IKG Wien Drink & Dine map (place list with lat/lng in the page's `:initial-places`, no supervisor per
   place: hechsher "IKG Wien list") + kosherwien.com (Komitee Kosher Wien); Krakow = kosherkrakow.com only
   (chabadkrakow.org refuses automated requests). Vienna's OSM supermarket "kosher sections" have no evidence: reported, not changed.
+- `import-mikvah-org.py [--fetch] [--dry-run]`: mikvah.org's worldwide mikvah directory (sitemap-mikvahs.xml, JSON-LD
+  per page; cache ~/.cache/mikva-mikvah-org/). 2026-12-03: 1,042 added (US 486, France 116, Canada 44...), 23 matched;
+  mikvahs live 95 -> 599 (ministry) -> 1,641. Israel is never added from it (ministry list is the source; its Israeli
+  pins are often the city centre). Pins: its own, or the Census geocoder for US entries with none / a stacked
+  city-centre pin (Lakewood, Jackson). New ones are type 'unknown' (shown under Women). data/mikvah-org/ has the plan
+  and before-values. Re-run with --fetch for new entries.
 - Every source we've looked at (in use, next, saved, on hold, no list): data/agencies/SOURCES.md - update it when
   checking a new agency. NY State kosher registry snapshot: data/nys-kosher-registry/2026-12-03.csv.
 - Who certifies where: data/agencies/kosherquest-2026-12-03.{md,json} = KosherQuest's agency directory (~390 agencies
