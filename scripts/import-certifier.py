@@ -15,7 +15,7 @@ What it does (decided 2026-12-03):
 
 Adding an agency: write a fetch_<agency>() that returns a list of dicts like fetch_mk() does, and add it to AGENCIES.
 """
-import html, json, math, re, sys, time, urllib.error, urllib.parse, urllib.request
+import csv, html, io, json, math, re, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 from difflib import SequenceMatcher
 from pathlib import Path
@@ -724,6 +724,64 @@ def fetch_bdp(cache):
 CURATED_DIR = Path(__file__).resolve().parent.parent / "data" / "curated"
 
 
+# ---------- JSOR (Jersey Shore Orthodox Rabbinate: Deal, Long Branch, Oakhurst, Ocean + some Brooklyn) ----------
+JSOR_SHEET = ("https://docs.google.com/spreadsheets/d/14fTcMJO6tTH-ajXl6R6qHYijht-Jn-_tBv0N-WaXUvI/gviz/tq"
+              "?tqx=out:csv&headers=1")  # the public sheet jsor.org's own directory reads
+JSOR_KINDS = [("Sweets & Ice Cream", "cafe"), ("Cafe / Bakery", "cafe"), ("Cafe / Bakery", "bakery"),
+              ("Family Dining", "restaurant"), ("Fine Dining", "restaurant"), ("Sushi", "restaurant"),
+              ("Butcher / Grocery", "butcher"), ("Butcher / Grocery", "grocery"), ("Caterers", "caterer")]
+
+
+def fetch_jsor(cache):
+    f = cache / "sheet.csv"
+    if REFETCH or not f.exists():
+        f.write_bytes(http(JSOR_SHEET))
+    out = []
+    for x in csv.DictReader(io.StringIO(f.read_text(encoding="utf-8"))):
+        name = x["Name"].strip()
+        if not name:
+            continue
+        cat, typ, street, town = x["Category"], x["Type"].strip(), x["Street"].strip(), x["Town"].strip()
+        kinds = []
+        for label, kind in JSOR_KINDS:
+            if label in cat and kind not in kinds:
+                kinds.append(kind)
+        try:
+            lat, lon = float(x["Latitude"]), float(x["Longitude"])
+        except ValueError:
+            lat = lon = None
+        # products sold elsewhere, camps / schools, and home kitchens / trucks with no address are not places to go to
+        why = ("factory / wholesale" if "Wholesale" in cat and not set(kinds) - {"caterer"} else
+               "camp / school / institution" if "Community" in cat else
+               "unclear evidence: no street address (home kitchen, truck or delivery)" if not street else "")
+        if not why and kinds == ["caterer"]:
+            why = "unclear evidence: caterer"
+        yes = lambda col: x.get(col, "").strip().lower() == "yes"
+        ktype = {"Meat": "Meat", "Dairy": "Dairy", "Cheese": "Dairy", "Parve": "Pareve", "Dairy, Meat, Parve": "Meat, Dairy"}.get(typ, "")
+        site = x.get("Website / Instagram", "").strip()
+        notes = [n for n in (x["Note"].strip() if not re.match(r"^\(?\d{3}", x["Note"].strip()) else "",
+                             "Seasonal (summer)" if yes("Seasonal") else "", "Mehadrin" if yes("מהדרין") else "",
+                             "Bet Yosef" if yes("Bet Yosef") else "") if n]
+        out.append({
+            # one name can be several branches (Coney Waffle x3): the street keeps them apart
+            "agency_id": re.sub(r"[^a-z0-9]+", "-", f"{name} {street}".lower()).strip("-"), "url": "https://www.jsor.org/",
+            "name": name,
+            "address": ", ".join(p for p in (street, town if "," in town else (f"{town}, NJ" if town else "")) if p),
+            "phone": x["Phone"].strip(), "website": site if site.startswith("http") else None,
+            "lat": lat if x["Location check"].strip() == "OK" else None,
+            "lon": lon if x["Location check"].strip() == "OK" else None,
+            "business_type": (why + ": " if why else "") + cat, "kashrus_type": ktype,
+            "food_types": kinds or ["restaurant"], "certificate": x["Certificate Link"].strip() or None,
+            # a JSOR counter inside a regular supermarket ("Kosher Experience @ ShopRite of Neptune")
+            "kosher_section": bool(re.search(r"@\s*(shoprite|stop\s*&\s*shop|acme|wegmans|whole foods)", name, re.I)),
+            "kosher_tags": [t for t, col in (("cholov_yisroel", "Halav Yisrael"), ("pas_yisroel", "Pat Yisrael"),
+                                              ("yoshon", "Yashan")) if yes(col)],
+            "details": {"category": cat, "notes": "; ".join(notes) or None},
+        })
+    print(f"  jsor: {len(out)} listed places", flush=True)
+    return out
+
+
 def fetch_curated(city):
     """data/curated/<city>.json: places checked by hand / by a research agent, each with evidence URLs and a confidence."""
     d = json.loads((CURATED_DIR / f"{city}.json").read_text())
@@ -776,6 +834,9 @@ AGENCIES = {
     "orb": {"fetch": fetch_orb, "label": "ORB (Orthodox Rabbinical Board)",
             "hechsher_name": "Orthodox Rabbinical Board (Broward & Palm Beach)",
             "area": (24.4, 31.1, -87.7, -79.8), "geocode_hint": "Florida, USA"},  # Florida
+    "jsor": {"fetch": fetch_jsor, "label": "JSOR (Jersey Shore Orthodox Rabbinate)",
+             "hechsher_name": "Jersey Shore Orthodox Rabbinate", "area": (40.0, 40.9, -74.4, -73.7),
+             "geocode_hint": "Monmouth County, New Jersey, USA"},   # the Shore + its Brooklyn / Manhattan places
     "km": {"fetch": fetch_km, "label": "Kosher Miami", "hechsher_name": "Kosher Miami (Vaad HaKashrus of Miami-Dade)",
            "area": (24.4, 31.1, -87.7, -79.8), "geocode_hint": "Florida, USA"},
 }

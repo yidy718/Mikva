@@ -19,6 +19,7 @@ export const CERTIFIERS: Record<string, Certifier> = {
   // researched lists: the hechsher name and site come from place_sources.details / url (CertifiedBy)
   curated: { label: '', site: '' },
   km: { label: 'Kosher Miami', site: 'koshermiami.org', pageUrl: id => `https://koshermiami.org/establishments/${encodeURIComponent(id)}` },
+  jsor: { label: 'JSOR', site: 'jsor.org', pageUrl: () => 'https://www.jsor.org/' },
 }
 
 export const isCertifier = (source: string | null | undefined): source is string => !!source && source in CERTIFIERS

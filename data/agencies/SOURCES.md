@@ -58,7 +58,7 @@ Amsterdam, Switzerland, Dallas, rest of Mexico. All via scripts/import-certifier
 
 | Place | Source | Status | URL / how served | Count | Notes |
 |---|---|---|---|---|---|
-| Jersey Shore | JSOR | next (best) | public Google Sheet the site reads: docs.google.com/spreadsheets/d/14fTcMJO6tTH-ajXl6R6qHYijht-Jn-_tBv0N-WaXUvI/gviz/tq?tqx=out:csv&headers=1 | 117 | lat/lng, M/D, CY/PY, Bet Yosef, Yashan, certificate, seasonal flag; 2026 certificates |
+| Jersey Shore | JSOR | in use (2026-12-04: 63 added, 13 matched; wholesale, camps, caterers and home kitchens left out) | public Google Sheet the site reads: docs.google.com/spreadsheets/d/14fTcMJO6tTH-ajXl6R6qHYijht-Jn-_tBv0N-WaXUvI/gviz/tq?tqx=out:csv&headers=1 | 117 | lat/lng, M/D, CY/PY, Bet Yosef, Yashan, certificate, seasonal flag; 2026 certificates |
 | Five Towns / Far Rockaway | Vaad Hakashrus of the Five Towns | next | vaadhakashrus.org/wp-json/wp/v2/listings?per_page=100 (2 pages) + /listing/<slug>/ pages | 104 | API: name, category, M/D; page: address, CY/PY, Yoshon, certificate PDF; updated 2026-11 |
 | DC / Silver Spring | Capitol K (vaadgw.org) | next | vaadgw.org/directory, one page, data-category per entry | 46 | addr, phone, hours, M/D, CY/PY/Yoshon |
 | CT (Stamford, Fairfield Co., New Haven) + New Rochelle, Port Chester | VKFC | next | ctvaad.org/establishments.html, one page by town | ~30 | some entries stale |
