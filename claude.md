@@ -236,6 +236,8 @@ All read `.env.local` (service role key) and are safe to re-run (upsert on `sour
   Vienna = IKG Wien Drink & Dine map (place list with lat/lng in the page's `:initial-places`, no supervisor per
   place: hechsher "IKG Wien list") + kosherwien.com (Komitee Kosher Wien); Krakow = kosherkrakow.com only
   (chabadkrakow.org refuses automated requests). Vienna's OSM supermarket "kosher sections" have no evidence: reported, not changed.
+- Every source we've looked at (in use, next, saved, on hold, no list): data/agencies/SOURCES.md - update it when
+  checking a new agency. NY State kosher registry snapshot: data/nys-kosher-registry/2026-12-03.csv.
 - Who certifies where: data/agencies/kosherquest-2026-12-03.{md,json} = KosherQuest's agency directory (~390 agencies
   by US state / country, website, symbol; ✓ = a hechsher we already have, matched by hand). Use it to find a city's
   agencies (e.g. Toronto: COR and Badatz Toronto), then look for each agency's establishment list. Agency contacts
