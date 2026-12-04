@@ -40,7 +40,7 @@ export function PlaceActions({ place }: { place: Mikvah }) {
           key={key}
           href={href}
           {...(ext ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-          className="flex flex-col items-center justify-center gap-1 rounded-lg border bg-card px-2 py-2.5 text-xs font-medium hover:bg-muted active:scale-[0.98] transition min-h-[56px]"
+          className="flex flex-col items-center justify-center gap-1 rounded-lg border bg-card px-2 py-2.5 text-center text-xs font-medium hover:bg-muted active:scale-[0.98] transition min-h-[56px]"
         >
           <Icon className="h-5 w-5 text-primary" aria-hidden="true" />
           {t(`places.actions.${key}`)}
