@@ -724,6 +724,76 @@ def fetch_bdp(cache):
 CURATED_DIR = Path(__file__).resolve().parent.parent / "data" / "curated"
 
 
+# ---------- Star-K (Baltimore + other states; star-k.org/retail-establishments, one HTML page) ----------
+STARK_URL = "https://www.star-k.org/retail-establishments"
+STARK_KINDS = [("Pizza Shop", "pizza"), ("Restaurant", "restaurant"), ("Delicatessen", "deli"),
+               ("Bakery", "bakery"), ("Cake & Pastry", "bakery"), ("Doughnut Shop", "bakery"), ("Bagel", "bakery"),
+               ("Coffee Shop", "cafe"), ("Ice Cream", "cafe"), ("Slurpees", "cafe"), ("Butcher", "butcher"),
+               ("Supermarket", "grocery"), ("Concession Stand", "takeout"), ("Take Out", "takeout"), ("Caterer", "caterer")]
+
+
+def fetch_stark(cache):
+    f = cache / "page.html"
+    if REFETCH or not f.exists():
+        f.write_bytes(http(STARK_URL))
+    t = f.read_text(errors="replace")
+    out = []
+    for aid, b in re.findall(r'<div class="box" id="item-([A-Z0-9]+)">(.*?)(?=<div class="box"|</section|<footer)', t, re.S):
+        name = html.unescape(re.sub(r"<[^>]+>", "", re.search(r'<span class="name">(.*?)</span>', b, re.S).group(1))).strip()
+        addr = re.search(r'<span class="address">(.*?)</span>', b, re.S)
+        addr_lines = [html.unescape(l).strip() for l in re.split(r"<br\s*/?>", addr.group(1)) if l.strip()] if addr else []
+        desc = html.unescape((re.search(r'<span class="desc">(.*?)</span>', b, re.S) or [None, ""])[1]).strip()
+        middle = b[addr.end():] if addr else b
+        middle = middle.split('<span class="desc">')[0]
+        lines = [l for l in text_of(middle) if l != "View Letter of Certification"]
+        phone = next((l for l in lines if re.fullmatch(r"[\d\s().+-]{7,}", l)), "")
+        site = next((l for l in lines if re.match(r"(www\.|https?://)|\w+\.(com|org|net)$", l)), None)
+        notes = [l for l in lines if l not in (phone, site)]
+        kinds = []
+        d2 = re.sub(r"Restaurant/Take Out", "Restaurant", desc)   # one label, not a take-out shop
+        d2 = re.sub(r"(^|,\s*)ice(\s*,|$)", r"\1Ice Cream\2", d2)
+        for label, kind in STARK_KINDS:
+            if label in d2 and kind not in kinds:
+                kinds.append(kind)
+        if "grocery" in kinds:
+            kinds = [k for k in kinds if k not in ("restaurant", "takeout")]
+        why = ("camp / school / institution" if "Senior Resident" in desc else
+               "factory / wholesale" if not kinds else
+               "unclear evidence: caterer" if kinds == ["caterer"] else "")
+        text = " ".join(notes)
+        ktype = ", ".join(w for w in ("Meat", "Dairy", "Pareve") if re.search(rf"\b{w}\b", text, re.I))
+        symbol = (re.search(r'<div class="icons"><img[^>]*alt="([^"]+)"', b) or [None, "STAR-K"])[1]
+        out.append({
+            "agency_id": aid, "url": f"https://apiservice.star-k.org/api/Loc/LoadLoc/{aid}", "name": name,
+            "address": ", ".join(addr_lines).replace(" USA", "").strip(", "), "phone": phone,
+            "website": ("https://" + site.removeprefix("https://").removeprefix("http://")) if site else None,
+            "lat": None, "lon": None, "business_type": (why + ": " if why else "") + desc, "kashrus_type": ktype,
+            "food_types": kinds or ["restaurant"], "certificate": None,
+            "kosher_section": "Select Departments" in desc,
+            "kosher_tags": [t for t, rx in (("cholov_yisroel", r"cholov yisroel"), ("pas_yisroel", r"pas yisroel"),
+                                             ("yoshon", r"\byoshon\b")) if re.search(rx, text, re.I)
+                            and not re.search(r"ask .*" + rx, text, re.I)],
+            "details": {"symbol": symbol, "notes": "; ".join(notes) or None},
+        })
+    # a market's departments are listed one by one ("Market Maven ... Fish Department", "... Bakery Department"):
+    # one place per store address, kinds and notes joined
+    merged, by_addr = [], {}
+    for x in out:
+        if x["kosher_section"] and x["address"] in by_addr:
+            m = by_addr[x["address"]]
+            m["food_types"] = list(dict.fromkeys(m["food_types"] + x["food_types"]))
+            m["kosher_tags"] = list(dict.fromkeys(m["kosher_tags"] + x["kosher_tags"]))
+            m["business_type"] += "; " + x["business_type"]
+            continue
+        if x["kosher_section"]:
+            x["name"] = re.sub(r"\s*-?\s*BKM Holdings? LLC.*|,\s*\w+ Department$", "", x["name"]).strip()
+            by_addr[x["address"]] = x
+        merged.append(x)
+    out = merged
+    print(f"  stark: {len(out)} listed places", flush=True)
+    return out
+
+
 # ---------- Five Towns / Far Rockaway (Vaad Hakashrus of the Five Towns, vaadhakashrus.org) ----------
 FT_SITE = "https://vaadhakashrus.org"
 FT_BTYPE = {"Restaurant": "restaurant", "Steakhouse": "restaurant", "Sushi": "restaurant", "Chinese Food": "restaurant",
@@ -912,6 +982,8 @@ AGENCIES = {
     "orb": {"fetch": fetch_orb, "label": "ORB (Orthodox Rabbinical Board)",
             "hechsher_name": "Orthodox Rabbinical Board (Broward & Palm Beach)",
             "area": (24.4, 31.1, -87.7, -79.8), "geocode_hint": "Florida, USA"},  # Florida
+    "stark": {"fetch": fetch_stark, "label": "STAR-K", "hechsher_name": "Star-K",
+              "area": (24.0, 50.0, -125.0, -66.0), "geocode_hint": "USA"},   # Baltimore mostly, plus other states
     "ft": {"fetch": fetch_ft, "label": "Vaad Hakashrus of the Five Towns & Far Rockaway",
            "hechsher_name": "Vaad Hakashrus of the Five Towns", "area": (40.55, 40.70, -73.85, -73.60),
            "geocode_hint": "Lawrence, New York, USA"},

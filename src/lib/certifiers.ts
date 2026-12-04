@@ -21,6 +21,7 @@ export const CERTIFIERS: Record<string, Certifier> = {
   km: { label: 'Kosher Miami', site: 'koshermiami.org', pageUrl: id => `https://koshermiami.org/establishments/${encodeURIComponent(id)}` },
   jsor: { label: 'JSOR', site: 'jsor.org', pageUrl: () => 'https://www.jsor.org/' },
   ft: { label: 'Five Towns Vaad', site: 'vaadhakashrus.org', pageUrl: id => `https://vaadhakashrus.org/listing/${encodeURIComponent(id)}/` },
+  stark: { label: 'STAR-K', site: 'star-k.org', pageUrl: id => `https://apiservice.star-k.org/api/Loc/LoadLoc/${encodeURIComponent(id)}` },
 }
 
 export const isCertifier = (source: string | null | undefined): source is string => !!source && source in CERTIFIERS
