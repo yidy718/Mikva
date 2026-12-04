@@ -33,8 +33,11 @@ export function LastChecked({ place }: { place: Mikvah }) {
           <Users className="h-4 w-4 shrink-0" /> {t('places.checked.visitors', { count: visitors })}
         </p>
       )}
-      {place.source === 'osm' && <p className="text-xs text-muted-foreground">{t('places.fromOsm')}</p>}
+      {/* once confirmed (agency list, admin save, visitor Verify) it is no longer "may be out of date" */}
+      {place.source === 'osm' && old && <p className="text-xs text-muted-foreground">{t('places.fromOsm')}</p>}
       {place.source === 'gov_il' && <p className="text-xs text-muted-foreground">{t('places.fromGovIl')}</p>}
+      {place.source === 'chabad' && <p className="text-xs text-muted-foreground">{t('places.fromChabad')}</p>}
+      {place.source === 'mikvah_org' && <p className="text-xs text-muted-foreground">{t('places.fromMikvahOrg')}</p>}
       {old && place.source !== 'osm' && <p className="text-xs text-muted-foreground">{t('places.checked.confirm')}</p>}
     </div>
   )

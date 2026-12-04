@@ -331,6 +331,8 @@
     "kosherSection": "A store with a kosher section - not everything here is kosher.",
     "fromOsm": "From OpenStreetMap - may be out of date. Use Suggest Edit to fix it.",
     "fromGovIl": "From the Religious Services Ministry mikvah list (data.gov.il). Hours may change: call ahead.",
+    "fromChabad": "From the Chabad.org center directory. Minyan times aren't listed there: call ahead.",
+    "fromMikvahOrg": "From the mikvah.org directory. Hours aren't listed there: call ahead.",
     "minyanim": "Minyanim",
     "noMinyanim": "No minyan times yet",
     "prayer": {
