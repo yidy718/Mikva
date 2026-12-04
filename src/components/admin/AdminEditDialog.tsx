@@ -10,6 +10,7 @@ import { useTranslation } from 'react-i18next'
 import { MIKVAH_TYPES, MIKVAH_TYPE_LABEL_KEY } from '@/lib/mikvah-types'
 import { AdminPhotoEditor } from './AdminPhotoEditor'
 import { AdminSourcesEditor } from './AdminSourcesEditor'
+import { AdminMergeNearby } from './AdminMergeNearby'
 import { FOOD_KINDS, NUSACHS } from '@/lib/place-categories'
 import { HechsherPicker } from '@/components/food/HechsherPicker'
 import { MinyanEditor, toDrafts, toSchedule, draftsValid, type MinyanDraft } from '@/components/minyanim/MinyanEditor'
@@ -359,6 +360,9 @@ export function AdminEditDialog({ mikvah, open, onOpenChange, onSave, limited = 
           </div>
 
           {mikvah && <AdminSourcesEditor placeId={mikvah.id} category={editForm.category} />}
+          {mikvah && mikvah.latitude != null && mikvah.longitude != null && (
+            <AdminMergeNearby place={{ id: mikvah.id, category: mikvah.category, latitude: mikvah.latitude, longitude: mikvah.longitude, name_en: mikvah.name_en }} />
+          )}
 
           {mikvah && (
             <AdminPhotoEditor
