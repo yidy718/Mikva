@@ -96,6 +96,7 @@ function LoginForm() {
               {errors.password && (
                 <p className="text-sm text-destructive">{errors.password.message}</p>
               )}
+              <Link href="/auth/forgot" className="text-sm text-primary hover:underline">{t('auth.forgotPassword')}</Link>
             </div>
 
             {error && (

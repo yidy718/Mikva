@@ -187,7 +187,20 @@
     "loginSuccess": "Logged in successfully",
     "registerSuccess": "Registered successfully",
     "loginError": "Error logging in",
-    "registerError": "Error registering"
+    "registerError": "Error registering",
+    "confirmed": "Your email is confirmed",
+    "confirmedHelp": "You can sign in now, in the Mikva app or on the website.",
+    "confirmFailed": "Could not confirm your email",
+    "confirmFailedHelp": "The link may be old or already used. Try signing in; if that fails, register again.",
+    "forgotHelp": "We'll email you a link to set a new password.",
+    "sendReset": "Send reset link",
+    "resetSent": "If that email has an account, a reset link is on its way. Check your inbox (and spam).",
+    "newPassword": "New password",
+    "savePassword": "Save password",
+    "passwordShort": "At least 6 characters",
+    "passwordMismatch": "The passwords don't match",
+    "passwordChanged": "Your password is changed. Sign in with it in the app or on the website.",
+    "resetLinkBad": "This reset link is old, already used, or was opened in a different browser. Ask for a new one:"
   },
   "correction": {
     "reportCorrection": "Report Correction",
