@@ -1,6 +1,7 @@
 package dev.yidy.mikva.data.network
 
 import dev.yidy.mikva.BuildConfig
+import dev.yidy.mikva.data.auth.UnauthorizedException
 import dev.yidy.mikva.data.model.Hechsher
 import dev.yidy.mikva.data.model.Minyan
 import dev.yidy.mikva.data.model.NearbyPlacesRequest
@@ -8,10 +9,18 @@ import dev.yidy.mikva.data.model.Place
 import dev.yidy.mikva.data.model.Town
 import dev.yidy.mikva.data.model.TownsResponse
 import dev.yidy.mikva.data.model.PlaceCategory
+import dev.yidy.mikva.data.submit.GeocodeResponse
+import dev.yidy.mikva.data.submit.GeocodeResult
+import dev.yidy.mikva.data.submit.SubmittedPlace
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonArray
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.jsonArray
+import kotlinx.serialization.json.jsonObject
 import okhttp3.HttpUrl.Companion.toHttpUrl
 import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.OkHttpClient
@@ -178,6 +187,109 @@ class SupabaseApi(
         val request = baseRequest(urlBuilder.build()).get().build()
         executeAndDecode(request)
     }
+
+    /**
+     * Address autocomplete via our own site (`mikva.yidy.dev/api/geocode?q=...&lang=en|he`).
+     * No Supabase key is sent there.
+     */
+    suspend fun geocodeSearch(query: String, hebrew: Boolean): List<GeocodeResult> =
+        withContext(Dispatchers.IO) {
+            val q = query.trim()
+            if (q.length < 3) return@withContext emptyList()
+            val url = "${BuildConfig.MIKVA_SITE_URL.trimEnd('/')}/api/geocode".toHttpUrl().newBuilder()
+                .addQueryParameter("q", q.take(160))
+                .addQueryParameter("lang", if (hebrew) "he" else "en")
+                .build()
+            val request = Request.Builder()
+                .url(url)
+                .header("Accept", "application/json")
+                .get()
+                .build()
+            httpClient.newCall(request).execute().use { response ->
+                if (!response.isSuccessful) throw IOException("Address lookup failed: HTTP ${response.code}")
+                json.decodeFromString<GeocodeResponse>(response.body?.string().orEmpty()).results
+            }
+        }
+
+    /**
+     * Reverse geocode via our own site (`mikva.yidy.dev/api/geocode?lat=..&lng=..&lang=en|he`).
+     */
+    suspend fun reverseGeocode(lat: Double, lng: Double, hebrew: Boolean): GeocodeResult? =
+        withContext(Dispatchers.IO) {
+            val url = "${BuildConfig.MIKVA_SITE_URL.trimEnd('/')}/api/geocode".toHttpUrl().newBuilder()
+                .addQueryParameter("lat", lat.toString())
+                .addQueryParameter("lng", lng.toString())
+                .addQueryParameter("lang", if (hebrew) "he" else "en")
+                .build()
+            val request = Request.Builder()
+                .url(url)
+                .header("Accept", "application/json")
+                .get()
+                .build()
+            httpClient.newCall(request).execute().use { response ->
+                if (!response.isSuccessful) throw IOException("Reverse geocode failed: HTTP ${response.code}")
+                json.decodeFromString<GeocodeResponse>(response.body?.string().orEmpty()).results.firstOrNull()
+            }
+        }
+
+    /**
+     * Submits a new place (status = "pending", submitted_by = signed-in user).
+     * Throws [UnauthorizedException] on HTTP 401 so the auth manager can refresh once and retry.
+     */
+    suspend fun submitPlace(body: JsonObject, accessToken: String): String? =
+        withContext(Dispatchers.IO) {
+            requireConfigured()
+            val url = "$baseUrl/rest/v1/places".toHttpUrl()
+            val request = Request.Builder()
+                .url(url)
+                .header("apikey", anonKey)
+                .header("Authorization", "Bearer $accessToken")
+                .header("Prefer", "return=representation")
+                .header("Accept", "application/json")
+                .post(body.toString().toRequestBody(JSON_MEDIA_TYPE))
+                .build()
+            httpClient.newCall(request).execute().use { response ->
+                val raw = response.body?.string().orEmpty()
+                if (response.code == 401) throw UnauthorizedException()
+                if (!response.isSuccessful) {
+                    throw IOException("Submit place failed: HTTP ${response.code}: ${raw.take(300)}")
+                }
+                runCatching {
+                    val el = json.parseToJsonElement(raw)
+                    val first = (el as? JsonArray)?.firstOrNull()?.jsonObject ?: el.jsonObject
+                    (first["id"] as? JsonPrimitive)?.content
+                }.getOrNull()
+            }
+        }
+
+    /**
+     * Loads places submitted by the signed-in user, newest first.
+     * Throws [UnauthorizedException] on HTTP 401 so the auth manager can refresh once and retry.
+     */
+    suspend fun getMyPlaces(userId: String, accessToken: String): List<SubmittedPlace> =
+        withContext(Dispatchers.IO) {
+            requireConfigured()
+            val url = "$baseUrl/rest/v1/places".toHttpUrl().newBuilder()
+                .addQueryParameter("submitted_by", "eq.$userId")
+                .addQueryParameter("select", "id,category,name_en,name_he,address,status,created_at")
+                .addQueryParameter("order", "created_at.desc")
+                .build()
+            val request = Request.Builder()
+                .url(url)
+                .header("apikey", anonKey)
+                .header("Authorization", "Bearer $accessToken")
+                .header("Accept", "application/json")
+                .get()
+                .build()
+            httpClient.newCall(request).execute().use { response ->
+                val raw = response.body?.string().orEmpty()
+                if (response.code == 401) throw UnauthorizedException()
+                if (!response.isSuccessful) {
+                    throw IOException("My places failed: HTTP ${response.code}: ${raw.take(300)}")
+                }
+                json.decodeFromString(raw)
+            }
+        }
 
     private fun requireConfigured() {
         if (!isConfigured) {
