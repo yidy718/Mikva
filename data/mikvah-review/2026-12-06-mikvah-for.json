@@ -227,7 +227,7 @@
   "id": "024e0d7e-9e29-471c-b243-95df1b583908",
   "name": "Mikvah Tahara",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1039/new-jersey/lakewood/mikvah-tahara",
@@ -237,7 +237,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "025ab2af-dd27-44c2-88f7-facdb92d33b8",
@@ -429,7 +429,7 @@
   "id": "053c17b2-9e47-4f02-8609-dad31b8d039b",
   "name": "Mikvah B'er Miriam",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1228/ny/pomona/mikvah-ber-miriam",
@@ -439,7 +439,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Women's directory listing only; no men's info found."
+  "notes": "Women's directory listing only; no men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "05ba68b6-11a7-4a51-bc82-90387d53349f",
@@ -615,7 +615,7 @@
   "id": "0a756de8-afc1-4ee3-9bd4-c202e4b11677",
   "name": "Mikvah: Cong. Zichron Schneur",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/145/nj/lakewood/mikvah-cong-zichron-schneur",
@@ -625,7 +625,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "0aa0fe9e-1e24-4a54-bbc4-4231d5c7737e",
@@ -961,7 +961,7 @@
   "id": "10bdb384-c014-4f90-b766-22e213441ebd",
   "name": "Mikvah of Coventry Square",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/597/nj/lakewood/mikvah-of-coventry-square",
@@ -971,7 +971,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "110a7489-da17-4b07-808b-5cf28eb2c612",
@@ -1147,7 +1147,7 @@
   "id": "133a0317-85d6-4c76-bd13-cea8681f244f",
   "name": "Koson Mikva",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1183/ny/spring-valley/koson-mikva",
@@ -1157,7 +1157,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Women's directory listing only; no men's info found.",
+  "notes": "Women's directory listing only; no men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "Koson Mikva Spring Valley Andover Rd mikvah men",
    "saw": "Mikvah.org Rockland listings, general mikvah articles; nothing on Koson mikvah or men",
@@ -1168,7 +1168,7 @@
   "id": "137906a7-a408-4a6a-8d5f-843e24f26f17",
   "name": "Mikvah of the Birds",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1087/ny/spring-valley/mikvah-of-the-birds",
@@ -1178,7 +1178,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Women's directory listing only; no men's info found.",
+  "notes": "Women's directory listing only; no men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "\"Mikvah of the Birds\" Birchas Yitzchak Spring Valley Eagle St men's mikvah",
    "saw": "Mikvah.org Rockland County/New Square listings and unrelated men's mikvah news; nothing on this mikvah",
@@ -1791,7 +1791,7 @@
   "id": "1b4c2bca-200f-4f8f-a008-52b91b0345dd",
   "name": "Mikvah of Satmar Boro Park - Cong. Yetev Lev",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1085/ny/brooklyn/mikvah-of-satmar-boro-park-cong-yetev-lev",
@@ -1801,7 +1801,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found.",
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "Satmar Boro Park Yetev Lev mikvah 437 Dahill Rd men's mikvah",
    "saw": "atly.com listing 'Mikvah Tahara of Satmar BP' 437 Dahill Rd, mikvah.org Boro Park pages, Satmar shul pages; no men info",
@@ -1876,7 +1876,7 @@
   "id": "1c61bb05-3904-446d-8c63-9e093510a149",
   "name": "Mikvah Satmar",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/147/nj/lakewood/mikvah-satmar",
@@ -1886,7 +1886,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "1c73aad9-80ea-4873-9a1b-cc0cc7e56caf",
@@ -2308,7 +2308,7 @@
   "id": "2144638e-e63e-434c-a41c-b87c7123951f",
   "name": "Mikvah of Lakeview",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1203/nj/lakewood/mikvah-of-lakeview",
@@ -2318,7 +2318,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "",
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "\"Mikvah of Lakeview\" Lakewood NJ Boulder Way men",
    "saw": "Other Lakewood mikvah.org listings (Coventry Square, Prospect Vines, Yesodei); no listing for Lakeview, nothing on men.",
@@ -2361,7 +2361,7 @@
   "id": "22033a0f-11a5-4fb0-b029-7d1854c25b0d",
   "name": "Mikvah of Cong. Yetev Lev Kiryas joel",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1106/ny/monroe/mikvah-of-cong-yetev-lev-kiryas-joel",
@@ -2371,7 +2371,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found.",
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "Kiryas Joel Yetev Lev mikvah 509 Forest Street Monroe men's mikvah hours",
    "saw": "Other communities' mikvah hours pages (Queens Vaad, NJ); nothing for KJ Yetev Lev",
@@ -2398,7 +2398,7 @@
   "id": "226ac2da-82f3-4883-8cb5-e011122a74c3",
   "name": "Church Road Mikvah",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1278/ny/airmont/church-road-mikvah",
@@ -2408,7 +2408,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "226e38fb-3782-43e7-a00e-2ed57dbbd8a6",
@@ -2574,7 +2574,7 @@
   "id": "24ce15f7-efbd-4bfb-9a5d-8207020aceef",
   "name": "Mikvah Taharah of East Flatbush",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1231/ny/brooklyn/mikvah-taharah-of-east-flatbush",
@@ -2584,7 +2584,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found.",
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "\"Mikvah Taharah of East Flatbush\" Brooklyn men",
    "saw": "COLlive/anash items on other East Flatbush mikvahs, mikvah.org; no page for this one",
@@ -2845,7 +2845,7 @@
   "id": "276c7d11-231b-4096-ad17-02aaabdfa2b6",
   "name": "Mikvah Yisroel",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/216/ny/spring-valley/mikvah-yisroel",
@@ -2855,7 +2855,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Women's directory listing only; no men's info found."
+  "notes": "Women's directory listing only; no men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "27702d23-eeb9-4196-a91c-22b3fa67ccd4",
@@ -3053,7 +3053,7 @@
   "id": "2a02bc58-9119-472a-b8f1-c34c2375a358",
   "name": "Chesterfield Mikvah",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1206/nj/lakewood/chesterfield-mikvah",
@@ -3063,7 +3063,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "",
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "\"Chesterfield Mikvah\" Lakewood NJ Walnut Avenue men",
    "saw": "Only a mikvah.org Cherry Hill directory page listing Chesterfield Mikvah with phone; no hours or men info.",
@@ -3170,7 +3170,7 @@
   "id": "2ba71103-8e14-4c09-8f12-aa58fed0e701",
   "name": "Mikvah Maayon Esher Malka",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1214/nj/toms-river/mikvah-maayon-esher-malka",
@@ -3180,7 +3180,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "2baddbf4-a188-4ce4-94b6-9eacc11f9ad7",
@@ -3308,7 +3308,7 @@
   "id": "2c96c5d1-82d5-4f54-8bec-eb1d76be12c1",
   "name": "Mikvah Mei Menucha",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1234/ny/brooklyn/mikvah-mei-menucha",
@@ -3318,7 +3318,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "2ca1c73f-bd58-4c34-9a81-149272c5a9f1",
@@ -3830,7 +3830,7 @@
   "id": "35542713-fc96-4022-a33c-93414fbf65b2",
   "name": "Mikvah Sterling Forest",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1220/nj/lakewood/mikvah-sterling-forest",
@@ -3840,7 +3840,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "",
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "\"Mikvah Sterling Forest\" Lakewood NJ Hadassah Lane men",
    "saw": "Other Lakewood mikvah.org listings (Satmar, Yesodei); nothing for Sterling Forest.",
@@ -4240,7 +4240,7 @@
   "id": "3bb812dd-5e0a-4b56-9cc0-fd30bdef6bc8",
   "name": "Mikvah Congregation Yetev Lev",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/196/ny/monroe/mikvah-congregation-yetev-lev",
@@ -4250,7 +4250,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Women's directory listing only; no men's info found."
+  "notes": "Women's directory listing only; no men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "3c1d0d2a-33af-4069-8258-618664b68b0b",
@@ -4288,7 +4288,7 @@
   "id": "3ca92346-dc20-4fb3-90ff-a585d0b4b908",
   "name": "Mikvah Stamford Meadows",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1237/nj/lakewood/mikvah-stamford-meadows",
@@ -4298,7 +4298,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "",
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "\"Mikvah Stamford Meadows\" Lakewood NJ Golders Green Road men",
    "saw": "Other Lakewood mikvah.org listings and general articles; nothing for Stamford Meadows.",
@@ -4741,7 +4741,7 @@
   "id": "42613481-f07c-46df-8285-b18a3bdcf4ea",
   "name": "The Mikvah",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1108/ny/brooklyn/the-mikvah",
@@ -4751,7 +4751,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "428244e4-4c52-43d4-a86a-5b2ce3447d3a",
@@ -4905,7 +4905,7 @@
   "id": "45261a53-55d9-4f18-8e5f-dbf54a093700",
   "name": "Mikvah Beth Israel",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/200/ny/monsey/mikvah-beth-israel",
@@ -4915,7 +4915,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Women's directory listing only; no men's info found."
+  "notes": "Women's directory listing only; no men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "4579eb4f-e7d2-4f20-87ac-4ac11cd32501",
@@ -5160,7 +5160,7 @@
   "id": "49a10f6a-bfe8-4db6-bf6b-952df3021984",
   "name": "Mikvah Of Bnai Yoel",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/972/ny/monroe/mikvah-of-bnai-yoel",
@@ -5170,7 +5170,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Women's directory listing only; no men's info found."
+  "notes": "Women's directory listing only; no men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "49a35034-16a3-4d9f-a698-349e525a2acc",
@@ -5266,7 +5266,7 @@
   "id": "4b953c9c-6df2-41d9-8c37-4802a70d6915",
   "name": "Mikvah Israel Of Brighton",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/179/ny/brooklyn/mikvah-israel-of-brighton",
@@ -5276,7 +5276,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "4b9efd61-7439-4394-8edf-dabe5a3e316e",
@@ -5356,7 +5356,7 @@
   "id": "4c9e0151-1199-4700-868b-cd9a2c24b345",
   "name": "Mikvah Taharah",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/142/nj/lakewood/mikvah-taharah",
@@ -5366,7 +5366,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "",
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "\"Mikvah Taharah\" 1101 Madison Avenue Lakewood NJ men",
    "saw": "Other Lakewood mikvah.org listings; nothing at Madison Avenue.",
@@ -5696,7 +5696,7 @@
   "id": "50201da1-01ea-4bb0-891e-3e2150e89c21",
   "name": "Mikvah Ohel Pessel",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1205/nj/lakewood/mikvah-ohel-pessel",
@@ -5706,7 +5706,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "",
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "\"Mikvah Ohel Pessel\" Lakewood NJ Central Avenue men",
    "saw": "Other Lakewood mikvah.org listings; nothing for Ohel Pessel.",
@@ -5909,7 +5909,7 @@
   "id": "52fd2a5d-6682-4cba-a8a1-e66d1bdd32c4",
   "name": "Mikvah: Congregation Zichron Yoel",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/144/nj/lakewood/mikvah-congregation-zichron-yoel",
@@ -5919,7 +5919,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "",
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "\"Zichron Yoel\" mikvah Lawrence Avenue Lakewood NJ men",
    "saw": "Other Lakewood mikvah.org listings and men's mikvah news elsewhere; nothing for Zichron Yoel.",
@@ -6164,7 +6164,7 @@
   "id": "5654b687-06d2-4a19-95ec-e143bb435b2a",
   "name": "Beaver Dam Mikvah of Pomona",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1227/ny/pomona/beaver-dam-mikvah-of-pomona",
@@ -6174,7 +6174,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Women's directory listing only; no men's info found."
+  "notes": "Women's directory listing only; no men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "567ac939-9a44-406d-9a3e-22a718a7785d",
@@ -6340,7 +6340,7 @@
   "id": "5892fd31-54f5-4d48-9d64-ddb6c99001ae",
   "name": "Mikvah Israel Of Boro Park",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/178/ny/brooklyn/mikvah-israel-of-boro-park",
@@ -6350,7 +6350,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "58f4c2d3-c714-4684-9e90-7b48a88263a4",
@@ -6782,7 +6782,7 @@
   "id": "60583ebe-aa88-40bf-ae0b-addebedbd2e2",
   "name": "Mikvah Ohel Rochel",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1050/new-york/monsey/mikvah-ohel-rochel",
@@ -6792,7 +6792,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "6066a3c4-e481-4c9b-8a42-e931e4eba5c9",
@@ -7320,7 +7320,7 @@
   "id": "688fe400-d0e3-40d1-a7b0-1cd9becf17c6",
   "name": "Mikvah Bryant Drive",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1217/nj/jackson-township/mikvah-bryant-drive",
@@ -7330,7 +7330,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "68ebdaae-7aa2-4f48-8284-556431033d43",
@@ -7352,7 +7352,7 @@
   "id": "695e19dd-748e-4305-8edb-84fad4dfaf68",
   "name": "Mikvah of Chestnut ridge",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1262/new-york/monsey/mikvah-of-chestnut-ridge",
@@ -7362,7 +7362,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "69a55c5a-ecc7-4cc9-b523-7b0cf2ccd6f5",
@@ -7384,7 +7384,7 @@
   "id": "69bfcac9-2ae3-4c1c-b028-87e6b36a0667",
   "name": "Brook Road Mikvah",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1200/nj/lakewood/brook-road-mikvah",
@@ -7394,7 +7394,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "",
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "\"Brook Road Mikvah\" Lakewood NJ men",
    "saw": "Other Lakewood mikvah.org listings; nothing on Brook Road.",
@@ -7453,7 +7453,7 @@
   "id": "6a1fd392-5424-490d-9e86-63c9a91360c6",
   "name": "Mikvah Mazkeres Mindel",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/590/ny/suffern/mikvah-mazkeres-mindel",
@@ -7463,7 +7463,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Women's directory listing only; no men's info found."
+  "notes": "Women's directory listing only; no men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "6a2998ed-728f-4221-8ed8-be18e83eefed",
@@ -7911,7 +7911,7 @@
   "id": "6eea8921-28d9-4c35-a6fe-60fe178b9b48",
   "name": "Mikvah Yisroel",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/143/nj/lakewood/mikvah-yisroel",
@@ -7921,7 +7921,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Same address as Congregation Zichron Yisroel Mikvah (121 East 9th) - likely duplicate.",
+  "notes": "Same address as Congregation Zichron Yisroel Mikvah (121 East 9th) - likely duplicate. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "\"Mikvah Yisroel\" 121 East 9th Street Lakewood NJ men",
    "saw": "mikvah.org Yesodei listing (shul Mikvah Yisroel Mazkeres Malka, 1 Yesodei Court) and Springfield NJ Mikvah Yisroel; nothing at 121 East 9th.",
@@ -7964,7 +7964,7 @@
   "id": "6f9692a4-fd94-47a4-9d43-61a26d28569a",
   "name": "Mikvah Taharah Of Seagate",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/174/ny/brooklyn/mikvah-taharah-of-seagate",
@@ -7974,13 +7974,13 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "6fa7b3da-8a5a-49b5-80ac-e4ecbcc6e0f5",
   "name": "Mikvah Mei Chaya Mushkah",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1009/ny/brooklyn/mikvah-mei-chaya-mushkah",
@@ -7990,7 +7990,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "6fc539a9-43be-4942-bf75-eff38090fd53",
@@ -8166,7 +8166,7 @@
   "id": "71fad5c4-a70a-406e-8bae-351b2c1d4dae",
   "name": "Raintree Mikvah on Long Beach",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1125/nj/lakewood/raintree-mikvah-on-long-beach",
@@ -8176,7 +8176,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Same address as Raintree Mikvah - likely duplicate.",
+  "notes": "Same address as Raintree Mikvah - likely duplicate. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "\"Raintree Mikvah\" Lakewood NJ Red Oak Drive men",
    "saw": "Other Lakewood mikvah.org listings; nothing for Raintree.",
@@ -8299,7 +8299,7 @@
   "id": "73d547a2-769b-4efb-82ba-b04302ae6054",
   "name": "Mikvah Yesodei Court",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1215/nj/lakewood/mikvah-yesodei-court",
@@ -8309,7 +8309,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Same address as Yesodei Mikvah (1 Yesodei Court) - likely duplicate."
+  "notes": "Same address as Yesodei Mikvah (1 Yesodei Court) - likely duplicate. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "73f32b27-8462-4bb1-a519-ff9d2dea35e4",
@@ -8475,7 +8475,7 @@
   "id": "75a57c1d-8b40-46ae-a37c-11a2257970be",
   "name": "Mill Basin Mikvah",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1268/ny/brooklyn/mill-basin-mikvah",
@@ -8485,7 +8485,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "76671084-1d8a-4e08-901b-2ec77ba9ce1f",
@@ -8581,7 +8581,7 @@
   "id": "76eaf030-9130-42d5-9763-4c6e1412b532",
   "name": "Mikvah Congregation Hamaor",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1153/ny/brooklyn/mikvah-congregation-hamaor",
@@ -8591,7 +8591,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "76eca5b1-034a-4079-bf30-781926cea202",
@@ -8751,7 +8751,7 @@
   "id": "79a2cb44-9005-40c2-a126-bdd6f94e9f87",
   "name": "Mikvah of Rockland County",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/12/ny/spring-valley/mikvah-of-rockland-county",
@@ -8761,7 +8761,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Women's directory listing only; no men's info found."
+  "notes": "Women's directory listing only; no men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "79d52699-eb10-4a7b-98d1-86535f5abd22",
@@ -9023,7 +9023,7 @@
   "id": "7d3aa041-b0c1-4448-9d40-b56e1a4758bd",
   "name": "Mikvah Blushif",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1259/unknown/lakewood/mikvah-blushif",
@@ -9033,7 +9033,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "",
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "\"Mikvah Blushif\" Lakewood NJ Bradhurst men",
    "saw": "Other Lakewood mikvah.org listings; nothing for Blushif.",
@@ -9192,7 +9192,7 @@
   "id": "801da3cb-83d6-4ae5-bf91-d83fdb2ba333",
   "name": "Chateau Park Mikvah",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/700/nj/lakewood/chateau-park-mikvah",
@@ -9202,7 +9202,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "",
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "\"Chateau Park Mikvah\" Lakewood NJ Cushman Road men",
    "saw": "mikvah.org listing (48h notice, shul Chateau Park) and parcel notice for Congregation Chateau Park Sfard; no men's info.",
@@ -9277,7 +9277,7 @@
   "id": "818d8cf2-2c32-4c67-9e95-8f9debcd793f",
   "name": "Mayan Ruchel Mikvah - Belz",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1058/nj/lakewood/mayan-ruchel-mikvah-belz",
@@ -9287,7 +9287,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "",
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "\"Mayan Ruchel\" mikvah Belz Lakewood NJ Harmony Drive men",
    "saw": "Yeshiva World 2016 photo caption of Belz 'Mayan Rochel' mikvah dedication; no men info.",
@@ -9362,7 +9362,7 @@
   "id": "81f298c7-0417-45b3-8c49-f395c2582d86",
   "name": "Mikvah Cedarwood Hills",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1201/nj/lakewood/mikvah-cedarwood-hills",
@@ -9372,7 +9372,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "",
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "\"Mikvah Cedarwood Hills\" Lakewood NJ Flannery Avenue men",
    "saw": "Other Lakewood mikvah.org listings; nothing for Cedarwood Hills.",
@@ -9894,7 +9894,7 @@
   "id": "8a081ce1-96ce-4bc6-a61e-9d69453292ed",
   "name": "Mikvah Yisroel Of Flatbush",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/182/ny/brooklyn/mikvah-yisroel-of-flatbush",
@@ -9904,7 +9904,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "8a0b2f88-4e8b-48d0-81eb-b8811c1c112a",
@@ -10336,7 +10336,7 @@
   "id": "8fed39c9-0a87-469d-8d68-7719f0d6db97",
   "name": "Mikvah Toba",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1198/nj/lakewood/mikvah-toba",
@@ -10346,7 +10346,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "90a08908-6995-448f-bf6e-375ecb22a462",
@@ -10368,7 +10368,7 @@
   "id": "90e386be-09be-4ce4-a49b-c61b105a3e37",
   "name": "Mikvah Of Canarsie",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/167/ny/brooklyn/mikvah-of-canarsie",
@@ -10378,7 +10378,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "9103daa8-5496-4cb0-9a98-a215c0d11193",
@@ -10416,7 +10416,7 @@
   "id": "913b3d0c-dd77-46cb-acad-6ed2cb1be3f6",
   "name": "Mikvah Winchester Drive",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1218/nj/jackson-township/mikvah-winchester-drive",
@@ -10426,7 +10426,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "91ad4df1-8a16-4912-a955-9ddd79cd7940",
@@ -10592,7 +10592,7 @@
   "id": "94b65029-2850-4d66-bc75-80f411c8039a",
   "name": "SATMER LAKEWOOD ROCKWELL",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1292/nj/lakewood/satmer-lakewood-rockwell",
@@ -10602,7 +10602,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "9507a409-45b4-4d0d-97e8-46e599d057cb",
@@ -10906,7 +10906,7 @@
   "id": "99b84093-31ec-4323-a1e1-4e64c4a3bad8",
   "name": "Strulovics Mikvah",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/871/nj/lakewood/strulovics-mikvah",
@@ -10916,7 +10916,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "99f14ec4-a545-405b-9016-1f961bb02c6f",
@@ -11034,7 +11034,7 @@
   "id": "9b994d29-b4e1-4e1e-b647-62e5d22271ec",
   "name": "Mikvah Israel Of Boro Park 58",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/168/ny/brooklyn/mikvah-israel-of-boro-park-58",
@@ -11044,7 +11044,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "9bc409ea-9832-48a1-86aa-77545864c3f0",
@@ -11082,7 +11082,7 @@
   "id": "9c29cbec-1307-4e3b-8599-7c85bb24ec98",
   "name": "Mikvah Shaarei Zion",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/181/ny/brooklyn/mikvah-shaarei-zion",
@@ -11092,7 +11092,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found.",
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "\"Mikvah Shaarei Zion\" 3210 Kings Highway Brooklyn men mikvah",
    "saw": "Jewish Echo feature on Marine Park mikvah at 3210 Kings Hwy describing a women's mikveh built 1989; no men mentioned.",
@@ -11295,7 +11295,7 @@
   "id": "9e3f9ce7-0a1e-40e5-809f-cf37be89165b",
   "name": "Ocean Pointe Mikvah",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1015/nj/lakewood/ocean-pointe-mikvah",
@@ -11305,7 +11305,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "9e811e24-e73d-4d1a-9698-a7430d4f2f25",
@@ -11407,7 +11407,7 @@
   "id": "a19f298d-04e3-4a49-b132-ecf84fc1fda6",
   "name": "Mikvah Beiros Reizel",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1333/nj/jackson/mikvah-beiros-reizel",
@@ -11417,7 +11417,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "a22f5c8e-0438-42f0-9210-9142fa0e5bc2",
@@ -12046,7 +12046,7 @@
   "id": "ad237134-9060-4a91-b88e-52fa7cc2f416",
   "name": "Mikvah Tiferes Eliezer",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1236/nj/lakewood/mikvah-tiferes-eliezer",
@@ -12056,13 +12056,13 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "ad2b1504-02d9-4ad6-9344-8a5a9d79012b",
   "name": "Mikvah of Forest Park",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1210/nj/lakewood/mikvah-of-forest-park",
@@ -12072,7 +12072,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "ad6d08ab-3c44-4df9-a219-8d3fb543a8e5",
@@ -12423,7 +12423,7 @@
   "id": "b2e469dc-64ea-4a79-9557-58380621bfd3",
   "name": "Mikvah Mayim Chaim of C.Y.L. DeSatmar",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/983/ny/brooklyn/mikvah-mayim-chaim-of-cyl-desatmar",
@@ -12433,7 +12433,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found.",
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "Mikvah Mayim Chaim Satmar 38 Wallworth Street Brooklyn men mikvah",
    "saw": "Generic mikvah articles and other Brooklyn directory listings; nothing on Wallworth St.",
@@ -12588,7 +12588,7 @@
   "id": "b51b1529-28f2-4a65-b080-b8cd8f3e0dd8",
   "name": "Sephardic Mikvah Israel",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/170/ny/brooklyn/sephardic-mikvah-israel",
@@ -12598,7 +12598,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found.",
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "Sephardic Mikvah Israel 810 Avenue S Brooklyn men's hours",
    "saw": "totallyjewishtravel listing confirms address, no schedule; men's hours shown were B'nai Sephardim (different place).",
@@ -12651,7 +12651,7 @@
   "id": "b682e2a4-191f-4b04-832f-6d0aa3e2ede3",
   "name": "Mikvah Congregation Zichron Rabbeinu Moshe Feinstein",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/847/ny/brooklyn/mikvah-congregation-zichron-rabbeinu-moshe-feinstein",
@@ -12661,7 +12661,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found.",
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "Zichron Rabbeinu Moshe Feinstein 6315 Strickland Avenue Brooklyn mikvah men",
    "saw": "Nothing naming this shul/address; a COLlive item on an unnamed East Flatbush mikvah with one men's pool, not tied to this address.",
@@ -12848,7 +12848,7 @@
   "id": "b8d4e763-bb91-4265-a74f-d20b37f9cc9f",
   "name": "Mikveh of Spring Hill",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1049/new-york/chestnut-ridge/mikveh-of-spring-hill",
@@ -12858,7 +12858,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "b8f5f5bb-4351-4b25-bfb6-99bc2a64a738",
@@ -12896,7 +12896,7 @@
   "id": "ba3f85b5-2a2d-4b62-8076-41adba8462ef",
   "name": "MIkvah Ohel Shaindel of Prospect Part",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1238/nj/lakewood/mikvah-ohel-shaindel-of-prospect-part",
@@ -12906,7 +12906,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "ba5c9ce5-c934-4890-b5fc-6f9bebe9d27f",
@@ -13104,7 +13104,7 @@
   "id": "bcd36dab-592b-4f70-bee4-2407eb1f7570",
   "name": "Mikvah Taharah Hatzolas Yisrael (Lezecher Nishmas Mishbachas Giyur)",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/780/ny/brooklyn/mikvah-taharah-hatzolas-yisrael-lezecher-nishmas-mishbachas-giyur",
@@ -13114,7 +13114,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found.",
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "Mikvah Taharah Hatzolas Yisrael 928 44th Street Brooklyn men",
    "saw": "No result for this name or address; only other Boro Park mikvah listings.",
@@ -13205,7 +13205,7 @@
   "id": "bfad7c54-f8c1-4f19-b1b7-1627e778654f",
   "name": "Mikvah Shaare Shlomo",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1204/nj/lakewood/mikvah-shaare-shlomo",
@@ -13215,7 +13215,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "bfaf8202-3f5d-4ca6-becb-c1d21acf5bda",
@@ -13295,7 +13295,7 @@
   "id": "c03fcc67-3db0-4b78-81a9-bcf4f1313587",
   "name": "Mikvah New Square",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/215/ny/spring-valley/mikvah-new-square",
@@ -13305,7 +13305,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Women's directory listing only; no men's info found.",
+  "notes": "Women's directory listing only; no men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "Mikvah New Square 33 Truman Avenue men's mikvah",
    "saw": "mikvah.org listing matches address; type blank; other results unrelated.",
@@ -13348,7 +13348,7 @@
   "id": "c08de0f1-fbd0-4a28-a71e-f2ac58ba1fdf",
   "name": "Mikvah Ohel Rochel",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1207/nj/lakewood/mikvah-ohel-rochel",
@@ -13358,13 +13358,13 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "c0dfd3e8-8242-4f0c-a4b4-42d068fc0947",
   "name": "Mikvah Ohel Blima",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1199/nj/lakewood/mikvah-ohel-blima",
@@ -13374,7 +13374,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "c0ee3635-da5f-45c8-b2bf-dde307fe5133",
@@ -13412,7 +13412,7 @@
   "id": "c0f6a9c9-bf9f-47de-84f7-ccb3112b9ca7",
   "name": "North Lorna Mikva",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1335/new-york/suffern/north-lorna-mikva",
@@ -13422,7 +13422,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "c1245779-4757-478e-8cfa-afd365c8da0e",
@@ -13524,7 +13524,7 @@
   "id": "c28a31c2-c7e9-4bc7-ab8b-7d5c236068c8",
   "name": "Congregation Zichron Yisroel Mikvah",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1208/nj/lakewood/congregation-zichron-yisroel-mikvah",
@@ -13534,7 +13534,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Same address as Mikvah Yisroel (121 East 9th) - likely duplicate."
+  "notes": "Same address as Mikvah Yisroel (121 East 9th) - likely duplicate. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "c2901ecf-8f9f-4757-adf6-f6fce6de6e4b",
@@ -13636,7 +13636,7 @@
   "id": "c3be9e59-6f43-4784-b49a-5b9670f522cc",
   "name": "The Rebbe's Mikvah",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1232/ny/pomona/the-rebbes-mikvah",
@@ -13646,7 +13646,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Women's directory listing only; no men's info found."
+  "notes": "Women's directory listing only; no men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "c3cab9e8-56e0-4b84-ac1d-9aa6f22c1eae",
@@ -13662,7 +13662,7 @@
   "id": "c3cae006-39f7-4899-9884-0f69f5fd8cda",
   "name": "Mikvah Divrei Chaim",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/177/ny/brooklyn/mikvah-divrei-chaim",
@@ -13672,7 +13672,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found.",
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org.",
   "searched": {
    "query": "Mikvah Divrei Chaim Sanz 1249 52nd Street Brooklyn men's mikvah",
    "saw": "No result for this name or address; only other Brooklyn mikvah listings.",
@@ -13731,7 +13731,7 @@
   "id": "c473e2b6-3c0f-43a7-9f51-bf43cf78bd13",
   "name": "Sephardic Mikvah of Avenue R",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/859/ny/brooklyn/sephardic-mikvah-of-avenue-r",
@@ -13741,7 +13741,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "c4894d9a-874f-4fba-a931-d29c598549ed",
@@ -13895,7 +13895,7 @@
   "id": "c6b7f082-c91c-42e7-a48c-2f9925166132",
   "name": "Mikvah Tahara of Cong. Yetev Lev Satmar",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/180/ny/brooklyn/mikvah-tahara-of-cong-yetev-lev-satmar",
@@ -13905,7 +13905,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "c6ec1eea-89aa-4394-b8c2-e1ce8284bd05",
@@ -13943,7 +13943,7 @@
   "id": "c712a4d5-c17f-4bea-8b69-a25f4f3b8d75",
   "name": "Mikvah Taharah D'Forest Glen",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1202/nj/lakewood/mikvah-taharah-dforest-glen",
@@ -13953,7 +13953,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "c760fd3f-8318-4b06-a731-dc4a9ab1f41d",
@@ -14151,7 +14151,7 @@
   "id": "c96cd725-55b0-4b4b-ac1c-30ee4e64e0fb",
   "name": "Yesodei Mikvah",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1293/nj/lakewood/yesodei-mikvah",
@@ -14161,7 +14161,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Same address as Mikvah Yesodei Court - likely duplicate."
+  "notes": "Same address as Mikvah Yesodei Court - likely duplicate. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "c9f22dba-38f0-4091-b138-85f19305a909",
@@ -14379,7 +14379,7 @@
   "id": "cd13d7aa-565d-4a16-87a7-a3267f2bbf57",
   "name": "Mikvah Prospect Vines",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1239/nj/lakewood/mikvah-prospect-vines",
@@ -14389,7 +14389,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "cd44ec74-e518-4e29-afa3-d826d8de10c6",
@@ -14746,7 +14746,7 @@
   "id": "d3dbcb4c-c1ae-4b30-abdb-7895705dd743",
   "name": "Manhattan Beach Mikveh",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1083/new-york/brooklyn/manhattan-beach-mikveh",
@@ -14756,7 +14756,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "d407e9cc-e33a-4219-acbc-83d80fb64c0a",
@@ -14778,7 +14778,7 @@
   "id": "d43e62ab-916d-4a60-b722-b5fbd37ccf69",
   "name": "Mikvah Israel Of Bensonhurst",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/172/ny/brooklyn/mikvah-israel-of-bensonhurst",
@@ -14788,7 +14788,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "d48f38c8-f58a-4091-ba01-aecb5945a237",
@@ -14874,7 +14874,7 @@
   "id": "d519f6b3-13ec-410e-93a8-d560dde1fe4a",
   "name": "Community Mikvah",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1074/ny/brooklyn/community-mikvah",
@@ -14884,7 +14884,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "d52271a8-54b2-4e63-8e3a-df361166ad3e",
@@ -15018,7 +15018,7 @@
   "id": "d6d43c3f-f9da-4fbe-8e2d-dbca2d3f1356",
   "name": "Mikvah Khal Shaar HaTefillah",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1229/ny/pomona/mikvah-khal-shaar-hatefillah",
@@ -15028,7 +15028,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Women's directory listing only; no men's info found."
+  "notes": "Women's directory listing only; no men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "d6e2c413-9cb1-4f78-99bf-b20bf482b190",
@@ -15098,7 +15098,7 @@
   "id": "d7dfe502-222b-4b01-af20-e2fabee0e8ff",
   "name": "Starrett City Jewish Center Mikvah",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1064/ny/brooklyn/starrett-city-jewish-center-mikvah",
@@ -15108,7 +15108,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "d7dffabc-8444-496d-b373-309aada80816",
@@ -15284,7 +15284,7 @@
   "id": "da2497b4-cd55-4156-a18f-3bcf962a58b7",
   "name": "Mikvah Tahara Ohel Sarah of Chestnut",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1080/nj/lakewood/mikvah-tahara-ohel-sarah-of-chestnut",
@@ -15294,13 +15294,13 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "da5d0cc3-7645-4e1b-8fe3-fa770272edfe",
   "name": "Mikvah Kehilas Yaakov",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/166/ny/brooklyn/mikvah-kehilas-yaakov",
@@ -15310,7 +15310,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "da66fc1a-5d57-45d5-b365-744f99fb669c",
@@ -15812,7 +15812,7 @@
   "id": "e4edf9ff-124d-4bfd-8b7c-c0832c818a82",
   "name": "Mikvah Israel Of Boro Park",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/175/ny/brooklyn/mikvah-israel-of-boro-park",
@@ -15822,7 +15822,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "e52de3ad-3981-4cd2-b1f8-35776acb778a",
@@ -16078,7 +16078,7 @@
   "id": "ea29d7ff-f7a0-470d-a957-ada0dc078b21",
   "name": "Mikvah of South Monsey",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/725/ny/monsey/mikvah-of-south-monsey",
@@ -16088,7 +16088,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Women's directory listing only; no men's info found."
+  "notes": "Women's directory listing only; no men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "ea3a2bbc-41dc-46fa-af9c-f5d5a67bbb7e",
@@ -16286,7 +16286,7 @@
   "id": "ed27316a-6a5a-4734-8d5f-6ff25e3eacbc",
   "name": "MIkvah Regency Estates",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1235/nj/lakewood/mikvah-regency-estates",
@@ -16296,7 +16296,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "ed68f8c4-79f6-4b69-a110-38ba99e02dd7",
@@ -16360,7 +16360,7 @@
   "id": "ee6ba7c5-8bc5-4c29-862f-1597bd0c8655",
   "name": "Mei Menachem Community Mikvah",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/183/ny/brooklyn-heights/mei-menachem-community-mikvah",
@@ -16370,13 +16370,13 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "ee76886e-e370-4b86-85e3-14e78af8b5cd",
   "name": "Kehillas Bais Avraham",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/197/ny/monsey/kehillas-bais-avraham",
@@ -16386,7 +16386,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Women's directory listing only; no men's info found."
+  "notes": "Women's directory listing only; no men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "eea3404c-2bdd-41d4-b761-b8efa7655382",
@@ -16605,7 +16605,7 @@
   "id": "f2b05202-988f-4b89-9342-1e0308970835",
   "name": "Mikvah Ateres Reva",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1027/new-york/monsey/mikvah-ateres-reva",
@@ -16615,13 +16615,13 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "f2d39022-ee5e-47a9-a3ba-de592a17f086",
   "name": "Mikvah Divrei Chaim",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/199/ny/monsey/mikvah-divrei-chaim",
@@ -16631,13 +16631,13 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Women's directory listing only; no men's info found."
+  "notes": "Women's directory listing only; no men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "f2f1a9df-1790-4e12-bc1a-6eeae2b367ac",
   "name": "Mikvah Mei Chaya Pessel",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1142/nj/lakewood/mikvah-mei-chaya-pessel",
@@ -16647,7 +16647,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "f33550bf-7e0b-4de0-ac4f-59761428435b",
@@ -16717,7 +16717,7 @@
   "id": "f4078cd0-e513-4047-8097-ad37b9aa7d4d",
   "name": "Mikvah Lakewood Commons",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1211/nj/lakewood/mikvah-lakewood-commons",
@@ -16727,7 +16727,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "f4ec62fb-d693-4997-a291-d8e3cf56af67",
@@ -16781,7 +16781,7 @@
   "id": "f5895373-2097-4d31-aa81-a8795eb6b041",
   "name": "Mikvah Bartley Road",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1216/nj/jackson-township/mikvah-bartley-road",
@@ -16791,7 +16791,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "f617bdc4-4e82-4b29-b8e6-a096377cc687",
@@ -16893,7 +16893,7 @@
   "id": "f755c6b1-db67-486a-a3b5-d9e4f3de4b8a",
   "name": "Mikvah Laurel Avenue",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1212/nj/lakewood/mikvah-laurel-avenue",
@@ -16903,7 +16903,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "f7755d75-09c0-49be-bb77-52ac50a19828",
@@ -17037,7 +17037,7 @@
   "id": "f9986dc4-86cc-4cd9-9640-5179b220539c",
   "name": "Mikvah Toba Ruchel",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/1296/ny/spring-valley/mikvah-toba-ruchel",
@@ -17047,7 +17047,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Women's directory listing only; no men's info found."
+  "notes": "Women's directory listing only; no men's info found. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "f9a3810c-1f78-47de-872c-594889600378",
@@ -17245,7 +17245,7 @@
   "id": "fb6168d2-fb0e-468f-a4b1-404f6f09bf5e",
   "name": "Raintree Mikvah",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "neighborhood_default",
   "evidence": [
    {
     "url": "https://mikvah.org/mikvaos/699/nj/lakewood/raintree-mikvah",
@@ -17255,7 +17255,7 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Same address as Raintree Mikvah on Long Beach - likely duplicate."
+  "notes": "Same address as Raintree Mikvah on Long Beach - likely duplicate. Marked women_only (Yidy 2026-12-06): in Brooklyn / Lakewood / Monsey / KJ women's and men's mikvaos are separate buildings and men's are not on mikvah.org."
  },
  {
   "id": "fbba087d-a0a4-4787-b538-a13ebe92fc95",

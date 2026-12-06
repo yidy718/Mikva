@@ -8,6 +8,7 @@ Usage: python3 scripts/apply-mikvah-for.py data/mikvah-review/2026-12-03-mikvah-
 - historic / closed, and ids in HIDE below -> status 'rejected' (hidden; the OSM importers never bring a rejected place back)
 - phone / website from the research -> filled in only where the place has none
 - unknown -> nothing
+- confidence 'neighborhood_default' (women_only for a mikvah.org listing in Brooklyn, Lakewood, Monsey, KJ: Yidy 2026-12-06) -> applied like confirmed
 - confidence 'listing_only' (women_only only because the mikvah is on mikvah.org, the women's directory, and nothing
   about men was found) -> skipped unless --include-listing-only
 Writes <file>.applied.json next to the input with the before-values of every row it changed (to undo by hand).
