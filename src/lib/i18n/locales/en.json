@@ -10,7 +10,8 @@
     "favorites": "Favorites",
     "home": "Home - Mikvah Locator",
     "menu": "Menu",
-    "recent": "Recently checked"
+    "recent": "Recently checked",
+    "cities": "Cities"
   },
   "map": {
     "title": "Mikvah Locator",
@@ -739,5 +740,25 @@
     "supervision": "Supervision",
     "construction": "Built",
     "onSite": "On {{site}}"
+  },
+  "cities": {
+    "title": "Places by city",
+    "intro": "Every city and neighborhood we have places in. Pick a kind, then a city.",
+    "search": "Find a city, state or country",
+    "empty": "Nothing here yet.",
+    "notFound": "We could not find that city.",
+    "kindIn": "{{kind}} in {{city}}",
+    "count_one": "{{count}} place",
+    "count_other": "{{count}} places",
+    "neighborhoods": "Neighborhoods",
+    "all": "All",
+    "credit": "City and neighborhood names: GeoNames (CC BY 4.0). Missing a place? Add it with \"Add a place\".",
+    "kinds": {
+      "mikvah": "Mikvahs",
+      "food": "Kosher food",
+      "shul": "Shuls",
+      "kever": "Kivrei Tzadikim",
+      "hachnasat_orchim": "Hachnasat Orchim"
+    }
   }
 }

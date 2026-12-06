@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useTranslation } from 'react-i18next'
-import { MapPin, LogOut, User, Globe, Menu, Heart, CalendarCheck } from 'lucide-react'
+import { MapPin, LogOut, User, Globe, Menu, Heart, CalendarCheck, Building2 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet'
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip'
@@ -59,6 +59,18 @@ export function Header() {
             aria-current={pathname === '/map' ? 'page' : undefined}
           >
             {t('nav.map')}
+          </Link>
+          <Link
+            href="/cities"
+            className={cn(
+              'px-3.5 py-2 text-sm font-medium rounded-lg transition-all duration-300 hover:bg-primary/10',
+              pathname.startsWith('/cities')
+                ? 'text-primary bg-primary/10 shadow-sm'
+                : 'text-muted-foreground hover:text-foreground'
+            )}
+            aria-current={pathname.startsWith('/cities') ? 'page' : undefined}
+          >
+            {t('nav.cities')}
           </Link>
           <Link
             href="/recent"
@@ -255,6 +267,17 @@ export function Header() {
                   aria-current={pathname === '/map' ? 'page' : undefined}
                 >
                   {t('nav.map')}
+                </Link>
+                <Link
+                  href="/cities"
+                  className={cn(
+                    'text-lg font-medium transition-colors hover:text-primary py-3 px-2 rounded-md min-h-[44px] flex items-center',
+                    pathname.startsWith('/cities') ? 'text-foreground bg-muted' : 'text-muted-foreground hover:bg-muted/50'
+                  )}
+                  aria-current={pathname.startsWith('/cities') ? 'page' : undefined}
+                >
+                  <Building2 className="h-5 w-5 me-3" aria-hidden="true" />
+                  {t('nav.cities')}
                 </Link>
                 <Link
                   href="/recent"

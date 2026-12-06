@@ -116,7 +116,7 @@ rows = [f"({g['id']},{q('neighborhood' if g['code'] == 'PPLX' else 'city')},{q(g
         f"{q(g['a1'])},{g['lat']},{g['lng']},{g['pop']})" for g in used.values()]
 for i in range(0, len(rows), 2000):
     sql("insert into areas (id, kind, name, name_he, country_code, admin1, latitude, longitude, population) values "
-        + ",".join(rows[i:i + 2000]) + " on conflict (id) do update set kind = excluded.kind, name = excluded.name, "
+        + ",".join(rows[i:i + 2000]) + " on conflict (id) do update set kind = excluded.kind, "
         "name_he = coalesce(areas.name_he, excluded.name_he), country_code = excluded.country_code, admin1 = excluded.admin1, "
         "latitude = excluded.latitude, longitude = excluded.longitude, population = excluded.population;")
 pv = [f"({h},{c.most_common(1)[0][0]})" for h, c in parent.items()]
