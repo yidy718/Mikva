@@ -35,13 +35,15 @@ android {
         applicationId = "dev.yidy.mikva"
         minSdk = 26
         targetSdk = 36
-        versionCode = 4
-        versionName = "0.2.1"
+        versionCode = 5
+        versionName = "0.3.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
         buildConfigField("String", "SUPABASE_URL", escapeBuildConfig(supabaseUrl))
         buildConfigField("String", "SUPABASE_ANON_KEY", escapeBuildConfig(supabaseAnonKey))
+        // City lookup (/api/towns) lives on our own site; both flavors may reach it (JSON only).
+        buildConfigField("String", "MIKVA_SITE_URL", "\"https://mikva.yidy.dev\"")
     }
 
     // Play upload key (keys/upload.jks, git-ignored). Password: MIKVA_UPLOAD_STORE_PASS in .env

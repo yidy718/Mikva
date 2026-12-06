@@ -23,6 +23,21 @@ enum class MikvahForFilter {
     MEN
 }
 
+/** A city / town / neighborhood from mikva.yidy.dev/api/towns, with how many places we have there. */
+@Serializable
+data class Town(
+    val label: String,
+    val name: String = "",
+    val type: String = "place",
+    val lat: Double,
+    val lng: Double,
+    @SerialName("radius_m") val radiusM: Int = 12_000,
+    val count: Int = 0,
+)
+
+@Serializable
+data class TownsResponse(val towns: List<Town> = emptyList())
+
 @Serializable
 data class ExternalPhoto(
     val url: String = "",

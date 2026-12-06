@@ -68,6 +68,7 @@ import dev.yidy.mikva.data.format.PlaceFormatter
 import dev.yidy.mikva.data.model.Hechsher
 import dev.yidy.mikva.data.model.MikvahForFilter
 import dev.yidy.mikva.data.model.Place
+import dev.yidy.mikva.data.model.Town
 import dev.yidy.mikva.data.model.PlaceCategory
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -82,7 +83,7 @@ fun MikvaAppRoot(
     onRequestLocationPermission: () -> Unit,
     onRefreshNearby: () -> Unit,
     onSearchQueryChange: (String) -> Unit,
-    onSearchTownChange: (String) -> Unit,
+    onSelectSearchTown: (Town?) -> Unit,
     onSelectSearchCategory: (PlaceCategory?) -> Unit,
     onSubmitSearch: () -> Unit,
     onOpenPlace: (Place) -> Unit,
@@ -243,7 +244,7 @@ fun MikvaAppRoot(
                     MainTab.SEARCH -> SearchTabContent(
                         state = state,
                         onQueryChange = onSearchQueryChange,
-                        onTownChange = onSearchTownChange,
+                        onSelectTown = onSelectSearchTown,
                         onSelectCategory = onSelectSearchCategory,
                         onSubmit = onSubmitSearch,
                         onOpenPlace = onOpenPlace,
@@ -443,13 +444,16 @@ private fun NearbyTabContent(
 private fun SearchTabContent(
     state: MikvaUiState,
     onQueryChange: (String) -> Unit,
-    onTownChange: (String) -> Unit,
+    onSelectTown: (Town?) -> Unit,
     onSelectCategory: (PlaceCategory?) -> Unit,
     onSubmit: () -> Unit,
     onOpenPlace: (Place) -> Unit,
     onToggleFavorite: (Place) -> Unit,
 ) {
     val he = state.isHebrew
+    val town = state.selectedTown
+    // In a town, the kind chips filter the town's list here; for name results the server already filtered.
+    val townList = state.townPlaces.filter { state.searchCategory == null || it.category == state.searchCategory.apiValue }
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -461,19 +465,8 @@ private fun SearchTabContent(
             onValueChange = onQueryChange,
             modifier = Modifier.fillMaxWidth(),
             singleLine = true,
-            label = { Text(if (he) "שם מקום או כתובת" else "Name or address") },
+            label = { Text(if (he) "שם, עיר או כתובת" else "Name, city or address") },
             leadingIcon = { Icon(Icons.Filled.Search, contentDescription = null) },
-            keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
-            keyboardActions = KeyboardActions(onSearch = { onSubmit() }),
-        )
-
-        OutlinedTextField(
-            value = state.searchTown,
-            onValueChange = onTownChange,
-            modifier = Modifier.fillMaxWidth(),
-            singleLine = true,
-            label = { Text(if (he) "עיר / אזור (אופציונלי)" else "Town / city (optional)") },
-            leadingIcon = { Icon(Icons.Filled.LocationOn, contentDescription = null) },
             keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
             keyboardActions = KeyboardActions(onSearch = { onSubmit() }),
         )
@@ -498,19 +491,38 @@ private fun SearchTabContent(
             }
         }
 
-        when {
-            state.searchLoading -> {
-                Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-                    CircularProgressIndicator()
+        if (town != null) {
+            // One city picked: everything there, nearest to its center first.
+            Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.fillMaxWidth()) {
+                Icon(Icons.Filled.LocationOn, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
+                Spacer(Modifier.width(6.dp))
+                Column(Modifier.weight(1f)) {
+                    Text(town.label, style = MaterialTheme.typography.titleSmall, maxLines = 2)
+                    Text(
+                        if (he) "${townList.size} מקומות · הקרובים למרכז ראשונים" else "${townList.size} places · nearest to the center first",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
                 }
+                TextButton(onClick = { onSelectTown(null) }) { Text(if (he) "חזרה" else "Back") }
             }
-            state.searchResults.isNotEmpty() -> {
-                LazyColumn(
+            when {
+                state.townLoading -> Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) { CircularProgressIndicator() }
+                townList.isEmpty() -> Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+                    Text(
+                        text = when {
+                            state.searchError != null -> if (he) "שגיאת תקשורת. בדקו חיבור ונסו שוב." else "Could not reach the server. Check your connection."
+                            else -> if (he) "אין מקומות מהסוג הזה בעיר הזאת" else "No places of this kind here yet"
+                        },
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+                else -> LazyColumn(
                     modifier = Modifier.fillMaxSize(),
                     verticalArrangement = Arrangement.spacedBy(8.dp),
                     contentPadding = PaddingValues(bottom = 16.dp),
                 ) {
-                    items(state.searchResults, key = { it.id }) { place ->
+                    items(townList, key = { it.id }) { place ->
                         PlaceRowCard(
                             place = place,
                             hechshers = state.hechshers,
@@ -523,10 +535,53 @@ private fun SearchTabContent(
                     }
                 }
             }
+            return@Column
+        }
+
+        when {
+            state.searchLoading -> {
+                Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+                    CircularProgressIndicator()
+                }
+            }
+            state.searchTowns.isNotEmpty() || state.searchResults.isNotEmpty() -> {
+                LazyColumn(
+                    modifier = Modifier.fillMaxSize(),
+                    verticalArrangement = Arrangement.spacedBy(8.dp),
+                    contentPadding = PaddingValues(bottom = 16.dp),
+                ) {
+                    if (state.searchTowns.isNotEmpty()) {
+                        item(key = "towns-header") { SearchSectionHeader(if (he) "ערים" else "Cities") }
+                        items(state.searchTowns, key = { "town:" + it.label }) { t ->
+                            TownRowCard(town = t, isHebrew = he, onClick = { onSelectTown(t) })
+                        }
+                    }
+                    if (state.searchResults.isNotEmpty()) {
+                        if (state.searchTowns.isNotEmpty()) {
+                            item(key = "places-header") { SearchSectionHeader(if (he) "מקומות" else "Places") }
+                        }
+                        items(state.searchResults, key = { it.id }) { place ->
+                            PlaceRowCard(
+                                place = place,
+                                hechshers = state.hechshers,
+                                isFavorite = place.id in state.favoriteIds,
+                                isHebrew = he,
+                                showCategoryBadge = state.searchCategory == null,
+                                onClick = { onOpenPlace(place) },
+                                onToggleFavorite = { onToggleFavorite(place) },
+                            )
+                        }
+                    }
+                }
+            }
             state.searchSubmittedOnce -> {
                 Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
                     Text(
-                        text = if (he) "לא נמצאו תוצאות" else "No places matched your search",
+                        text = if (state.searchError != null) {
+                            if (he) "שגיאת תקשורת. בדקו חיבור ונסו שוב." else "Could not reach the server. Check your connection."
+                        } else {
+                            if (he) "לא נמצאו תוצאות" else "No places or cities matched your search"
+                        },
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                 }
@@ -534,10 +589,45 @@ private fun SearchTabContent(
             else -> {
                 Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
                     Text(
-                        text = if (he) "הקלידו שם מקווה, מסעדה, בית כנסת או עיר" else "Type a mikvah, restaurant, shul, or town",
+                        text = if (he) "הקלידו שם מקווה, מסעדה, בית כנסת או עיר" else "Type a mikvah, restaurant, shul, or a city",
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                 }
+            }
+        }
+    }
+}
+
+@Composable
+private fun SearchSectionHeader(text: String) {
+    Text(
+        text = text,
+        style = MaterialTheme.typography.labelLarge,
+        color = MaterialTheme.colorScheme.primary,
+        modifier = Modifier.padding(top = 4.dp, start = 4.dp),
+    )
+}
+
+@Composable
+private fun TownRowCard(town: Town, isHebrew: Boolean, onClick: () -> Unit) {
+    Card(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable(onClick = onClick),
+    ) {
+        Row(
+            modifier = Modifier.padding(horizontal = 14.dp, vertical = 12.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Icon(Icons.Filled.LocationOn, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
+            Spacer(Modifier.width(10.dp))
+            Column(Modifier.weight(1f)) {
+                Text(town.label, style = MaterialTheme.typography.titleSmall, maxLines = 2)
+                Text(
+                    if (isHebrew) "${town.count} מקומות" else "${town.count} places",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
             }
         }
     }

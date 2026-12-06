@@ -12,6 +12,8 @@ import dev.yidy.mikva.data.model.PlaceCategory
 import dev.yidy.mikva.location.AndroidLocationProvider
 import dev.yidy.mikva.location.Coordinates
 import kotlinx.coroutines.Job
+import kotlinx.coroutines.async
+import dev.yidy.mikva.data.model.Town
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -43,7 +45,11 @@ data class MikvaUiState(
     val hechshers: Map<String, Hechsher> = emptyMap(),
     // Search
     val searchQuery: String = "",
-    val searchTown: String = "",
+    // Cities matching the search text (with place counts); picking one lists everything in that town.
+    val searchTowns: List<Town> = emptyList(),
+    val selectedTown: Town? = null,
+    val townPlaces: List<Place> = emptyList(),
+    val townLoading: Boolean = false,
     val searchCategory: PlaceCategory? = null,
     val searchLoading: Boolean = false,
     val searchResults: List<Place> = emptyList(),
@@ -88,6 +94,7 @@ class MikvaViewModel(application: Application) : AndroidViewModel(application) {
 
     private var nearbyJob: Job? = null
     private var searchJob: Job? = null
+    private var townJob: Job? = null
     private var detailJob: Job? = null
 
     init {
@@ -190,13 +197,30 @@ class MikvaViewModel(application: Application) : AndroidViewModel(application) {
     }
 
     fun updateSearchQuery(query: String) {
-        _uiState.update { it.copy(searchQuery = query) }
+        townJob?.cancel()
+        _uiState.update { it.copy(searchQuery = query, selectedTown = null, townPlaces = emptyList(), townLoading = false) }
         scheduleSearch(debounceMs = 350)
     }
 
-    fun updateSearchTown(town: String) {
-        _uiState.update { it.copy(searchTown = town) }
-        scheduleSearch(debounceMs = 350)
+    /** Pick a city from the search results to list every place there (null goes back to the results). */
+    fun selectSearchTown(town: Town?) {
+        townJob?.cancel()
+        if (town == null) {
+            _uiState.update { it.copy(selectedTown = null, townPlaces = emptyList(), townLoading = false) }
+            return
+        }
+        _uiState.update { it.copy(selectedTown = town, townPlaces = emptyList(), townLoading = true, searchError = null) }
+        townJob = viewModelScope.launch {
+            val result = repository.placesInTown(town)
+            _uiState.update {
+                if (it.selectedTown != town) it
+                else it.copy(
+                    townLoading = false,
+                    townPlaces = result.data,
+                    searchError = if (result.data.isEmpty()) result.errorMessage else null,
+                )
+            }
+        }
     }
 
     fun selectSearchCategory(category: PlaceCategory?) {
@@ -210,14 +234,13 @@ class MikvaViewModel(application: Application) : AndroidViewModel(application) {
 
     private fun scheduleSearch(debounceMs: Long) {
         searchJob?.cancel()
-        val state = _uiState.value
-        val q = state.searchQuery.trim()
-        val town = state.searchTown.trim()
-        if (q.length < 2 && town.length < 2) {
+        val q = _uiState.value.searchQuery.trim()
+        if (q.length < 2) {
             _uiState.update {
                 it.copy(
                     searchLoading = false,
                     searchResults = emptyList(),
+                    searchTowns = emptyList(),
                     searchError = null,
                     searchSubmittedOnce = false,
                 )
@@ -228,17 +251,17 @@ class MikvaViewModel(application: Application) : AndroidViewModel(application) {
         searchJob = viewModelScope.launch {
             if (debounceMs > 0) delay(debounceMs)
             _uiState.update { it.copy(searchLoading = true, searchError = null) }
-            val result = repository.searchPlaces(
-                query = q,
-                category = _uiState.value.searchCategory,
-                town = town.ifBlank { null },
-            )
+            // Places by name/address and cities by name, at the same time.
+            val towns = async { repository.searchTowns(q, _uiState.value.isHebrew) }
+            val result = repository.searchPlaces(query = q, category = _uiState.value.searchCategory)
+            val foundTowns = towns.await()
             _uiState.update {
                 it.copy(
                     searchLoading = false,
                     searchResults = result.data,
+                    searchTowns = foundTowns,
                     searchFromCache = result.fromCache,
-                    searchError = if (result.data.isEmpty()) result.errorMessage else null,
+                    searchError = if (result.data.isEmpty() && foundTowns.isEmpty()) result.errorMessage else null,
                     searchSubmittedOnce = true,
                 )
             }

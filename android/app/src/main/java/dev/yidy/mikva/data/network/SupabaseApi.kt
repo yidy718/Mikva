@@ -5,6 +5,8 @@ import dev.yidy.mikva.data.model.Hechsher
 import dev.yidy.mikva.data.model.Minyan
 import dev.yidy.mikva.data.model.NearbyPlacesRequest
 import dev.yidy.mikva.data.model.Place
+import dev.yidy.mikva.data.model.Town
+import dev.yidy.mikva.data.model.TownsResponse
 import dev.yidy.mikva.data.model.PlaceCategory
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -35,7 +37,7 @@ class SupabaseApi(
     private val httpClient: OkHttpClient = client ?: OkHttpClient.Builder()
         .addInterceptor(
             DomainAllowlistInterceptor(
-                DomainAllowlistInterceptor.allowedHostsFor(baseUrl)
+                DomainAllowlistInterceptor.allowedHostsFor(baseUrl, includeMikvaSite = true)
             )
         )
         .connectTimeout(12, TimeUnit.SECONDS)
@@ -67,6 +69,24 @@ class SupabaseApi(
             .post(payload.toRequestBody(JSON_MEDIA_TYPE))
             .build()
         executeAndDecode(request)
+    }
+
+    /**
+     * Cities / towns / neighborhoods matching [query], from our own site (mikva.yidy.dev/api/towns), which asks
+     * Mapbox server-side and adds how many places we have in each. No Supabase key is sent there.
+     */
+    suspend fun searchTowns(query: String, hebrew: Boolean): List<Town> = withContext(Dispatchers.IO) {
+        val q = query.trim()
+        if (q.length < 2) return@withContext emptyList()
+        val url = "${BuildConfig.MIKVA_SITE_URL.trimEnd('/')}/api/towns".toHttpUrl().newBuilder()
+            .addQueryParameter("q", q.take(80))
+            .addQueryParameter("lang", if (hebrew) "he" else "en")
+            .build()
+        val request = Request.Builder().url(url).header("Accept", "application/json").get().build()
+        httpClient.newCall(request).execute().use { response ->
+            if (!response.isSuccessful) throw IOException("Town lookup failed: HTTP ${response.code}")
+            json.decodeFromString<TownsResponse>(response.body?.string().orEmpty()).towns
+        }
     }
 
     suspend fun getPlace(id: String): Place? = withContext(Dispatchers.IO) {

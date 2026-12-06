@@ -66,7 +66,7 @@ class MainActivity : ComponentActivity() {
                     },
                     onRefreshNearby = viewModel::refreshNearby,
                     onSearchQueryChange = viewModel::updateSearchQuery,
-                    onSearchTownChange = viewModel::updateSearchTown,
+                    onSelectSearchTown = viewModel::selectSearchTown,
                     onSelectSearchCategory = viewModel::selectSearchCategory,
                     onSubmitSearch = viewModel::submitSearchNow,
                     onOpenPlace = viewModel::openPlace,

@@ -15,10 +15,12 @@ import dev.yidy.mikva.data.format.PlaceFormatter
 import dev.yidy.mikva.data.model.Hechsher
 import dev.yidy.mikva.data.model.Place
 import dev.yidy.mikva.data.model.PlaceCategory
+import dev.yidy.mikva.data.model.Town
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.async
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
@@ -40,6 +42,7 @@ class CarSearchScreen(
     private var currentQuery: String = ""
     private var loading = false
     private var results: List<Place> = emptyList()
+    private var towns: List<Town> = emptyList()
     private var hechshers: Map<String, Hechsher> = emptyMap()
 
     init {
@@ -62,6 +65,7 @@ class CarSearchScreen(
         if (currentQuery.length < 2) {
             loading = false
             results = emptyList()
+            towns = emptyList()
             invalidate()
             return
         }
@@ -69,8 +73,11 @@ class CarSearchScreen(
         invalidate()
         searchJob = scope.launch {
             if (!immediate) delay(350)
-            val res = repository.searchPlaces(query = currentQuery, category = categoryFilter)
+            val q = currentQuery
+            val foundTowns = async { repository.searchTowns(q, isHebrew()) }
+            val res = repository.searchPlaces(query = q, category = categoryFilter)
             results = res.data
+            towns = foundTowns.await()
             loading = false
             invalidate()
         }
@@ -97,7 +104,7 @@ class CarSearchScreen(
 
         val builder = SearchTemplate.Builder(callback)
             .setHeaderAction(Action.BACK)
-            .setSearchHint(if (he) "שם מקום או עיר..." else "Place name or town...")
+            .setSearchHint(if (he) "שם מקום או עיר..." else "Place name or city...")
             .setShowKeyboardByDefault(true)
 
         if (loading) {
@@ -113,7 +120,23 @@ class CarSearchScreen(
                 }
             )
 
-        for (place in results.take(maxListItems())) {
+        // Cities first (at most 2, the list is short in a car), then places by name.
+        val max = maxListItems()
+        val shownTowns = towns.take(minOf(2, max))
+        for (t in shownTowns) {
+            itemListBuilder.addItem(
+                Row.Builder()
+                    .setTitle(t.label)
+                    .addText(if (he) "${t.count} מקומות בעיר" else "${t.count} places in this city")
+                    .setBrowsable(true)
+                    .setOnClickListener {
+                        screenManager.push(CarTownScreen(carContext, repository, t, categoryFilter))
+                    }
+                    .build()
+            )
+        }
+
+        for (place in results.take(max - shownTowns.size)) {
             val subtitleParts = buildList {
                 place.placeCategory?.let { add(PlaceFormatter.categoryShortLabel(it, he)) }
                 val sub = PlaceFormatter.listSubtitle(place, hechshers, he)

@@ -25,13 +25,17 @@ class KosherFlavorPolicyTest {
     }
 
     @Test
-    fun allowlistContainsOnlySupabaseHost() {
+    fun allowlistContainsOnlySupabaseAndOurSite() {
+        // Kosher app may reach exactly two hosts: Supabase (data) and mikva.yidy.dev (city lookup, JSON only).
         val hosts = FlavorInit.allowedHosts(BuildConfig.SUPABASE_URL)
-        assertEquals(DomainAllowlistInterceptor.allowedHostsFor(BuildConfig.SUPABASE_URL), hosts)
-        assertTrue("Allowlist must contain at most 1 host (Supabase)", hosts.size <= 1)
+        assertEquals(DomainAllowlistInterceptor.allowedHostsFor(BuildConfig.SUPABASE_URL, includeMikvaSite = true), hosts)
+        assertTrue("mikva.yidy.dev" in hosts)
+        assertEquals("https://mikva.yidy.dev", BuildConfig.MIKVA_SITE_URL)
+        val others = hosts - "mikva.yidy.dev"
+        assertTrue("At most one other host (Supabase)", others.size <= 1)
         if (BuildConfig.SUPABASE_URL.isNotBlank()) {
-            assertEquals(1, hosts.size)
-            assertTrue(hosts.first().endsWith(".supabase.co"))
+            assertEquals(1, others.size)
+            assertTrue(others.first().endsWith(".supabase.co"))
         }
     }
 }

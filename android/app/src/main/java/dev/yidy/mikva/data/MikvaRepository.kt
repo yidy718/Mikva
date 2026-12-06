@@ -1,5 +1,7 @@
 package dev.yidy.mikva.data
 
+import dev.yidy.mikva.data.model.Town
+import dev.yidy.mikva.data.search.SearchRanking
 import dev.yidy.mikva.data.cache.MemoryOfflineCache
 import dev.yidy.mikva.data.cache.OfflineCache
 import dev.yidy.mikva.data.model.Hechsher
@@ -187,7 +189,7 @@ class MikvaRepository(
     ): DataResult<List<Place>> {
         return try {
             val rows = api.searchPlaces(query = query, category = category, town = town)
-            DataResult(data = rows, fromCache = false)
+            DataResult(data = SearchRanking.rankPlaces(query, rows), fromCache = false)
         } catch (e: Exception) {
             // Offline fallback: search cached nearby places
             val q = query.trim().lowercase()
@@ -211,6 +213,22 @@ class MikvaRepository(
             )
         }
     }
+
+    /** Cities / towns matching the text that have places; empty when offline or nothing matches. */
+    suspend fun searchTowns(query: String, hebrew: Boolean): List<Town> =
+        try {
+            SearchRanking.usefulTowns(api.searchTowns(query, hebrew))
+        } catch (_: Exception) {
+            emptyList()
+        }
+
+    /** Every place in a town (all kinds), nearest to its center first. */
+    suspend fun placesInTown(town: Town): DataResult<List<Place>> =
+        try {
+            DataResult(data = api.nearbyPlaces(town.lat, town.lng, town.radiusM, category = null), fromCache = false)
+        } catch (e: Exception) {
+            DataResult(data = emptyList(), fromCache = false, errorMessage = e.message)
+        }
 
     companion object {
         private val HECHSHER_TTL_MS = TimeUnit.HOURS.toMillis(24)
