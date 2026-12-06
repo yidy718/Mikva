@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """Apply the "who is this mikvah for" research (data/mikvah-review/<date>-mikvah-for.json) to live places.
 
-Usage: python3 scripts/apply-mikvah-for.py data/mikvah-review/2026-12-03-mikvah-for.json [--dry-run]
+Usage: python3 scripts/apply-mikvah-for.py data/mikvah-review/2026-12-03-mikvah-for.json [--dry-run] [--include-listing-only]
 
 - women_only / men_only / separate_hours -> mikvah_type (only while it is still 'unknown': a visitor or admin
   may have set it since; never overwritten)
 - historic / closed, and ids in HIDE below -> status 'rejected' (hidden; the OSM importers never bring a rejected place back)
 - phone / website from the research -> filled in only where the place has none
 - unknown -> nothing
+- confidence 'listing_only' (women_only only because the mikvah is on mikvah.org, the women's directory, and nothing
+  about men was found) -> skipped unless --include-listing-only
 Writes <file>.applied.json next to the input with the before-values of every row it changed (to undo by hand).
 """
 import json, sys, urllib.request
@@ -34,9 +36,12 @@ def db(path, method="GET", body=None):
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     dry = "--dry-run" in sys.argv
+    with_listing = "--include-listing-only" in sys.argv
     if len(args) != 1:
         sys.exit(__doc__)
     rows = json.loads(Path(args[0]).read_text())
+    if not with_listing:
+        rows = [r for r in rows if r.get("confidence") != "listing_only"]
     ids = ",".join(r["id"] for r in rows)
     live = {p["id"]: p for p in db(f"places?select=id,name_en,mikvah_type,status,phone,website&id=in.({ids})")}
     changes, counts = [], {}
