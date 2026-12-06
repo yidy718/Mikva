@@ -24,6 +24,13 @@ enum class MikvahForFilter {
 }
 
 @Serializable
+data class ExternalPhoto(
+    val url: String = "",
+    val credit: String = "",
+    val link: String? = null,
+)
+
+@Serializable
 data class Place(
     val id: String,
     val category: String,
@@ -56,6 +63,8 @@ data class Place(
     @SerialName("price_info") val priceInfo: String? = null,
     val description: String? = null,
     val notes: String? = null,
+    val photos: List<String>? = null,
+    @SerialName("external_photo") val externalPhoto: ExternalPhoto? = null,
 ) {
     val placeCategory: PlaceCategory?
         get() = PlaceCategory.fromApi(category)

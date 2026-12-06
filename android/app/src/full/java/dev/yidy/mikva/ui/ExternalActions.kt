@@ -11,6 +11,16 @@ import dev.yidy.mikva.data.model.Place
  */
 object ExternalActions {
     const val allowsWebsiteLinks: Boolean = true
+    const val supportsShare: Boolean = true
+
+    fun placeShareUrl(placeId: String): String =
+        "https://mikva.yidy.dev/map?place=$placeId"
+
+    fun placeShareText(place: Place, he: Boolean): String {
+        val name = place.displayName(he).ifBlank { place.address.orEmpty() }.trim()
+        val url = placeShareUrl(place.id)
+        return if (name.isNotEmpty()) "$name\n$url" else url
+    }
 
     fun openGoogleMaps(context: Context, place: Place, he: Boolean) {
         val navIntent = Intent(
@@ -81,6 +91,26 @@ object ExternalActions {
             Toast.makeText(
                 context,
                 if (he) "לא ניתן לפתוח קישור" else "Could not open link",
+                Toast.LENGTH_SHORT
+            ).show()
+        }
+    }
+
+    fun sharePlace(context: Context, place: Place, he: Boolean) {
+        val name = place.displayName(he).ifBlank { place.address.orEmpty() }.trim()
+        val sendIntent = Intent(Intent.ACTION_SEND).apply {
+            type = "text/plain"
+            if (name.isNotEmpty()) {
+                putExtra(Intent.EXTRA_SUBJECT, name)
+            }
+            putExtra(Intent.EXTRA_TEXT, placeShareText(place, he))
+        }
+        val chooserTitle = if (he) "שיתוף מקום" else "Share place"
+        val chooser = Intent.createChooser(sendIntent, chooserTitle)
+        if (!tryStart(context, chooser)) {
+            Toast.makeText(
+                context,
+                if (he) "לא ניתן לשתף" else "Could not open share sheet",
                 Toast.LENGTH_SHORT
             ).show()
         }

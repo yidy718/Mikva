@@ -7,10 +7,10 @@
 -keepclasseswithmembers class kotlinx.serialization.json.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
--keep,includedescriptorclasses class dev.yidy.mikva.data.model.**$$serializer { *; }
--keepclassmembers class dev.yidy.mikva.data.model.** {
+-keep,includedescriptorclasses class dev.yidy.mikva.**$$serializer { *; }
+-keepclassmembers class dev.yidy.mikva.** {
     *** Companion;
 }
--keepclasseswithmembers class dev.yidy.mikva.data.model.** {
+-keepclasseswithmembers class dev.yidy.mikva.** {
     kotlinx.serialization.KSerializer serializer(...);
 }

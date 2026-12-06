@@ -1,5 +1,6 @@
 package dev.yidy.mikva.data.network
 
+import dev.yidy.mikva.BuildConfig
 import dev.yidy.mikva.data.model.Hechsher
 import dev.yidy.mikva.data.model.Minyan
 import dev.yidy.mikva.data.model.NearbyPlacesRequest
@@ -125,15 +126,14 @@ class SupabaseApi(
         val cleanedTown = town?.replace(Regex("[%_,()]"), " ")?.trim().orEmpty()
         if (cleanedQuery.isEmpty() && cleanedTown.isEmpty()) return@withContext emptyList()
 
+        val selectFields = "id,category,name_en,name_he,address,latitude,longitude,phone,website," +
+            "mikvah_type,food_types,meat_dairy,kosher_tags,hechsher_ids,hechsher_other," +
+            "nusach,mens_mikvah,mens_mikvah_when,mens_mikvah_notes,yahrzeit,kever_type," +
+            "ho_type,hours_of_operation,shabbat_meals,directions_parking" +
+            if (!BuildConfig.IS_KOSHER_FLAVOR) ",photos,external_photo" else ""
         val urlBuilder = "$baseUrl/rest/v1/places".toHttpUrl().newBuilder()
             .addQueryParameter("status", "eq.approved")
-            .addQueryParameter(
-                "select",
-                "id,category,name_en,name_he,address,latitude,longitude,phone,website," +
-                    "mikvah_type,food_types,meat_dairy,kosher_tags,hechsher_ids,hechsher_other," +
-                    "nusach,mens_mikvah,mens_mikvah_when,mens_mikvah_notes,yahrzeit,kever_type," +
-                    "ho_type,hours_of_operation,shabbat_meals,directions_parking"
-            )
+            .addQueryParameter("select", selectFields)
             .addQueryParameter("limit", limit.coerceIn(1, 100).toString())
 
         if (cleanedQuery.isNotEmpty() && cleanedTown.isEmpty()) {

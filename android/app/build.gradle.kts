@@ -23,6 +23,7 @@ fun escapeBuildConfig(value: String): String {
 
 val supabaseUrl = propOrEnv("supabase.url", "NEXT_PUBLIC_SUPABASE_URL")
 val supabaseAnonKey = propOrEnv("supabase.anonKey", "NEXT_PUBLIC_SUPABASE_ANON_KEY")
+val mapboxToken = propOrEnv("mapbox.token", "NEXT_PUBLIC_MAPBOX_TOKEN")
 
 android {
     namespace = "dev.yidy.mikva"
@@ -34,8 +35,8 @@ android {
         applicationId = "dev.yidy.mikva"
         minSdk = 26
         targetSdk = 36
-        versionCode = 2
-        versionName = "0.1.0"
+        versionCode = 3
+        versionName = "0.2.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
@@ -68,6 +69,7 @@ android {
             dimension = "edition"
             buildConfigField("boolean", "IS_KOSHER_FLAVOR", "false")
             buildConfigField("boolean", "ALLOW_WEBSITE_LINKS", "true")
+            buildConfigField("String", "MAPBOX_TOKEN", escapeBuildConfig(mapboxToken))
         }
         // "kosher" = its own Play app, dev.yidy.mikva.kosher, for filtered phones: no browser, photos or web links.
         create("kosher") {
@@ -132,6 +134,9 @@ dependencies {
     implementation(libs.kotlinx.coroutines.android)
     implementation(libs.kotlinx.serialization.json)
     implementation(libs.kosherjava.zmanim)
+
+    "fullImplementation"(libs.coil.compose)
+    "fullImplementation"(libs.maplibre.android)
 
     testImplementation(libs.junit)
     testImplementation(libs.kotlinx.coroutines.test)

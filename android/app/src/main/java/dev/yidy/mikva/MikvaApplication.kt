@@ -5,6 +5,7 @@ import dev.yidy.mikva.data.MikvaRepository
 import dev.yidy.mikva.data.cache.DiskOfflineCache
 import dev.yidy.mikva.data.cache.FavoritesStore
 import dev.yidy.mikva.data.network.SupabaseApi
+import dev.yidy.mikva.ui.FlavorInit
 
 class MikvaApplication : Application() {
 
@@ -28,5 +29,6 @@ class MikvaApplication : Application() {
             cache = DiskOfflineCache(cacheDir),
         )
         favoritesStore = FavoritesStore(filesDir)
+        FlavorInit.initialize(this)
     }
 }
