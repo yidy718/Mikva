@@ -545,7 +545,8 @@
     "now": "Now",
     "suggested": "Suggested",
     "addPhotos": "Add photos to the place",
-    "done": "Done"
+    "done": "Done",
+    "applyHours": "Apply hours"
   },
   "recent": {
     "title": "Recently checked",

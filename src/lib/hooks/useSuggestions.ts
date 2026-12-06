@@ -35,7 +35,7 @@ export function usePendingSuggestions() {
 export function useResolveSuggestion() {
   const queryClient = useQueryClient()
   return useMutation({
-    mutationFn: async (v: { kind: 'correction' | 'report'; id: string; status: 'resolved' | 'rejected'; addPhotos?: { placeId: string; urls: string[] } }) => {
+    mutationFn: async (v: { kind: 'correction' | 'report'; id: string; status: 'resolved' | 'rejected'; addPhotos?: { placeId: string; urls: string[] }; setHours?: { placeId: string; hours: Record<string, unknown> } }) => {
       const supabase = createClient()
       const { data: { user } } = await supabase.auth.getUser()
       if (v.addPhotos) {
@@ -48,6 +48,11 @@ export function useResolveSuggestion() {
         const { error } = await supabase.from('places').update({ photos }).eq('id', v.addPhotos.placeId)
         if (error) throw new Error(error.message)
       }
+      if (v.setHours) {
+        // hours suggested from the Android apps: { sunday: { open, close, closed }, ... }
+        const { error } = await supabase.from('places').update({ hours_of_operation: v.setHours.hours }).eq('id', v.setHours.placeId)
+        if (error) throw new Error(error.message)
+      }
       const now = new Date().toISOString()
       const { error } = v.kind === 'correction'
         ? await supabase.from('corrections').update({ status: v.status, resolved_at: now, resolved_by: user?.id }).eq('id', v.id)
@@ -56,11 +61,12 @@ export function useResolveSuggestion() {
     },
     onSuccess: (_d, v) => {
       queryClient.invalidateQueries({ queryKey: ['admin', 'suggestions'] })
-      if (v.addPhotos) {
-        queryClient.invalidateQueries({ queryKey: ['mikvah', v.addPhotos.placeId] })
+      const placeId = v.addPhotos?.placeId || v.setHours?.placeId
+      if (placeId) {
+        queryClient.invalidateQueries({ queryKey: ['mikvah', placeId] })
         queryClient.invalidateQueries({ queryKey: ['places'] })
       }
-      toast.success(v.addPhotos ? 'Photos added' : v.status === 'resolved' ? 'Marked done' : 'Dismissed')
+      toast.success(v.addPhotos ? 'Photos added' : v.setHours ? 'Hours updated' : v.status === 'resolved' ? 'Marked done' : 'Dismissed')
     },
     onError: (e: Error) => toast.error(e.message),
   })
