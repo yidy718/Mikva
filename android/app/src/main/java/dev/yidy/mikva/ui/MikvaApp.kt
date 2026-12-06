@@ -1,0 +1,696 @@
+package dev.yidy.mikva.ui
+
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.text.KeyboardActions
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.AccountBalance
+import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.filled.FavoriteBorder
+import androidx.compose.material.icons.filled.Hotel
+import androidx.compose.material.icons.filled.LocationOn
+import androidx.compose.material.icons.filled.MyLocation
+import androidx.compose.material.icons.filled.NearMe
+import androidx.compose.material.icons.filled.Refresh
+import androidx.compose.material.icons.filled.Restaurant
+import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.filled.WaterDrop
+import androidx.compose.material3.Button
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.material3.TopAppBar
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.LayoutDirection
+import androidx.compose.ui.unit.dp
+import dev.yidy.mikva.BuildConfig
+import dev.yidy.mikva.R
+import dev.yidy.mikva.data.format.PlaceFormatter
+import dev.yidy.mikva.data.model.Hechsher
+import dev.yidy.mikva.data.model.MikvahForFilter
+import dev.yidy.mikva.data.model.Place
+import dev.yidy.mikva.data.model.PlaceCategory
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun MikvaAppRoot(
+    state: MikvaUiState,
+    onToggleLanguage: () -> Unit,
+    onSelectTab: (MainTab) -> Unit,
+    onSelectCategory: (PlaceCategory) -> Unit,
+    onSelectMikvahFilter: (MikvahForFilter) -> Unit,
+    onSelectMeatDairyFilter: (String?) -> Unit,
+    onRequestLocationPermission: () -> Unit,
+    onRefreshNearby: () -> Unit,
+    onSearchQueryChange: (String) -> Unit,
+    onSearchTownChange: (String) -> Unit,
+    onSelectSearchCategory: (PlaceCategory?) -> Unit,
+    onSubmitSearch: () -> Unit,
+    onOpenPlace: (Place) -> Unit,
+    onClosePlace: () -> Unit,
+    onToggleFavorite: (Place) -> Unit,
+) {
+    val layoutDirection = if (state.isHebrew) LayoutDirection.Rtl else LayoutDirection.Ltr
+    CompositionLocalProvider(LocalLayoutDirection provides layoutDirection) {
+        val selected = state.selectedPlace
+        if (selected != null) {
+            PlaceDetailScreen(
+                initialPlace = selected,
+                details = state.placeDetails,
+                loading = state.detailLoading,
+                hechshers = state.hechshers,
+                isFavorite = selected.id in state.favoriteIds,
+                isHebrew = state.isHebrew,
+                onBack = onClosePlace,
+                onToggleFavorite = onToggleFavorite,
+            )
+            return@CompositionLocalProvider
+        }
+
+        val he = state.isHebrew
+        Scaffold(
+            topBar = {
+                TopAppBar(
+                    title = {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        ) {
+                            Text(
+                                text = stringResource(R.string.app_name),
+                                fontWeight = FontWeight.Bold,
+                            )
+                            if (BuildConfig.IS_KOSHER_FLAVOR) {
+                                Surface(
+                                    color = MaterialTheme.colorScheme.secondaryContainer,
+                                    shape = MaterialTheme.shapes.small,
+                                ) {
+                                    Text(
+                                        text = if (he) "כשר" else "Kosher",
+                                        style = MaterialTheme.typography.labelSmall,
+                                        color = MaterialTheme.colorScheme.onSecondaryContainer,
+                                        modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp),
+                                    )
+                                }
+                            }
+                        }
+                    },
+                    actions = {
+                        if (state.activeTab == MainTab.NEARBY && state.hasLocationPermission) {
+                            IconButton(onClick = onRefreshNearby) {
+                                Icon(
+                                    imageVector = Icons.Filled.Refresh,
+                                    contentDescription = if (he) "רענון" else "Refresh",
+                                )
+                            }
+                        }
+                        TextButton(onClick = onToggleLanguage) {
+                            Text(
+                                text = if (he) "EN" else "עב",
+                                fontWeight = FontWeight.Bold,
+                            )
+                        }
+                    }
+                )
+            },
+            bottomBar = {
+                NavigationBar {
+                    NavigationBarItem(
+                        selected = state.activeTab == MainTab.NEARBY,
+                        onClick = { onSelectTab(MainTab.NEARBY) },
+                        icon = { Icon(Icons.Filled.NearMe, contentDescription = null) },
+                        label = { Text(if (he) "קרוב אלי" else "Nearby") },
+                    )
+                    NavigationBarItem(
+                        selected = state.activeTab == MainTab.SEARCH,
+                        onClick = { onSelectTab(MainTab.SEARCH) },
+                        icon = { Icon(Icons.Filled.Search, contentDescription = null) },
+                        label = { Text(if (he) "חיפוש" else "Search") },
+                    )
+                    NavigationBarItem(
+                        selected = state.activeTab == MainTab.FAVORITES,
+                        onClick = { onSelectTab(MainTab.FAVORITES) },
+                        icon = { Icon(Icons.Filled.Favorite, contentDescription = null) },
+                        label = {
+                            val count = state.favorites.size
+                            Text(
+                                if (he) {
+                                    if (count > 0) "מועדפים ($count)" else "מועדפים"
+                                } else {
+                                    if (count > 0) "Favorites ($count)" else "Favorites"
+                                }
+                            )
+                        },
+                    )
+                }
+            }
+        ) { innerPadding ->
+            Box(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .padding(innerPadding)
+            ) {
+                when (state.activeTab) {
+                    MainTab.NEARBY -> NearbyTabContent(
+                        state = state,
+                        onSelectCategory = onSelectCategory,
+                        onSelectMikvahFilter = onSelectMikvahFilter,
+                        onSelectMeatDairyFilter = onSelectMeatDairyFilter,
+                        onRequestLocationPermission = onRequestLocationPermission,
+                        onRefreshNearby = onRefreshNearby,
+                        onOpenSearchTab = { onSelectTab(MainTab.SEARCH) },
+                        onOpenPlace = onOpenPlace,
+                        onToggleFavorite = onToggleFavorite,
+                    )
+                    MainTab.SEARCH -> SearchTabContent(
+                        state = state,
+                        onQueryChange = onSearchQueryChange,
+                        onTownChange = onSearchTownChange,
+                        onSelectCategory = onSelectSearchCategory,
+                        onSubmit = onSubmitSearch,
+                        onOpenPlace = onOpenPlace,
+                        onToggleFavorite = onToggleFavorite,
+                    )
+                    MainTab.FAVORITES -> FavoritesTabContent(
+                        state = state,
+                        onOpenPlace = onOpenPlace,
+                        onToggleFavorite = onToggleFavorite,
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun NearbyTabContent(
+    state: MikvaUiState,
+    onSelectCategory: (PlaceCategory) -> Unit,
+    onSelectMikvahFilter: (MikvahForFilter) -> Unit,
+    onSelectMeatDairyFilter: (String?) -> Unit,
+    onRequestLocationPermission: () -> Unit,
+    onRefreshNearby: () -> Unit,
+    onOpenSearchTab: () -> Unit,
+    onOpenPlace: (Place) -> Unit,
+    onToggleFavorite: (Place) -> Unit,
+) {
+    val he = state.isHebrew
+    Column(modifier = Modifier.fillMaxSize()) {
+        // Row of 5 kinds mirroring Android Auto Home
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .horizontalScroll(rememberScrollState())
+                .padding(horizontal = 12.dp, vertical = 8.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+        ) {
+            for (cat in PlaceCategory.entries) {
+                FilterChip(
+                    selected = state.selectedCategory == cat,
+                    onClick = { onSelectCategory(cat) },
+                    label = { Text(PlaceFormatter.categoryShortLabel(cat, he)) },
+                    leadingIcon = {
+                        Icon(
+                            imageVector = categoryIcon(cat),
+                            contentDescription = null,
+                            modifier = Modifier.size(18.dp),
+                        )
+                    },
+                )
+            }
+        }
+
+        // Category sub-filters
+        if (state.selectedCategory == PlaceCategory.MIKVAH) {
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .horizontalScroll(rememberScrollState())
+                    .padding(horizontal = 12.dp, vertical = 2.dp),
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                FilterChip(
+                    selected = state.mikvahFilter == MikvahForFilter.ALL,
+                    onClick = { onSelectMikvahFilter(MikvahForFilter.ALL) },
+                    label = { Text(if (he) "הכל" else "All") },
+                )
+                FilterChip(
+                    selected = state.mikvahFilter == MikvahForFilter.WOMEN,
+                    onClick = { onSelectMikvahFilter(MikvahForFilter.WOMEN) },
+                    label = { Text(if (he) "נשים" else "Women") },
+                )
+                FilterChip(
+                    selected = state.mikvahFilter == MikvahForFilter.MEN,
+                    onClick = { onSelectMikvahFilter(MikvahForFilter.MEN) },
+                    label = { Text(if (he) "גברים" else "Men") },
+                )
+            }
+        } else if (state.selectedCategory == PlaceCategory.FOOD) {
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .horizontalScroll(rememberScrollState())
+                    .padding(horizontal = 12.dp, vertical = 2.dp),
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                val options = listOf(
+                    null to (if (he) "הכל" else "All"),
+                    "meat" to (if (he) "בשרי" else "Meat"),
+                    "dairy" to (if (he) "חלבי" else "Dairy"),
+                    "pareve" to (if (he) "פרווה" else "Pareve"),
+                )
+                for ((value, label) in options) {
+                    FilterChip(
+                        selected = state.meatDairyFilter == value,
+                        onClick = { onSelectMeatDairyFilter(value) },
+                        label = { Text(label) },
+                    )
+                }
+            }
+        }
+
+        if (state.nearbyFromCache && state.filteredNearbyPlaces.isNotEmpty()) {
+            Surface(
+                color = MaterialTheme.colorScheme.secondaryContainer,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 12.dp, vertical = 4.dp),
+                shape = MaterialTheme.shapes.small,
+            ) {
+                Text(
+                    text = if (he) "ללא קליטה — מציג תוצאות שמורות אחרונות" else "Offline — showing last cached results",
+                    style = MaterialTheme.typography.labelMedium,
+                    modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
+                )
+            }
+        }
+
+        when {
+            !state.hasLocationPermission -> {
+                EmptyStateCard(
+                    title = if (he) "דרושה הרשאת מיקום" else "Location permission needed",
+                    body = if (he) {
+                        "כדי למצוא מקוואות, בתי כנסת ואוכל כשר קרובים, אשרו גישה למיקום — או עברו ללשונית חיפוש."
+                    } else {
+                        "Allow location access to find nearby mikvahs, shuls, and kosher food — or use Search by town."
+                    },
+                    primaryLabel = if (he) "אישור מיקום" else "Enable Location",
+                    onPrimary = onRequestLocationPermission,
+                    secondaryLabel = if (he) "חיפוש לפי עיר" else "Search by town",
+                    onSecondary = onOpenSearchTab,
+                )
+            }
+            state.nearbyLoading && state.filteredNearbyPlaces.isEmpty() -> {
+                Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                        CircularProgressIndicator()
+                        Spacer(Modifier.height(12.dp))
+                        Text(if (he) "מחפש בסביבה..." else "Finding nearby places...")
+                    }
+                }
+            }
+            state.nearbyError == "NO_GPS" -> {
+                EmptyStateCard(
+                    title = if (he) "לא התקבל מיקום GPS" else "Waiting for GPS location",
+                    body = if (he) {
+                        "ודאו שהמיקום מופעל במכשיר ונסו שוב, או חפשו לפי שם או עיר."
+                    } else {
+                        "Make sure device location is turned on and try again, or search by name or town."
+                    },
+                    primaryLabel = if (he) "נסו שוב" else "Retry GPS",
+                    onPrimary = onRefreshNearby,
+                    secondaryLabel = if (he) "חיפוש" else "Search",
+                    onSecondary = onOpenSearchTab,
+                )
+            }
+            state.filteredNearbyPlaces.isEmpty() -> {
+                EmptyStateCard(
+                    title = if (he) "לא נמצאו מקומות קרובים" else "No nearby places found",
+                    body = if (state.nearbyError != null) {
+                        if (he) "שגיאת תקשורת. בדקו חיבור ונסו שוב." else "Could not reach server. Check connection and retry."
+                    } else {
+                        if (he) "לא נמצאו תוצאות ברדיוס 30 ק״מ. נסו חיפוש לפי עיר." else "Nothing found within 30 km. Try searching by town."
+                    },
+                    primaryLabel = if (he) "רענון" else "Refresh",
+                    onPrimary = onRefreshNearby,
+                    secondaryLabel = if (he) "חיפוש" else "Search",
+                    onSecondary = onOpenSearchTab,
+                )
+            }
+            else -> {
+                LazyColumn(
+                    modifier = Modifier.fillMaxSize(),
+                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
+                    verticalArrangement = Arrangement.spacedBy(8.dp),
+                ) {
+                    items(state.filteredNearbyPlaces, key = { it.id }) { place ->
+                        PlaceRowCard(
+                            place = place,
+                            hechshers = state.hechshers,
+                            isFavorite = place.id in state.favoriteIds,
+                            isHebrew = he,
+                            showCategoryBadge = false,
+                            onClick = { onOpenPlace(place) },
+                            onToggleFavorite = { onToggleFavorite(place) },
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun SearchTabContent(
+    state: MikvaUiState,
+    onQueryChange: (String) -> Unit,
+    onTownChange: (String) -> Unit,
+    onSelectCategory: (PlaceCategory?) -> Unit,
+    onSubmit: () -> Unit,
+    onOpenPlace: (Place) -> Unit,
+    onToggleFavorite: (Place) -> Unit,
+) {
+    val he = state.isHebrew
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .padding(horizontal = 12.dp, vertical = 8.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        OutlinedTextField(
+            value = state.searchQuery,
+            onValueChange = onQueryChange,
+            modifier = Modifier.fillMaxWidth(),
+            singleLine = true,
+            label = { Text(if (he) "שם מקום או כתובת" else "Name or address") },
+            leadingIcon = { Icon(Icons.Filled.Search, contentDescription = null) },
+            keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
+            keyboardActions = KeyboardActions(onSearch = { onSubmit() }),
+        )
+
+        OutlinedTextField(
+            value = state.searchTown,
+            onValueChange = onTownChange,
+            modifier = Modifier.fillMaxWidth(),
+            singleLine = true,
+            label = { Text(if (he) "עיר / אזור (אופציונלי)" else "Town / city (optional)") },
+            leadingIcon = { Icon(Icons.Filled.LocationOn, contentDescription = null) },
+            keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
+            keyboardActions = KeyboardActions(onSearch = { onSubmit() }),
+        )
+
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .horizontalScroll(rememberScrollState()),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+        ) {
+            FilterChip(
+                selected = state.searchCategory == null,
+                onClick = { onSelectCategory(null) },
+                label = { Text(if (he) "הכל" else "All") },
+            )
+            for (cat in PlaceCategory.entries) {
+                FilterChip(
+                    selected = state.searchCategory == cat,
+                    onClick = { onSelectCategory(cat) },
+                    label = { Text(PlaceFormatter.categoryShortLabel(cat, he)) },
+                )
+            }
+        }
+
+        when {
+            state.searchLoading -> {
+                Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+                    CircularProgressIndicator()
+                }
+            }
+            state.searchResults.isNotEmpty() -> {
+                LazyColumn(
+                    modifier = Modifier.fillMaxSize(),
+                    verticalArrangement = Arrangement.spacedBy(8.dp),
+                    contentPadding = PaddingValues(bottom = 16.dp),
+                ) {
+                    items(state.searchResults, key = { it.id }) { place ->
+                        PlaceRowCard(
+                            place = place,
+                            hechshers = state.hechshers,
+                            isFavorite = place.id in state.favoriteIds,
+                            isHebrew = he,
+                            showCategoryBadge = state.searchCategory == null,
+                            onClick = { onOpenPlace(place) },
+                            onToggleFavorite = { onToggleFavorite(place) },
+                        )
+                    }
+                }
+            }
+            state.searchSubmittedOnce -> {
+                Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+                    Text(
+                        text = if (he) "לא נמצאו תוצאות" else "No places matched your search",
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            }
+            else -> {
+                Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+                    Text(
+                        text = if (he) "הקלידו שם מקווה, מסעדה, בית כנסת או עיר" else "Type a mikvah, restaurant, shul, or town",
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun FavoritesTabContent(
+    state: MikvaUiState,
+    onOpenPlace: (Place) -> Unit,
+    onToggleFavorite: (Place) -> Unit,
+) {
+    val he = state.isHebrew
+    if (state.favorites.isEmpty()) {
+        Box(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(24.dp),
+            contentAlignment = Alignment.Center,
+        ) {
+            Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Icon(
+                    imageVector = Icons.Filled.FavoriteBorder,
+                    contentDescription = null,
+                    modifier = Modifier.size(48.dp),
+                    tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                Text(
+                    text = if (he) "אין מועדפים עדיין" else "No favorites yet",
+                    style = MaterialTheme.typography.titleMedium,
+                    fontWeight = FontWeight.SemiBold,
+                )
+                Text(
+                    text = if (he) "הקישו על הלב בכל מקום כדי לשמור אותו כאן במכשיר." else "Tap the heart on any place to save it on this device.",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        }
+        return
+    }
+
+    LazyColumn(
+        modifier = Modifier.fillMaxSize(),
+        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        items(state.favorites, key = { it.id }) { place ->
+            PlaceRowCard(
+                place = place,
+                hechshers = state.hechshers,
+                isFavorite = true,
+                isHebrew = he,
+                showCategoryBadge = true,
+                onClick = { onOpenPlace(place) },
+                onToggleFavorite = { onToggleFavorite(place) },
+            )
+        }
+    }
+}
+
+@Composable
+private fun PlaceRowCard(
+    place: Place,
+    hechshers: Map<String, Hechsher>,
+    isFavorite: Boolean,
+    isHebrew: Boolean,
+    showCategoryBadge: Boolean,
+    onClick: () -> Unit,
+    onToggleFavorite: () -> Unit,
+) {
+    Card(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable(onClick = onClick),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+        elevation = CardDefaults.cardElevation(defaultElevation = 1.dp),
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 14.dp, vertical = 12.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Column(
+                modifier = Modifier.weight(1f),
+                verticalArrangement = Arrangement.spacedBy(3.dp),
+            ) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(6.dp),
+                ) {
+                    Text(
+                        text = place.displayName(isHebrew).ifBlank { place.address ?: place.id },
+                        style = MaterialTheme.typography.titleMedium,
+                        fontWeight = FontWeight.SemiBold,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.weight(1f, fill = false),
+                    )
+                    PlaceFormatter.formatDistance(place.distanceM, isHebrew)?.let { dist ->
+                        Text(
+                            text = dist,
+                            style = MaterialTheme.typography.labelMedium,
+                            color = MaterialTheme.colorScheme.primary,
+                            fontWeight = FontWeight.Bold,
+                        )
+                    }
+                }
+
+                val subtitle = buildString {
+                    if (showCategoryBadge) {
+                        place.placeCategory?.let {
+                            append(PlaceFormatter.categoryShortLabel(it, isHebrew))
+                            append(" · ")
+                        }
+                    }
+                    append(PlaceFormatter.listSubtitle(place, hechshers, isHebrew))
+                }.trimEnd(' ', '·')
+
+                if (subtitle.isNotBlank()) {
+                    Text(
+                        text = subtitle,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.primary,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                    )
+                }
+
+                place.address?.takeIf { it.isNotBlank() && it != subtitle }?.let { addr ->
+                    Text(
+                        text = addr,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                    )
+                }
+            }
+
+            IconButton(onClick = onToggleFavorite) {
+                Icon(
+                    imageVector = if (isFavorite) Icons.Filled.Favorite else Icons.Filled.FavoriteBorder,
+                    contentDescription = if (isHebrew) "מועדף" else "Favorite",
+                    tint = if (isFavorite) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun EmptyStateCard(
+    title: String,
+    body: String,
+    primaryLabel: String,
+    onPrimary: () -> Unit,
+    secondaryLabel: String? = null,
+    onSecondary: (() -> Unit)? = null,
+) {
+    Box(
+        modifier = Modifier
+            .fillMaxSize()
+            .padding(24.dp),
+        contentAlignment = Alignment.Center,
+    ) {
+        Card(modifier = Modifier.fillMaxWidth()) {
+            Column(
+                modifier = Modifier.padding(20.dp),
+                verticalArrangement = Arrangement.spacedBy(10.dp),
+                horizontalAlignment = Alignment.CenterHorizontally,
+            ) {
+                Icon(
+                    imageVector = Icons.Filled.MyLocation,
+                    contentDescription = null,
+                    modifier = Modifier.size(36.dp),
+                    tint = MaterialTheme.colorScheme.primary,
+                )
+                Text(title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+                Text(body, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Button(onClick = onPrimary) { Text(primaryLabel) }
+                    if (secondaryLabel != null && onSecondary != null) {
+                        TextButton(onClick = onSecondary) { Text(secondaryLabel) }
+                    }
+                }
+            }
+        }
+    }
+}
+
+private fun categoryIcon(category: PlaceCategory): ImageVector = when (category) {
+    PlaceCategory.MIKVAH -> Icons.Filled.WaterDrop
+    PlaceCategory.SHUL -> Icons.Filled.AccountBalance
+    PlaceCategory.FOOD -> Icons.Filled.Restaurant
+    PlaceCategory.KEVER -> Icons.Filled.LocationOn
+    PlaceCategory.HACHNASAT_ORCHIM -> Icons.Filled.Hotel
+}
