@@ -107,6 +107,7 @@ fun MapTabScreen(
     onOpenPlace: (Place) -> Unit,
     onToggleFavorite: (Place) -> Unit,
     onAddPlace: () -> Unit,
+    onClearMapTarget: () -> Unit = {},
 ) {
     val context = LocalContext.current
     val app = context.applicationContext as MikvaApplication
@@ -117,14 +118,18 @@ fun MapTabScreen(
     // When true, shows pins for all 5 kinds at once; when false, mirrors Nearby tab's selectedCategory + sub-filters.
     var showAllKinds by remember { mutableStateOf(false) }
 
-    val defaultCenter = remember(state.coordinates) {
-        state.coordinates?.let { LatLng(it.latitude, it.longitude) } ?: LatLng(40.0979, -74.2179)
+    val initialTarget = remember { state.mapTarget }
+    val defaultCenter = remember(state.coordinates, initialTarget) {
+        initialTarget?.let { LatLng(it.lat, it.lng) }
+            ?: state.coordinates?.let { LatLng(it.latitude, it.longitude) }
+            ?: LatLng(40.0979, -74.2179)
     }
+    val initialZoom = remember { initialTarget?.zoom ?: 12.0 }
 
     var mapCenter by remember { mutableStateOf(defaultCenter) }
     var queriedCenter by remember { mutableStateOf<LatLng?>(null) }
     var hasPannedAway by remember { mutableStateOf(false) }
-    var hasCenteredOnUser by remember { mutableStateOf(false) }
+    var hasCenteredOnUser by remember { mutableStateOf(initialTarget != null) }
 
     var mapPlaces by remember { mutableStateOf<List<Place>>(emptyList()) }
     var mapLoading by remember { mutableStateOf(false) }
@@ -173,15 +178,30 @@ fun MapTabScreen(
         }
     }
 
-    // Center camera once when GPS coordinates arrive
+    // Center camera once when GPS coordinates arrive (unless opened with an explicit city mapTarget)
     LaunchedEffect(state.coordinates) {
         val coords = state.coordinates ?: return@LaunchedEffect
-        if (!hasCenteredOnUser) {
+        if (!hasCenteredOnUser && state.mapTarget == null) {
             hasCenteredOnUser = true
             val latLng = LatLng(coords.latitude, coords.longitude)
             mapCenter = latLng
             mapLibreMap?.animateCamera(CameraUpdateFactory.newLatLngZoom(latLng, 12.5))
             loadPlacesAround(latLng)
+        }
+    }
+
+    // Center camera when navigating from Browse by city -> Map
+    LaunchedEffect(state.mapTarget, mapLibreMap) {
+        val target = state.mapTarget ?: return@LaunchedEffect
+        showAllKinds = false
+        hasCenteredOnUser = true
+        val latLng = LatLng(target.lat, target.lng)
+        mapCenter = latLng
+        val map = mapLibreMap
+        if (map != null) {
+            map.moveCamera(CameraUpdateFactory.newLatLngZoom(latLng, target.zoom))
+            loadPlacesAround(latLng)
+            onClearMapTarget()
         }
     }
 
@@ -268,7 +288,7 @@ fun MapTabScreen(
                         map.uiSettings.isTiltGesturesEnabled = false
                         map.cameraPosition = CameraPosition.Builder()
                             .target(mapCenter)
-                            .zoom(12.0)
+                            .zoom(initialZoom)
                             .build()
 
                         val styleJson = MapStyleBuilder.mapboxStreetsRasterStyleJson(BuildConfig.MAPBOX_TOKEN)

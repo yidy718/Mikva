@@ -1,21 +1,36 @@
 # Mikva Android App — Status
 
-Last updated: 2026-12-06 (Round 4 — `0.5.0`, `versionCode 7`)
+Last updated: 2026-12-06 (Round 5 — `0.6.0`, `versionCode 8`)
 
 ## What Works
 
 ### 1. Project & Build Setup
 - **Package IDs & Version**:
-  - `full` flavor (regular Play app): `dev.yidy.mikva`, label **Mikva** / **מקווה**, `versionCode 7`, `versionName 0.5.0`.
-  - `kosher` flavor (filtered-phone Play app): `dev.yidy.mikva.kosher`, label **Mikva Kosher** / **מקווה כשר**, `versionCode 7`, `versionName 0.5.0-kosher`.
+  - `full` flavor (regular Play app): `dev.yidy.mikva`, label **Mikva** / **מקווה**, `versionCode 8`, `versionName 0.6.0`.
+  - `kosher` flavor (filtered-phone Play app): `dev.yidy.mikva.kosher`, label **Mikva Kosher** / **מקווה כשר**, `versionCode 8`, `versionName 0.6.0-kosher`.
 - **Toolchain**: Gradle `9.9.3`, AGP `9.5.3`, Kotlin `2.4.21`, Compose BOM `2026.11.01`, `compileSdk 37.2`, `targetSdk 36`, `minSdk 26`, Java 17 target, built with `JAVA_HOME=~/Android/jdk-21`.
 - **Signing**: Dedicated Play upload keystore at `keys/upload.jks` (git-ignored) with password `MIKVA_UPLOAD_STORE_PASS` in `.env` (git-ignored). Plain builds use the debug key; pass `-Pplay` for upload-signed Play releases (`assembleFullRelease` / `assembleKosherRelease` / `bundleFullRelease` / `bundleKosherRelease`).
 - **Credentials**: Reads `supabase.url` and `supabase.anonKey` (both flavors) plus `mapbox.token` (`full` flavor BuildConfig only) from git-ignored `local.properties` (never committed).
-- **Verified build outputs (`0.5.0` / `versionCode 7`)**:
+- **Verified build outputs (`0.6.0` / `versionCode 8`)**:
   - `app-kosher-debug.apk` (22 MB)
-  - `app-full-release.apk` (50 MB), `app-kosher-release.apk` (1.8 MB) — Play-signed, R8 shrunk, verified clean with `./tools/verify-kosher.sh` (debug + release), and smoke-tested on Android emulator (API 34) with zero crashes in `logcat -b crash`.
+  - `app-full-release.apk` (50 MB), `app-kosher-release.apk` (1.9 MB) — Play-signed, R8 shrunk, verified clean with `./tools/verify-kosher.sh` (debug + release), and smoke-tested on Android emulator (API 34) with zero crashes in `logcat -b crash`.
 
-### 2. Opening Hours & Minyan Times Entry, Suggestions & OSM Hours Display (New in Round 4 — Phone UI Only)
+### 2. Browse by City (New in Round 5 — Both Flavors, Phone UI Only)
+1. **Data & Caching (`Models.kt`, `SupabaseApi`, `OfflineCache`, `MikvaRepository`, `AreaBrowseLogic`)**:
+   - Added `Area` / `AreaCountsRequest` models and `city_id` / `neighborhood_id` fields on `Place`.
+   - Calls `POST /rest/v1/rpc/area_counts` (`{p_category, p_country, p_city}`) with anon key and caches city counts per kind in memory + disk (`DiskOfflineCache`, 24-hour TTL) with offline fallback.
+   - Loads a city's approved places via `GET /rest/v1/places?select=...&city_id=eq.<id>&status=eq.approved&category=eq.<kind>&order=name_en&limit=3000` and neighborhoods/per-kind counts via `rpc/area_counts` with `p_city`.
+   - Matches website naming/label rules (`src/lib/areas.ts`): Hebrew UI shows `name_he` when present else `name`, US cities append `, <admin1>`, and ISO-2 country codes resolve via `java.util.Locale` display names in the active UI language.
+2. **Search Tab Entry Point & Browse Screen (`MikvaApp`, `BrowseCitiesScreen`)**:
+   - When the Search tab input is empty, displays a **"Browse by city"** / **"לפי עיר"** card (keeping the existing `mikva.yidy.dev/api/towns` search results untouched).
+   - Browse screen shows kind chips (defaulting to the currently selected kind), a local filter box (matching city name, Hebrew name, state/district, or country name), and collapsible country headers ordered by total places descending with the user's own country (from last known location or phone locale) first and expanded.
+   - Displays `"City and neighborhood names: GeoNames (CC BY 4.0)"` (and Hebrew equivalent) at the bottom.
+3. **City Screen & Map/Nearby Action (`BrowseCityScreen`, `MapTabScreen`)**:
+   - Headline `"<Kind plural> in <City>"` (e.g. `"Shuls in Brooklyn"` / `"בתי כנסת בברוקלין"`), subtitle state/country + count, kind chips with counts for that city, neighborhood chips with counts (**All** + each neighborhood sorted by count desc), and place list (`name`, `neighborhood · address`).
+   - Tapping a place opens `PlaceDetailScreen` and returns cleanly to the city list on back.
+   - Top-bar **Map** (`full` flavor) opens the Map tab centered on the city (`zoom 13`); **Nearby** (`kosher` flavor) opens the Nearby list around the city center (`placesInTown`, nearest first), matching existing town search.
+
+### 3. Opening Hours & Minyan Times Entry, Suggestions & OSM Hours Display (Round 4 — Phone UI Only)
 1. **OSM + JSON Opening Hours Parser & Display (`OpeningHours.kt`, `PlaceDetailScreen`)**:
    - Parses both the website's `hours_of_operation` JSON object (`{ sunday: { open, close, closed }, ... }`) and OpenStreetMap `opening_hours` strings (including `Mo-Sa 06:00-22:00; Su off`, `Su-We 12:00-24:00; Th 12:00-01:00; Fr 08:00-(sunset-02:48); Sa off`, `24/7`, multi-range days, wraparound day ranges, overriding rules, and unparseable/free-text fallbacks) without crashing on `null`, `{}`, or malformed inputs.
    - Displays a clean weekly table on `PlaceDetailScreen` (highlighting today), shows raw text lines for any unparsed parts, and computes an **Open now / Closed now** badge (handling `24:00`, overnight spillover from the previous day, and solar sunset endpoints via KosherJava when coordinates are available).
@@ -31,7 +46,7 @@ Last updated: 2026-12-06 (Round 4 — `0.5.0`, `versionCode 7`)
 4. **Google Maps Place Listing Button (`full` flavor ONLY)**:
    - On `PlaceDetailScreen`, `full` flavor adds a **Google Maps** button opening `https://www.google.com/maps/search/?api=1&query=<url-encoded name + address>` (to view Google's hours and reviews; opens Google Maps app or browser). Existing turn-by-turn navigation button (`google.navigation:` / `geo:`) is labeled **Navigate** / **ניווט** in both flavors; `kosher` has no Google Maps web/search button or `https://` URLs.
 
-### 3. Accounts, Add a Place & My Places (Round 3 — Both Flavors, Phone UI Only)
+### 4. Accounts, Add a Place & My Places (Round 3 — Both Flavors, Phone UI Only)
 1. **Accounts (`SupabaseAuthApi`, `FileSessionStorage`, `AuthSessionManager`, `AccountScreen`)**:
    - Email + password accounts shared with `mikva.yidy.dev`, calling Supabase Auth REST directly on the Supabase host (`apikey` header):
      - Sign in: `POST /auth/v1/token?grant_type=password`
@@ -54,7 +69,7 @@ Last updated: 2026-12-06 (Round 4 — `0.5.0`, `versionCode 7`)
    - `GET /rest/v1/places?submitted_by=eq.<uid>&select=id,category,name_en,name_he,address,status,created_at&order=created_at.desc` with bearer auth and 401 refresh retry.
    - Shows status badges (*Waiting for review* / *On the map* / *Not approved*); tapping an approved place opens its `PlaceDetailScreen`.
 
-### 4. Full-Flavor Phone Features (strictly in `src/full/` + `fullImplementation`)
+### 5. Full-Flavor Phone Features (strictly in `src/full/` + `fullImplementation`)
 All full-only features are compiled only into `full`; `kosher` uses no-op stubs and has zero Coil, MapLibre, Mapbox, Hebcal, photo-picker/upload, website-input, or share code/dependencies.
 
 1. **Photos** (`coil-compose 2.7.0`, `fullImplementation` only):
@@ -66,23 +81,23 @@ All full-only features are compiled only into `full`; `kosher` uses no-op stubs 
 4. **Shabbat Planner Tab** (`ShabbatTabScreen`, `ShabbatPlannerLogic`, `HebcalApi`, `MapboxSearchApi`).
 5. **Share Action**: Android share sheet for `https://mikva.yidy.dev/map?place=<id>`.
 
-### 5. Shared Data Layer, City Search, Domain Allowlists & Offline Cache
-- **`SupabaseApi`**: `nearby_places`, `getPlace`, `getShulMensMikvahInfo`, `getMinyanim`, `getHechshers` (24h cache), `searchPlaces`, `searchTowns` (`mikva.yidy.dev/api/towns`), `geocodeSearch` & `reverseGeocode` (`mikva.yidy.dev/api/geocode`), `submitPlace`, `getMyPlaces`, `replaceMinyanim`, `submitMinyanSuggestion`, and `submitHoursCorrection`.
+### 6. Shared Data Layer, City Search, Domain Allowlists & Offline Cache
+- **`SupabaseApi`**: `nearby_places`, `getPlace`, `getShulMensMikvahInfo`, `getMinyanim`, `getHechshers` (24h cache), `searchPlaces`, `searchTowns` (`mikva.yidy.dev/api/towns`), `geocodeSearch` & `reverseGeocode` (`mikva.yidy.dev/api/geocode`), `submitPlace`, `getMyPlaces`, `replaceMinyanim`, `submitMinyanSuggestion`, `submitHoursCorrection`, `areaCounts` (`rpc/area_counts`, 24h memory + disk cache), and `placesInCity`.
 - **Search by city (`0.3.0`)**: Single search box combining places (`SearchRanking`) and towns (`mikva.yidy.dev/api/towns`), plus `CarTownScreen` on Android Auto.
 - **Domain allowlists**:
   - `kosher` flavor (`FlavorInit.allowedHosts`): **exactly two hosts** — Supabase host (`*.supabase.co`) and `mikva.yidy.dev` (JSON APIs `/api/towns` and `/api/geocode` only; cleartext HTTP blocked).
   - `full` flavor (`FlavorInit.allowedHosts`): Supabase host + `mikva.yidy.dev` + `commons.wikimedia.org`, `upload.wikimedia.org`, `api.mapbox.com` / `*.tiles.mapbox.com`, `www.hebcal.com` / `hebcal.com`.
-- **Unit Tests** (`testFullDebugUnitTest` & `testKosherDebugUnitTest` — all passing):
-  - Existing: `LiveSupabaseApiTest`, `DomainAllowlistInterceptorTest`, `MinyanScheduleCalculatorTest`, `PlaceFormatterTest`, `CarDetailRowsTest`, `SearchRankingTest`, `ShabbatPlannerLogicTest`, `CommunityLinksQueryTest`, `FullFlavorPolicyTest`, `KosherFlavorPolicyTest`, `SupabaseAuthTest`, `PlaceSubmissionTest`, `PhotoUploadHelperTest`.
-  - New in Round 4: `OpeningHoursParserTest` (OSM examples including midnight/overnight/solar sunset, `24/7`, partial/unparsed/null/`{}` inputs, `Open now`/`Closed now` with spillover & KosherJava sunset, `WeeklyHoursDraft` JSON & copy-to-weekdays), `ScheduleAndSuggestionsTest` (minyan schedule JSON & validation matching `valid_minyan_schedule`, `replace_minyanim` RPC body, `minyan_suggestions` body, `corrections` body for `missing_info`/`outdated_info`, `SupabaseApi` mock interceptor tests incl. `Prefer: return=minimal` & 401), plus updated `PlaceSubmissionTest` (hours for non-kever, omitted for kever) and `FullFlavorPolicyTest`/`KosherFlavorPolicyTest` (Google Maps search URL full-only).
+- **Unit Tests** (`testFullDebugUnitTest` & `testKosherDebugUnitTest` — all passing, zero live network calls):
+  - Existing: `LiveSupabaseApiTest`, `DomainAllowlistInterceptorTest`, `MinyanScheduleCalculatorTest`, `PlaceFormatterTest`, `CarDetailRowsTest`, `SearchRankingTest`, `ShabbatPlannerLogicTest`, `CommunityLinksQueryTest`, `FullFlavorPolicyTest`, `KosherFlavorPolicyTest`, `SupabaseAuthTest`, `PlaceSubmissionTest`, `PhotoUploadHelperTest`, `OpeningHoursParserTest`, `ScheduleAndSuggestionsTest`.
+  - New in Round 5: `AreaBrowseTest` (parsing `area_counts`, Hebrew `name_he` fallback & US `, <admin1>` label rules, `Locale` country names, city screen titles/subtitles, grouping by country with user-country-first + total desc, nearest-city & locale user country detection, local filtering, neighborhood counting/filtering/subtitles, mock OkHttp tests for `areaCounts` & `placesInCity`, and `MikvaRepository` memory + disk caching + offline fallback).
 
-### 6. Android Auto (`androidx.car.app.category.POI`)
-- `CarHomeScreen`, `CarNearbyScreen`, `CarPlaceDetailScreen`, `CarSearchScreen`, `CarTownScreen`. Strictly no accounts, no add-place form, no hours/minyan editors, no photos, no custom map SDK, and no browser links in the car.
+### 7. Android Auto (`androidx.car.app.category.POI`)
+- `CarHomeScreen`, `CarNearbyScreen`, `CarPlaceDetailScreen`, `CarSearchScreen`, `CarTownScreen`. Strictly no accounts, no add-place form, no hours/minyan editors, no Browse by city, no photos, no custom map SDK, and no browser links in the car.
 
-### 7. Kosher Flavor Verification & Emulator Smoke Test
+### 8. Kosher Flavor Verification & Emulator Smoke Test
 - `./tools/verify-kosher.sh` passed on **both** `app-kosher-debug.apk` and `app-kosher-release.apk` (zero storage/media permissions, zero WebView/Coil/browser references, zero `http(s)://` in kosher `ExternalActions`).
-- Emulator smoke test (`Pixel_3a_API_34_extension_level_7_x86_64`) passed on **both** signed release APKs (`dev.yidy.mikva` and `dev.yidy.mikva.kosher`):
-  - Verified parsed OSM weekly hours table + `Open now` badge on a real Jerusalem place (`Judith Gluten Free`), `Google Maps` button present in `full` and absent in `kosher`, pre-filled `Update hours` screen + Material 3 24h time picker, shul `Update minyan times` screen (fixed + zman modes), Add a place form with Opening hours + Minyan times sections, signed-out gate (`"Sign in to update opening hours."`), and empty `adb logcat -d -b crash`.
+- Emulator smoke test (`Pixel_3a_API_34_extension_level_7_x86_64` with `-skin 1080x2220 -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -no-snapshot-save`) passed on **both** signed release APKs (`dev.yidy.mikva` and `dev.yidy.mikva.kosher`):
+  - Verified Search tab empty state **"Browse by city"** / **"לפי עיר"**, United States first & expanded (from mock Brooklyn GPS), kind switching (`Shul`), Brooklyn (`Shuls in Brooklyn` / `בתי כנסת בברוקלין`) and Jerusalem (`בתי כנסת בירושלים`), neighborhood chip filtering (`Borough Park 25`, `גונן 28`), tapping a place to open `PlaceDetailScreen` and returning to the city list, full-flavor **Map** action opening MapLibre centered on Jerusalem, kosher-flavor **Nearby** action opening the Nearby list around Jerusalem's center, GeoNames credit at bottom, and completely empty `adb logcat -d -b crash`.
 
 ---
 

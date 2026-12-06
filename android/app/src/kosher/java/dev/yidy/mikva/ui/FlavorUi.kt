@@ -55,6 +55,7 @@ object FlavorUi {
         onOpenPlace: (Place) -> Unit,
         onToggleFavorite: (Place) -> Unit,
         onAddPlace: () -> Unit,
+        onClearMapTarget: () -> Unit,
     ) = Unit
 
     @Composable

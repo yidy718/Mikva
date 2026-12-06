@@ -20,12 +20,14 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.AccountBalance
 import androidx.compose.material.icons.filled.AccountCircle
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.FavoriteBorder
 import androidx.compose.material.icons.filled.Hotel
+import androidx.compose.material.icons.filled.LocationCity
 import androidx.compose.material.icons.filled.LocationOn
 import androidx.compose.material.icons.filled.Map
 import androidx.compose.material.icons.filled.MyLocation
@@ -69,6 +71,7 @@ import dev.yidy.mikva.BuildConfig
 import dev.yidy.mikva.R
 import dev.yidy.mikva.data.format.PlaceFormatter
 import dev.yidy.mikva.data.hours.WeeklyHoursDraft
+import dev.yidy.mikva.data.model.Area
 import dev.yidy.mikva.data.model.Hechsher
 import dev.yidy.mikva.data.model.MikvahForFilter
 import dev.yidy.mikva.data.model.Minyan
@@ -100,6 +103,19 @@ fun MikvaAppRoot(
     onToggleFavorite: (Place) -> Unit,
     onPlanShabbatAt: (Place) -> Unit = {},
     onClearShabbatTarget: () -> Unit = {},
+    onClearMapTarget: () -> Unit = {},
+    onOpenBrowseCities: () -> Unit = {},
+    onCloseBrowseCities: () -> Unit = {},
+    onSelectBrowseCategory: (PlaceCategory) -> Unit = {},
+    onBrowseQueryChange: (String) -> Unit = {},
+    onToggleBrowseCountry: (String, Set<String>) -> Unit = { _, _ -> },
+    onRetryBrowseCities: () -> Unit = {},
+    onOpenBrowseCity: (Area) -> Unit = {},
+    onCloseBrowseCity: () -> Unit = {},
+    onSelectBrowseCityCategory: (PlaceCategory) -> Unit = {},
+    onSelectBrowseCityNeighborhood: (Long?) -> Unit = {},
+    onOpenBrowseCityOnMap: () -> Unit = {},
+    onRetryBrowseCityPlaces: () -> Unit = {},
     onOpenAccount: () -> Unit = {},
     onCloseAccount: () -> Unit = {},
     onChangeAuthMode: (AuthMode) -> Unit = {},
@@ -218,6 +234,40 @@ fun MikvaAppRoot(
                 onPlanShabbat = if (FlavorUi.hasShabbatTab) onPlanShabbatAt else null,
                 onUpdateHours = onOpenUpdateHours,
                 onUpdateMinyanim = onOpenUpdateMinyanim,
+            )
+            return@CompositionLocalProvider
+        }
+
+        val activeBrowseCity = state.browseCity
+        if (activeBrowseCity != null) {
+            BrowseCityScreen(
+                uiState = activeBrowseCity,
+                favoriteIds = state.favoriteIds,
+                isHebrew = state.isHebrew,
+                onBack = onCloseBrowseCity,
+                onToggleLanguage = onToggleLanguage,
+                onSelectCategory = onSelectBrowseCityCategory,
+                onSelectNeighborhood = onSelectBrowseCityNeighborhood,
+                onOpenPlace = onOpenPlace,
+                onToggleFavorite = onToggleFavorite,
+                onOpenOnMap = onOpenBrowseCityOnMap,
+                onRetry = onRetryBrowseCityPlaces,
+            )
+            return@CompositionLocalProvider
+        }
+
+        if (state.showBrowseCities) {
+            BrowseCitiesScreen(
+                uiState = state.browseCities,
+                userCoordinates = state.coordinates,
+                isHebrew = state.isHebrew,
+                onBack = onCloseBrowseCities,
+                onToggleLanguage = onToggleLanguage,
+                onSelectCategory = onSelectBrowseCategory,
+                onQueryChange = onBrowseQueryChange,
+                onToggleCountry = onToggleBrowseCountry,
+                onSelectCity = onOpenBrowseCity,
+                onRetry = onRetryBrowseCities,
             )
             return@CompositionLocalProvider
         }
@@ -368,6 +418,7 @@ fun MikvaAppRoot(
                         onOpenPlace = onOpenPlace,
                         onToggleFavorite = onToggleFavorite,
                         onAddPlace = onOpenAddPlace,
+                        onClearMapTarget = onClearMapTarget,
                     )
                     MainTab.SHABBAT -> FlavorUi.ShabbatTabContent(
                         state = state,
@@ -381,6 +432,7 @@ fun MikvaAppRoot(
                         onSelectTown = onSelectSearchTown,
                         onSelectCategory = onSelectSearchCategory,
                         onSubmit = onSubmitSearch,
+                        onOpenBrowseCities = onOpenBrowseCities,
                         onOpenPlace = onOpenPlace,
                         onToggleFavorite = onToggleFavorite,
                     )
@@ -581,6 +633,7 @@ private fun SearchTabContent(
     onSelectTown: (Town?) -> Unit,
     onSelectCategory: (PlaceCategory?) -> Unit,
     onSubmit: () -> Unit,
+    onOpenBrowseCities: () -> Unit,
     onOpenPlace: (Place) -> Unit,
     onToggleFavorite: (Place) -> Unit,
 ) {
@@ -721,11 +774,73 @@ private fun SearchTabContent(
                 }
             }
             else -> {
-                Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-                    Text(
-                        text = if (he) "הקלידו שם מקווה, מסעדה, בית כנסת או עיר" else "Type a mikvah, restaurant, shul, or a city",
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
+                Column(
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .padding(top = 8.dp),
+                    verticalArrangement = Arrangement.spacedBy(16.dp),
+                ) {
+                    if (state.searchQuery.isBlank()) {
+                        Card(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clickable(onClick = onOpenBrowseCities),
+                            colors = CardDefaults.cardColors(
+                                containerColor = MaterialTheme.colorScheme.secondaryContainer,
+                            ),
+                        ) {
+                            Row(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .padding(horizontal = 16.dp, vertical = 14.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Filled.LocationCity,
+                                    contentDescription = null,
+                                    tint = MaterialTheme.colorScheme.onSecondaryContainer,
+                                    modifier = Modifier.size(26.dp),
+                                )
+                                Spacer(Modifier.width(12.dp))
+                                Column(
+                                    modifier = Modifier.weight(1f),
+                                    verticalArrangement = Arrangement.spacedBy(2.dp),
+                                ) {
+                                    Text(
+                                        text = if (he) "לפי עיר" else "Browse by city",
+                                        style = MaterialTheme.typography.titleMedium,
+                                        fontWeight = FontWeight.SemiBold,
+                                        color = MaterialTheme.colorScheme.onSecondaryContainer,
+                                    )
+                                    Text(
+                                        text = if (he) {
+                                            "כל הערים והשכונות שיש בהן מקומות"
+                                        } else {
+                                            "Every city and neighborhood we have places in"
+                                        },
+                                        style = MaterialTheme.typography.bodySmall,
+                                        color = MaterialTheme.colorScheme.onSecondaryContainer.copy(alpha = 0.8f),
+                                    )
+                                }
+                                Icon(
+                                    imageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
+                                    contentDescription = null,
+                                    tint = MaterialTheme.colorScheme.onSecondaryContainer,
+                                )
+                            }
+                        }
+                    }
+                    Box(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .weight(1f),
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        Text(
+                            text = if (he) "הקלידו שם מקווה, מסעדה, בית כנסת או עיר" else "Type a mikvah, restaurant, shul, or a city",
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
                 }
             }
         }

@@ -5,6 +5,7 @@ import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import dev.yidy.mikva.MikvaApplication
 import dev.yidy.mikva.data.PlaceDetails
+import dev.yidy.mikva.data.areas.AreaBrowseLogic
 import dev.yidy.mikva.data.auth.AuthApiException
 import dev.yidy.mikva.data.auth.AuthErrorMapper
 import dev.yidy.mikva.data.auth.AuthSession
@@ -12,6 +13,7 @@ import dev.yidy.mikva.data.auth.SignUpResult
 import dev.yidy.mikva.data.hours.HoursValidationError
 import dev.yidy.mikva.data.hours.OpeningHoursParser
 import dev.yidy.mikva.data.hours.WeeklyHoursDraft
+import dev.yidy.mikva.data.model.Area
 import dev.yidy.mikva.data.model.Hechsher
 import dev.yidy.mikva.data.model.MikvahForFilter
 import dev.yidy.mikva.data.model.Minyan
@@ -79,6 +81,12 @@ data class MikvaUiState(
     val placeDetails: PlaceDetails? = null,
     // Shabbat planner target (full flavor)
     val shabbatTargetPlace: Place? = null,
+    // Map camera target (full flavor, e.g. from Browse by city -> Map)
+    val mapTarget: MapTarget? = null,
+    // Browse by city
+    val showBrowseCities: Boolean = false,
+    val browseCities: BrowseCitiesUiState = BrowseCitiesUiState(),
+    val browseCity: BrowseCityUiState? = null,
     // Account & auth
     val authSession: AuthSession? = null,
     val showAccountScreen: Boolean = false,
@@ -131,6 +139,9 @@ class MikvaViewModel(application: Application) : AndroidViewModel(application) {
     private var searchJob: Job? = null
     private var townJob: Job? = null
     private var detailJob: Job? = null
+    private var browseCitiesJob: Job? = null
+    private var browseCitySummaryJob: Job? = null
+    private var browseCityPlacesJob: Job? = null
     private var myPlacesJob: Job? = null
     private var geocodeJob: Job? = null
     private var addPlaceGpsJob: Job? = null
@@ -378,6 +389,260 @@ class MikvaViewModel(application: Application) : AndroidViewModel(application) {
 
     fun clearShabbatTargetPlace() {
         _uiState.update { it.copy(shabbatTargetPlace = null) }
+    }
+
+    fun clearMapTarget() {
+        _uiState.update { it.copy(mapTarget = null) }
+    }
+
+    // --- Browse by City ---
+
+    fun openBrowseCities() {
+        val initialCategory = _uiState.value.searchCategory ?: _uiState.value.selectedCategory
+        browseCitySummaryJob?.cancel()
+        browseCityPlacesJob?.cancel()
+        _uiState.update {
+            it.copy(
+                showBrowseCities = true,
+                browseCity = null,
+                browseCities = BrowseCitiesUiState(
+                    category = initialCategory,
+                    loading = true,
+                ),
+            )
+        }
+        loadBrowseCities(initialCategory)
+    }
+
+    fun closeBrowseCities() {
+        browseCitiesJob?.cancel()
+        browseCitySummaryJob?.cancel()
+        browseCityPlacesJob?.cancel()
+        _uiState.update {
+            it.copy(
+                showBrowseCities = false,
+                browseCity = null,
+            )
+        }
+    }
+
+    fun selectBrowseCategory(category: PlaceCategory) {
+        if (_uiState.value.browseCities.category == category &&
+            _uiState.value.browseCities.cities.isNotEmpty()
+        ) {
+            return
+        }
+        _uiState.update {
+            it.copy(
+                browseCities = it.browseCities.copy(
+                    category = category,
+                    cities = emptyList(),
+                    loading = true,
+                    fromCache = false,
+                    errorMessage = null,
+                    expandedCountryCodes = null,
+                )
+            )
+        }
+        loadBrowseCities(category)
+    }
+
+    fun updateBrowseQuery(query: String) {
+        _uiState.update { it.copy(browseCities = it.browseCities.copy(query = query)) }
+    }
+
+    fun toggleBrowseCountry(countryCode: String, currentExpanded: Set<String>) {
+        val next = if (countryCode in currentExpanded) {
+            currentExpanded - countryCode
+        } else {
+            currentExpanded + countryCode
+        }
+        _uiState.update {
+            it.copy(browseCities = it.browseCities.copy(expandedCountryCodes = next))
+        }
+    }
+
+    fun retryBrowseCities() {
+        val category = _uiState.value.browseCities.category
+        _uiState.update {
+            it.copy(browseCities = it.browseCities.copy(loading = true, errorMessage = null))
+        }
+        loadBrowseCities(category, forceRefresh = true)
+    }
+
+    private fun loadBrowseCities(category: PlaceCategory, forceRefresh: Boolean = false) {
+        browseCitiesJob?.cancel()
+        browseCitiesJob = viewModelScope.launch {
+            val result = repository.getCityCounts(category, forceRefresh = forceRefresh)
+            _uiState.update { state ->
+                if (state.browseCities.category != category) state
+                else state.copy(
+                    browseCities = state.browseCities.copy(
+                        cities = result.data,
+                        loading = false,
+                        fromCache = result.fromCache,
+                        errorMessage = if (result.data.isEmpty()) result.errorMessage else null,
+                    )
+                )
+            }
+        }
+    }
+
+    fun openBrowseCity(city: Area) {
+        val initialCategory = _uiState.value.browseCities.category
+        browseCitySummaryJob?.cancel()
+        browseCityPlacesJob?.cancel()
+        val initialCounts = if (city.places > 0) mapOf(initialCategory to city.places) else emptyMap()
+        _uiState.update {
+            it.copy(
+                browseCity = BrowseCityUiState(
+                    city = city,
+                    category = initialCategory,
+                    kindCounts = initialCounts,
+                    loadingPlaces = true,
+                    loadingSummary = true,
+                )
+            )
+        }
+        browseCitySummaryJob = viewModelScope.launch {
+            val summary = repository.getCitySummary(city)
+            _uiState.update { state ->
+                val cur = state.browseCity
+                if (cur == null || cur.city.id != city.id) state
+                else {
+                    val mergedCounts = summary.kindCounts.toMutableMap()
+                    if (!cur.loadingPlaces && cur.errorMessage == null && cur.places.isNotEmpty()) {
+                        mergedCounts[cur.category] = cur.places.size
+                    }
+                    state.copy(
+                        browseCity = cur.copy(
+                            city = summary.city,
+                            neighborhoods = summary.neighborhoods,
+                            kindCounts = mergedCounts,
+                            loadingSummary = false,
+                        )
+                    )
+                }
+            }
+        }
+        loadBrowseCityPlaces(city.id, initialCategory)
+    }
+
+    fun closeBrowseCity() {
+        browseCitySummaryJob?.cancel()
+        browseCityPlacesJob?.cancel()
+        _uiState.update { it.copy(browseCity = null) }
+    }
+
+    fun selectBrowseCityCategory(category: PlaceCategory) {
+        val cur = _uiState.value.browseCity ?: return
+        if (cur.category == category) return
+        _uiState.update {
+            it.copy(
+                browseCity = cur.copy(
+                    category = category,
+                    selectedNeighborhoodId = null,
+                    places = emptyList(),
+                    loadingPlaces = true,
+                    errorMessage = null,
+                )
+            )
+        }
+        loadBrowseCityPlaces(cur.city.id, category)
+    }
+
+    fun selectBrowseCityNeighborhood(neighborhoodId: Long?) {
+        _uiState.update { state ->
+            val cur = state.browseCity ?: return@update state
+            state.copy(browseCity = cur.copy(selectedNeighborhoodId = neighborhoodId))
+        }
+    }
+
+    fun retryBrowseCityPlaces() {
+        val cur = _uiState.value.browseCity ?: return
+        _uiState.update {
+            it.copy(browseCity = cur.copy(loadingPlaces = true, errorMessage = null))
+        }
+        loadBrowseCityPlaces(cur.city.id, cur.category, forceRefresh = true)
+    }
+
+    private fun loadBrowseCityPlaces(
+        cityId: Long,
+        category: PlaceCategory,
+        forceRefresh: Boolean = false,
+    ) {
+        browseCityPlacesJob?.cancel()
+        browseCityPlacesJob = viewModelScope.launch {
+            val result = repository.getPlacesInCity(cityId, category, forceRefresh = forceRefresh)
+            _uiState.update { state ->
+                val cur = state.browseCity
+                if (cur == null || cur.city.id != cityId || cur.category != category) state
+                else {
+                    val updatedCounts = if (result.errorMessage == null) {
+                        cur.kindCounts + (category to result.data.size)
+                    } else {
+                        cur.kindCounts
+                    }
+                    state.copy(
+                        browseCity = cur.copy(
+                            places = result.data,
+                            kindCounts = updatedCounts,
+                            loadingPlaces = false,
+                            errorMessage = if (result.data.isEmpty()) result.errorMessage else null,
+                        )
+                    )
+                }
+            }
+        }
+    }
+
+    fun openBrowseCityOnMap() {
+        val cur = _uiState.value.browseCity ?: return
+        val city = cur.city
+        val category = cur.category
+        val he = _uiState.value.isHebrew
+
+        browseCitiesJob?.cancel()
+        browseCitySummaryJob?.cancel()
+        browseCityPlacesJob?.cancel()
+
+        if (FlavorUi.hasMapTab) {
+            _uiState.update {
+                it.copy(
+                    showBrowseCities = false,
+                    browseCity = null,
+                    activeTab = MainTab.MAP,
+                    selectedCategory = category,
+                    mikvahFilter = MikvahForFilter.ALL,
+                    meatDairyFilter = null,
+                    mapTarget = MapTarget(
+                        lat = city.latitude,
+                        lng = city.longitude,
+                        zoom = 13.0,
+                        category = category,
+                    ),
+                )
+            }
+        } else {
+            val town = Town(
+                label = AreaBrowseLogic.cityListLabel(city, he),
+                name = AreaBrowseLogic.areaDisplayName(city, he),
+                type = "city",
+                lat = city.latitude,
+                lng = city.longitude,
+                radiusM = 12_000,
+                count = cur.places.size.takeIf { it > 0 } ?: city.places,
+            )
+            _uiState.update {
+                it.copy(
+                    showBrowseCities = false,
+                    browseCity = null,
+                    activeTab = MainTab.SEARCH,
+                    searchCategory = category,
+                )
+            }
+            selectSearchTown(town)
+        }
     }
 
     // --- Account & Auth ---

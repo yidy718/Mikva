@@ -94,6 +94,7 @@ object FlavorUi {
         onOpenPlace: (Place) -> Unit,
         onToggleFavorite: (Place) -> Unit,
         onAddPlace: () -> Unit,
+        onClearMapTarget: () -> Unit,
     ) {
         FullMapTabScreen(
             state = state,
@@ -104,6 +105,7 @@ object FlavorUi {
             onOpenPlace = onOpenPlace,
             onToggleFavorite = onToggleFavorite,
             onAddPlace = onAddPlace,
+            onClearMapTarget = onClearMapTarget,
         )
     }
 

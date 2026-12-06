@@ -54,7 +54,9 @@ class MainActivity : ComponentActivity() {
                         state.updateMinyanim != null ||
                         state.showAddPlaceScreen ||
                         state.showAccountScreen ||
-                        state.selectedPlace != null
+                        state.selectedPlace != null ||
+                        state.browseCity != null ||
+                        state.showBrowseCities
                 ) {
                     when {
                         state.updateHours != null -> viewModel.closeUpdateHours()
@@ -62,6 +64,8 @@ class MainActivity : ComponentActivity() {
                         state.showAddPlaceScreen -> viewModel.closeAddPlace()
                         state.showAccountScreen -> viewModel.closeAccount()
                         state.selectedPlace != null -> viewModel.closePlace()
+                        state.browseCity != null -> viewModel.closeBrowseCity()
+                        state.showBrowseCities -> viewModel.closeBrowseCities()
                     }
                 }
 
@@ -83,6 +87,19 @@ class MainActivity : ComponentActivity() {
                     onToggleFavorite = viewModel::toggleFavorite,
                     onPlanShabbatAt = viewModel::openShabbatForPlace,
                     onClearShabbatTarget = viewModel::clearShabbatTargetPlace,
+                    onClearMapTarget = viewModel::clearMapTarget,
+                    onOpenBrowseCities = viewModel::openBrowseCities,
+                    onCloseBrowseCities = viewModel::closeBrowseCities,
+                    onSelectBrowseCategory = viewModel::selectBrowseCategory,
+                    onBrowseQueryChange = viewModel::updateBrowseQuery,
+                    onToggleBrowseCountry = viewModel::toggleBrowseCountry,
+                    onRetryBrowseCities = viewModel::retryBrowseCities,
+                    onOpenBrowseCity = viewModel::openBrowseCity,
+                    onCloseBrowseCity = viewModel::closeBrowseCity,
+                    onSelectBrowseCityCategory = viewModel::selectBrowseCityCategory,
+                    onSelectBrowseCityNeighborhood = viewModel::selectBrowseCityNeighborhood,
+                    onOpenBrowseCityOnMap = viewModel::openBrowseCityOnMap,
+                    onRetryBrowseCityPlaces = viewModel::retryBrowseCityPlaces,
                     onOpenAccount = viewModel::openAccount,
                     onCloseAccount = viewModel::closeAccount,
                     onChangeAuthMode = viewModel::changeAuthMode,
