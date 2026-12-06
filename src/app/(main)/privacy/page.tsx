@@ -74,6 +74,9 @@ export default function PrivacyPage() {
           <a href="https://www.openstreetmap.org/copyright" className="text-primary hover:underline">© OpenStreetMap contributors</a>{' '}
           (ODbL). City and neighborhood names are from{' '}
           <a href="https://www.geonames.org" className="text-primary hover:underline">GeoNames</a> (CC BY 4.0).
+          Many kivrei tzadikim come from{' '}
+          <a href="https://www.wikidata.org" className="text-primary hover:underline">Wikidata</a> (CC0); their pin shows
+          the cemetery, not the exact kever.
         </p>
       </section>
 

@@ -82,7 +82,8 @@ def main():
                 report["no_pin"].append(label); continue
             if x.get("location_precision") not in ("exact", "cemetery"):
                 report["town_only"].append(label); continue
-            twin = next((k for k in kept if meters(lat, lon, k["lat"], k["lon"]) < 40 and alike(k["name"], x["name"])), None)
+            twin = next((k for k in kept if meters(lat, lon, k["lat"], k["lon"]) < 40 and alike(k["name"], x["name"])
+                         and not (k.get("wikidata") and x.get("wikidata") and k["wikidata"] != x["wikidata"])), None)
             if twin:
                 report["same_place"].append(f"{label} = {twin['name']} ({meters(lat, lon, twin['lat'], twin['lon']):.0f} m)"); continue
             kept.append(x)
