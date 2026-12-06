@@ -1,0 +1,2090 @@
+{
+  "region": "Israel, Europe and the rest of the world (hospitals and community)",
+  "checked": "2026-12-06",
+  "places": [
+    {
+      "name": "Shabbos meals and caretakers' sleeping rooms, Hadassah Ein Kerem",
+      "name_he": "סעודות שבת ולינת מלווים בשבת, הדסה עין כרם",
+      "kind": "bikur_cholim",
+      "ho_type": "both",
+      "town": "Jerusalem",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.7649565,
+      "lon": 35.1500168,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/284576720",
+        "says": "amenity=hospital 'הדסה עין כרם' (Nominatim centroid)"
+      },
+      "when": "Shabbos and Yom Tov, year-round",
+      "how": "Meals in Tennenbaum Hall, ground floor (floor 0); no reservation needed; eat there or take packaged portions to the ward. Separate rooms with mattresses for male and female caretakers: ask 2 hours before Shabbos at the lunch room next to the shul (floor 0). Weekdays: Ezer Mizion hot lunch for family members, order 10-11am at 073-395-2311.",
+      "phone": null,
+      "website": null,
+      "run_by": "Volunteers (anonymous Jerusalem chesed group per Kikar 2023); Ezer Mizion for weekday meals",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://chaimvchessed.com/wp-content/uploads/2025/02/Chaim-VChessed-Hospital-Brochure-Updated-2024-for-screens.pdf",
+          "kind": "org",
+          "says": "Chaim V'Chessed Jerusalem hospital guide, 'accurate as of July 2024': Shabbos meals (Badatz Eidah Chareidis) in Tennenbaum Hall, ground floor, no reservation; separate rooms with mattresses for male and female caretakers"
+        },
+        {
+          "url": "https://www.kikar.co.il/health/rw6w3n",
+          "kind": "news",
+          "says": "Kikar HaShabbat 15.06.2023: volunteers serve hot Shabbat and Yom Tov meals year-round in a small dining hall inside Hadassah Ein Kerem, open to patients, families and visitors"
+        }
+      ],
+      "notes": "Paid alternative: Hadassah Hotel on campus (02-560-8555) - commercial, not listed separately."
+    },
+    {
+      "name": "Mezuza Room (free snacks around the clock), Hadassah Ein Kerem",
+      "name_he": "חדר המזוזה, הדסה עין כרם",
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Jerusalem",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.7649565,
+      "lon": 35.1500168,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/284576720",
+        "says": "amenity=hospital 'הדסה עין כרם' (Nominatim centroid)"
+      },
+      "when": "Weekdays, around the clock; closed on Shabbos",
+      "how": "Along the corridor next to Machon Sharet, ground floor (floor 0). Door code is shown in Hebrew letters on the door - enter it as numbers.",
+      "phone": null,
+      "website": null,
+      "run_by": null,
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://chaimvchessed.com/wp-content/uploads/2025/02/Chaim-VChessed-Hospital-Brochure-Updated-2024-for-screens.pdf",
+          "kind": "org",
+          "says": "July 2024: 'The Mezuza Room - Free Mehadrin sandwiches, yogurts, coffee and cake around the clock. Located along the corridor next to Machon Sharet on the ground floor (floor 0)... not open on Shabbos.'"
+        }
+      ],
+      "notes": "Only one source found (an organization's printed guide, 2024); operator not named."
+    },
+    {
+      "name": "Shabbos meals and caretakers' sleeping rooms, Hadassah Mount Scopus",
+      "name_he": "סעודות שבת ולינת מלווים, הדסה הר הצופים",
+      "kind": "bikur_cholim",
+      "ho_type": "both",
+      "town": "Jerusalem",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.7981849,
+      "lon": 35.2422367,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/133826773",
+        "says": "amenity=hospital 'בית החולים הדסה הר הצופים' (Nominatim centroid)"
+      },
+      "when": "Shabbos",
+      "how": "From the main entrance turn left before the cafe; stairs next to the elevator lead down to the dining room. No reservation; info near the shul 20 min before candle lighting. Sleeping rooms for male/female caretakers: ask 1 hour before Shabbos near the Outpatient Clinics, opposite the ER; reservation recommended.",
+      "phone": null,
+      "website": null,
+      "run_by": null,
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://chaimvchessed.com/wp-content/uploads/2025/02/Chaim-VChessed-Hospital-Brochure-Updated-2024-for-screens.pdf",
+          "kind": "org",
+          "says": "July 2024 guide: Shabbos meals (Badatz Eidah Chareidis) in the dining room downstairs, no reservation; separate rooms with mattresses for male and female caretakers"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Mezuza Room (free snacks around the clock), Hadassah Mount Scopus",
+      "name_he": "חדר המזוזה, הדסה הר הצופים",
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Jerusalem",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.7981849,
+      "lon": 35.2422367,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/133826773",
+        "says": "amenity=hospital 'בית החולים הדסה הר הצופים' (Nominatim centroid)"
+      },
+      "when": "Weekdays, around the clock; closed on Shabbos",
+      "how": "Ground floor (floor 0); door code shown in Hebrew letters, enter as numbers.",
+      "phone": null,
+      "website": null,
+      "run_by": null,
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://chaimvchessed.com/wp-content/uploads/2025/02/Chaim-VChessed-Hospital-Brochure-Updated-2024-for-screens.pdf",
+          "kind": "org",
+          "says": "July 2024: 'The Mezuza Room - Free Mehadrin sandwiches, yogurts, coffee and cake around the clock. Located on the ground floor (floor 0)... not open on Shabbos.'"
+        }
+      ],
+      "notes": "Only one source; operator not named."
+    },
+    {
+      "name": "Shabbos tent meals and caretakers' rooms, Shaare Zedek",
+      "name_he": "אוהל סעודות השבת ולינת מלווים, שערי צדק",
+      "kind": "bikur_cholim",
+      "ho_type": "both",
+      "town": "Jerusalem",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.7730357,
+      "lon": 35.1855969,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/44634916",
+        "says": "amenity=hospital 'שערי צדק' (Nominatim centroid)"
+      },
+      "when": "Every Shabbos",
+      "how": "Meals in the tent outside the hospital at the 4th-floor level (main entrance); no reservation. Separate offices with mattresses for male and female caretakers on the 5th floor. Info at the entrance to the shul, 8th floor. Weekdays: Ezer Mizion hot lunch for family members, order 10-11am at 073-395-2311.",
+      "phone": null,
+      "website": null,
+      "run_by": "Osim Simcha volunteers (per JDN); Ezer Mizion for weekday meals",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://chaimvchessed.com/wp-content/uploads/2025/02/Chaim-VChessed-Hospital-Brochure-Updated-2024-for-screens.pdf",
+          "kind": "org",
+          "says": "July 2024: Shabbos meals (Badatz Eidah Chareidis) 'in the tent outside of the hospital on the 4th floor. No reservation necessary'; offices with mattresses for caretakers on the 5th floor"
+        },
+        {
+          "url": "https://www.jdn.co.il/?p=1714825",
+          "kind": "news",
+          "says": "JDN (undated): 'Osim Simcha' volunteers serve Shabbat meals to patients and relatives in a large tent in the Shaare Zedek courtyard; 250+ people each Shabbat"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Yad Sarah hospitality suites (Shabbos guest rooms near Shaare Zedek)",
+      "name_he": "חדרי האירוח של יד שרה ירושלים",
+      "kind": "guest_house",
+      "ho_type": "lodging",
+      "town": "Jerusalem",
+      "country": "Israel",
+      "address": "Sderot Herzl 124, Jerusalem",
+      "lat": 31.7772853,
+      "lon": 35.1849096,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/253354415",
+        "says": "building=office 'יד שרה' next to house number node Herzl 124"
+      },
+      "when": "Year-round: free on Shabbos and Yom Tov, token payment on weekdays",
+      "how": "In the Yad Sarah headquarters building, across Herzl Blvd from Shaare Zedek (about 6 minutes' walk). Space is limited - reserve early in the week: 02-595-8302 or *6444. For families of patients in Jerusalem hospitals.",
+      "phone": "02-595-8302",
+      "website": "https://www.yadsarah.org.il",
+      "run_by": "Yad Sarah",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://chaimvchessed.com/wp-content/uploads/2025/02/Chaim-VChessed-Hospital-Brochure-Updated-2024-for-screens.pdf",
+          "kind": "org",
+          "says": "July 2024: 'Yad Sarah Motel - accommodations available in the Yad Sarah building (Free for Shabbos). Space is limited'; weekdays 'for a charge'; Yad Sarah main branch 'Sderot Herzl 124', across the street from Shaarei Zedek"
+        },
+        {
+          "url": "https://jewishbroward.org/yad-sarah-welcomes-south-floridas-jewish-federation-of-broward-county-as-it-dedicates-two-hospitality-suites-in-beit-yad-sarah-jerusalem/",
+          "kind": "news",
+          "says": "March 2025: two hospitality suites dedicated in Beit Yad Sarah Jerusalem"
+        },
+        {
+          "url": "https://web.archive.org/web/20260822/https://yad-sarah.net/יחידות-אירוח/",
+          "kind": "own_site",
+          "says": "Yad Sarah hospitality page (Wayback capture 2026-08-22): 'בירושלים ממוקמים יחידות האירוח במרכז יד שרה שד' הרצל 124 ... האירוח בשבתות ובחגים - חינם. בימי חול ניתן להתארח בהשתתפות סמלית'"
+        },
+        {
+          "url": "https://www.israelnationalnews.com/news/376033",
+          "kind": "news",
+          "says": "Shabbat respite facility located within Yad Sarah HQ on Herzl Street near Shaare Zedek"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Ezer Mizion meals for patients' companions, Tel Aviv Sourasky (Ichilov)",
+      "name_he": "עזר מציון - ארוחות למלווים, איכילוב",
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Tel Aviv",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.080381,
+      "lon": 34.790155,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/26599740",
+        "says": "amenity=hospital 'בי\"ח איכילוב'"
+      },
+      "when": "Sun-Thu 11:00-13:00 (weekdays); Shabbos meals by advance order from Mif'al HaChesed",
+      "how": "Founders Building, Laboratory Division (follow signs). Reserve by phone in the morning. Snack and hot-drink stations. Shabbos: order glatt meals before Shabbos from Mif'al HaChesed, +972-3-579-0837.",
+      "phone": "+972-3-697-4637",
+      "website": "https://www.tasmc.org.il/sites/en/service-info/Pages/Ezer.aspx",
+      "run_by": "Ezer Mizion (Tel Aviv branch +972-3-525-7010)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.tasmc.org.il/sites/en/service-info/Pages/Ezer.aspx",
+          "kind": "own_site",
+          "says": "Hospital site (dated 1 Oct 2024): meals for caregivers/family accompanying hospitalized relatives on weekdays, Founders Building, Laboratory Division, Sun-Thu 11:00-13:00"
+        },
+        {
+          "url": "https://www.tasmc.org.il/sites/en/service-info/Pages/Religious-services-.aspx",
+          "kind": "own_site",
+          "says": "(1 Oct 2024) 'Free kosher meals daily for a patient's accompanying family member' (Ezer Mitzion); Sabbath meals from Mif'al HaChesed by advance order"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Moked Shabbat (Shabbat center), Soroka Medical Center",
+      "name_he": "מוקד שבת, המרכז הרפואי סורוקה",
+      "kind": "bikur_cholim",
+      "ho_type": "both",
+      "town": "Beersheba",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.25879722,
+      "lon": 34.80151111,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.wikidata.org/wiki/Q2474391",
+        "says": "Soroka Medical Center coordinates"
+      },
+      "when": "Every Shabbos, from candle lighting to havdala",
+      "how": "In a day-hospitalization ward building that is closed on weekends; ~30-35 beds, three Shabbos meals, coffee corner, run by volunteer host couples. For discharged patients and relatives/companions stuck at the hospital over Shabbos (no small children). Also packaged Shabbat meals (Badatz Eidah Chareidis) and equipped Shabbat rooms in the women's division, per the hospital's religious-services leaflet.",
+      "phone": null,
+      "website": null,
+      "run_by": "Volunteers led by Rabbi Yehuda Spector (Nefesh Yehudi Beersheba)",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.hidabroot.org/article/1119573",
+          "kind": "news",
+          "says": "Hidabroot 30 Dec 2018: Moked Shabbat operates in a day-hospitalization ward closed on weekends, hosting discharged patients and stranded companions every Shabbat with meals and beds"
+        },
+        {
+          "url": "https://hospitals.clalit.co.il/soroka/he/about/Documents/management/שירותי%20דת%20עלון%20מידע.pdf",
+          "kind": "own_site",
+          "says": "Soroka religious-services leaflet (undated, seen only via search snippet; file blocked to direct download): 'מוקד שבת' supplies packaged Shabbat meals and food and lodging for companions"
+        }
+      ],
+      "notes": "Main article is from 2018; hospital leaflet undated. Exact room inside Soroka not published."
+    },
+    {
+      "name": "Shabbat lounge and Moked Shabbat meals (Lev Chabad), Meir Medical Center",
+      "name_he": "טרקלין השבת ומוקד שבת של לב חב\"ד, מרכז רפואי מאיר",
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Kfar Saba",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.1814228,
+      "lon": 34.8955762,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/295023673",
+        "says": "amenity=hospital 'מרכז רפואי מאיר'"
+      },
+      "when": "Shabbos (lounge open all week)",
+      "how": "Free full Shabbat meals for companions and family via the Moked Shabbat next to the hospital shul; Shabbat hot plates and fridge available. Lounge for patients and families inaugurated by Lev Chabad shluchim Rabbi Mendy and Mushky Lipkin.",
+      "phone": null,
+      "website": null,
+      "run_by": "Lev Chabad",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.bhol.co.il/news/1728535",
+          "kind": "news",
+          "says": "Behadrei Haredim (2026, per search snippet; page 403 to fetch): 'טרקלין השבת' inaugurated at Meir for patients and families by Lev Chabad shluchim Mendy and Mushky Lipkin"
+        },
+        {
+          "url": "https://hospitals.clalit.co.il/meir/he/info/Documents/13007_מאיר.pdf",
+          "kind": "own_site",
+          "says": "Meir religious-services leaflet (undated, via search snippet): full Shabbat meals from Lev Chabad at no cost through a Moked Shabbat near the shul"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Shabbat room and companions' Shabbat meals, Rabin Medical Center - Beilinson",
+      "name_he": "חדר שבת וארוחות שבת למלווים, בילינסון",
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Petah Tikva",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.08986389,
+      "lon": 34.86743056,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.wikidata.org/wiki/Q2071553",
+        "says": "Rabin Medical Center coordinates"
+      },
+      "when": "Shabbos",
+      "how": "Shabbat meals for companions and family from the chesed organization 'Chasdei Yoel' (Badatz mehadrin), order before Shabbos; air-conditioned Shabbat room with hot plates and urn, open during Shabbat meals.",
+      "phone": null,
+      "website": null,
+      "run_by": "Chasdei Yoel (meals); hospital religious services",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://hospitals.clalit.co.il/rabin/he/departments-and-clinics/administrative-units/Documents/13007_בלינסון.pdf",
+          "kind": "own_site",
+          "says": "Beilinson religious-services leaflet (undated, seen via search snippet; file blocked to direct download): companion Shabbat meals from 'חסדי יואל' ordered before Shabbat; equipped air-conditioned Shabbat room"
+        }
+      ],
+      "notes": "Room location inside the hospital not given in the snippet."
+    },
+    {
+      "name": "Companions' Shabbat meals, Rabin Medical Center - HaSharon campus",
+      "name_he": "ארוחות שבת למלווים, קמפוס השרון",
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Petah Tikva",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.0794564,
+      "lon": 34.8814586,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/208748242",
+        "says": "amenity=hospital 'מרכז רפואי רבין – קמפוס השרון'"
+      },
+      "when": "Shabbos (order by Thursday)",
+      "how": "Shabbat meals ordered from Thursday through 'Mif'al Chesed'. For weekday lodging the hospital refers families to Ezer Mizion, 03-904-9990.",
+      "phone": null,
+      "website": null,
+      "run_by": "Mif'al Chesed",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://hospitals.clalit.co.il/rabin/he/departments-and-clinics/administrative-units/Documents/13007_השרון.pdf",
+          "kind": "own_site",
+          "says": "HaSharon religious-services leaflet (undated, via search snippet): Shabbat meal service ordered from Thursday from 'מפעל חסד'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Companions' Shabbat meals and guest apartment, Carmel Medical Center",
+      "name_he": "ארוחות שבת למלווים ודירת אירוח, מרכז רפואי כרמל",
+      "kind": "bikur_cholim",
+      "ho_type": "both",
+      "town": "Haifa",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.7866144,
+      "lon": 34.9803096,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/87364696",
+        "says": "amenity=hospital 'מרכז רפואי כרמל'"
+      },
+      "when": "Shabbos",
+      "how": "Shabbat meals for companions and family from Lev Chabad; the leaflet also mentions a free stay at a guest apartment near the hospital (ask the hospital rabbinate for details).",
+      "phone": null,
+      "website": null,
+      "run_by": "Lev Chabad",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://hospitals.clalit.co.il/carmel/he/Documents/%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99-%d7%93%d7%aa-%d7%95%d7%9b%d7%a9%d7%a8%d7%95%d7%aa.pdf",
+          "kind": "own_site",
+          "says": "Carmel religious-services and kashrut leaflet (undated, via search snippet; file blocked to direct download): Shabbat meals served to companions and families; free stay option at a guest apartment near the hospital"
+        }
+      ],
+      "notes": "Guest apartment address not published; mapped at the hospital."
+    },
+    {
+      "name": "Guest caravan for patients' families, Herzog Medical Center",
+      "name_he": "קרוואן אירוח למשפחות, המרכז הרפואי הרצוג",
+      "kind": "bikur_cholim",
+      "ho_type": "lodging",
+      "town": "Jerusalem",
+      "country": "Israel",
+      "address": "Herzog Medical Center, Givat Shaul, Jerusalem (spot on campus not published)",
+      "lat": 31.79555556,
+      "lon": 35.18527778,
+      "location_precision": "address",
+      "location_source": {
+        "url": "https://www.wikidata.org/wiki/Q2899792",
+        "says": "Herzog Hospital coordinates (Givat Shaul); caravan's exact spot on campus not published"
+      },
+      "when": "Especially Shabbos",
+      "how": "Temporary home for families of long-term patients so they need not commute from hotels; ask the hospital.",
+      "phone": null,
+      "website": "https://www.herzoghospital.org",
+      "run_by": "Herzog Medical Center",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.herzoghospital.org/?p=13089",
+          "kind": "own_site",
+          "says": "'A New Haven of Hospitality: Herzog Medical Center Dedicates Guest Caravan for Families' - temporary home for families of long-term patients, 'especially on Shabbat' (undated; image path suggests July 2025)"
+        }
+      ],
+      "notes": "Free or paid not stated; location on campus assumed (article implies at the hospital)."
+    },
+    {
+      "name": "Makom BaLev guest apartments near Rambam (Lev Chabad)",
+      "name_he": "בית 'מקום בלב' ליד רמב\"ם",
+      "kind": "guest_house",
+      "ho_type": "lodging",
+      "town": "Haifa",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.8333837,
+      "lon": 34.9858396,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.wikidata.org/wiki/Q2120867",
+        "says": "Rambam coordinates; the house is only described as adjacent to Rambam - no address"
+      },
+      "when": "Year-round",
+      "how": "Free guest apartments for families of hospitalized patients (sometimes for patients coming daily for treatment). Register through the Lev Chabad Rambam branch page or call.",
+      "phone": "053-522-4770",
+      "website": "https://levchabad.org.il/branche/rambam/",
+      "run_by": "Lev Chabad Haifa",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.ynet.co.il/articles/mobile/0,7340,L-5521638,00.html",
+          "kind": "news",
+          "says": "Ynet 7 Jun 2019: 'בית מקום בלב פועל היום בצמידות למרכז הרפואי רמב\"ם בחיפה' - free guest apartments for families"
+        },
+        {
+          "url": "https://levchabad.org.il/branche/rambam/",
+          "kind": "own_site",
+          "says": "Lev Chabad Rambam branch page (undated, live 2026-12-06): 'להרשמה לדירת האירוח' (register for the guest apartment); services include 'חדרי אירוח'; phones 053-522-4770, *5732"
+        }
+      ],
+      "notes": "No address published. A search snippet of the project's Facebook page says it is named for Maj. Yitzhar Hoffman (not verified)."
+    },
+    {
+      "name": "Abrahams Tent Kosher Pantry, Prince of Wales Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Sydney (Randwick)",
+      "country": "Australia",
+      "address": "Prince of Wales Hospital, Barker Street, Randwick NSW 2031",
+      "lat": -33.9184539,
+      "lon": 151.2390229,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/970536217",
+        "says": "amenity=hospital 'Prince of Wales Hospital', Barker Street, Randwick"
+      },
+      "when": "24/7, year-round",
+      "how": "Ground floor of the Prince of Wales Hospital, next to Lifegrain Cafe; walk in, ready-to-eat kosher food, snacks and essentials.",
+      "phone": "+61 434 961 818",
+      "website": "https://www.abrahamstent.org.au",
+      "run_by": "Abrahams Tent (Rabbi Aycee and Rebbetzin Sorella Abrahams)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.abrahamstent.org.au/services",
+          "kind": "own_site",
+          "says": "'Kosher Pantry ... 24/7 access to ready-to-eat kosher food ... Located on the ground floor of the Prince of Wales Hospital, next to Lifegrain Cafe' (live page, undated)"
+        },
+        {
+          "url": "https://www.australianjewishnews.com/kosher-pantry-launched-at-st-vincents/",
+          "kind": "news",
+          "says": "AJN 9 Jul 2026: kosher pantries now run in four hospitals"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Abrahams Tent family apartment near Randwick hospitals",
+      "name_he": null,
+      "kind": "guest_house",
+      "ho_type": "lodging",
+      "town": "Sydney (Randwick)",
+      "country": "Australia",
+      "address": null,
+      "lat": -33.914121,
+      "lon": 151.2410046,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/relation/3694935",
+        "says": "Randwick suburb centroid; apartment address not published"
+      },
+      "when": "Year-round",
+      "how": "Free self-contained two-bedroom apartment a few minutes' walk from the Randwick Hospitals Campus (Prince of Wales, Royal Hospital for Women, Sydney Children's). Request form on the site; last-minute stays by phone. May be shared.",
+      "phone": "+61 434 961 818",
+      "website": "https://www.abrahamstent.org.au/accommodation",
+      "run_by": "Abrahams Tent",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.abrahamstent.org.au/accommodation",
+          "kind": "own_site",
+          "says": "Two-bedroom apartment 'a few minutes walk from the Randwick Hospitals Campus', free (donations encouraged), first come first served (live page)"
+        }
+      ],
+      "notes": "Abrahams Tent also delivers kosher meals to families at the hospitals and partners with 'The Soul Centre' for Shabbos meals (address not verified)."
+    },
+    {
+      "name": "Kosher Pantry, St Vincent's Hospital Sydney",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Sydney (Darlinghurst)",
+      "country": "Australia",
+      "address": "St Vincent's Hospital, 390 Victoria Street, Darlinghurst NSW 2010",
+      "lat": -33.8801299,
+      "lon": 151.2211799,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/632337568",
+        "says": "amenity=hospital St Vincent's Hospital, 390 Victoria Street"
+      },
+      "when": "24/7",
+      "how": "Inside the hospital (exact spot not published); kosher food, siddurim, Shabbat items (battery candles, grape juice).",
+      "phone": null,
+      "website": "https://www.svhs.org.au/newsroom/news/kosher-pantry-opening",
+      "run_by": "Abrahams Tent with Jewish House and St Vincent's",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.svhs.org.au/newsroom/news/kosher-pantry-opening",
+          "kind": "own_site",
+          "says": "Hospital news 1 Jul 2026: kosher pantry opened 30 Jun 2026, 'accessible 24/7'"
+        },
+        {
+          "url": "https://www.australianjewishnews.com/kosher-pantry-launched-at-st-vincents/",
+          "kind": "news",
+          "says": "AJN 9 Jul 2026: kosher pantry launched at St Vincent's"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Beit Rafael crisis accommodation apartments (near Melbourne hospitals)",
+      "name_he": null,
+      "kind": "guest_house",
+      "ho_type": "both",
+      "town": "Melbourne",
+      "country": "Australia",
+      "address": null,
+      "lat": -37.8142454,
+      "lon": 144.9631732,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/relation/4246124",
+        "says": "Melbourne city centroid; apartment addresses not published"
+      },
+      "when": "Year-round, 24/7 (not only Shabbat/Yom Tov)",
+      "how": "Furnished apartments with stocked fridge and pantry, free, near the Alfred, Cabrini Malvern, Monash Medical Centre Clayton and the Parkville hospitals. Book by phone or the accommodation form on the site (admin@beitrafael.org).",
+      "phone": "+61 421 408 522",
+      "website": "https://beitrafael.org",
+      "run_by": "Beit Rafael",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://beitrafael.org/faq/",
+          "kind": "own_site",
+          "says": "FAQ (modified 2024-11-11): apartments 'available 24/7 - not just for Shabbat or Yom Tov', stay for the duration of the illness"
+        },
+        {
+          "url": "https://thejewishindependent.com.au/when-someone-is-seriously-ill-you-dont-want-to-leave-the-hospital-room/",
+          "kind": "news",
+          "says": "Jewish Independent (2022, updated 26 Feb 2024): four apartments near the Alfred, Cabrini, Monash and Parkville hospitals"
+        }
+      ],
+      "notes": "Four separate apartments; one town-level entry."
+    },
+    {
+      "name": "Hatzolah Shabbos food cabinet, Netcare Linksfield Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Johannesburg (Linksfield)",
+      "country": "South Africa",
+      "address": "Netcare Linksfield Hospital, 12th Avenue, Linksfield West, Johannesburg",
+      "lat": -26.1599576,
+      "lon": 28.0957296,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/484905030",
+        "says": "amenity=hospital 'Netcare Linksfield Hospital'"
+      },
+      "when": "For Shabbos and Yom Tov admissions (cabinet is permanent)",
+      "how": "In the casualty (emergency) section: wine, matzah, cake, dried fruit, coffee, tea, milk, jam, siddurim, Tehillim.",
+      "phone": "0860 100 101",
+      "website": "https://hatzolah.co.za",
+      "run_by": "Hatzolah South Africa",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://hatzolah.co.za/resources/initiatives/hospital-food-cabinets",
+          "kind": "own_site",
+          "says": "'food cabinets in the casualty section at Linksfield and Milpark Hospitals' (page undated, footer (c) 2026)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Hatzolah Shabbos food cabinet, Netcare Milpark Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Johannesburg (Parktown)",
+      "country": "South Africa",
+      "address": "Netcare Milpark Hospital, 9 Guild Road, Parktown West, Johannesburg",
+      "lat": -26.1797718,
+      "lon": 28.0176672,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/relation/14399069",
+        "says": "building=hospital 'Netcare Milpark Hospital', 9 Guild Road"
+      },
+      "when": "For Shabbos and Yom Tov admissions (cabinet is permanent)",
+      "how": "In the casualty (emergency) section.",
+      "phone": "0860 100 101",
+      "website": "https://hatzolah.co.za",
+      "run_by": "Hatzolah South Africa",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://hatzolah.co.za/resources/initiatives/hospital-food-cabinets",
+          "kind": "own_site",
+          "says": "'food cabinets in the casualty section at Linksfield and Milpark Hospitals' (page undated, footer (c) 2026)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Yesod Haolam kosher snack bar and prayer room, Hospital ABC Observatorio",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Mexico City",
+      "country": "Mexico",
+      "address": "Centro Médico ABC Observatorio, Sur 136 No. 116, Las Américas, Álvaro Obregón",
+      "lat": 19.4000452,
+      "lon": -99.2039655,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/27804337",
+        "says": "amenity=hospital 'Centro Médico ABC', Colonia Las Américas"
+      },
+      "when": "24 hours, 365 days",
+      "how": "Inside the hospital (exact spot not published): free kosher snacks, siddurim, Jewish prayer room. Yesod Haolam also delivers free kosher home-cooked meals to family members of patients at any Mexico City hospital.",
+      "phone": "+52 55 8013 9126",
+      "website": null,
+      "run_by": "Yesod Haolam",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.enlacejudio.com/2020/02/06/yesod-haolam-comida-que-acaricia-el-corazon-una-entrevista-a-tannya-laham/",
+          "kind": "news",
+          "says": "Enlace Judío 6 Feb 2020: snack bars 'en ambos hospitales ABC', free kosher snacks '24 horas, los 365 días'; ~2,000 meals a month to patients' families"
+        },
+        {
+          "url": "https://blogs.timesofisrael.com/where-are-you-breaking-the-fast-this-year/",
+          "kind": "other",
+          "says": "Personal blog 22 Sep 2026: Jewish prayer room run by the organization at ABC Observatorio with ten chairs, kosher snacks and prayer books"
+        }
+      ],
+      "notes": "2026 evidence is a personal blog post."
+    },
+    {
+      "name": "Yesod Haolam kosher snack bar, Hospital ABC Santa Fe",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Mexico City (Santa Fe)",
+      "country": "Mexico",
+      "address": "Centro Médico ABC Santa Fe, Prolongación Vasco de Quiroga 154, Cuajimalpa",
+      "lat": 19.3563633,
+      "lon": -99.2823694,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/30965126",
+        "says": "amenity=hospital 'Centro Médico ABC', 154 Prolongación Vasco de Quiroga"
+      },
+      "when": "24 hours, 365 days (2020)",
+      "how": "Inside the hospital (exact spot not published).",
+      "phone": "+52 55 8013 9126",
+      "website": null,
+      "run_by": "Yesod Haolam",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.enlacejudio.com/2020/02/06/yesod-haolam-comida-que-acaricia-el-corazon-una-entrevista-a-tannya-laham/",
+          "kind": "news",
+          "says": "Enlace Judío 6 Feb 2020: snack bars placed 'en ambos hospitales ABC'"
+        }
+      ],
+      "notes": "No 2024+ source found for Santa Fe."
+    },
+    {
+      "name": "Shaare Jesed Hajnasat Orjim (free guest rooms with kosher meals)",
+      "name_he": null,
+      "kind": "guest_house",
+      "ho_type": "both",
+      "town": "Panama City",
+      "country": "Panama",
+      "address": "Calle Gil Colunje, Panamá (organisation's published address, no number; guest rooms' address not published)",
+      "lat": 8.9714493,
+      "lon": -79.5341802,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/1242998122",
+        "says": "Panama City centroid"
+      },
+      "when": "Year-round, by referral and availability",
+      "how": "Free all-inclusive lodging: rooms, kosher breakfast/lunch/dinner, kosher kitchens, laundry. Contact first (WhatsApp). No crawling children / under 6. Office Mon-Thu 8:30-16:30, Fri 8:30-14:30, Sun 8:30-12:30. Also free kosher meals for hospitalised patients on request.",
+      "phone": "+507 6720-4313",
+      "website": "https://shaarejesed.com/hajnasat-orjim/",
+      "run_by": "Shaare Jesed",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://shaarejesed.com/hajnasat-orjim/",
+          "kind": "own_site",
+          "says": "'Alojamiento Todo Incluido' - free rooms with kosher meals, by referral (live page, undated)"
+        },
+        {
+          "url": "https://shaarejesed.com/comida-kosher-sin-costo-2/",
+          "kind": "own_site",
+          "says": "free kosher meals for hospitalised patients"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Ezra Care Shabbos Room - Royal Manchester Children's Hospital (Oxford Road campus)",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Manchester",
+      "country": "United Kingdom",
+      "address": "Oxford Road, Manchester M13 9WL",
+      "lat": 53.4605509,
+      "lon": -2.2246555,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/relation/2309617",
+        "says": "building=hospital Royal Manchester Children's Hospital"
+      },
+      "when": "Year-round, 24 hours",
+      "how": "Ground floor of the Children's Hospital, on the left from the main entrance, opposite Children's Outpatients; serves the whole Oxford Road campus (MRI, St Mary's, Eye Hospital). Keycode door; ask the chaplaincy 0161 276 8792. Stocked through the week with fresh food, dry goods, drinks, seforim and essentials; extra for Yom Tov (Ezra Care).",
+      "phone": "0161 708 8000",
+      "website": "https://ezracare.co.uk",
+      "run_by": "Ezra Care",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://ezracare.co.uk/shabbos-rooms/",
+          "kind": "own_site",
+          "says": "Ezra Care Shabbos rooms page (modified 2026-11-01) lists this room and directions"
+        },
+        {
+          "url": "https://ratings.food.gov.uk/business/1821684",
+          "kind": "other",
+          "says": "UK Food Standards Agency register lists the Ezra Care room as a food premises, inspected 2026-11-17"
+        },
+        {
+          "url": "https://mft.nhs.uk/mri/patients-visitors/chaplaincy-service/",
+          "kind": "own_site",
+          "says": "MFT chaplaincy (c) 2026: 'Shabbos Room ... ground floor of RMCH, opposite Children's Outpatients'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Ezra Care Shabbos Room - Salford Royal",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Salford",
+      "country": "United Kingdom",
+      "address": "Stott Lane, Salford M6 8HD",
+      "lat": 53.4874778,
+      "lon": -2.3243368,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/502769634",
+        "says": "amenity=hospital Salford Royal Hospital"
+      },
+      "when": "Year-round",
+      "how": "Hope Building, 3rd floor, in the chaplaincy department. Chaplaincy 0161 206 5167. Stocked through the week with fresh food, dry goods, drinks, seforim and essentials; extra for Yom Tov (Ezra Care).",
+      "phone": "0161 708 8000",
+      "website": "https://ezracare.co.uk",
+      "run_by": "Ezra Care",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://ezracare.co.uk/shabbos-rooms/",
+          "kind": "own_site",
+          "says": "Ezra Care Shabbos rooms page (modified 2026-11-01) lists this room and directions"
+        },
+        {
+          "url": "https://ratings.food.gov.uk/business/1986232",
+          "kind": "other",
+          "says": "UK Food Standards Agency register lists the Ezra Care room as a food premises, inspected 2026-10-06"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Ezra Care Shabbos Room - North Manchester General Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Manchester (Crumpsall)",
+      "country": "United Kingdom",
+      "address": "Delaunays Road, Manchester M8 5RB",
+      "lat": 53.5174601,
+      "lon": -2.2287489,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/138016620",
+        "says": "amenity=hospital North Manchester General Hospital"
+      },
+      "when": "Year-round",
+      "how": "Entrance 3, ground floor, main corridor between blocks D and E. Stocked through the week with fresh food, dry goods, drinks, seforim and essentials; extra for Yom Tov (Ezra Care).",
+      "phone": "0161 708 8000",
+      "website": "https://ezracare.co.uk",
+      "run_by": "Ezra Care",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://ezracare.co.uk/shabbos-rooms/",
+          "kind": "own_site",
+          "says": "Ezra Care Shabbos rooms page (modified 2026-11-01) lists this room and directions"
+        },
+        {
+          "url": "https://ratings.food.gov.uk/business/1821688",
+          "kind": "other",
+          "says": "UK Food Standards Agency register lists the Ezra Care room as a food premises, inspected 2026-10-20"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Ezra Care Shabbos Room - The Christie",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Manchester (Withington)",
+      "country": "United Kingdom",
+      "address": "550 Wilmslow Road, Manchester M20 4BX",
+      "lat": 53.4296418,
+      "lon": -2.2302095,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/383095578",
+        "says": "amenity=hospital The Christie, 550 Wilmslow Road"
+      },
+      "when": "Year-round",
+      "how": "Oak Road entrance, behind the Christie charity shop, through the right-hand corridor marked 'staff only'. Stocked through the week with fresh food, dry goods, drinks, seforim and essentials; extra for Yom Tov (Ezra Care).",
+      "phone": "0161 708 8000",
+      "website": "https://ezracare.co.uk",
+      "run_by": "Ezra Care",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://ezracare.co.uk/shabbos-rooms/",
+          "kind": "own_site",
+          "says": "Ezra Care Shabbos rooms page (modified 2026-11-01) lists this room and directions"
+        },
+        {
+          "url": "https://ratings.food.gov.uk/business/1821686",
+          "kind": "other",
+          "says": "UK Food Standards Agency register lists the Ezra Care room as a food premises, inspected 2026-10-20"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Ezra Care Shabbos Room - Wythenshawe Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Manchester (Wythenshawe)",
+      "country": "United Kingdom",
+      "address": "Floats Road, Manchester M23 9LT",
+      "lat": 53.388584,
+      "lon": -2.292733,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/134636331",
+        "says": "amenity=hospital Wythenshawe Hospital"
+      },
+      "when": "Year-round",
+      "how": "Outpatients Entrance 5, green zone, opposite the chapel. Stocked through the week with fresh food, dry goods, drinks, seforim and essentials; extra for Yom Tov (Ezra Care).",
+      "phone": "0161 708 8000",
+      "website": "https://ezracare.co.uk",
+      "run_by": "Ezra Care",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://ezracare.co.uk/shabbos-rooms/",
+          "kind": "own_site",
+          "says": "Ezra Care Shabbos rooms page (modified 2026-11-01) lists this room and directions"
+        },
+        {
+          "url": "https://ratings.food.gov.uk/business/1821687",
+          "kind": "other",
+          "says": "UK Food Standards Agency register lists the Ezra Care room as a food premises, inspected 2026-07-22"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Ezra Care Shabbos Room - Fairfield General Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Bury",
+      "country": "United Kingdom",
+      "address": null,
+      "lat": 53.6004506,
+      "lon": -2.254626,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/554324480",
+        "says": "amenity=hospital 'Fairfield Hospital', Rochdale Old Road, Bury BL9 7TD"
+      },
+      "when": "Year-round",
+      "how": "Entrance 3 or 5; follow signs to bowel cancer screening, then the 'Shabbos room' signs. Stocked through the week with fresh food, dry goods, drinks, seforim and essentials; extra for Yom Tov (Ezra Care).",
+      "phone": "0161 708 8000",
+      "website": "https://ezracare.co.uk",
+      "run_by": "Ezra Care",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://ezracare.co.uk/shabbos-rooms/",
+          "kind": "own_site",
+          "says": "Ezra Care Shabbos rooms page (modified 2026-11-01) lists Fairfield General with directions"
+        },
+        {
+          "url": "https://opencharities.uk/ew/1173857/files/2025-02-28-accounts.md",
+          "kind": "org",
+          "says": "Ezra Care accounts to Feb 2025 (filed Nov 2025) list the hospital Shabbos rooms"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Ezra Care Shabbos hospital flats (Manchester)",
+      "name_he": null,
+      "kind": "guest_house",
+      "ho_type": "lodging",
+      "town": "Manchester",
+      "country": "United Kingdom",
+      "address": null,
+      "lat": 53.4815221,
+      "lon": -2.2417753,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/344505296",
+        "says": "Manchester city centre - flat addresses not published"
+      },
+      "when": "Shabbos and Yom Tov; weekdays when needed",
+      "how": "Fully equipped apartments: 2 near the Oxford Road hospital campus, 1 near the Christie; plus an arrangement with Ashcroft apartments near Salford Royal. Book on 0161 708 8000 option 7 or 07976 272611",
+      "phone": "0161 708 8000",
+      "website": "https://ezracare.co.uk/hospital-accommodation/",
+      "run_by": "Ezra Care",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://ezracare.co.uk/hospital-accommodation/",
+          "kind": "own_site",
+          "says": "(modified 2025-05) 'fully equipped apartments near hospitals ... over Shabbos and Yomim Toivim'"
+        },
+        {
+          "url": "https://opencharities.uk/ew/1173857/files/2025-02-28-accounts.md",
+          "kind": "org",
+          "says": "accounts FY2025: '3 flats, 2 near the Oxford Road campus ... one near the Christie'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Ezra Umarpeh Respite Room - Homerton Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "London (Hackney)",
+      "country": "United Kingdom",
+      "address": "Homerton Row, London E9 6SR",
+      "lat": 51.5507996,
+      "lon": -0.0454798,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/43514739",
+        "says": "amenity=hospital Homerton University Hospital"
+      },
+      "when": "Year-round, restocked daily",
+      "how": "Portakabin at the rear of the hospital; follow signs to Ezra Umarpeh / Chatsworth House. Number lock - ring the Gezint hotline 0333 613 9625 or chaplaincy 020 8510 7773 for access",
+      "phone": "020 8211 7999",
+      "website": "https://www.ezraumarpeh.org",
+      "run_by": "Ezra Umarpeh",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.ezraumarpeh.org/respite-in-hospitals/homerton-hospital/",
+          "kind": "own_site",
+          "says": "EU room page (2024-07): fridge, kettle, Shabbos urn, cold Shabbos food, snacks, seforim"
+        },
+        {
+          "url": "https://gezint.org.uk/homerton/",
+          "kind": "own_site",
+          "says": "Gezint page (2026-07): 'Portakabin at rear ... Operated by EU'"
+        },
+        {
+          "url": "https://opencharities.uk/ew/1081176/files/2025-03-31-accounts.md",
+          "kind": "org",
+          "says": "EU accounts to Mar 2025 (filed Jan 2026) list 9 hospital rooms incl. Homerton"
+        }
+      ],
+      "notes": "Gezint also runs ward-only kosher rooms at Homerton (Templar maternity ward 2nd floor, Starlight children's ward 1st floor, kitchenette in the Delivery Suite) - usable only by people on those wards."
+    },
+    {
+      "name": "Ezra Umarpeh Respite Room - Royal Free Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "London (Hampstead)",
+      "country": "United Kingdom",
+      "address": "Pond Street, London NW3 2QG",
+      "lat": 51.5529389,
+      "lon": -0.1654964,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/818779914",
+        "says": "amenity=hospital Royal Free Hospital"
+      },
+      "when": "Year-round",
+      "how": "Lower ground floor, next to the Chaplains' office; extra cupboards in A&E and on the maternity ward",
+      "phone": "020 8211 7999",
+      "website": "https://www.ezraumarpeh.org",
+      "run_by": "Ezra Umarpeh",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.ezraumarpeh.org/respite-in-hospitals/royal-free-hospital/",
+          "kind": "own_site",
+          "says": "EU room page (2025-02)"
+        },
+        {
+          "url": "https://opencharities.uk/ew/1081176/files/2025-03-31-accounts.md",
+          "kind": "org",
+          "says": "EU accounts to Mar 2025 list the Royal Free room"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Jewish Community Room - Royal London Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "London (Whitechapel)",
+      "country": "United Kingdom",
+      "address": "Whitechapel Road, London E1 1BB",
+      "lat": 51.5175228,
+      "lon": -0.0598672,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/640495338",
+        "says": "amenity=hospital Royal London Hospital"
+      },
+      "when": "Year-round",
+      "how": "2nd floor, Multi Faith Centre (catering block); follow signs to 'JCR - Jewish Community Room'. PIN from the chaplaincy or the Stepney Way ground-floor reception",
+      "phone": "020 8211 7999",
+      "website": "https://www.bartshealth.nhs.uk/chaplaincy",
+      "run_by": "Ezra Umarpeh with Barts Health chaplaincy",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.ezraumarpeh.org/respite-in-hospitals/royal-london-hospital/",
+          "kind": "own_site",
+          "says": "EU room page (2024-07)"
+        },
+        {
+          "url": "https://www.bartshealth.nhs.uk/chaplaincy",
+          "kind": "own_site",
+          "says": "Barts Health chaplaincy (c) 2026: 'The Jewish Community Room is a space where people can relax, study or pray. Kosher food and refreshments are also provided. A PIN ... from the chaplaincy or from the Stepney Way ground floor reception'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Jewish Community Room Barts (JCRB) - St Bartholomew's Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "London (City)",
+      "country": "United Kingdom",
+      "address": "West Smithfield, London EC1A 7BE",
+      "lat": 51.5175315,
+      "lon": -0.0998302,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/170732745",
+        "says": "amenity=hospital St Bartholomew's Hospital"
+      },
+      "when": "Building open 6am-8pm; 8pm-6am ring security/site manager/chaplain to be let in",
+      "how": "2nd floor of the Catering Block; two keypads; stairs usable on Shabbos. PIN from security, site managers or chaplaincy (020 3465 7220)",
+      "phone": "020 8211 7999",
+      "website": "https://www.bartshealth.nhs.uk/chaplaincy",
+      "run_by": "Ezra Umarpeh with Barts Health",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.ezraumarpeh.org/respite-in-hospitals/st-bartholomews-hospital-barts/",
+          "kind": "own_site",
+          "says": "EU room page (2024-07)"
+        },
+        {
+          "url": "https://www.bartshealth.nhs.uk/chaplaincy",
+          "kind": "own_site",
+          "says": "Barts Health chaplaincy (c) 2026 describes the JCRB"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Ezra Umarpeh Shabbos Room - Great Ormond Street Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "London (Bloomsbury)",
+      "country": "United Kingdom",
+      "address": "Great Ormond Street, London WC1N 3JH",
+      "lat": 51.5224889,
+      "lon": -0.1203728,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/548533106",
+        "says": "amenity=hospital Great Ormond Street Hospital for Children"
+      },
+      "when": "Year-round",
+      "how": "Past the main-entrance info desk, left to the lifts, down to Lower Ground (Floor 1), turn left, first door on the right. Ask the GOSH chaplaincy for access",
+      "phone": "020 8211 7999",
+      "website": "https://www.ezraumarpeh.org",
+      "run_by": "Ezra Umarpeh with GOSH chaplaincy",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.ezraumarpeh.org/respite-in-hospitals/great-ormond-street-hospital/",
+          "kind": "own_site",
+          "says": "EU room page (2024-07)"
+        },
+        {
+          "url": "https://www.gosh.nhs.uk",
+          "kind": "own_site",
+          "says": "GOSH chaplaincy page (last reviewed Dec 2025): 'The Shabbat Room is where our Jewish families can eat, pray and relax ... contact us for details of how to access'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Jewish Sabbath Room - University College Hospital (UCLH)",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "London (Fitzrovia)",
+      "country": "United Kingdom",
+      "address": "235 Euston Road, London NW1 2BU",
+      "lat": 51.5248954,
+      "lon": -0.136505,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/440410278",
+        "says": "amenity=hospital University College Hospital, 235 Euston Road"
+      },
+      "when": "Always open to inpatients, staff and relatives staying overnight; others about 07:00-21:00",
+      "how": "Ground floor, Chaplaincy Suite (Interview Room), past the pharmacy on the right of the entrance, near the cafe. Chaplaincy 020 3447 3007",
+      "phone": "020 8211 7999",
+      "website": "https://www.ezraumarpeh.org",
+      "run_by": "Ezra Umarpeh with UCLH chaplaincy",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.ezraumarpeh.org/respite-in-hospitals/uclh-hospital/",
+          "kind": "own_site",
+          "says": "EU room page (2024-07)"
+        },
+        {
+          "url": "https://www.uclh.nhs.uk",
+          "kind": "own_site",
+          "says": "UCLH religious-services page: 'Jewish Sabbath room ... ground floor ... near the café ... always open ... 07:00 to 21:00'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Gezint Respite Room - UCLH Elizabeth Garrett Anderson Wing (maternity)",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "London (Fitzrovia)",
+      "country": "United Kingdom",
+      "address": "25 Grafton Way, London WC1E 6DB",
+      "lat": 51.5246758,
+      "lon": -0.1356013,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/37982218",
+        "says": "building=hospital Elizabeth Garrett Anderson Wing, 25 Grafton Way"
+      },
+      "when": "24/7 (security-manned at night)",
+      "how": "EGA Wing, 3rd floor, through the first double doors to the maternity wards, on the right (Discharge Lounge); pantry cabinet and kitchenette",
+      "phone": "0333 613 9625",
+      "website": "https://gezint.org.uk",
+      "run_by": "Gezint (Ozer Umagen)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://gezint.org.uk/uclh-3/",
+          "kind": "own_site",
+          "says": "Gezint (Ozer Umagen) room page, modified July 2026: rooms 'available 24hrs for patients, staff and their family especially Shabbos'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Ezra Umarpeh Respite Room - Whittington Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "London (Archway)",
+      "country": "United Kingdom",
+      "address": "Magdala Avenue, London N19 5NF",
+      "lat": 51.5664571,
+      "lon": -0.1390803,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/relation/2877616",
+        "says": "building=hospital Whittington Hospital"
+      },
+      "when": "Year-round",
+      "how": "Level 4, Kenwood Building; follow signs to Cellier and Murray wards",
+      "phone": "020 8211 7999",
+      "website": "https://www.ezraumarpeh.org",
+      "run_by": "Ezra Umarpeh",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.ezraumarpeh.org/respite-in-hospitals/whittington-hospital/",
+          "kind": "own_site",
+          "says": "EU room page (modified 2025-12-24)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Ezra Umarpeh Respite Room - Barnet Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Barnet",
+      "country": "United Kingdom",
+      "address": "Wellhouse Lane, Barnet EN5 3DJ",
+      "lat": 51.6507787,
+      "lon": -0.2142332,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/4379364",
+        "says": "amenity=hospital Barnet Hospital"
+      },
+      "when": "24/7",
+      "how": "Spiritual Care unit, level 0 (small room)",
+      "phone": "020 8211 7999",
+      "website": "https://www.ezraumarpeh.org",
+      "run_by": "Ezra Umarpeh",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.ezraumarpeh.org/respite-in-hospitals/barnet-hospital/",
+          "kind": "own_site",
+          "says": "EU room page (2025-02)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Ezra Umarpeh Shabbos cupboards - North Middlesex Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "London (Edmonton)",
+      "country": "United Kingdom",
+      "address": "Sterling Way, London N18 1QX",
+      "lat": 51.6127559,
+      "lon": -0.0736287,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/4271138",
+        "says": "amenity=hospital North Middlesex University Hospital"
+      },
+      "when": "Year-round",
+      "how": "One cupboard in A&E (keys at the band-7 sister's office), one opposite main-entrance reception next to the vending machine (keys at the info desk); hot plate, hot and cold Shabbos food, urn",
+      "phone": "020 8211 7999",
+      "website": "https://www.ezraumarpeh.org",
+      "run_by": "Ezra Umarpeh",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.ezraumarpeh.org/north-middlesex-hospital/",
+          "kind": "own_site",
+          "says": "EU page (2025-02)"
+        }
+      ],
+      "notes": "Cupboards, not a room."
+    },
+    {
+      "name": "Gezint Shabbat cabinet - Guy's Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "London (Southwark)",
+      "country": "United Kingdom",
+      "address": "Great Maze Pond, London SE1 9RT",
+      "lat": 51.5032099,
+      "lon": -0.0867273,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/707322577",
+        "says": "amenity=hospital Guy's Hospital"
+      },
+      "when": "24 hours",
+      "how": "Tower A, 3rd multi-faith prayer room (after the lifts turn right, third door on the left). Key from the security desk opposite the main entrance; chaplaincy 020 7188 5588",
+      "phone": "0333 613 9625",
+      "website": "https://gezint.org.uk",
+      "run_by": "Gezint (Ozer Umagen)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://gezint.org.uk/guys/",
+          "kind": "own_site",
+          "says": "Gezint (Ozer Umagen) room page, modified July 2026: rooms 'available 24hrs for patients, staff and their family especially Shabbos'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Gezint Respite Room - St Thomas' Hospital / Evelina London Children's Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "London (Lambeth)",
+      "country": "United Kingdom",
+      "address": "Westminster Bridge Road, London SE1 7EH",
+      "lat": 51.4990645,
+      "lon": -0.1186968,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/122227536",
+        "says": "amenity=hospital St Thomas' Hospital"
+      },
+      "when": "24 hours",
+      "how": "South Wing, first prayer room on the left in the prayer hallway; pantry cabinet/kitchenette and room to eat the Shabbos meal. Key from St Thomas' main security or the on-duty chaplain (020 7188 7188)",
+      "phone": "0333 613 9625",
+      "website": "https://gezint.org.uk",
+      "run_by": "Gezint (Ozer Umagen)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://gezint.org.uk/stthomas/",
+          "kind": "own_site",
+          "says": "Gezint (Ozer Umagen) room page, modified July 2026: rooms 'available 24hrs for patients, staff and their family especially Shabbos'; also /evelina/"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Gezint cupboard - King's College Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "London (Denmark Hill)",
+      "country": "United Kingdom",
+      "address": "Denmark Hill, London SE5 9RS",
+      "lat": 51.4681331,
+      "lon": -0.0936682,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/277432734",
+        "says": "amenity=hospital King's College Hospital"
+      },
+      "when": "Room open 6am-10pm; otherwise via security",
+      "how": "Cheyne Wing, 1st floor, chapel / Sanctuary (St Luke's Chapel). Out of hours: security, or switchboard 020 3299 9000 for the duty chaplain",
+      "phone": "0333 613 9625",
+      "website": "https://gezint.org.uk",
+      "run_by": "Gezint (Ozer Umagen)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://gezint.org.uk/kingscollege/",
+          "kind": "own_site",
+          "says": "Gezint (Ozer Umagen) room page, modified July 2026: rooms 'available 24hrs for patients, staff and their family especially Shabbos'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Gezint Respite Room - St Mary's Hospital Paddington",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "London (Paddington)",
+      "country": "United Kingdom",
+      "address": "Praed Street, London W2 1NY",
+      "lat": 51.517434,
+      "lon": -0.1743245,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/45388015",
+        "says": "amenity=hospital St Mary's Hospital"
+      },
+      "when": "Office staffed 11:00-19:00 Mon-Fri; otherwise ask security",
+      "how": "Clarence Memorial building, ground floor, in the Chaplains' office (Norfolk Place entrance, Cambridge wing, left to the end of the hall). On-call 020 3311 1234",
+      "phone": "0333 613 9625",
+      "website": "https://gezint.org.uk",
+      "run_by": "Gezint (Ozer Umagen)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://gezint.org.uk/stmarys/",
+          "kind": "own_site",
+          "says": "Gezint (Ozer Umagen) room page, modified July 2026: rooms 'available 24hrs for patients, staff and their family especially Shabbos'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Gezint Shabbos Room - Charing Cross Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "London (Hammersmith)",
+      "country": "United Kingdom",
+      "address": "Fulham Palace Road, London W6 8RF",
+      "lat": 51.4869204,
+      "lon": -0.2196194,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/188617701",
+        "says": "amenity=hospital Charing Cross Hospital"
+      },
+      "when": "24 hours",
+      "how": "Ground floor, south wing, Chaplaincy Office - last door on the right before the chapel. If locked: chaplaincy 020 3311 1234 or main-entrance security",
+      "phone": "0333 613 9625",
+      "website": "https://gezint.org.uk",
+      "run_by": "Gezint (Ozer Umagen)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://gezint.org.uk/charingcross/",
+          "kind": "own_site",
+          "says": "Gezint (Ozer Umagen) room page, modified July 2026: rooms 'available 24hrs for patients, staff and their family especially Shabbos'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Gezint Respite Room - Chelsea & Westminster Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "London (Chelsea)",
+      "country": "United Kingdom",
+      "address": "369 Fulham Road, London SW10 9NH",
+      "lat": 51.4843131,
+      "lon": -0.1813433,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/881918254",
+        "says": "amenity=hospital Chelsea and Westminster Hospital, 369 Fulham Road"
+      },
+      "when": "24 hours",
+      "how": "1st floor near the Chapel, first room on the right ('Meeting & Interview Room'); second pantry by the A&E entrance. Key from chaplaincy (020 3315 8083) or security; A&E reception escorts to the A&E cabinet",
+      "phone": "0333 613 9625",
+      "website": "https://gezint.org.uk",
+      "run_by": "Gezint (Ozer Umagen)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://gezint.org.uk/chelseawestminster/",
+          "kind": "own_site",
+          "says": "Gezint (Ozer Umagen) room page, modified July 2026: rooms 'available 24hrs for patients, staff and their family especially Shabbos'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Gezint kosher cabinet - Northwick Park / St Mark's Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Harrow",
+      "country": "United Kingdom",
+      "address": "Watford Road, Harrow HA1 3UJ",
+      "lat": 51.5751801,
+      "lon": -0.321528,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/6134866",
+        "says": "amenity=hospital Northwick Park Hospital"
+      },
+      "when": "24 hours",
+      "how": "Next to the Jonathan Levy Lecture Theatre (left from the main entrance, past M&S)",
+      "phone": "0333 613 9625",
+      "website": "https://gezint.org.uk",
+      "run_by": "Gezint (Ozer Umagen)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://gezint.org.uk/northwickpark/",
+          "kind": "own_site",
+          "says": "Gezint (Ozer Umagen) room page, modified July 2026: rooms 'available 24hrs for patients, staff and their family especially Shabbos'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Gezint cabinet and multi-faith room - Royal National Orthopaedic Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Stanmore",
+      "country": "United Kingdom",
+      "address": "Brockley Hill, Stanmore HA7 4LP",
+      "lat": 51.6316061,
+      "lon": -0.3089951,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/47698729",
+        "says": "amenity=hospital Royal National Orthopaedic Hospital"
+      },
+      "when": "24/7",
+      "how": "Cabinet behind the main reception wall in the Stanmore Building; second unit across the road in the multi-faith room/'Chapel' portacabin with tables for Shabbos meals",
+      "phone": "0333 613 9625",
+      "website": "https://gezint.org.uk",
+      "run_by": "Gezint (Ozer Umagen)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://gezint.org.uk/rnoh-stanmore/",
+          "kind": "own_site",
+          "says": "Gezint (Ozer Umagen) room page, modified July 2026: rooms 'available 24hrs for patients, staff and their family especially Shabbos'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Ezra Umarpeh overnight accommodation near the Royal Free (Hampstead)",
+      "name_he": null,
+      "kind": "guest_house",
+      "ho_type": "lodging",
+      "town": "London (Hampstead)",
+      "country": "United Kingdom",
+      "address": null,
+      "lat": 51.55653,
+      "lon": -0.1783011,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/1671182708",
+        "says": "Hampstead place node - flat addresses not published"
+      },
+      "when": "Year-round; Shabbos/Yom Tov heavily booked - book early",
+      "how": "Apartments within about half a mile of the Royal Free ('Home away from Home'). Call 020 8211 7999",
+      "phone": "020 8211 7999",
+      "website": "https://www.ezraumarpeh.org/respite-in-hospitals/",
+      "run_by": "Ezra Umarpeh",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.ezraumarpeh.org/respite-in-hospitals/",
+          "kind": "own_site",
+          "says": "EU respite page (2025-02): overnight accommodation near the Royal Free, UCLH/GOSH and the Royal London"
+        },
+        {
+          "url": "https://opencharities.uk/ew/1081176/files/2025-03-31-accounts.md",
+          "kind": "org",
+          "says": "accounts to Mar 2025: 755 nights of accommodation given"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Ezra Umarpeh overnight accommodation near UCLH / GOSH (Bloomsbury)",
+      "name_he": null,
+      "kind": "guest_house",
+      "ho_type": "lodging",
+      "town": "London (Bloomsbury)",
+      "country": "United Kingdom",
+      "address": null,
+      "lat": 51.5210963,
+      "lon": -0.1289635,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/27365033",
+        "says": "Bloomsbury place node - flat address not published"
+      },
+      "when": "Year-round; book early for Shabbos/Yom Tov",
+      "how": "Apartment near UCLH and Great Ormond Street. Call 020 8211 7999",
+      "phone": "020 8211 7999",
+      "website": "https://www.ezraumarpeh.org/respite-in-hospitals/",
+      "run_by": "Ezra Umarpeh",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.ezraumarpeh.org/respite-in-hospitals/",
+          "kind": "own_site",
+          "says": "EU respite page (2025-02): overnight accommodation near UCLH/GOSH"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Ezra Umarpeh overnight accommodation near the Royal London (Whitechapel)",
+      "name_he": null,
+      "kind": "guest_house",
+      "ho_type": "lodging",
+      "town": "London (Whitechapel)",
+      "country": "United Kingdom",
+      "address": null,
+      "lat": 51.5174861,
+      "lon": -0.0659685,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/3939328592",
+        "says": "Whitechapel place node - flat address not published"
+      },
+      "when": "Year-round; book early for Shabbos/Yom Tov",
+      "how": "Apartment near the Royal London Hospital. Call 020 8211 7999",
+      "phone": "020 8211 7999",
+      "website": "https://www.ezraumarpeh.org/respite-in-hospitals/",
+      "run_by": "Ezra Umarpeh",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.ezraumarpeh.org/respite-in-hospitals/",
+          "kind": "own_site",
+          "says": "EU respite page (2025-02): one apartment near the Royal London"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Shabbat prayer space and Gezint Respite Room - Southend Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Westcliff-on-Sea",
+      "country": "United Kingdom",
+      "address": "Prittlewell Chase, Westcliff-on-Sea SS0 0RY",
+      "lat": 51.5542562,
+      "lon": 0.6883,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/49654985",
+        "says": "amenity=hospital Southend University Hospital"
+      },
+      "when": "24/7",
+      "how": "Cardigan Building, 2nd floor, next to the maternity ward by the Prayer Rooms (Chaplaincy Suite); kosher microwave, freezer, urn, food cupboard, resting area",
+      "phone": "0333 613 9625",
+      "website": "https://gezint.org.uk",
+      "run_by": "Mid & South Essex NHS chaplaincy with Gezint",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.mse.nhs.uk",
+          "kind": "own_site",
+          "says": "MSE NHS news 2025-06-19 'Jewish prayer space opens at Essex hospital'"
+        },
+        {
+          "url": "https://gezint.org.uk/southend-2/",
+          "kind": "own_site",
+          "says": "Gezint (Ozer Umagen) room page, modified July 2026: rooms 'available 24hrs for patients, staff and their family especially Shabbos'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Gezint kosher cabinet - Basildon Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Basildon",
+      "country": "United Kingdom",
+      "address": "Nether Mayne, Basildon SS16 5NL",
+      "lat": 51.5581375,
+      "lon": 0.4510628,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/500206277",
+        "says": "amenity=hospital Basildon University Hospital"
+      },
+      "when": "24 hours",
+      "how": "Tall cabinet next to the vending machines by the multi-faith prayer room (straight to the end of the hallway, turn right)",
+      "phone": "0333 613 9625",
+      "website": "https://gezint.org.uk",
+      "run_by": "Gezint (Ozer Umagen)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://gezint.org.uk/basildon/",
+          "kind": "own_site",
+          "says": "Gezint (Ozer Umagen) room page, modified July 2026: rooms 'available 24hrs for patients, staff and their family especially Shabbos'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Gezint kosher pantry - Broomfield Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Chelmsford",
+      "country": "United Kingdom",
+      "address": "Court Road, Broomfield, Chelmsford CM1 7ET",
+      "lat": 51.7755587,
+      "lon": 0.4644497,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/726517293",
+        "says": "amenity=hospital Broomfield Hospital"
+      },
+      "when": "24 hours",
+      "how": "1st floor, Faith Centre (A209), on the left; snacks, long-life milk, Shabbos drawer",
+      "phone": "0333 613 9625",
+      "website": "https://gezint.org.uk",
+      "run_by": "Gezint (Ozer Umagen)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://gezint.org.uk/broomfield/",
+          "kind": "own_site",
+          "says": "Gezint (Ozer Umagen) room page, modified July 2026: rooms 'available 24hrs for patients, staff and their family especially Shabbos'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Ezra Umarpeh kosher cupboard - Watford General Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Watford",
+      "country": "United Kingdom",
+      "address": null,
+      "lat": 51.6485103,
+      "lon": -0.4031862,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/7989424",
+        "says": "amenity=hospital Watford General Hospital"
+      },
+      "when": "Year-round",
+      "how": "Main block (PMOK), level 5, near the lifts; reachable by stairs on Shabbat; non-perishable food. Keybox (code on the Borehamwood shul page) or the hospital chaplain",
+      "phone": "020 8211 7999",
+      "website": "https://www.ezraumarpeh.org",
+      "run_by": "Ezra Umarpeh",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://borehamwoodshul.org/blog/news/kosher-cupboard-now-available-at-watford-general-hospital",
+          "kind": "org",
+          "says": "Borehamwood & Elstree United Synagogue 2025-06-27: kosher cupboard now available at Watford General; a permanent Shabbat room is planned"
+        }
+      ],
+      "notes": "Cupboard, not a room."
+    },
+    {
+      "name": "Yad Sarah hospitality units, Raanana",
+      "name_he": "יחידות אירוח יד שרה רעננה",
+      "kind": "guest_house",
+      "ho_type": "lodging",
+      "town": "Raanana",
+      "country": "Israel",
+      "address": "Holtzberg St 3, Raanana (Yad Sarah centre)",
+      "lat": 32.1874662,
+      "lon": 34.8556333,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/91707458",
+        "says": "'יד שרה', שמחה הולצברג, רעננה"
+      },
+      "when": "Year-round: free on Shabbos and Yom Tov, token payment on weekdays",
+      "how": "Guest rooms in the Yad Sarah centre for families of hospitalized patients; book on *6444 or 02-595-8302.",
+      "phone": "*6444",
+      "website": "https://yad-sarah.net",
+      "run_by": "Yad Sarah",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20260822/https://yad-sarah.net/יחידות-אירוח/",
+          "kind": "own_site",
+          "says": "Yad Sarah hospitality page (Wayback 2026-08-22): 'ברעננה במרכז יד שרה רח' הולצברג 3'; Shabbat and holidays free, weekdays symbolic payment"
+        }
+      ],
+      "notes": "Hospitals served not named (Meir, Kfar Saba is nearest)."
+    },
+    {
+      "name": "Yad Sarah hospitality rooms near Soroka, Beersheba",
+      "name_he": "חדרי אירוח יד שרה ליד סורוקה",
+      "kind": "guest_house",
+      "ho_type": "lodging",
+      "town": "Beersheba",
+      "country": "Israel",
+      "address": "Tchernichovsky St 10, Beersheba",
+      "lat": 31.256833,
+      "lon": 34.7950731,
+      "location_precision": "address",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/26136255",
+        "says": "Nominatim: street 'טשרניחובסקי', Beersheba - no house-number match, so this is the street segment next to Soroka, not the building"
+      },
+      "when": "Year-round: free on Shabbos and Yom Tov, token payment on weekdays",
+      "how": "For families of Soroka patients; book on *6444 or 02-595-8302.",
+      "phone": "*6444",
+      "website": "https://yad-sarah.net",
+      "run_by": "Yad Sarah",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.b7net.co.il",
+          "kind": "news",
+          "says": "b7net 25 Dec 2025: 'בשורה למאושפזים בסורוקה: יד שרה פותחת חדרי אירוח'"
+        },
+        {
+          "url": "https://web.archive.org/web/20260822/https://yad-sarah.net/יחידות-אירוח/",
+          "kind": "own_site",
+          "says": "Yad Sarah page (Wayback 2026-08-22): 'בבאר שבע בסמיכות ל'סורוקה' ברח' צ'רניחובסקי 10'"
+        }
+      ],
+      "notes": "Point is street-level (house number not in OSM)."
+    },
+    {
+      "name": "Yad Sarah hospitality rooms, Ashdod",
+      "name_he": "חדרי אירוח יד שרה אשדוד",
+      "kind": "guest_house",
+      "ho_type": "lodging",
+      "town": "Ashdod",
+      "country": "Israel",
+      "address": "Zecharia HaNavi St 1, Ashdod",
+      "lat": 31.7799248,
+      "lon": 34.6521604,
+      "location_precision": "address",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/100596672",
+        "says": "Nominatim: street 'זכריה הנביא', Ashdod - street-level, no house-number match (near Assuta Ashdod)"
+      },
+      "when": "Year-round; Shabbos stay needs a 180 NIS deposit refunded after Shabbos; weekdays 220 NIS/night",
+      "how": "Near Assuta Ashdod. Rooms open with a keypad code; book through *6444.",
+      "phone": "*6444",
+      "website": "https://yad-sarah.net",
+      "run_by": "Yad Sarah",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.ashdodonline.co.il/187846",
+          "kind": "news",
+          "says": "Ashdod Online 31 May 2026: 'עבור שהות בשבת נדרשת הפקדת פיקדון בסך 180 שקלים, המוחזר לאחר השבת'"
+        },
+        {
+          "url": "https://web.archive.org/web/20260822/https://yad-sarah.net/יחידות-אירוח/",
+          "kind": "own_site",
+          "says": "Yad Sarah page lists Ashdod 'זכריה 1'"
+        }
+      ],
+      "notes": "Free only on Shabbos (deposit returned); paid on weekdays. Point is street-level."
+    },
+    {
+      "name": "Ezer Mizion Beit Oranit (guest home for families of cancer patients)",
+      "name_he": "בית אורנית - עזר מציון",
+      "kind": "guest_house",
+      "ho_type": "both",
+      "town": "Petah Tikva",
+      "country": "Israel",
+      "address": "Kaplan St 40, Petah Tikva",
+      "lat": 32.0829876,
+      "lon": 34.8674242,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/209794793",
+        "says": "building 'בית אורנית', Kaplan St, Petah Tikva"
+      },
+      "when": "Year-round",
+      "how": "Free: 26 hotel-standard suites, dining room with breakfast and dinner, support activities. For families of children/parents in central-Israel oncology wards (near Schneider and Beilinson). Referral via Ezer Mizion staff in the oncology wards or 03-927-7777.",
+      "phone": "03-927-7777",
+      "website": "https://ami.org.il/services/beit-oranit",
+      "run_by": "Ezer Mizion",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://ami.org.il/services/beit-oranit",
+          "kind": "own_site",
+          "says": "live page: 'בית אורנית, השוכן ברחוב קפלן 40 בפתח תקווה ... 26 סוויטות ברמה מלונאית ... ארוחות בוקר וערב ... האירוח בבית אורנית הוא ללא תשלום' (undated)"
+        },
+        {
+          "url": "https://ezermizion.org/oranit",
+          "kind": "own_site",
+          "says": "Oranit Cancer Patient Guest Home, Petach Tikva, near the major pediatric oncology centers"
+        }
+      ],
+      "notes": "Restricted to oncology families - not for general travelers."
+    },
+    {
+      "name": "Lev Chabad guest apartment for Ziv hospital families, Safed",
+      "name_he": "דירת אירוח לב חב\"ד - זיו",
+      "kind": "bikur_cholim",
+      "ho_type": "both",
+      "town": "Safed",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.9702644,
+      "lon": 35.4987497,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/relation/11127243",
+        "says": "Safed town centroid; apartment address not published"
+      },
+      "when": "Year-round; Shabbos and Yom Tov meals since 10/2023",
+      "how": "Guest apartment for families of patients at Ziv Medical Center; contact Lev Chabad (*5732).",
+      "phone": "*5732",
+      "website": "https://levchabad.org.il/branche/ziv/",
+      "run_by": "Lev Chabad",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://levchabad.org.il/branche/ziv/",
+          "kind": "own_site",
+          "says": "branch timeline: '06/2023 - פותחים את דירת האירוח'; Shabbat and holiday meals from 10/2023 (page undated)"
+        }
+      ],
+      "notes": "Hospital hospitality, not a pilgrimage facility, though in Tzfas."
+    }
+  ],
+  "left_out": [
+    {
+      "name": "Hatzolah Shabbat Mobile Home, Johannesburg",
+      "why": "Not a fixed place: free 6-berth Shabbos mobile home delivered to the hospital on request (hatzolah.co.za, (c) 2026; book via Hatzolah)."
+    },
+    {
+      "name": "Hatzolah 'Hospital House', Johannesburg",
+      "why": "Shabbos flat near Linksfield described in 2017; page now redirects to home, probably discontinued; no address ever published."
+    },
+    {
+      "name": "ABAITA by Yesod Haolam, Interlomas, Mexico City",
+      "why": "Paid kosher apartment (MXN 400-1,500/night) - commercial lodging."
+    },
+    {
+      "name": "Bikkur Cholim Johannesburg; La Kehile Bikur Jolim (Mexico); Johannesburg Chevrah Kadisha",
+      "why": "Visits/transport/care packages only - no fixed hospitality place found."
+    },
+    {
+      "name": "Wolper Jewish Hospital, Sydney; Jewish House, Sydney",
+      "why": "A kosher hospital and a crisis-accommodation charity - not traveller/patient-family hospitality places."
+    },
+    {
+      "name": "Hospital Israelita Albert Einstein (São Paulo), Buenos Aires hospitals, Cape Town hospitals",
+      "why": "Searched; no Shabbat room or kosher family-meal facility found (limited search, not proof of absence)."
+    },
+    {
+      "name": "Kosher 24h vending machine, St James's University Hospital, Leeds",
+      "why": "Paid vending machine (Jewish News 2026-08-10), not hospitality."
+    },
+    {
+      "name": "Gezint Moorfields / Royal Brompton",
+      "why": "Moorfields 'temporarily closed' (2025-11); Royal Brompton 'opening soon'."
+    },
+    {
+      "name": "Ezra Umarpeh Glan Clwyd (Wales)",
+      "why": "2019 page marked 'TBC'; nothing current."
+    },
+    {
+      "name": "Bedside Kosher, Jewish Care hospital meals, 'Shabbos in a Box', Shabbos taxi accounts",
+      "why": "Services, not places."
+    },
+    {
+      "name": "Queen Elizabeth Hospital, Gateshead",
+      "why": "Only a multi-faith room found; no Jewish Shabbos room."
+    },
+    {
+      "name": "Royal Oldham / Rochdale (Northern Care Alliance)",
+      "why": "Mentions of rooms could not be verified (page blocked)."
+    },
+    {
+      "name": "Bikur Cholim Antwerpen rooms at ZNA Middelheim and Eeuwfeestkliniek",
+      "why": "Only a 2009 brochure; org site is a 'coming soon' page (office Jacob Jacobsstraat 22) - unclear, not listed."
+    },
+    {
+      "name": "Zurich hospitals (ICZ)",
+      "why": "Kosher meals via normal hospital catering - a service, not a place."
+    },
+    {
+      "name": "Paris: Maison des Parents (Necker), Villejuif family houses; Consistoire hospital meals",
+      "why": "Not Jewish hospitality / Pesach-only service."
+    },
+    {
+      "name": "The Michael Levin Base, Jerusalem (Eliyahu Mani 4)",
+      "why": "Free Shabbat meals but only for registered lone soldiers / lone sherut volunteers, and moving to Jaffa Road in Jan 2027 - not a traveler place."
+    },
+    {
+      "name": "Lone Soldier Center clubs (Jerusalem, Tel Aviv, Beersheba, Haifa)",
+      "why": "Lone soldiers only; Shabbat meals at the clubs only hinted at."
+    },
+    {
+      "name": "Heritage House, Old City Jerusalem",
+      "why": "Free hostel for young Jewish travelers, but Kosel-area - left to the pilgrimage/Old City researcher."
+    },
+    {
+      "name": "Lev Chash guest house near Rambam, Haifa",
+      "why": "Under construction since 2018 (target Oct 2020); no evidence it opened, no address."
+    },
+    {
+      "name": "Lev Chabad Wolfson (Holon) and Shamir 'guest rooms'; Yad Sarah units at Shamir hospital",
+      "why": "Mentioned in listings only, with no detail or address; not verified."
+    },
+    {
+      "name": "Zichron Menachem family hosting centre, Jerusalem",
+      "why": "Listed by Kol Zchut, but where the hosting happens could not be confirmed; oncology families only."
+    },
+    {
+      "name": "Hachnasat Orchim Ohel Avraham Avinu, Bnei Brak (Guidestar 580523801)",
+      "why": "Registered non-profit only; no address, phone or hours."
+    },
+    {
+      "name": "Happy Tuesday Shabbat meals at Sheba",
+      "why": "Volunteer meals for wounded soldiers' families; no fixed public place or current schedule found."
+    },
+    {
+      "name": "Assuta Ashdod weekly Shabbat meal",
+      "why": "Only a 2019 interview; no current source."
+    },
+    {
+      "name": "Mayanei HaYeshua guest rooms/meals for companions",
+      "why": "Only promotional copy; not verified."
+    },
+    {
+      "name": "Hadassah Hotel, Shaare Zedek 'malonit', Ichilov Lev Fattal hotel, Sheba Beit HaYeled",
+      "why": "Paid hotels or patient-only facilities."
+    },
+    {
+      "name": "Paid Shabbat apartments (dira4shabat etc.), Beit VeGan guest house",
+      "why": "Commercial lodging."
+    },
+    {
+      "name": "Jeff Seidel / Shabbat of a Lifetime / families hosting in their homes",
+      "why": "Placement services or private homes - no public place to map."
+    }
+  ]
+}

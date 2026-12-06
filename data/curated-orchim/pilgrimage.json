@@ -1,0 +1,1254 @@
+{
+  "region": "Pilgrimage sites and travel hubs (outside North America)",
+  "checked": "2026-12-06",
+  "places": [
+    {
+      "name": "Hachnasat Orchim Rashbi (Meron)",
+      "name_he": "הכנסת אורחים רשב\"י - מירון",
+      "kind": "kever_kitchen",
+      "ho_type": "meals",
+      "town": "Meron",
+      "country": "Israel",
+      "address": "Kever Rashbi compound, Derech HaMehadrin, Meron",
+      "lat": 32.9806708,
+      "lon": 35.440835,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/1339477757",
+        "says": "amenity=fast_food 'הכנסת אורחים במירון' / name:en 'Hachnasat Orchim', on Derech HaMehadrin about 15 m from the Rashbi tziyun (OSM edit 2021-05-04)"
+      },
+      "when": "Year-round incl. Shabbos and Yom Tov (per the operators); since the 2021 disaster no food on the mountain itself on Lag BaOmer - the Lag BaOmer meal moved to the expanded hilula area ('Mitcham 89')",
+      "how": "Just come",
+      "phone": null,
+      "website": null,
+      "run_by": "Hachnasat Orchim Rashbi - R' Perlmutter and the Karlibach family",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.inn.co.il/news/597080",
+          "kind": "news",
+          "says": "Arutz 7, 30 Mar 2023: the Karlibach family has run 'הכנסת אורחים רשב\"י' for decades, giving hundreds of thousands of free meals and drinks to Meron visitors all year, mainly on Lag BaOmer; after the disaster no hachnasat orchim on the mountain on Lag BaOmer"
+        },
+        {
+          "url": "https://www.jdn.co.il/?p=1957755",
+          "kind": "news",
+          "says": "JDN, 7 May 2023: Hachnasat Orchim Rashbi headed by R' Perlmutter and R' Karlibach serves hot meals around the clock at the hilula, tent moved to 'מתחם 89'; drinks at the R' Elazar point"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/1339477757",
+          "kind": "osm",
+          "says": "Hachnasat Orchim mapped in the Rashbi compound"
+        }
+      ],
+      "notes": "No 2024+ source found (web search budget ran out before more checking). Several other groups run seasonal Lag BaOmer food tents in Meron (e.g. 'Or HaRashbi'), not listed separately."
+    },
+    {
+      "name": "Hachnasat Orchim at Kever Rabbi Meir Baal HaNes (hilula)",
+      "name_he": "הכנסת אורחים בציון רבי מאיר בעל הנס",
+      "kind": "kever_kitchen",
+      "ho_type": "meals",
+      "town": "Tiberias",
+      "country": "Israel",
+      "address": "Kever Rabbi Meir Baal HaNes compound, Route 90 south of Tiberias",
+      "lat": 32.766211,
+      "lon": 35.549819,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.jdn.co.il/?p=1954345",
+        "says": "'יופעל הכנסת אורחים בסמוך לרחבת הציון' - next to the tziyun plaza; pin is the kever itself (from our curated-kevarim/israel.json, OSM exact), not a mapped hachnasat orchim building"
+      },
+      "when": "Hilula only - 14 Iyar (Pesach Sheni), food and drink day and night",
+      "how": "Just come; hilula hotline 1800-800-991",
+      "phone": "1800-800-991",
+      "website": null,
+      "run_by": "Mosdos Kever Rabbi Meir Baal HaNes",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.jdn.co.il/?p=1954345",
+          "kind": "news",
+          "says": "JDN, 1 May 2023: 'לאורך כל יום ההילולא יופעל הכנסת אורחים בסמוך לרחבת הציון ... שם ניתן יהיה להתכבד בשתיה ומזון בכל שעות היום והלילה'"
+        }
+      ],
+      "notes": "Seasonal; only one (2023) source. Pin is at the kever (facility is beside the tziyun plaza)."
+    },
+    {
+      "name": "Hachnasat Orchim Hevron (Mosdos Me'aras HaMachpela)",
+      "name_he": "הכנסת אורחים חברון - מוסדות מערת המכפלה",
+      "kind": "kever_kitchen",
+      "ho_type": "meals",
+      "town": "Hebron",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.5247777,
+      "lon": 35.1107846,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/1302827171",
+        "says": "OSM building 'מערת המכפלה' - pin at the Cave of the Patriarchs, which the hachnasat orchim serves; its own building/room is not published"
+      },
+      "when": "Year-round, seven days a week: hot meals on weekdays, kiddushim and Shabbos meals; largest on Shabbos Chayei Sarah",
+      "how": "Just come (visitors to the Me'ara)",
+      "phone": null,
+      "website": null,
+      "run_by": "Mosdos Me'aras HaMachpela (managing director Yisrael Bramson)",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.srugim.co.il/608557-מי-דואג-שקול-התורה-ימשיך-להישמע-במערת-ה",
+          "kind": "org",
+          "says": "Srugim, 18 Oct 2021 (content in cooperation with the institutions): 'הכנסת אורחים חברון' serves visitors to the Me'ara: 'ארוחות חמות בימות החול', 'קידושים וסעודות בשבתות', coffee corner and drinks all day"
+        },
+        {
+          "url": "https://www.israelnationalnews.com/news/290326",
+          "kind": "news",
+          "says": "INN sponsored content, 2 Nov 2020: Tomb of the Patriarchs' Institutions include the Kollel, Talmud Torah and 'guest accommodation (Hachnasat Orchim)'"
+        }
+      ],
+      "notes": "Sources are sponsored/fundraising pieces from 2020-2021; no 2024+ confirmation. Exact building unknown, pin at the Me'ara."
+    },
+    {
+      "name": "Mosdos Kever Rachel hospitality tent (yahrzeit)",
+      "name_he": "אוהל הכנסת אורחים המרכזי של מוסדות קבר רחל",
+      "kind": "kever_kitchen",
+      "ho_type": "meals",
+      "town": "Kever Rachel (Bethlehem / Jerusalem)",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.7193495,
+      "lon": 35.2020896,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/1002265723",
+        "says": "OSM place_of_worship 'قبر راحيل' (Kever Rachel) - pin at the kever; the tent's spot is not published"
+      },
+      "when": "Rachel Imeinu's yahrzeit days only (around 11 Cheshvan)",
+      "how": "Just come; access by shuttles from Rosemary junction during the yahrzeit",
+      "phone": null,
+      "website": null,
+      "run_by": "Mosdos Kever Rachel",
+      "confidence": "unclear",
+      "evidence": [
+        {
+          "url": "https://www.kikar.co.il/335515.html",
+          "kind": "news",
+          "says": "Kikar HaShabbat, 1 Nov 2019: 'הוקם אהל הכנסת אורחים המרכזי של מוסדות קבר רחל' for the hilula meals throughout the yahrzeit days; food and drink distributed to visitors"
+        }
+      ],
+      "notes": "Only a 2019 report; not confirmed for recent years. Seasonal tent, not a building."
+    },
+    {
+      "name": "Heritage House (Schuster House) - free hostel for young Jewish travelers",
+      "name_he": "בית מורשת - הרובע היהודי",
+      "kind": "hostel",
+      "ho_type": "lodging",
+      "town": "Jerusalem",
+      "country": "Israel",
+      "address": "7 HaMalakh St, Jewish Quarter, Old City, Jerusalem",
+      "lat": 31.7745835,
+      "lon": 35.2300897,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/14057431743",
+        "says": "tourism=hostel 'Heritage House', addr 7 HaMalakh, phone +972-54-982-5754, website heritage.org.il (OSM edit 2026-07-29)"
+      },
+      "when": "Year-round",
+      "how": "Book ahead via the website/WhatsApp; for Jewish young adults (roughly 18-30); can also sign up for free Shabbos/Yom Tov meals with host families",
+      "phone": "+972-54-982-5754",
+      "website": "https://www.heritage.org.il/",
+      "run_by": "Heritage House (founded by R' Meir Schuster)",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.heritage.org.il/contact/",
+          "kind": "own_site",
+          "says": "Contact: 7 HaMalakh Street, Jewish Quarter, Old City; WhatsApp +972 54-982-5754; home page: 'Sign up for Shabbat/holiday hospitality (free Shabbat meals with welcoming host families)' (checked 2026-12-06; program pages date from 2018)"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Heritage_House",
+          "kind": "other",
+          "says": "Non-profit hostel in the Jewish Quarter offering 'free or subsidized lodging' to young Jews; separate men's and women's houses; Shabbat meals arranged via Jeff Seidel"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/14057431743",
+          "kind": "osm",
+          "says": "Mapped as a hostel in 2026"
+        }
+      ],
+      "notes": "Free vs token fee is not stated on the current site (older listings say about $7/night). The men's house (heritagehouse.org.il, tel 02-627-2224, near the Hurva) runs separately; its address is not published, so it is left out."
+    },
+    {
+      "name": "Jeff Seidel's Jewish Student Information Center (Old City) - Shabbat meal placement",
+      "name_he": "מרכז המידע לסטודנטים יהודים - ג'ף זיידל",
+      "kind": "other",
+      "ho_type": "meals",
+      "town": "Jerusalem",
+      "country": "Israel",
+      "address": "8 Beit El St, Jewish Quarter, Old City, Jerusalem",
+      "lat": 31.7748389,
+      "lon": 35.2315787,
+      "location_precision": "address",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=8+Beit+El,+Jerusalem",
+        "says": "Nominatim matched the street 'בית אל' in the Jewish Quarter (way 290722435), not the house number - street-level pin"
+      },
+      "when": "Shabbos (and Yom Tov) meal placement, year-round",
+      "how": "Sign up online ('Get Shabbat') or come to the office; matched with host families",
+      "phone": "+972-58-466-7795",
+      "website": "https://www.jeffseidel.com/",
+      "run_by": "Jewish Student Information Centers (Jeff Seidel)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.jeffseidel.com/contact",
+          "kind": "own_site",
+          "says": "'Jerusalem Old City Student Center 8 Beit El St. Old City Jerusalem'; Jeff Seidel +972 58-466-7795; 'GET SHABBAT SIGN-UP' (copyright 2026)"
+        },
+        {
+          "url": "https://www.jns.org/feature/on-the-ground-in-israel-helping-to-connect-the-dots-for-american-college-students",
+          "kind": "news",
+          "says": "JNS: office near the Kotel keeps printouts of Shabbat meal matches between students and 50+ host families"
+        }
+      ],
+      "notes": "Mainly for students/young adults. Placement office, meals are in hosts' private homes (not listed)."
+    },
+    {
+      "name": "Ichud Breslov Hachnasas Orchim in the Kloiz courtyard",
+      "name_he": "מתחם הכנסת אורחים בחצר הקלויז - איחוד ברסלב",
+      "kind": "kever_kitchen",
+      "ho_type": "meals",
+      "town": "Uman",
+      "country": "Ukraine",
+      "address": "Courtyard of the Breslov Kloiz, 43-A Turystiv St (formerly Pushkina St), Uman",
+      "lat": 48.74685,
+      "lon": 30.235998,
+      "location_precision": "address",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/227627536",
+        "says": "OSM building 'Синагога брацлавських хасидів' / name:he 'הקלויז', addr:housenumber 43-А; Nominatim reverse gives '43-А, вулиця Туристів, Умань'. Pin is the Kloiz building; the hachnasat orchim building stands in its courtyard (not mapped separately)."
+      },
+      "when": "Opened Shavuot 2025; announced as operating year-round around the clock (except curfew hours)",
+      "how": "Just come",
+      "phone": null,
+      "website": null,
+      "run_by": "Ichud Breslov (Ihud Breslov) in Uman",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.jdn.co.il/j_world/jworld/2419387/",
+          "kind": "news",
+          "says": "1 Jun 2025: compound in the Kloiz courtyard will serve food and light drinks around the clock (except curfew), under Badatz Edah HaChareidis kashrut"
+        },
+        {
+          "url": "https://www.jdn.co.il/j_world/jworld/2420691/",
+          "kind": "news",
+          "says": "5 Jun 2025: the compound opened for the first time during the Shavuot kibbutz; food and drinks served around the clock"
+        }
+      ],
+      "notes": "Earlier reports (2024) described the building as a year-round hachnasat orchim with free mikva and restrooms. Whether food is free is implied (hachnasat orchim) but not stated explicitly in the 2025 articles."
+    },
+    {
+      "name": "Hachnasas Orchim coffee and tea room by the Tziyun",
+      "name_he": "הכנסת אורחים קפה תה 24 שעות ביממה",
+      "kind": "kever_kitchen",
+      "ho_type": "meals",
+      "town": "Uman",
+      "country": "Ukraine",
+      "address": "Beside Rebbe Nachman's Tziyun, 3 Hryhoriya Kosynky St area, Uman",
+      "lat": 48.746892,
+      "lon": 30.2344848,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/2362821132",
+        "says": "amenity=cafe, name:he 'הכנסת אורחים קפה תה 24 שעות ביממה', name:en 'Coffee and tea 24/7'; first named 2014 as 'הכנסת אורחים קפה תה ומזונות 24 שעות ביממה'"
+      },
+      "when": "Year-round, 24 hours",
+      "how": "Just come",
+      "phone": null,
+      "website": null,
+      "run_by": null,
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/2362821132",
+          "kind": "osm",
+          "says": "Mapped 2014 by 'Uman Info' as hachnasat orchim coffee/tea/mezonos 24h; tags still present (last edited Feb 2026) but no recent independent confirmation"
+        }
+      ],
+      "notes": "Light refreshments (coffee, tea, mezonos) only, not full meals. May overlap with the Kloiz-courtyard compound."
+    },
+    {
+      "name": "Central Hachnasas Orchim of Uman (R' Yaakov Jan)",
+      "name_he": "בית הכנסת אורחים המרכזי באומן (הרב יעקב ג'אן)",
+      "kind": "meal_center",
+      "ho_type": "meals",
+      "town": "Uman",
+      "country": "Ukraine",
+      "address": null,
+      "lat": 48.7497621,
+      "lon": 30.2203052,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/relation/3058556",
+        "says": "Nominatim town centroid for Умань; street location of the house not published in the source"
+      },
+      "when": "Every Shabbos year-round; expanded for Shavuot and other kibbutzim",
+      "how": "Just come (free)",
+      "phone": null,
+      "website": null,
+      "run_by": "R' Yaakov Jan",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.kikar.co.il/hasidism/sf2pjz",
+          "kind": "news",
+          "says": "14 Jun 2024: central hachnasat orchim run by R' Yaakov Jan open to the public every Shabbat all year, free ('חינם אין כסף'); 20,000+ portions prepared for Shavuot"
+        }
+      ],
+      "notes": "Exact location unknown - pin is the town centre. Most likely in the Pushkina/Turystiv quarter near the Tziyun."
+    },
+    {
+      "name": "Scheiner Hachnosas Orchim (Rosh Hashana dining hall)",
+      "name_he": "הכנסת אורחים שיינר אומן",
+      "kind": "meal_center",
+      "ho_type": "meals",
+      "town": "Uman",
+      "country": "Ukraine",
+      "address": null,
+      "lat": 48.7497621,
+      "lon": 30.2203052,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/relation/3058556",
+        "says": "Nominatim town centroid for Умань; the 15-dunam kitchen/tent site has no published address in the sources found"
+      },
+      "when": "Rosh Hashana kibbutz only",
+      "how": "Meals mostly free; some holiday meals by ticket",
+      "phone": null,
+      "website": null,
+      "run_by": "Eliezer (Laizer) Scheiner, with Tzvi Bogomilsky",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.israelnationalnews.com/news/235724",
+          "kind": "news",
+          "says": "19 Sep 2017: Scheiner Hachnosas Orchim center is Uman's biggest dining hall, basketball-court-size kitchen, 15-dunam tent city seating 15,000 in two shifts"
+        },
+        {
+          "url": "https://www.theyeshivaworld.com/?p=104408",
+          "kind": "news",
+          "says": "28 Sep 2011: largest hachnasas orchim operation, Bogomilsky with Eliezer Scheiner, 15-dunam plot for kitchen and tents"
+        },
+        {
+          "url": "https://forward.com/food/182346/a-hasidic-kitchen-grows-in-ukraine",
+          "kind": "news",
+          "says": "much of the holiday food provided free; some meals require tickets"
+        }
+      ],
+      "notes": "Search snippets of Breslov Research Institute 2024/2025 Rosh Hashana registration pages say weekday meals are provided free by Scheiner, but those pages returned 404 when fetched, so not verified. Location not published."
+    },
+    {
+      "name": "Ohalei Tzadikim guest house and dining hall at the Baal Shem Tov's ohel (Kiryat / Heichal Baal Shem Tov)",
+      "name_he": "הכנסת אורחים אהלי צדיקים - קרית הבעל שם טוב, מעזיבוז",
+      "kind": "guest_house",
+      "ho_type": "both",
+      "town": "Medzhybizh (Mezhibuzh)",
+      "country": "Ukraine",
+      "address": "Next to the Baal Shem Tov's ohel, old Jewish cemetery, Medzhybizh",
+      "lat": 49.4409157,
+      "lon": 27.4044508,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/208702248",
+        "says": "Pin is the ohel ('Могила Баал Шем Това'); the guest house is described as adjacent/in view of the tziyun but is not mapped, so precision kept at town"
+      },
+      "when": "Year-round; expanded for Shavuot, Shabbos groups and yahrzeit",
+      "how": "Arrange ahead with Ohalei Tzadikim (groups come with organized transport/security)",
+      "phone": null,
+      "website": "https://zadikim.com",
+      "run_by": "Agudas Ohalei Tzadikim (R' Yisrael Meir Gabbai)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.jpost.com/travel/article-896370",
+          "kind": "news",
+          "says": "16 May 2026: visitor complex 'Heichal Baal Shem Tov' near the grave includes a study hall, dining facilities and guest accommodations"
+        },
+        {
+          "url": "https://www.jdn.co.il/?p=1964951",
+          "kind": "news",
+          "says": "16 May 2023: Ohalei Tzadikim's 'Beit HaBaal Shem Tov' with sleeping rooms, kitchen and large dining rooms, hachnasat orchim for visitors; 200+ expected for Shavuot"
+        },
+        {
+          "url": "https://www.jdn.co.il/j_world/1703304/",
+          "kind": "news",
+          "says": "27 Feb 2022: refugees hosted free in rooms and meals at Kiryat Baal Shem Tov, close to and in view of the tziyun"
+        }
+      ],
+      "notes": "Whether pilgrims pay for rooms/meals is not stated in any source (free hosting was explicitly for war refugees in 2022). Could be donation/fee-based."
+    },
+    {
+      "name": "Tiferes Berditchev hachnasas orchim building by the Tziyun",
+      "name_he": "מוסדות תפארת ברדיטשוב - הכנסת אורחים ליד הציון",
+      "kind": "kever_kitchen",
+      "ho_type": "meals",
+      "town": "Berdychiv (Berditchev)",
+      "country": "Ukraine",
+      "address": "Next to the ohel of R' Levi Yitzchak, new Jewish cemetery, Berdychiv",
+      "lat": 49.9085055,
+      "lon": 28.5903626,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/4522428848",
+        "says": "Pin is the ohel of R' Levi Yitzchak; the hospitality building 'next to the tziyun' is not mapped"
+      },
+      "when": "Year-round, 24 hours; hot meals during the yahrzeit (25 Tishrei)",
+      "how": "Just come, no advance booking",
+      "phone": null,
+      "website": null,
+      "run_by": "Mosdos Tiferes Berditchev (R' Yaakov Yosef Wurzberger)",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.bhol.co.il/news/1045113",
+          "kind": "news",
+          "says": "(c. 2019, via search snippet; site blocks fetching) new Tiferet Berditchev building next to the tziyun serves visitors all year: hot drinks, light refreshments, restrooms, mikva; open 24h without booking"
+        },
+        {
+          "url": "https://www.bhol.co.il/news/1248449",
+          "kind": "news",
+          "says": "(c. 2021) Toldos Avraham Yitzchak Rebbe visited the Tiferet Berditchev institutions' grounds"
+        }
+      ],
+      "notes": "Evidence is pre-2024 and seen only through search snippets (bhol.co.il returns 403). Mostly drinks/light refreshments outside the yahrzeit."
+    },
+    {
+      "name": "Eshel R' Levi Yitzchak guest house",
+      "name_he": "אש\"ל רבי לוי יצחק - בית הכנסת אורחים",
+      "kind": "guest_house",
+      "ho_type": "both",
+      "town": "Berdychiv (Berditchev)",
+      "country": "Ukraine",
+      "address": "Opposite the ohel of R' Levi Yitzchak, Berdychiv",
+      "lat": 49.9085055,
+      "lon": 28.5903626,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/4522428848",
+        "says": "Pin is the ohel; guest house described as opposite/adjacent to the tziyun, not mapped"
+      },
+      "when": "Year-round (refreshments, hot drinks); lodging especially for the yahrzeit",
+      "how": null,
+      "phone": null,
+      "website": null,
+      "run_by": "Eshel R' Levi Yitzchak (R' Yisrael Aharon Rubin)",
+      "confidence": "unclear",
+      "evidence": [
+        {
+          "url": "https://www.bhol.co.il/news/841817",
+          "kind": "news",
+          "says": "(date uncertain, likely ~2017; via search snippet) Eshel R' Levi Yitzchak, run by Yisrael Aharon Rubin, opened a hachnasat orchim house with a shtiebel adjacent to the tziyun giving refreshments, hot drinks and facilities all year, not only for the hilula"
+        }
+      ],
+      "notes": "Possibly paid lodging; Rubin also owns a nearby holiday village. Old, snippet-only evidence."
+    },
+    {
+      "name": "Hachnasas Orchim Ludmir (by the ohel of R' Shlomo of Karlin)",
+      "name_he": "הכנסת אורחים-לודמיר",
+      "kind": "guest_house",
+      "ho_type": "both",
+      "town": "Volodymyr (Ludmir)",
+      "country": "Ukraine",
+      "address": "'Beit Rabbeinu' complex at the entrance to the old Jewish cemetery (ohel at 2 Kotliarevskoho St), Volodymyr",
+      "lat": 50.85084,
+      "lon": 24.31742,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/volodymyr-volynsky-jewish-cemetery/",
+        "says": "ESJF GPS 50.85084, 24.31742 for the old cemetery / ohel of Shlomo Karliner; the guest house is at the cemetery entrance, exact building not mapped"
+      },
+      "when": "Year-round; Shabbos meals in the halls; busiest for the yahrzeit (22 Tammuz)",
+      "how": "Contact the hachnasat orchim committee ahead",
+      "phone": null,
+      "website": null,
+      "run_by": "Hachnasat orchim committee, chairman R' Pinchas Shafer",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.jdn.co.il/j_world/2242574/",
+          "kind": "news",
+          "says": "28 Jul 2024: 'הכנסת אורחים-לודמיר' renovated - new beds, air-conditioned rooms with fridges, expanded halls for Shabbat meals; near the 'Beit Rabbeinu' complex at the old cemetery entrance by the Karliner's tziyun"
+        }
+      ],
+      "notes": "Article also calls it a 'hotel'; whether stays are free is not stated."
+    },
+    {
+      "name": "Ohalei Tzadikim guest house at the Vilednik Rebbe's kever",
+      "name_he": "הכנסת אורחים אהלי צדיקים בציון השארית ישראל מוולעדניק",
+      "kind": "guest_house",
+      "ho_type": "both",
+      "town": "Novi Velidnyky (Vilednik)",
+      "country": "Ukraine",
+      "address": "Next to the ohalim in the Jewish cemetery, Novi Velidnyky, Zhytomyr oblast",
+      "lat": 51.318073,
+      "lon": 28.457343,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/1002111214",
+        "says": "OSM 'Огель' (ohel) in the Jewish cemetery of Novi Velidnyky (way 1002111218); guest house adjacent, not mapped"
+      },
+      "when": "Year-round guest area (coffee/tea room, restrooms, 24h security); Shabbos meals and yahrzeit seudah in the dining room",
+      "how": "Arrange with Ohalei Tzadikim",
+      "phone": null,
+      "website": "https://zadikim.com",
+      "run_by": "Agudas Ohalei Tzadikim",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.jdn.co.il/flashes/1892681/",
+          "kind": "news",
+          "says": "17 Jan 2023: Ohalei Tzadikim runs the site year-round; new shul hall inaugurated in the recently built guest house; dozens ate Shabbat meals in the dining room adjacent to the tziyun of the Sheerit Yisrael of Vilednik"
+        }
+      ],
+      "notes": "Lodging not explicitly described (it is called a guest house). Only 2023 evidence."
+    },
+    {
+      "name": "House for receiving Hasidim, Belz",
+      "name_he": null,
+      "kind": "guest_house",
+      "ho_type": "lodging",
+      "town": "Belz",
+      "country": "Ukraine",
+      "address": "49 Solomona Rokakha St, Belz",
+      "lat": 50.3828406,
+      "lon": 23.990871,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/12348281164",
+        "says": "tourism=hotel, name 'Дім для прийняття хасидів' (house for receiving Hasidim), added Nov 2024; Nominatim reverse: 49 вул. Соломона Рокаха, Белз; ~90 m from the Sar Shalom's ohel"
+      },
+      "when": null,
+      "how": null,
+      "phone": null,
+      "website": null,
+      "run_by": null,
+      "confidence": "unclear",
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/12348281164",
+          "kind": "osm",
+          "says": "Mapped 17 Nov 2024 as 'Дім для прийняття хасидів', tourism=hotel"
+        }
+      ],
+      "notes": "Only an OSM entry; unknown whether it is free hachnasat orchim or paid lodging for Belz visitors."
+    },
+    {
+      "name": "Hachnasas Orchim Lizhensk",
+      "name_he": "הכנסת אורחים ליזענסק",
+      "kind": "guest_house",
+      "ho_type": "both",
+      "town": "Leżajsk (Lizhensk)",
+      "country": "Poland",
+      "address": "Studzienna 2, 37-300 Leżajsk",
+      "lat": 50.2509258,
+      "lon": 22.4207003,
+      "location_precision": "address",
+      "location_source": {
+        "url": "https://maps.app.goo.gl/4u2wSMuFStJt5PYJA",
+        "says": "Google Maps link on the org's own page (lizansk.com) resolves to 'Studzienna 2, 37-300 Leżajsk' @50.2509258,22.4207003; the page's Waze link gives the same address (50.2513826,22.4212257); Nominatim puts Studzienna 2 at 50.2509546,22.4206404"
+      },
+      "when": "Year-round, open daily mornings and afternoons; other times and overnight by prior arrangement; Shabbos/Yom Tov hosting for groups; big tent and meals for the yahrzeit (21 Adar)",
+      "how": "Call or email ahead (contact form on lizansk.com); sleeping arrangements and Shabbos groups must be booked in advance",
+      "phone": "+972-3-615-9321",
+      "website": "https://lizansk.com",
+      "run_by": "Hachnasas Orchim Lizhensk",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://lizansk.com/en/%D7%94%D7%9B%D7%A0%D7%A1%D7%AA-%D7%90%D7%95%D7%A8%D7%97%D7%99%D7%9D-%D7%9C%D7%99%D7%96%D7%A2%D7%A0%D7%A1%D7%A7-en-%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA/",
+          "kind": "own_site",
+          "says": "Free of charge: shul, kitchen with hot meals, rest rooms to sleep a few hours, heated mikvaos; open every day mornings and afternoons; Shabbos/Yom Tov for groups with rooms and meals at no cost (page undated, images uploaded 2024)"
+        },
+        {
+          "url": "https://lizansk.com/",
+          "kind": "own_site",
+          "says": "Lists hot drinks, lodging rooms, free dining room, mikvah, beis midrash; email 7617772@gmail.com"
+        },
+        {
+          "url": "https://www.bhol.co.il/news/1655832",
+          "kind": "news",
+          "says": "'250 years of hachnasas orchim at Reb Elimelech's hoif in Lizhensk' - hilula coverage (Hebrew; found via search, page itself not fetched)"
+        }
+      ],
+      "notes": "Hebrew news (bhol, JDN) mentions two hosting operations at the hilula: the long-standing 'Hachnasat Orchim Lizhensk' and one led by R' Simcha Krakowski ('Orchot Shimon'); a JDN tag page credits 'Hachnasat Orchim Lizhensk' to Krakowski, so they may be the same. Only one entry made."
+    },
+    {
+      "name": "Reb Shayele's Guest House (Mayan Yeshuos), Kerestir",
+      "name_he": "הכנסת אורחים גאסט הויז קרעסטיר - מעין הישועה",
+      "kind": "guest_house",
+      "ho_type": "both",
+      "town": "Bodrogkeresztúr (Kerestir)",
+      "country": "Hungary",
+      "address": "Sipos köz 3, 3916 Bodrogkeresztúr",
+      "lat": 48.1608603,
+      "lon": 21.361857,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://maps.app.goo.gl/7XdDtTS9W6u4qb4J7",
+        "says": "Google Maps place 'הכנסת אורחים גאסט הויז בהנהלת הרב פרידלנדר' at 48.1608603,21.361857 (same Google place id 0x955d4e2c54a6a6cc as the map link on rebshayele.org, 'Kerestir Hotel (Jewish) ... Sipos köz 3'); Nominatim puts Sípos köz at 48.16085,21.36210"
+      },
+      "when": "Year-round ('365 days a year'); peak around the yahrzeit (3 Iyar) with continuous seudos and shuttles to the tziyun",
+      "how": "Meals: just come. Rooms (low cost) and Shabbos: book ahead by phone/WhatsApp or email",
+      "phone": "+1-844-537-3784 (WhatsApp +1-347-314-4193)",
+      "website": "https://rebshayele.org",
+      "run_by": "R' Moshe Yosef Friedlander ('Ish Kerestir')",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://rebshayele.org/visit-kerestir",
+          "kind": "own_site",
+          "says": "Sipos köz 3, Bodrogkeresztúr; 'Free kosher meals provided daily for all guests'; 'minimal cost accommodation'; mikvah; info@rebshayele.org"
+        },
+        {
+          "url": "https://rocklanddaily.com/news/thousands-of-yidden-at-reb-shayeleh-s-guest-house-in-kerestir-enjoying-meals-minyanim-travel-accommodations-and-more",
+          "kind": "news",
+          "says": "2023-04-24: Reb Shayeleh's Guest House run by R' Moshe Yosef Friedlander, active 365 days a year: warm meals, food for the road, minyanim, mikvah"
+        },
+        {
+          "url": "https://easykoshertravel.com/?p=920",
+          "kind": "other",
+          "says": "2025-01-13, updated 2026-03: Friedlander guest house at Sipos köz 3; services free, contributions welcome; rooms for a fee"
+        }
+      ],
+      "notes": "Meals free; lodging is low-cost, not free."
+    },
+    {
+      "name": "Reb Shaya'la House - Hachnasas Orchim Kerestir",
+      "name_he": "הכנסת אורחים קרעסטיר - בית ר' ישעי'לע",
+      "kind": "guest_house",
+      "ho_type": "both",
+      "town": "Bodrogkeresztúr (Kerestir)",
+      "country": "Hungary",
+      "address": "Kossuth u. 67, 3916 Bodrogkeresztúr",
+      "lat": 48.164409,
+      "lon": 21.3654319,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://maps.app.goo.gl/mejenFCvmheitW11A",
+        "says": "Google Maps place 'הכנסת אורחים קרעסטיר Kerestir Synagogue' at 48.164409,21.3654319 (link given by easykoshertravel.com for the Kossuth u. 67 house); not in OSM"
+      },
+      "when": "Year-round; peak at the yahrzeit (3 Iyar)",
+      "how": "Meals and davening: just come; rooms and Shabbos meals: book ahead (reservations@kerestir.com)",
+      "phone": "+1-845-666-4800",
+      "website": null,
+      "run_by": "Rubin family (Reb Shayele's descendants)",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://easykoshertravel.com/?p=920",
+          "kind": "other",
+          "says": "2025-01-13, updated 2026-03: 'Reb Shaya'la House (Rubin)', Kossuth u. 67; both Kerestir guest synagogues serve free of charge, contributions welcome; rooms bookable for a fee; Shabbos meals with accommodation"
+        },
+        {
+          "url": "https://kerestir.com/",
+          "kind": "own_site",
+          "says": "'Kerestir - Kvitel - Reb Shayeles House' site; lists R' Yishaya Rubin, Av Beis Din of Kerestir, as shliach; no address/meal details"
+        }
+      ],
+      "notes": "Pin comes from a Google Maps link on a travel site, not the org's own page. Lodging is paid; food free."
+    },
+    {
+      "name": "Hachnosas Orchim Pressburg (Merkaz Chasam Sofer)",
+      "name_he": "הכנסת אורחים פרשבורג - מרכז חתם סופר",
+      "kind": "kever_kitchen",
+      "ho_type": "meals",
+      "town": "Bratislava (Pressburg)",
+      "country": "Slovakia",
+      "address": "Nábrežie arm. gen. Ludvíka Svobodu 4511/24, 811 02 Bratislava",
+      "lat": 48.1421174,
+      "lon": 17.0903609,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/58375081",
+        "says": "OSM building 'Chachnosas Orchim Pressburg' (name:he הכנסת אורחים), tourism=information, religion=jewish, addr 4511/24, email info@chasamsofer.org, opening_hours Su-Th 08:00-17:00; Fr 08:00-13:00 (point = way centroid from Nominatim)"
+      },
+      "when": "Year-round: Sun-Thu 8:00-17:00, Fri 8:00-early afternoon; full meals and kitchen around the yahrzeit (25 Tishrei)",
+      "how": "Just come during opening hours; tziyun access via the guard +421 948 554 442",
+      "phone": "+421 948 554 442",
+      "website": "https://chasamsofer.org",
+      "run_by": "Merkaz Chasam Sofer (Khal Pressburg London)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://chasamsofer.org/",
+          "kind": "own_site",
+          "says": "Hachnosas Orchim next to the tziyun: light refreshments, hot and cold drinks, bathrooms, beis medrash upstairs, mikvah downstairs; Sun-Thu 8-5, Fri 8-early afternoon (page modified 2026-09-18)"
+        },
+        {
+          "url": "https://www.theyeshivaworld.com/news/general/2608389/thousands-gather-in-pressburg-historic-hachnasas-sefer-torah-highlights-187th-yahrtzeit-of-the-chasam-sofer-photos.html",
+          "kind": "news",
+          "says": "2026-10-11: Chasam Sofer Center in the building next to the kever operates year-round; kitchen served continuously at the hilula (meals by Hachnasas Orchim Rimanov); new mikvah"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/58375081",
+          "kind": "osm",
+          "says": "Chachnosas Orchim Pressburg, opening hours tagged"
+        }
+      ],
+      "notes": "Outside the yahrzeit the own site lists refreshments/drinks only, not full meals; no overnight lodging mentioned. Chabad Slovakia page (undated) also calls it an independently run guesthouse with snacks."
+    },
+    {
+      "name": "Hachnasas Orchim Dinov (Bnei Yissaschar)",
+      "name_he": "הכנסת אורחים דינוב",
+      "kind": "kever_kitchen",
+      "ho_type": "meals",
+      "town": "Dynów (Dinov)",
+      "country": "Poland",
+      "address": null,
+      "lat": 49.80888,
+      "lon": 22.23452,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/319097325",
+        "says": "Coordinates are those of the Bnei Yissaschar's ohel in the Dynów Jewish cemetery (from our kevarim file, OSM); the hachnasas orchim building is described as at/by the kever but is not mapped - approximate"
+      },
+      "when": "Hilula of the Bnei Yissaschar (18 Teves); year-round operation not confirmed",
+      "how": null,
+      "phone": null,
+      "website": null,
+      "run_by": "Mosdos Bnei Yissaschar Dinov (chairman R' Pinchas Pamp)",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.kikar.co.il/hasidism/dinov-hillula-celebration",
+          "kind": "news",
+          "says": "2025-01-15: Bnei Yissaschar institutions in Dynów preparing for thousands; central hilula meal in the beis medrash hall inside the hachnasas orchim compound"
+        },
+        {
+          "url": "https://cm1.causematch.com/en/?p=23888",
+          "kind": "org",
+          "says": "Fundraiser 'raising the Hachnosas Orchim building by the Kever of the Bnei Yissachar of Dynov': current facility too small; new complex to give meals and lodging (from search snippet; page redirects)"
+        }
+      ],
+      "notes": "Exact building and street not found."
+    },
+    {
+      "name": "Hachnasas Orchim Eshel Rimanov",
+      "name_he": "הכנסת אורחים אש\"ל רימנוב",
+      "kind": "guest_house",
+      "ho_type": "both",
+      "town": "Rymanów (Rimanov)",
+      "country": "Poland",
+      "address": null,
+      "lat": 49.57069,
+      "lon": 21.86475,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/327078874",
+        "says": "Coordinates are those of the Rimanover Rebbes' ohel in the Rymanów Jewish cemetery (our kevarim file); the HO building is reported adjacent to the ohel but is not mapped - approximate"
+      },
+      "when": "Yahrzeits of the Rimanover Rebbes (R' Menachem Mendel, R' Tzvi Hersh); year-round operation not stated",
+      "how": null,
+      "phone": null,
+      "website": null,
+      "run_by": "Eshel Rimanov askanim (M. Adler, S. Shein, C. M. Rosenberg)",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.jdn.co.il/?p=1761904",
+          "kind": "news",
+          "says": "2022-05-30: new hachnasas orchim building 'Eshel Rimanov' next to the Rebbe's ohel with kitchen, dining room, hot meals, beis medrash, mikveh and guest rooms; 150 guests stayed for Shabbos"
+        },
+        {
+          "url": "https://www.bhol.co.il//news/1392385",
+          "kind": "news",
+          "says": "Hachnasas orchim served food and drink to thousands at the R' Menachem Mendel of Rimanov hilula (search snippet; undated)"
+        }
+      ],
+      "notes": "'Hachnasas Orchim Rimanov' (R' Yehuda Silberman) catered the 2026 Chasam Sofer hilula; may be the same organization."
+    },
+    {
+      "name": "Hachnasas Orchim Lelov",
+      "name_he": "הכנסת אורחים לעלוב",
+      "kind": "kever_kitchen",
+      "ho_type": "meals",
+      "town": "Lelów (Lelov)",
+      "country": "Poland",
+      "address": null,
+      "lat": 50.6824812,
+      "lon": 19.6238801,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/841684629",
+        "says": "Coordinates are the OSM ohel 'Ohel cadyka Dawida z Lelowa'; the HO building is reported to stand facing the tziyun but is not mapped - approximate"
+      },
+      "when": "Hilula of R' Dovid of Lelov (7 Shevat); year-round operation not known",
+      "how": null,
+      "phone": null,
+      "website": null,
+      "run_by": "Lelov Chassidus (Lelover Rebbe)",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.bhol.co.il/news/1326138",
+          "kind": "news",
+          "says": "Existing hachnasas orchim building in Lelów, on a communist-era factory built on the ruins of R' Dovid's house, directly opposite his tziyun; $1M pledged for a new one (search snippet, undated)"
+        },
+        {
+          "url": "https://www.jdn.co.il/flashes/1899398/",
+          "kind": "news",
+          "says": "2023-01-29: cornerstone laid for hachnasas orchim buildings in Lelów"
+        }
+      ],
+      "notes": "Status of the new building unknown."
+    },
+    {
+      "name": "Hachnasas Orchim Kaliv (opposite the Kaliver Rebbe's ohel)",
+      "name_he": "הכנסת אורחים קאליב",
+      "kind": "kever_kitchen",
+      "ho_type": "meals",
+      "town": "Nagykálló (Kalov)",
+      "country": "Hungary",
+      "address": null,
+      "lat": 47.8704661,
+      "lon": 21.8473161,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/10052173582",
+        "says": "Coordinates are the OSM tomb of R' Yitzchak Eizik Taub; the HO building is described as opposite the tziyun but is not mapped - approximate"
+      },
+      "when": "Used at the hilula (7 Adar); other times unknown",
+      "how": null,
+      "phone": null,
+      "website": null,
+      "run_by": null,
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.jdn.co.il/flashes/2166558/",
+          "kind": "news",
+          "says": "2024-03-26: after the tziyun the group went to 'the hachnasas orchim building opposite the tziyun' for a l'chaim tish; the seudah was later in Kerestir"
+        }
+      ],
+      "notes": "Services beyond hilula gatherings not documented."
+    },
+    {
+      "name": "Hachnossas Orchim Sanz (by the Divrei Chaim's beis hachaim)",
+      "name_he": "הכנסת אורחים צאנז",
+      "kind": "kever_kitchen",
+      "ho_type": "meals",
+      "town": "Nowy Sącz (Sanz)",
+      "country": "Poland",
+      "address": null,
+      "lat": 49.6337279,
+      "lon": 20.6898929,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/330144262",
+        "says": "Coordinates are the OSM ohel 'Grób cadyka Chaima ben Arie Lejb Halberstama'; the HO building was described (2011) as just outside the beis hachaim - approximate"
+      },
+      "when": null,
+      "how": null,
+      "phone": null,
+      "website": null,
+      "run_by": "Hachnossas Orchim Sanz (c/o London)",
+      "confidence": "unclear",
+      "evidence": [
+        {
+          "url": "https://www.theyeshivaworld.com/news/headlines-breaking-stories/92101/hachnossas-orchim-to-open-outside-beis-hachaim-in-sanz-poland.html",
+          "kind": "news",
+          "says": "2011-05-11: hachnossas orchim being built just outside the pre-war beis hachaim: refreshments, rest, daven, learn; contact via 49 Bridge Lane, London"
+        }
+      ],
+      "notes": "Only a 2011 report found; an undated visitor account in search results mentions free kosher food at a house near the Sanz rebbe's grave. Current status unknown."
+    },
+    {
+      "name": "Hachnosas Orchim of Krakow (Ohel Avraham)",
+      "name_he": "הכנסת אורחים קראקא - אהל אברהם",
+      "kind": "meal_center",
+      "ho_type": "meals",
+      "town": "Kraków (Kazimierz)",
+      "country": "Poland",
+      "address": null,
+      "lat": 50.051855,
+      "lon": 19.9449466,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=3228454",
+        "says": "Nominatim centroid of the Kazimierz district; the facility's street address was not found"
+      },
+      "when": null,
+      "how": null,
+      "phone": null,
+      "website": null,
+      "run_by": "R' Avraham Solden",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.nurphoto.com/photo/13354719",
+          "kind": "news",
+          "says": "2026-02-21 photo caption: the Hachnosas Orchim of Krakow, known as Ohel Avraham, in Kazimierz, led by R' Avraham Solden, provides kosher meals and hospitality to Jewish visitors to historic sites and ancestral graves"
+        }
+      ],
+      "notes": "Single source (photo agency caption); no address or contacts found. Search budget ran out before more could be checked."
+    },
+    {
+      "name": "Pilgrim guest rooms and dining hall at the tomb of R' Amram ben Diwan (Asjen)",
+      "name_he": "חדרי אירוח ומתחם סעודות לעולי הרגל בציון רבי עמרם בן דיוואן",
+      "kind": "kever_kitchen",
+      "ho_type": "both",
+      "town": "Asjen (near Ouezzane)",
+      "country": "Morocco",
+      "address": null,
+      "lat": 34.8489333,
+      "lon": -5.6175593,
+      "location_precision": "town",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/1237/",
+        "says": "Diarna map pin for 'Shrine of Rabbi Amram Ben Diwan at Asjen' (34.8489333, -5.6175593); the pin sits on the Asjen commune centre, so treat it as the village only"
+      },
+      "when": "Hilula around Lag BaOmer; the site is visited year-round but the facilities are built for the hilula",
+      "how": "Hilula is organised by the Moroccan Jewish community (Conseil des communautés israélites); arrange through the hilula organisers",
+      "phone": null,
+      "website": null,
+      "run_by": "Moroccan Jewish community; mausoleum manager Aloun Sami (CCME)",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.bhol.co.il/news/764849",
+          "kind": "news",
+          "says": "2016-07-28 travelogue: 'dozens of small villas for rent alongside dozens of smaller guest rooms meant for those coming to the annual hilula, and a huge complex for the pilgrims' meals with a modern kitchen, hall, showers, synagogue and mikveh'"
+        },
+        {
+          "url": "https://www.ccme.org.ma/des-centaines-de-juifs-du-monde-entier-affluent-a-asjen-pour-commemorer-la-hiloula",
+          "kind": "news",
+          "says": "hundreds of Jews from around the world come to Asjen for the hilula; mausoleum manager Aloun Sami quoted"
+        }
+      ],
+      "notes": "Only source for the rooms/meal hall is a 2016 article; villas are rented, the smaller guest rooms' terms (free/donation/paid) are not stated."
+    },
+    {
+      "name": "Pilgrim guest rooms at the shrine of R' David u'Moshe (Agouim / Timzerit)",
+      "name_he": "חדרי אירוח לעולי הרגל בציון רבי דוד ומשה",
+      "kind": "guest_house",
+      "ho_type": "lodging",
+      "town": "Agouim (Timzerit), Ouarzazate Province",
+      "country": "Morocco",
+      "address": null,
+      "lat": 31.1563929,
+      "lon": -7.4617715,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/1165448862",
+        "says": "OSM place node 'Agouim'. Diarna's pin (31.94594, -7.32288) is ~90 km away and was not used"
+      },
+      "when": "Hilula on Rosh Chodesh Cheshvan",
+      "how": null,
+      "phone": null,
+      "website": null,
+      "run_by": null,
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/29/",
+          "kind": "other",
+          "says": "shrine complex 'includes an old cemetery, a large synagogue, and guest rooms for hundreds of pilgrims who visit the rabbi's grave each year for his hillula' (undated)"
+        },
+        {
+          "url": "https://en.yabiladi.com/articles/details/80491/jewish-pilgrimage-morocco-david-moshe.html",
+          "kind": "news",
+          "says": "2019-07-02: Rabbi David ou Moshe is buried in Agouim, a small village near Ouarzazate"
+        }
+      ],
+      "notes": "Terms of the rooms (free/donation/paid) not stated. Shrine itself not mapped; pin is the village."
+    },
+    {
+      "name": "Guest houses at the shrine of Moulay Ighi (Zekarten)",
+      "name_he": "חדרי אירוח בציון מולאי איגי (זקרטן)",
+      "kind": "guest_house",
+      "ho_type": "lodging",
+      "town": "Zekarten (High Atlas, Marrakech-Ouarzazate road)",
+      "country": "Morocco",
+      "address": null,
+      "lat": 31.464049,
+      "lon": -7.32095,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/24/",
+        "says": "Diarna map pin for 'Shrine of Moulay Ighi at Zekarten'; the guest houses are inside the walled shrine complex"
+      },
+      "when": "Hilula on Lag BaOmer; pilgrims also come at other times",
+      "how": null,
+      "phone": null,
+      "website": null,
+      "run_by": null,
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/24/",
+          "kind": "other",
+          "says": "'pilgrims ... can now stay in new guesthouses and even enjoy a modern synagogue on the premises'; complex 'includes a shrine for the rabbi, plus a small cemetery, synagogue, and guest houses' (undated, video 2010)"
+        }
+      ],
+      "notes": "Single undated secondary source; terms not stated."
+    },
+    {
+      "name": "Guest rooms at the tomb of R' Shlomo ben Lhensh (Ourika Valley)",
+      "name_he": "חדרי אירוח בציון רבי שלמה בן לחנס",
+      "kind": "guest_house",
+      "ho_type": "lodging",
+      "town": "Ourika Valley, Al Haouz",
+      "country": "Morocco",
+      "address": null,
+      "lat": 31.318466,
+      "lon": -7.75381,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/19/",
+        "says": "Diarna map pin for 'Tomb of Rabbi Shlomo ben Lhensh at Ourika Valley'; the guest rooms are part of the tomb complex"
+      },
+      "when": null,
+      "how": null,
+      "phone": null,
+      "website": null,
+      "run_by": "caretaker family at the shrine",
+      "confidence": "unclear",
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/19/",
+          "kind": "other",
+          "says": "renovated tomb complex 'includes several guest rooms for visitors (some of whom come to visit for a week or more)'; resident caretaker Hannaniyah (undated)"
+        },
+        {
+          "url": "https://en.yabiladi.com/articles/details/83872/jewish-pilgrimage-morocco-rabbi-shlomo.html",
+          "kind": "news",
+          "says": "caretaker Hananiyah Alfassi has died; Fadma now looks after his family and the shrine, which is visited yearly by people from Israel, France and Morocco"
+        }
+      ],
+      "notes": "Diarna's description predates the caretaker's death; whether the rooms still take guests is unknown."
+    },
+    {
+      "name": "Pilgrim rooms at the shrine of R' David ben Baruch HaKohen (near Taroudant)",
+      "name_he": "חדרי אירוח לעולי הרגל בציון רבי דוד בן ברוך הכהן",
+      "kind": "guest_house",
+      "ho_type": "lodging",
+      "town": "Bizou / Azrou n'Bahamou, near Oulad Berhil, Taroudant Province",
+      "country": "Morocco",
+      "address": null,
+      "lat": 30.604951,
+      "lon": -8.413231,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/42/",
+        "says": "Diarna map pin for 'Shrine of David Ben Barukh at Bizou'"
+      },
+      "when": "Hilula in December (about two weeks, around the end of Chanukah)",
+      "how": "Hilula organised by the Azugh family (Casablanca)",
+      "phone": null,
+      "website": null,
+      "run_by": "Azugh family",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.moroccoworldnews.com/2017/12/93739/morocco-security-jewish-hiloula-taroudant-david-ben-baroukh/",
+          "kind": "news",
+          "says": "Dec 2017: the shrine offers 300 rooms for the annual visitors (seen in search-result summary; page refused direct fetch)"
+        },
+        {
+          "url": "https://lematin.ma/journal/2020/communaute-juive-celebre-moussem-annuel-rabbin-david-ben-baroukh/329040.html",
+          "kind": "news",
+          "says": "2020: mausoleum equipped with structures and buildings to host pilgrims arriving in groups during the moussem (seen in search-result summary; page refused direct fetch)"
+        },
+        {
+          "url": "http://archive.diarna.org/site/detail/public/42/",
+          "kind": "other",
+          "says": "the Azugh family is responsible for the upkeep of and hillula to his shrine"
+        }
+      ],
+      "notes": "Sources disagree slightly on the village name (Tinzert / Aghzo n'Bahamou / Tlata d'Mnabha). Terms of the rooms not stated."
+    },
+    {
+      "name": "Pilgrim rooms at the shrine of R' Avraham Awriwer - Mwalin Dad (near Settat)",
+      "name_he": "חדרי אירוח בציון רבי אברהם אוריואר (מואלין דאד)",
+      "kind": "guest_house",
+      "ho_type": "lodging",
+      "town": "Mountain 17 km from Settat",
+      "country": "Morocco",
+      "address": null,
+      "lat": 32.68072,
+      "lon": -7.675477,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/2776/",
+        "says": "Diarna map pin for 'Mwalin Dad Shrine, Settat'; the rooms are attached to the shrine"
+      },
+      "when": "Hilula on Lag BaOmer; year-round pilgrims",
+      "how": null,
+      "phone": null,
+      "website": null,
+      "run_by": null,
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/2776/",
+          "kind": "other",
+          "says": "access improved 'through the construction of a roadway from Settat and a series of rooms and synagogue attached to the shrine' (undated, citing a book)"
+        },
+        {
+          "url": "https://www.ccme.org.ma/settat-la-communaute-juive-celebre-la-hiloula-au-mausolee-du-rabbi-aouriour",
+          "kind": "news",
+          "says": "Settat: the Jewish community celebrates the hiloula at the mausoleum of Rabbi Aouriour"
+        }
+      ],
+      "notes": "Single secondary source for the rooms; terms not stated."
+    },
+    {
+      "name": "Tiferet Refael guest rooms and synagogue by the tomb of R' Raphael Ankawa (Salé)",
+      "name_he": "חדרי אירוח ובית כנסת תפארת רפאל ליד ציון רבי רפאל אנקאווה",
+      "kind": "guest_house",
+      "ho_type": "both",
+      "town": "Salé",
+      "country": "Morocco",
+      "address": null,
+      "lat": 34.0365909,
+      "lon": -6.8076721,
+      "location_precision": "town",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/2719/",
+        "says": "Diarna pin for the tomb of Rabbi Raphael Ankawa in the Jewish cemetery of Salé; the guest rooms are 'next to the cemetery' but not mapped, so precision is kept at town level"
+      },
+      "when": "Hilula (4 Av) and group visits; Shabbos meals were held there during the 2022 hilula",
+      "how": null,
+      "phone": null,
+      "website": null,
+      "run_by": "Friends of the Tiferet Refael institutions",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.jdn.co.il/?p=1802507",
+          "kind": "news",
+          "says": "2022-08-08: 'next to the cemetery a synagogue and guest rooms were built in recent years by friends of the Tiferet Refael institutions'; prayers and Shabbat meals were held there"
+        }
+      ],
+      "notes": "One news report; unclear whether the rooms are open beyond the hilula or free."
+    }
+  ],
+  "left_out": [
+    {
+      "name": "Gutnick Center (Chabad of Hebron), by Me'aras HaMachpela",
+      "why": "Event hall / visitor exhibit with paid meals and food for sale; not a free hachnasat orchim"
+    },
+    {
+      "name": "Rabbi Mordechai Machlis Shabbos meals (Maalot Dafna, Jerusalem)",
+      "why": "Private family home - privacy rule"
+    },
+    {
+      "name": "Men's Heritage House / 'Jerusalem House' (heritagehouse.org.il)",
+      "why": "No published street address (only 'near the Hurva'); site content dated 2013"
+    },
+    {
+      "name": "Or HaRashbi hospitality compound, Meron",
+      "why": "Seasonal Lag BaOmer tent near the Meron moshav entrance; source (bhol) blocked and no fixed location"
+    },
+    {
+      "name": "Kever Yosef (Shechem)",
+      "why": "Visits only on army-coordinated nights; no hachnasat orchim facility found"
+    },
+    {
+      "name": "Amuka and Tzfas",
+      "why": "No dedicated hachnasat orchim facility found in the sources checked (web search budget ran out)"
+    },
+    {
+      "name": "'הכנסת אורחים' street, Meah Shearim (OSM way 279371752)",
+      "why": "Only a street/lane name in OSM, not an operating facility"
+    },
+    {
+      "name": "Chabad House at the Alter Rebbe's ohel, Hadiach",
+      "why": "OSM shows 'Будинок Хабаду' next to the ohel (way 815472096, +380 50 317 8770), but no source found describing meals or beds for visitors; web search budget ran out before it could be checked. Worth a follow-up."
+    },
+    {
+      "name": "Kever towns Anipoli (Hannopil), Zhydachiv, Sadhora (Sadigura), Kosiv, Vyzhnytsia, Bratslav, Yampil, Zviahel, Mlyniv, Sasiv, Hnativka",
+      "why": "No dedicated hachnasat orchim found in OSM around the kevarim; web searches for most of these could not be run (session search limit reached)."
+    },
+    {
+      "name": "Uman hostels/hotels around Pushkina (e.g. Oholei Tzadikim office, Orot, V Hotel, River House)",
+      "why": "Paid commercial lodging"
+    },
+    {
+      "name": "Ohalei Tzadikim refugee center, Mezhibozh (2022)",
+      "why": "Wartime refugee hosting, merged into the Mezhibozh guest house entry"
+    },
+    {
+      "name": "Breslov Research Institute Rosh Hashana lodging, Uman",
+      "why": "Paid registration lodging (food served by Scheiner, covered by that entry)"
+    },
+    {
+      "name": "Footsteps of the Wonder Rabbis center, Olaszliszka (Liska)",
+      "why": "Heritage center with paid guest rooms and kosher kitchen (opened 2016), used by tour groups - paid lodging, not hachnasas orchim"
+    },
+    {
+      "name": "New hachnasas orchim building, Liska (Ohel 'Leah Indig')",
+      "why": "Only a naming-rights pledge for a building 'to be built' (kikar.co.il hilula report); no evidence it operates"
+    },
+    {
+      "name": "Ujhel (Sátoraljaújhely) guest house by the cemetery",
+      "why": "Hamichlol mentions a guest house for Jewish tourists built near the cemetery but the page was not readable (403) and no operator, address or date found"
+    },
+    {
+      "name": "Sighet / Satu Mare (Satmar) hachnasas orchim",
+      "why": "No dedicated facility found; visits arranged via the Jewish community, Satmar yahrzeit trips self-catered"
+    },
+    {
+      "name": "Budapest, Prague, Vilnius dedicated hachnasas orchim",
+      "why": "Nothing found beyond Chabad/community Shabbos meals and student meals (Chabad Prague 'Shelanu', 2022) - out of scope"
+    },
+    {
+      "name": "Hachnasas Orchim at Rabbi Simcha Krakowski / 'Orchot Shimon', Lizhensk",
+      "why": "Hilula-only tent operation; may be the same organization as Hachnasas Orchim Lizhensk - noted there instead"
+    },
+    {
+      "name": "Ropczyce (Ropshitz)",
+      "why": "No hachnasas orchim facility found"
+    },
+    {
+      "name": "Hachnosas Orchim Noam Shabbos (London) / Beis Kosov, 96 Lewis Gardens N16",
+      "why": "Charity Commission trading name only; registered address is a residential street (likely a private home) and no public facility described - privacy rule"
+    },
+    {
+      "name": "Hachnosas Orchim Trust, Salford (charity 1174672)",
+      "why": "Grant-making charity (education, poverty relief); registered at a residential address; no guest house or meals described"
+    },
+    {
+      "name": "Antwerp hachnosas orchim facility",
+      "why": "Searched English/Dutch/Hebrew; found no dedicated hachnosas orchim house or organisation with a public address"
+    },
+    {
+      "name": "Paris hakhnassat orhim facility",
+      "why": "No dedicated facility with a public address found (only Chabad houses / Moishe House, out of scope)"
+    },
+    {
+      "name": "Stamford Hill / Golders Green / Manchester / Gateshead hachnosas orchim houses",
+      "why": "No dedicated facility with a public address found; results were commercial kosher B&Bs and hospital-patient meal charities (bikur cholim, other researcher)"
+    },
+    {
+      "name": "Pinto house, Essaouira (Mogador)",
+      "why": "Historic house/synagogue of R' Chaim Pinto where a family member welcomes visitors (Telquel 2014); no evidence of meals/lodging for pilgrims"
+    },
+    {
+      "name": "Shrine of R' Shmuel Abuhatzeira, Erfoud",
+      "why": "Diarna mentions only a function hall for the hilula; no lodging or regular meals evidenced"
+    },
+    {
+      "name": "Shrine of R' Yahya Lakhdar, Sidi Eddahbi near Ben Ahmed",
+      "why": "No source on lodging or meals for pilgrims found"
+    },
+    {
+      "name": "Shrine of R' Chaim ben Diwan, Ouirgane",
+      "why": "Diarna describes only the tomb room; no guest facilities evidenced"
+    },
+    {
+      "name": "R' Yaakov Abuhatzeira, Damanhur (Egypt)",
+      "why": "Out of scope per brief; no facility researched"
+    }
+  ]
+}

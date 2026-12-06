@@ -1,0 +1,2902 @@
+{
+  "region": "North America",
+  "checked": "2026-12-06",
+  "places": [
+    {
+      "name": "Chesed Room at Alaris Health / Select Home",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Rochelle Park, NJ",
+      "country": "United States",
+      "address": "96 Parkway, Rochelle Park, NJ 07662",
+      "lat": 40.8977315,
+      "lon": -74.0739878,
+      "location_precision": "address",
+      "location_source": {
+        "url": "https://www.google.com/maps/place/96+Parkway,+Rochelle+Park,+NJ+07662/@40.8977355,-74.0765627,17z/data=!3m1!4b1!4m6!3m5!1s0x89c2fa32f56c8ef1:0xed9766a47134db34!8m2!3d40.8977315!4d-74.0739878!16s%2Fg%2F11b8v4kth7?entry=ttu&g_ep=EgoyMDI1MTEyMy4xIKXMDSoASAFQAw%3D%3D",
+        "says": "Google Maps link on the Chesed 24/7 room page; pin '96 Parkway, Rochelle Park, NJ 07662' at 40.8977315,-74.0739878"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "1st floor, past elevators on the left. Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/alaris-health-select-home",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/alaris-health-select-home",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): Alaris Health/ Select Home, 96 Parkway Rochelle Park, NJ 07662; Chesed Room: 1st floor, past elevators on the left"
+        }
+      ],
+      "notes": "Sub-acute / rehab facility rather than an acute hospital."
+    },
+    {
+      "name": "Chesed Room at Calvary Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Bronx, NY",
+      "country": "United States",
+      "address": "1740 Eastchester Rd, Bronx, NY 10461",
+      "lat": 40.8480023,
+      "lon": -73.8437819,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Calvary%20Hospital%2C%201740%20Eastchester%20Road%2C%20Bronx",
+        "says": "Nominatim/OSM: Calvary Hospital - Bronx Campus, 1740, Eastchester Road, The Bronx, Bronx County, New York, 10461, United States"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "3rd floor across the family lounge. Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/calvary-hospital",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/calvary-hospital",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): Calvary Hospital, 1740 Eastchester Rd Bronx, NY 10461; Chesed Room: 3rd floor across the family lounge"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Chesed Room at Garnet Health Catskills (Harris) Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Harris, NY",
+      "country": "United States",
+      "address": "68 Harris-Bushville Rd, Harris, NY 12742",
+      "lat": 41.709411,
+      "lon": -74.7379283,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.google.com/maps/place/Garnet+Health+Medical+Center+-+Catskills,+Harris+Campus/@41.709411,-74.7405032,17z/data=!3m2!4b1!5s0x882d52075548aaa7:0x599792cee9c197cd!4m6!3m5!1s0x89dcbaf68ee69063:0x20de7f763164b326!8m2!3d41.709411!4d-74.7379283!16s%2Fg%2F11c75xn_s7",
+        "says": "Google Maps link on the Chesed 24/7 room page; pin 'Garnet Health Medical Center - Catskills, Harris Campus' at 41.709411,-74.7379283"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "5th floor room #501. Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/catskill-regional-harris-hospital",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/catskill-regional-harris-hospital",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): Catskill Regional (Harris) Hospital, 68 Harris-Bushville Rd. Harris, NY 12742; Chesed Room: 5th floor room #501"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Chesed Room at NewYork-Presbyterian Allen Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "New York, NY",
+      "country": "United States",
+      "address": "5141 Broadway, New York, NY 10034",
+      "lat": 40.8733663,
+      "lon": -73.9131104,
+      "location_precision": "address",
+      "location_source": {
+        "url": "https://www.google.com/maps/place/5141+Broadway,+New+York,+NY+10034/@40.8733703,-73.9156853,17z/data=!3m1!4b1!4m6!3m5!1s0x89c2f3f2a15b96cb:0x3780f6347491505a!8m2!3d40.8733663!4d-73.9131104!16s%2Fg%2F11bw3gc6gd",
+        "says": "Google Maps link on the Chesed 24/7 room page; pin '5141 Broadway, New York, NY 10034' at 40.8733663,-73.9131104"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "1st floor, room #1019 near the Labor & Delivery Unit. Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/columbia-allen-hospital",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/columbia-allen-hospital",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): Columbia Allen Hospital, 5141 Broadway, New York, NY 10034; Chesed Room: 1st floor, room #1019 near the Labor & Delivery Unit"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Chesed Room at Morgan Stanley Children's Hospital (Columbia)",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "New York, NY",
+      "country": "United States",
+      "address": "3959 Broadway, New York, NY 10032",
+      "lat": 40.839683,
+      "lon": -73.9411436,
+      "location_precision": "address",
+      "location_source": {
+        "url": "https://www.google.com/maps/place/3959+Broadway,+New+York,+NY+10032/@40.839683,-73.9411436,17z/data=!3m1!4b1!4m6!3m5!1s0x89c2f71a42bd600b:0x340293340c91c6f2!8m2!3d40.839683!4d-73.9411436!16s%2Fg%2F11lfcnnp4v",
+        "says": "Google Maps link on the Chesed 24/7 room page; pin '3959 Broadway, New York, NY 10032' at 40.839683,-73.9411436"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "1st floor, room #108 next to central elevators. Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/columbia-childrens-hospital",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/columbia-childrens-hospital",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): Columbia Childrens Hospital, 3959 Broadway Cor. 165th St. NYC New York, NY 10032; Chesed Room: 1st floor, room #108 next to central elevators"
+        },
+        {
+          "url": "https://www.hatzolahpassaic.org/hospitals/",
+          "kind": "other",
+          "says": "Columbia Presbyterian: fully stocked Bikur Cholim room, 6th floor, Morgan Stanley Children's Hospital (undated)"
+        }
+      ],
+      "notes": "Hatzolah of Passaic's hospital page (undated) instead places a 'fully stocked Bikur Cholim room' on the 6th floor of Morgan Stanley Children's Hospital - may be an older location or a second room."
+    },
+    {
+      "name": "Chesed Room at NewYork-Presbyterian / Columbia Milstein Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "New York, NY",
+      "country": "United States",
+      "address": "177 Fort Washington Ave, New York, NY 10032",
+      "lat": 40.8415162,
+      "lon": -73.942993,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.google.com/maps/place/CUIMC%2FMilstein+Hospital+Building/@40.8415202,-73.9455679,17z/data=!3m2!4b1!5s0x89c2ea16a537fbc9:0xd8f90bfe040e061e!4m6!3m5!1s0x89c2f69b9ae9d833:0x27bff071752b797d!8m2!3d40.8415162!4d-73.942993!16s%2Fg%2F1th1dnjh",
+        "says": "Google Maps link on the Chesed 24/7 room page; pin 'CUIMC/Milstein Hospital Building' at 40.8415162,-73.942993"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "6th floor, Hudson South Room #6-112. Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/columbia-milstein",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/columbia-milstein",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): Columbia Milstein, 177 Fort Washington Ave, New York, NY 10032; Chesed Room: 6th floor, Hudson South Room #6-112"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Chesed Room at Ellenville Regional Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Ellenville, NY",
+      "country": "United States",
+      "address": "10 Healthy Way, Ellenville, NY 12428",
+      "lat": 41.7330328,
+      "lon": -74.3793643,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.google.com/maps/place/Ellenville+Regional+Hospital/@41.7330328,-74.3793643,15z/data=!4m6!3m5!1s0x89dcdcead8420c95:0x92a144cb98f2ac0f!8m2!3d41.7330328!4d-74.3793643!16s%2Fm%2F04g3p9x",
+        "says": "Google Maps link on the Chesed 24/7 room page; pin 'Ellenville Regional Hospital' at 41.7330328,-74.3793643"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "Off the main lobby, across the gift shop. Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/ellenville-regional-hospital",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/ellenville-regional-hospital",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): Ellenville Regional Hospital, 10 Healthy Way, Ellenville, NY 12428, United States; Chesed Room: Off the main lobby, across the gift shop"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Chesed Room at Englewood Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Englewood, NJ",
+      "country": "United States",
+      "address": "350 Engle St, Englewood, NJ 07631",
+      "lat": 40.9043721,
+      "lon": -73.9685129,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Englewood%20Hospital%2C%20350%20Engle%20Street%2C%20Englewood%2C%20NJ",
+        "says": "Nominatim/OSM: Englewood Hospital Medical Center, 350, Engle Street, Englewood, Bergen County, New Jersey, 07631, United States"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "3rd floor, room #3-225. Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/englewood-hospital",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/englewood-hospital",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): Englewood Hospital, 350 Engle St. Englewood, NJ 07631; Chesed Room: 3rd floor, room #3-225"
+        },
+        {
+          "url": "https://www.hatzolahpassaic.org/hospitals/",
+          "kind": "other",
+          "says": "Englewood Hospital: Shabbos room and kosher kitchen, 3rd floor (undated)"
+        }
+      ],
+      "notes": "Hatzolah of Passaic's page also mentions a Shabbos room and kosher kitchen on the 3rd floor (same floor)."
+    },
+    {
+      "name": "Chesed Rooms at Good Samaritan Hospital (Suffern)",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Suffern, NY",
+      "country": "United States",
+      "address": "255 Lafayette Ave, Suffern, NY 10901",
+      "lat": 41.111442,
+      "lon": -74.1340255,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.google.com/maps/place/Good+Samaritan+Hospital/@41.1114701,-74.1372887,17z/data=!3m1!5s0x89c2e0b7df535211:0xca4c0cef15eec31d!4m10!1m2!2m1!1sGOOD+SAMARITAN-SUFFERN!3m6!1s0x89c2e0c8171822eb:0x994c278f2b84855!8m2!3d41.111442!4d-74.1340255!15sChZHT09EIFNBTUFSSVRBTi1TVUZGRVJOWhgiFmdvb2Qgc2FtYXJpdGFuIHN1ZmZlcm6SAQhob3NwaXRhbJoBI0NoWkRTVWhOTUc5blMwVkpRMEZuU1VNMk4zVXRUMHAzRUFF4AEA!16s%2Fm%2F03m4tjn",
+        "says": "Google Maps link on the Chesed 24/7 room page; pin 'Good Samaritan Hospital' at 41.111442,-74.1340255"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "1. Main corridor behind the information desk 2. Emergency Room kosher fridge. Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/good-samaritan-hospital",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/good-samaritan-hospital",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): Good Samaritan Hospital, 255 Lafayette Ave. Suffern, NY 10901; Chesed Room: 1. Main corridor behind the information desk 2. Emergency Room kosher fridge"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Chesed Rooms at Hackensack University Medical Center",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Hackensack, NJ",
+      "country": "United States",
+      "address": "30 Prospect Ave, Hackensack, NJ 07601",
+      "lat": 40.8838131,
+      "lon": -74.0563141,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.google.com/maps/place/Hackensack+University+Medical+Center/@40.8838131,-74.0563141,15z/data=!4m6!3m5!1s0x89c2fa2081ad84c7:0x3a59ee0a35774f90!8m2!3d40.8838131!4d-74.0563141!16s%2Fg%2F1tdhmrrl",
+        "says": "Google Maps link on the Chesed 24/7 room page; pin 'Hackensack University Medical Center' at 40.8838131,-74.0563141"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "1. Women’s Building: 5th floor west room #121 2. Main Building: 4th floor room #4654 3. Helena Theurer Pavilion: 7th floor room #7018A. Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/hackensack-medical-center",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/hackensack-medical-center",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): Hackensack Medical Center, 30 Prospect Ave Hackensack, NJ 07601; Chesed Room: 1. Women’s Building: 5th floor west room #121 2. Main Building: 4th floor room #4654 3. Helena Theurer Pavilion: 7th floor room #7018A"
+        },
+        {
+          "url": "https://www.hatzolahpassaic.org/hospitals/",
+          "kind": "other",
+          "says": "Hackensack UMC: kosher food pantries (5th floor, Sanzari Children's Hospital); contact Security/Pastoral Care for access (undated)"
+        }
+      ],
+      "notes": "Separate entry: Shomer Shabbat suites (lodging) at the Audrey Hepburn Children's House, run with Bikur Cholim of Bergen County."
+    },
+    {
+      "name": "Chesed Room at Hospital for Special Surgery",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "New York, NY",
+      "country": "United States",
+      "address": "535 E 70th St, New York, NY 10021",
+      "lat": 40.7650618,
+      "lon": -73.9529121,
+      "location_precision": "address",
+      "location_source": {
+        "url": "https://www.google.com/maps/place/535+E+70th+St,+New+York,+NY+10021/@40.7650658,-73.955487,17z/data=!3m1!4b1!4m6!3m5!1s0x89c2595906577b77:0x6dd9412540fe2545!8m2!3d40.7650618!4d-73.9529121!16s%2Fg%2F11rcqskz3g",
+        "says": "Google Maps link on the Chesed 24/7 room page; pin '535 E 70th St, New York, NY 10021' at 40.7650618,-73.9529121"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "2nd floor, west room #167. Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/hospital-for-special-surgery",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/hospital-for-special-surgery",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): Hospital For Special Surgery, 535 E 70th St, New York, NY 10021; Chesed Room: 2nd floor, west room #167"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Chesed Room at Lenox Hill Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "New York, NY",
+      "country": "United States",
+      "address": "100 E 77th St, New York, NY 10075",
+      "lat": 40.7738452,
+      "lon": -73.9608332,
+      "location_precision": "address",
+      "location_source": {
+        "url": "https://www.google.com/maps/place/100+E+77th+St,+New+York,+NY+10075/@40.773652,-73.9634299,17z/data=!3m1!4b1!4m6!3m5!1s0x89c258957477adad:0x6095c2aa3ba849b1!8m2!3d40.7738452!4d-73.9608332!16s%2Fg%2F11bytnhkcs?entry=ttu&g_ep=EgoyMDI1MTEyMy4xIKXMDSoASAFQAw%3D%3D",
+        "says": "Google Maps link on the Chesed 24/7 room page; pin '100 E 77th St, New York, NY 10075' at 40.7738452,-73.9608332"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "4th floor, off the lounge. Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/lenox-hill-hospital",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/lenox-hill-hospital",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): Lenox Hill Hospital, 100 E. 77th St. New York NY\t10075; Chesed Room: 4th floor, off the lounge"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Chesed pantry at Long Island Jewish Forest Hills",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Forest Hills, NY",
+      "country": "United States",
+      "address": "102-01 66th Rd, Forest Hills, NY 11375",
+      "lat": 40.7290511,
+      "lon": -73.8517386,
+      "location_precision": "address",
+      "location_source": {
+        "url": "https://www.google.com/maps/place/102-01+66th+Rd,+Forest+Hills,+NY+11375/@40.7290551,-73.8543135,17z/data=!3m1!4b1!4m6!3m5!1s0x89c25e2e4e03c283:0xc0503a7774e1136e!8m2!3d40.7290511!4d-73.8517386!16s%2Fg%2F11bw3x5z90?entry=ttu&g_ep=EgoyMDI1MTEyMy4xIKXMDSoASAFQAw%3D%3D",
+        "says": "Google Maps link on the Chesed 24/7 room page; pin '102-01 66th Rd, Forest Hills, NY 11375' at 40.7290511,-73.8517386"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "Pantry. 1st floor off the cafeteria. Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/long-island-jewish-forest-hills",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/long-island-jewish-forest-hills",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): Long Island Jewish Forest Hills, 102-01 66th Rd Forest Hills NY 11375; Chesed Room: Pantry. 1st floor off the cafeteria"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Chesed Room at Memorial Sloan Kettering",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "New York, NY",
+      "country": "United States",
+      "address": "1275 York Ave, New York, NY 10065",
+      "lat": 40.7641925,
+      "lon": -73.9562403,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.google.com/maps/place/Memorial+Sloan+Kettering+Cancer+Center+New+York/@40.7641925,-73.9562403,15z/data=!4m6!3m5!1s0x89c258c3ae6ed305:0x2016bdf87e63c0a9!8m2!3d40.7641925!4d-73.9562403!16zL20vMDUzbWNi",
+        "says": "Google Maps link on the Chesed 24/7 room page; pin 'Memorial Sloan Kettering Cancer Center New York' at 40.7641925,-73.9562403"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "1st floor, room #C-172. Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/memorial-sloan-kettering",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/memorial-sloan-kettering",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): Memorial Sloan Kettering, 1275 York Ave. New York, NY 10065; Chesed Room: 1st floor, room #C-172"
+        },
+        {
+          "url": "https://in.mskcc.org/sites/default/files/node/19442/documents/jewishbrochure_11.21.22_revised_0.pdf",
+          "kind": "org",
+          "says": "MSK Jewish patient brochure (rev. Nov 2022) lists the Chesed room, room C-172, open 24/7"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Chesed Room at Mount Sinai Hospital (Guggenheim Pavilion)",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "New York, NY",
+      "country": "United States",
+      "address": "1190 5th Ave, New York, NY 10029",
+      "lat": 40.7902106,
+      "lon": -73.9521529,
+      "location_precision": "address",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Mount%20Sinai%20Hospital%2C%201190%205th%20Avenue%2C%20New%20York",
+        "says": "Nominatim/OSM: Mount Sinai Emergency Medicine, 1190, 5th Avenue, Manhattan Community Board 11, Manhattan, New York County, New York, 10029, United States (OSM node for the Mount Sinai emergency entrance at 1190 5th Ave; Chesed 24/7's own map link has no coordinates)"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "2nd floor west, next to the shul. Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/mount-sinai-guggenheim",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/mount-sinai-guggenheim",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): Mount Sinai Guggenheim, 1190 5th Ave.\tNew York NY\t10029; Chesed Room: 2nd floor west, next to the shul"
+        },
+        {
+          "url": "https://www.mountsinai.org/patient-care/chaplaincy-services/schedule-of-religious-services",
+          "kind": "org",
+          "says": "Chesed Room next to the Peck Jewish Chapel, 2nd floor west, Guggenheim Pavilion, 1190 Fifth Avenue; provides hospitality to patients and their loved ones"
+        }
+      ],
+      "notes": "Mount Sinai's own chaplaincy page: 'Chesed Room next to the Peck Jewish Chapel on the second floor west of Guggenheim Pavilion, 1190 Fifth Avenue ... provides hospitality to patients and their loved ones.'"
+    },
+    {
+      "name": "Chesed Room at Mount Sinai Morningside",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "New York, NY",
+      "country": "United States",
+      "address": "1111 Amsterdam Ave, New York, NY 10025",
+      "lat": 40.8052837,
+      "lon": -73.9617846,
+      "location_precision": "address",
+      "location_source": {
+        "url": "https://www.google.com/maps/place/1111+Amsterdam+Ave,+New+York,+NY+10025,+USA/@40.8055214,-73.9637527,16.5z/data=!4m6!3m5!1s0x89c2f7fb8db106f5:0xf6d02e1e74968be!8m2!3d40.8052837!4d-73.9617846!16s%2Fg%2F11t5lw9dh2",
+        "says": "Google Maps link on the Chesed 24/7 room page; pin '1111 Amsterdam Ave, New York, NY 10025, USA' at 40.8052837,-73.9617846"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "6th floor, room #6A-144, near Unit 6 west. Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/mount-sinai-morningside",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/mount-sinai-morningside",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): Mount Sinai Morningside, 1111 Amsterdam Avenue New York, NY 10025; Chesed Room: 6th floor, room #6A-144, near Unit 6 west"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Chesed Room at Newark Beth Israel Medical Center",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Newark, NJ",
+      "country": "United States",
+      "address": "201 Lyons Ave, Newark, NJ 07112",
+      "lat": 40.7100478,
+      "lon": -74.2125181,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.google.com/maps/place/Newark+Beth+Israel+Medical+Center/@40.7100518,-74.215093,17z/data=!3m2!4b1!5s0x89c2532a250a20af:0x38752e262592ac0e!4m6!3m5!1s0x89c2532a47228715:0x551defbec089d2bb!8m2!3d40.7100478!4d-74.2125181!16s%2Fm%2F04zzcp4?entry=ttu&g_ep=EgoyMDI2MDkwNi4wIKXMDSoASAFQAw%3D%3D",
+        "says": "Google Maps link on the Chesed 24/7 room page; pin 'Newark Beth Israel Medical Center' at 40.7100478,-74.2125181"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "Building D 3rd floor, off the surgical waiting room. Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/newark-beth-israel-medical-center",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/newark-beth-israel-medical-center",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): Newark Beth Israel Medical Center, 201 Lyons Ave, Newark, NJ 07112; Chesed Room: Building D 3rd floor, off the surgical waiting room."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Chesed Room at NewYork-Presbyterian / Weill Cornell",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "New York, NY",
+      "country": "United States",
+      "address": "525 E 68th St, New York, NY 10021",
+      "lat": 40.7648959,
+      "lon": -73.9549259,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.google.com/maps/place/New+York+Weill+Cornell+Medical+Neo/@40.7648959,-73.9549259,15z/data=!4m6!3m5!1s0x89c258c39818bbbb:0x26d030354d6facd1!8m2!3d40.7648959!4d-73.9549259!16s%2Fg%2F1tfxhltr",
+        "says": "Google Maps link on the Chesed 24/7 room page; pin 'New York Weill Cornell Medical Neo' at 40.7648959,-73.9549259"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "2nd floor, room #107 north. Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/new-york-cornell",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/new-york-cornell",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): New York Cornell, 525 East 68th Street. New York, NY 10021; Chesed Room: 2nd floor, room #107 north"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Chesed Room at Northern Westchester Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Mount Kisco, NY",
+      "country": "United States",
+      "address": "400 Main St, Mount Kisco, NY 10549",
+      "lat": 41.196483,
+      "lon": -73.7255436,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.google.com/maps/place/Northern+Westchester+Hospital/@41.196483,-73.7255436,15z/data=!4m6!3m5!1s0x89c2ba362d36278f:0x699ee67e9400d9b3!8m2!3d41.196483!4d-73.7255436!16s%2Fg%2F1trqj499",
+        "says": "Google Maps link on the Chesed 24/7 room page; pin 'Northern Westchester Hospital' at 41.196483,-73.7255436"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "1st floor of the lobby, room #W156. Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/northern-westchester-hospital",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/northern-westchester-hospital",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): Northern Westchester Hospital, 400 Main St, Mt Kisco, NY 10549, United States; Chesed Room: 1st floor of the lobby, room #W156"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Kosher fridge and Bikur Cholim facilities at Montefiore Nyack Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Nyack, NY",
+      "country": "United States",
+      "address": "111 N Midland Ave, Nyack, NY 10960",
+      "lat": 41.0958833,
+      "lon": -73.9260534,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.google.com/maps/place/Montefiore+Nyack+Hospital/@41.0958833,-73.9260534,15z/data=!4m6!3m5!1s0x89c2ea05c3622635:0x52c70ecafedda974!8m2!3d41.0958833!4d-73.9260534!16s%2Fm%2F04g3g57",
+        "says": "Google Maps link on the Chesed 24/7 room page; pin 'Montefiore Nyack Hospital' at 41.0958833,-73.9260534"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "Emergency Room kosher fridge next to the Nurse's Station (Pediatrics); expanded Bikur Cholim facilities in the hospital (ask Spiritual Care / security).",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/nyack-hospital",
+      "run_by": "Chesed 24/7; Rockland County Bikur Cholim",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/nyack-hospital",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): Nyack Hospital, 111 N Midland Ave, Nyack, NY 10960, United States; Chesed Room: Emergency Room kosher fridge next to Nurse's Station - Pediatrics"
+        },
+        {
+          "url": "https://montefiorenyack.org/press-releases/montefiore-nyack-hospital-hosts-ribbon-cutting-expanded-bikur-cholim-facilities",
+          "kind": "org",
+          "says": "Montefiore Nyack press release (March 2026, per search-result summary; page itself returned 403): ribbon-cutting for relocated and expanded Rockland County Bikur Cholim facilities at the hospital"
+        }
+      ],
+      "notes": "Chesed 24/7 lists only an ER kosher fridge here; the hospital's March 2026 release says Bikur Cholim facilities were relocated and expanded - exact room location not read (page blocked)."
+    },
+    {
+      "name": "Chesed Room at NewYork-Presbyterian Brooklyn Methodist Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Brooklyn, NY",
+      "country": "United States",
+      "address": "506 6th St, Brooklyn, NY 11215",
+      "lat": 40.6684619,
+      "lon": -73.9798295,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.google.com/maps/place/NewYork-Presbyterian+Brooklyn+Methodist+Hospital/@40.6684659,-73.9847004,16z/data=!3m2!4b1!5s0x89c2f8742a0219d5:0xb2d207efdf9cdf3f!4m6!3m5!1s0x89c25b0308fc5d81:0x7ff8f97dda1eaef3!8m2!3d40.6684619!4d-73.9798295!16s%2Fm%2F04g3k64?entry=ttu&g_ep=EgoyMDI1MTEyMy4xIKXMDSoASAFQAw%3D%3D",
+        "says": "Google Maps link on the Chesed 24/7 room page; pin 'NewYork-Presbyterian Brooklyn Methodist Hospital' at 40.6684619,-73.9798295"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "First floor lobby behind Security. Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/nyp-methodist",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/nyp-methodist",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): NYP Methodist, 506 6th St, Brooklyn, NY 11215; Chesed Room: First floor lobby behind Security"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Chesed Room at NYU Langone Hospital - Brooklyn",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Brooklyn, NY",
+      "country": "United States",
+      "address": "150 55th St, Brooklyn, NY 11220",
+      "lat": 40.6465591,
+      "lon": -74.0206755,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.google.com/maps/place/NYU+Langone+Hospital%E2%80%93Brooklyn/@40.6465631,-74.0232504,17z/data=!3m2!4b1!5s0x89c25aadd366a27b:0x24755c9093e24902!4m6!3m5!1s0x89c25aac2acc684d:0x919ca29e69e645d9!8m2!3d40.6465591!4d-74.0206755!16s%2Fm%2F0fq1cj2?entry=ttu&g_ep=EgoyMDI2MDYyMS4wIKXMDSoASAFQAw%3D%3D",
+        "says": "Google Maps link on the Chesed 24/7 room page; pin 'NYU Langone Hospital–Brooklyn' at 40.6465591,-74.0206755"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "2nd Floor, off the Main Lobby, Room 2826 (past the Chapel). Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/nyu-brooklyn-hospital-lutheran",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/nyu-brooklyn-hospital-lutheran",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): NYU Brooklyn Hospital (Lutheran), 150 55th Street Brooklyn, NY 11220; Chesed Room: 2nd Floor, off the Main Lobby, Room 2826 (past the Chapel)"
+        },
+        {
+          "url": "https://nyulangone.org/patient-family-support/spiritual-care-services-for-adults/religious-services-items-meal-requests",
+          "kind": "org",
+          "says": "At NYU Langone Hospital-Brooklyn, the Bikur Cholim room is on the fourth floor"
+        }
+      ],
+      "notes": "NYU Langone's own page says the Bikur Cholim room at NYU Langone Hospital-Brooklyn is on the 4th floor; Chesed 24/7 lists its room on the 2nd floor (Room 2826) - possibly two rooms."
+    },
+    {
+      "name": "Chesed Room at Overlook Medical Center",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Summit, NJ",
+      "country": "United States",
+      "address": "99 Beauvoir Ave, Summit, NJ 07901",
+      "lat": 40.7127936,
+      "lon": -74.3536318,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.google.com/maps/place/Overlook+Medical+Center/@40.7127936,-74.3536318,15z/data=!4m6!3m5!1s0x89c3ae4becc63dfd:0x3aee2e1b99df663a!8m2!3d40.7127936!4d-74.3536318!16s%2Fm%2F080kfn_",
+        "says": "Google Maps link on the Chesed 24/7 room page; pin 'Overlook Medical Center' at 40.7127936,-74.3536318"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "Visitors room, main floor. Pass the elevators, first door on the left. Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/overlook-medical-center",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/overlook-medical-center",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): Overlook Medical Center, 99 Beauvoir Ave. Summit, NJ 07901; Chesed Room: Visitors room, main floor. Pass the elevators, first door on the left"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Chesed Room at Phelps Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Sleepy Hollow, NY",
+      "country": "United States",
+      "address": "701 N Broadway, Sleepy Hollow, NY 10591",
+      "lat": 41.1094677,
+      "lon": -73.8627229,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.google.com/maps/place/Phelps+Hospital/@41.1094717,-73.8652978,17z/data=!3m1!4b1!4m6!3m5!1s0x89c2c015a6139efd:0x70438917e21a2e81!8m2!3d41.1094677!4d-73.8627229!16s%2Fm%2F04g3qgf?entry=ttu&g_ep=EgoyMDI2MDgyNC4wIKXMDSoASAFQAw%3D%3D",
+        "says": "Google Maps link on the Chesed 24/7 room page; pin 'Phelps Hospital' at 41.1094677,-73.8627229"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "1st Floor ( Lobby ) Room 1C-103. Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/phelps-memorial-hospital",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/phelps-memorial-hospital",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): Phelps Memorial Hospital, 701 N Broadway, Sleepy Hollow, NY 10591; Chesed Room: 1st Floor ( Lobby ) Room 1C-103"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Chesed Room at St. Mary's Hospital for Children",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Bayside, NY",
+      "country": "United States",
+      "address": "29-01 216th St, Bayside, NY 11360",
+      "lat": 40.7765008,
+      "lon": -73.7687372,
+      "location_precision": "address",
+      "location_source": {
+        "url": "https://www.google.com/maps/dir//29-01+216th+St,+Bayside,+NY+11360/@40.7764715,-73.851138,12z/data=!4m8!4m7!1m0!1m5!1m1!1s0x89c28a13026c4547:0xc23803fedea91eb3!2m2!1d-73.7687372!2d40.7765008?entry=ttu&g_ep=EgoyMDI1MDQyMS4wIKXMDSoASAFQAw%3D%3D",
+        "says": "Google Maps directions link on the Chesed 24/7 room page; destination 29-01 216th St at 40.7765008,-73.7687372"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "1St floor, turn right at the info desk, down the hallway room is on the left. Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/st-marys-hospital-for-children",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/st-marys-hospital-for-children",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): St. Mary's Hospital For Children, 29-01 216th St, Bayside, NY 11360; Chesed Room: 1St floor, turn right at the info desk, down the hallway room is on the left"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Chesed Room at Trinitas Regional Medical Center",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Elizabeth, NJ",
+      "country": "United States",
+      "address": "225 Williamson St, Elizabeth, NJ 07202",
+      "lat": 40.6589706,
+      "lon": -74.214982,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.google.com/maps/place/Trinitas+Regional+Medical+Center+Williamson+Street+Campus/@40.6589706,-74.214982,15z/data=!4m6!3m5!1s0x89c24d4d84abf3a1:0x1c033e51185c115!8m2!3d40.6589706!4d-74.214982!16s%2Fg%2F1thqhnws",
+        "says": "Google Maps link on the Chesed 24/7 room page; pin 'Trinitas Regional Medical Center Williamson Street Campus' at 40.6589706,-74.214982"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "6th floor north. Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/trinitas-medical-center",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/trinitas-medical-center",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): Trinitas Medical Center, 225 Williamson Street. Elizabeth, NJ 07202; Chesed Room: 6th floor north"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Chesed Rooms at Valley Hospital (Paramus)",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Paramus, NJ",
+      "country": "United States",
+      "address": "650 Winters Ave, Paramus, NJ 07652",
+      "lat": 40.9648233,
+      "lon": -74.0720537,
+      "location_precision": "address",
+      "location_source": {
+        "url": "https://www.google.com/maps/place/650+Winters+Ave,+Paramus,+NJ+07652/@40.9648233,-74.0720537,17z/data=!3m1!4b1!4m6!3m5!1s0x89c2e52b4d30fe67:0xdba426e00d547447!8m2!3d40.9648233!4d-74.0720537!16s%2Fg%2F11crsv1kdv",
+        "says": "Google Maps link on the Chesed 24/7 room page; pin '650 Winters Ave, Paramus, NJ 07652' at 40.9648233,-74.0720537"
+      },
+      "when": "24/7, including Shabbos and Yom Tov",
+      "how": "1. 5th floor room #S5-505 South Tower Family Pavilion 2. 7th floor room #S7-620 North Elevator 3. Adults Emergency Room kosher pantry across room #E40 4. Peds Emergency Room kosher pantry Room E1-411. Open to patients and visitors; call Chesed 24/7 (24-hour line) for help.",
+      "phone": "845-354-3233",
+      "website": "https://www.chesed247.org/find-a-room/valley-hospital",
+      "run_by": "Chesed 24/7",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chesed247.org/find-a-room/valley-hospital",
+          "kind": "own_site",
+          "says": "Chesed 24/7 room page (checked 2026-12-06): Valley Hospital, 650 Winters Ave, Paramus, NJ 07652; Chesed Room: 1. 5th floor room #S5-505 South Tower Family Pavilion 2. 7th floor room #S7-620 North Elevator 3. Adults Emergency Room kosher pantry across room #E40 4. Peds Emergency Room kosher pantry Room E1-411"
+        }
+      ],
+      "notes": "Valley Hospital moved from Ridgewood to its new Paramus campus (650 Winters Ave) in 2025; Chesed 24/7 lists the new address."
+    },
+    {
+      "name": "Manhattan Friendship House (Shabbos lodging near MSK / Cornell / HSS)",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "lodging",
+      "town": "New York, NY",
+      "country": "United States",
+      "address": "434 East 66th Street, New York, NY 10065",
+      "lat": 40.763183,
+      "lon": -73.9573265,
+      "location_precision": "address",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=434%20East%2066th%20Street%2C%20New%20York%2C%20NY",
+        "says": "Nominatim/OSM: 434, East 66th Street, Lenox Hill, Manhattan Community Board 8, Manhattan, New York County, New York, 10065, United States (OSM building at the published address)"
+      },
+      "when": "Shabbos and Yom Tov",
+      "how": "Lodging for patients' family members over Shabbos and Yom Tov, within walking distance of MSK, NY-Cornell and HSS. Reserve ahead: 212-933-9033 or mfh@lrbcol.org.",
+      "phone": "212-933-9033",
+      "website": null,
+      "run_by": "Manhattan Friendship House (email domain lrbcol.org)",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://in.mskcc.org/sites/default/files/node/19442/documents/jewishbrochure_11.21.22_revised_0.pdf",
+          "kind": "org",
+          "says": "MSK brochure (rev. 11/2022): 'Manhattan Friendship House provides housing for our patients' family members over Shabbat and Yom Tov. Housing is within walking distance of MSK. To make arrangements, call 212-933-9033 or email mfh@lrbcol.org'"
+        },
+        {
+          "url": "https://www.satmarlbc.org/accommodations-near-manhattan-hospitals",
+          "kind": "org",
+          "says": "Satmar Bikur Cholim accommodations page: Memorial, Cornell & Special Surgery - Friendship House: 434 East 66th Street, 212-933-9033 (undated)"
+        },
+        {
+          "url": "https://www.mskcc.org/sites/default/files/node/19442/documents/jewish.pdf",
+          "kind": "org",
+          "says": "Older MSK list: Manhattan Friendship House, 434 East 66th Street, manager, office (212) 933-9033 ext. 1"
+        }
+      ],
+      "notes": "Newest dated source is the Nov 2022 MSK brochure. Operator not stated; the lrbcol.org email suggests a link to a Bikur Cholim organization (inference only)."
+    },
+    {
+      "name": "Bikur Cholim Room at NYU Langone Tisch Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "New York, NY",
+      "country": "United States",
+      "address": "550 1st Avenue, New York, NY 10016",
+      "lat": 40.7420735,
+      "lon": -73.9743366,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Tisch%20Hospital%2C%20New%20York",
+        "says": "Nominatim/OSM: Tisch Hospital, 550, 1st Avenue, Kips Bay, Manhattan Community Board 6, Manhattan, New York County, New York, 10016, United States"
+      },
+      "when": null,
+      "how": "First floor, behind the Meditation Room. Spiritual care team: 212-263-5903.",
+      "phone": "212-263-5903",
+      "website": "https://nyulangone.org/patient-family-support/spiritual-care-services-for-adults/religious-services-items-meal-requests",
+      "run_by": "NYU Langone Health (spiritual care)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://nyulangone.org/patient-family-support/spiritual-care-services-for-adults/religious-services-items-meal-requests",
+          "kind": "org",
+          "says": "The Bikur Cholim room at Tisch Hospital is located on the first floor behind the Meditation Room (current hospital page)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim Room at NYU Langone Orthopedic Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "New York, NY",
+      "country": "United States",
+      "address": "301 East 17th Street, New York, NY 10003",
+      "lat": 40.7343943,
+      "lon": -73.9829914,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=NYU%20Langone%20Orthopedic%20Hospital%2C%20301%20East%2017th%20Street%2C%20New%20York",
+        "says": "Nominatim/OSM: NYU Langone Orthopedic Hospital, 301, East 17th Street, Stuy Town, Manhattan Community Board 6, Manhattan, New York County, New York, 10003,"
+      },
+      "when": null,
+      "how": "13th floor. Spiritual care team: 212-598-6336.",
+      "phone": "212-598-6336",
+      "website": "https://nyulangone.org/patient-family-support/spiritual-care-services-for-adults/religious-services-items-meal-requests",
+      "run_by": "NYU Langone Health (spiritual care)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://nyulangone.org/patient-family-support/spiritual-care-services-for-adults/religious-services-items-meal-requests",
+          "kind": "org",
+          "says": "At NYU Langone Orthopedic Hospital, the Bikur Cholim room is on the 13th floor"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim Room at NYU Langone Hospital - Long Island",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Mineola, NY",
+      "country": "United States",
+      "address": "259 First Street, Mineola, NY 11501",
+      "lat": 40.7407697,
+      "lon": -73.6425623,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=NYU%20Langone%20Hospital%20-%20Long%20Island%2C%20Mineola",
+        "says": "Nominatim/OSM: NYU Langone Hospital Long Island, 259, 1st Street, Village of Mineola, Town of North Hempstead, Nassau County, New York, 11501, United State"
+      },
+      "when": "Shabbos provisions",
+      "how": "First floor (Shabbos provisions). Spiritual care: 516-663-4749.",
+      "phone": "516-663-4749",
+      "website": "https://nyulangone.org/patient-family-support/spiritual-care-services-for-adults/religious-services-items-meal-requests",
+      "run_by": "NYU Langone Health (spiritual care)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://nyulangone.org/patient-family-support/spiritual-care-services-for-adults/religious-services-items-meal-requests",
+          "kind": "org",
+          "says": "At NYU Langone Hospital-Long Island, Shabbos provisions are available in the Bikur Cholim Room on the first floor"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Sabbath House of NYU Langone Hospital - Long Island",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "lodging",
+      "town": "Mineola, NY",
+      "country": "United States",
+      "address": null,
+      "lat": 40.7492678,
+      "lon": -73.6406845,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Mineola%2C%20New%20York",
+        "says": "Nominatim/OSM: Village of Mineola, Town of North Hempstead, Nassau County, New York, 11501, United States"
+      },
+      "when": "Shabbos and Yom Tov, in special circumstances",
+      "how": "Offsite house in Mineola next to the hospital campus; reservations through the hospital (Jean Zebroski, 516-663-4875).",
+      "phone": "516-663-4875",
+      "website": "https://nyulangone.org/patient-family-support/spiritual-care-services-for-adults/religious-services-items-meal-requests",
+      "run_by": "NYU Langone Hospital - Long Island (formerly Winthrop)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://nyulangone.org/patient-family-support/spiritual-care-services-for-adults/religious-services-items-meal-requests",
+          "kind": "org",
+          "says": "the offsite Sabbath House, located in Mineola, can accommodate family members in special circumstances. For reservations ... call Jean Zebroski at 516-663-4875"
+        },
+        {
+          "url": "https://crownheights.info/shlichus/21359/hospitals-sabbath-house-aids-observant-visitors",
+          "kind": "news",
+          "says": "2009: Winthrop donated a house next to the campus, up to five families, kosher kitchen, timed lights, key box"
+        }
+      ],
+      "notes": "Street address not published; mapped at the village of Mineola only."
+    },
+    {
+      "name": "Bikur Cholim Room at Mount Sinai West",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "New York, NY",
+      "country": "United States",
+      "address": "1000 10th Avenue, New York, NY 10019",
+      "lat": 40.7697129,
+      "lon": -73.9869074,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Mount%20Sinai%20West%2C%201000%2010th%20Avenue%2C%20New%20York",
+        "says": "Nominatim/OSM: Mount Sinai West, 1000, 10th Avenue, Manhattan Community Board 4, Manhattan, New York County, New York, 10019, United States"
+      },
+      "when": null,
+      "how": "Room 2B-31; stocked with kosher food and prayer books.",
+      "phone": null,
+      "website": "https://www.mountsinai.org/patient-care/chaplaincy-services/schedule-of-religious-services",
+      "run_by": "Mount Sinai Spiritual Care",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.mountsinai.org/patient-care/chaplaincy-services/schedule-of-religious-services",
+          "kind": "org",
+          "says": "Mount Sinai West - Bikur Cholim Room: Room 2B-31, stocked with kosher food and prayer books"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikkur Cholim Room at Mount Sinai Brooklyn",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Brooklyn, NY",
+      "country": "United States",
+      "address": "3201 Kings Highway, Brooklyn, NY 11234",
+      "lat": 40.6186724,
+      "lon": -73.9429743,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Mount%20Sinai%20Brooklyn%2C%203201%20Kings%20Highway%2C%20Brooklyn",
+        "says": "Nominatim/OSM: Mount Sinai Brooklyn, 3201, Kings Highway, Flatlands, Brooklyn, Kings County, New York, 11234, United States"
+      },
+      "when": null,
+      "how": "Room 114, first floor; stocked with kosher food for patients and visitors.",
+      "phone": null,
+      "website": "https://www.mountsinai.org/patient-care/chaplaincy-services/schedule-of-religious-services",
+      "run_by": "Yad Ephraim / Bikur Cholim of Flatbush with Mount Sinai",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.mountsinai.org/patient-care/chaplaincy-services/schedule-of-religious-services",
+          "kind": "org",
+          "says": "Mount Sinai Brooklyn - Bikkur Cholim Room: Room 114, First Floor, stocked with kosher food for patients and visitors"
+        },
+        {
+          "url": "https://mountsinai.org/locations/brooklyn/visit/facilities",
+          "kind": "org",
+          "says": "dedicated room sponsored and maintained by the Yad Ephraim Organization; works closely with Bikur Cholim of Flatbush (search-result summary)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim Room at Maimonides Medical Center",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Brooklyn, NY",
+      "country": "United States",
+      "address": "4802 10th Avenue, Brooklyn, NY 11219",
+      "lat": 40.6394203,
+      "lon": -73.9981068,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Maimonides%20Medical%20Center%2C%204802%2010th%20Avenue%2C%20Brooklyn",
+        "says": "Nominatim/OSM: Maimonides Medical Center, 4802, 10th Avenue, Borough Park, Brooklyn, Kings County, New York, 11219, United States"
+      },
+      "when": "24/7",
+      "how": "Dedicated Bikur Cholim room stocked with supplies, accessible 24/7 to patients, families and visitors (location in hospital not published - ask at the information desk).",
+      "phone": null,
+      "website": null,
+      "run_by": "Maimonides Health",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://boropark24.com/news/facility-expansions-and-patient-experience-enhancements-coming-to-maimonides-health",
+          "kind": "news",
+          "says": "March 27, 2023: 'a dedicated Bikur Cholim room stocked with supplies that is accessible 24/7 to patients, families and visitors'; new Glatt kosher kitchens"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Shomer Shabbat Suites at the Audrey Hepburn Children's House (Hackensack UMC)",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "lodging",
+      "town": "Hackensack, NJ",
+      "country": "United States",
+      "address": null,
+      "lat": 40.8837051,
+      "lon": -74.0559409,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Hackensack%20University%20Medical%20Center%2C%20Hackensack",
+        "says": "Nominatim/OSM: Hackensack University Medical Center, 30, Prospect Avenue, Hackensack, Bergen County, New Jersey, 07601, United States"
+      },
+      "when": "Shabbos and Yom Tov; for families of children treated at the hospital",
+      "how": "Six apartments with kitchenettes stocked with kosher food, Shabbat elevator, two Shabbat rooms, at the Audrey Hepburn Children's House on the HUMC campus. Reserve through Bikur Cholim of Bergen County, 201-579-3066.",
+      "phone": "201-579-3066",
+      "website": "https://bikurcholimbergencounty.org",
+      "run_by": "Bikur Cholim of Bergen County with Hackensack UMC",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://jewishlink.news/hackensack-umc-dedicates-shomer-shabbat-suites/",
+          "kind": "news",
+          "says": "Aug 24, 2017: six renovated Suites on Second Street at the Audrey Hepburn Children's House for Shomer Shabbat families; Bikur Cholim of Bergen County stocks kitchenettes and handles reservations (201-579-3066)"
+        },
+        {
+          "url": "https://www.hatzolahpassaic.org/hospitals/",
+          "kind": "other",
+          "says": "Hackensack UMC: sleeping facilities near hospital (undated)"
+        }
+      ],
+      "notes": "Building not found in OSM; coordinates are the main Hackensack University Medical Center (same campus), so precision is set to 'town'. Only a 2017 source for the suites."
+    },
+    {
+      "name": "Shabbos Room at St. Joseph's University Medical Center",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "both",
+      "town": "Paterson, NJ",
+      "country": "United States",
+      "address": "703 Main Street, Paterson, NJ 07503",
+      "lat": 40.9036081,
+      "lon": -74.1657262,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=St.%20Joseph%27s%20University%20Medical%20Center%2C%20703%20Main%20Street%2C%20Paterson%2C%20NJ",
+        "says": "Nominatim/OSM: St. Joseph’s University Medical Center, 703, Main Street, Paterson, Passaic County, New Jersey, 07503, United States"
+      },
+      "when": "Shabbos and Yom Tov",
+      "how": "3rd floor; stocked with kosher necessities, with sleeping accommodations. Access through Pastoral Services / Security.",
+      "phone": null,
+      "website": null,
+      "run_by": "Bikur Cholim of Passaic-Clifton (per Hatzolah list)",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.hatzolahpassaic.org/hospitals/",
+          "kind": "other",
+          "says": "St. Joseph's: Shabbos room (3rd floor), stocked with kosher necessities, sleeping accommodations; access via Pastoral Services/Security (undated; info from Bikur Cholim of Passaic-Clifton and Bergen County volunteers)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Shabbos Room at St. Mary's General Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Passaic, NJ",
+      "country": "United States",
+      "address": "350 Boulevard, Passaic, NJ 07055",
+      "lat": 40.8594692,
+      "lon": -74.1379857,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=St.%20Mary%27s%20General%20Hospital%2C%20350%20Boulevard%2C%20Passaic%2C%20NJ",
+        "says": "Nominatim/OSM: St. Mary's General Hospital, 350, Boulevard, Passaic, Passaic County, New Jersey, 07055, United States"
+      },
+      "when": "Shabbos and Yom Tov",
+      "how": "Shabbos room, accessed through Security.",
+      "phone": null,
+      "website": null,
+      "run_by": "Bikur Cholim of Passaic-Clifton (per Hatzolah list)",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.hatzolahpassaic.org/hospitals/",
+          "kind": "other",
+          "says": "St. Mary's Hospital (Passaic): Shabbos room (accessed through Security) (undated)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim Room at Holy Name Medical Center",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "both",
+      "town": "Teaneck, NJ",
+      "country": "United States",
+      "address": "718 Teaneck Road, Teaneck, NJ 07666",
+      "lat": 40.8828876,
+      "lon": -74.0101951,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Holy%20Name%20Medical%20Center%2C%20718%20Teaneck%20Road%2C%20Teaneck%2C%20NJ",
+        "says": "Nominatim/OSM: Holy Name Medical Center, 718, Teaneck Road, Teaneck Township, Bergen County, New Jersey, 07666, United States"
+      },
+      "when": "Shabbos and Yom Tov",
+      "how": "3rd floor, nursing school building; sleeping accommodations and Glatt kosher food. Access through Pastoral Services / Security.",
+      "phone": null,
+      "website": null,
+      "run_by": "Bikur Cholim of Bergen County (per Hatzolah list)",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.hatzolahpassaic.org/hospitals/",
+          "kind": "other",
+          "says": "Holy Name Hospital (Teaneck): Bikur Cholim room (3rd floor, nursing school), sleeping accommodations, Glatt Kosher food (undated)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bernard Creeger Bikur Cholim House",
+      "name_he": null,
+      "kind": "guest_house",
+      "ho_type": "lodging",
+      "town": "Bethesda, MD",
+      "country": "United States",
+      "address": null,
+      "lat": 38.9846816,
+      "lon": -77.0942447,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Bethesda%2C%20Maryland",
+        "says": "Nominatim/OSM: Bethesda, Montgomery County, Maryland, 22814, United States"
+      },
+      "when": "Year-round; approval at least 12 hours ahead",
+      "how": "Free guest house across the street from the NIH campus, inside the eruv, synagogues within walking distance; private rooms, Shabbat candles provided, guests may bring kosher food. Apply through BCGW: (202) 331-4481, info@bikurcholimgw.org.",
+      "phone": "202-331-4481",
+      "website": "https://bikurcholimgw.org/bcbch-home",
+      "run_by": "Bikur Cholim of Greater Washington",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.bikurcholimgw.org/bcbch-guest-guidelines",
+          "kind": "own_site",
+          "says": "no charge for staying at the house; within an eruv that includes the NIH; visitors must be approved at least 12 hours in advance"
+        },
+        {
+          "url": "https://www.wizadjournal.com/bikurcholimgw-gala2016/?id=1399",
+          "kind": "other",
+          "says": "2016 gala journal: house directly across the street from the National Institutes of Health campus in Bethesda"
+        }
+      ],
+      "notes": "Street address not published; mapped at Bethesda (town) only."
+    },
+    {
+      "name": "Bikur Cholim Kosher Pantry at Children's National Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Washington, DC",
+      "country": "United States",
+      "address": "111 Michigan Avenue NW, Washington, DC 20010",
+      "lat": 38.927021,
+      "lon": -77.0139788,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Children%27s%20National%20Hospital%2C%20111%20Michigan%20Avenue%20NW%2C%20Washington%20DC",
+        "says": "Nominatim/OSM: Children's National Hospital, 111, Michigan Avenue Northwest, Ward 5, Washington, District of Columbia, 20010, United States"
+      },
+      "when": "24/7 (kosher food, Shabbat and holiday supplies)",
+      "how": "3rd floor, opposite the old chapel, near the Cardiac Care Unit (the nutrition room by the new chapel is not the pantry).",
+      "phone": "202-331-4481",
+      "website": "https://www.bikurcholimgw.org/services",
+      "run_by": "Bikur Cholim of Greater Washington",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.bikurcholimgw.org/services",
+          "kind": "own_site",
+          "says": "Hospital kosher pantries and respite rooms, open 24/7 - 3rd floor, opposite the old chapel, near the Cardiac Care Unit (the nutrition room by the new chapel is not the pantry)."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim Kosher Pantry at Holy Cross Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Silver Spring, MD",
+      "country": "United States",
+      "address": "1500 Forest Glen Road, Silver Spring, MD 20910",
+      "lat": 39.0149062,
+      "lon": -77.0351498,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Holy%20Cross%20Hospital%2C%201500%20Forest%20Glen%20Road%2C%20Silver%20Spring",
+        "says": "Nominatim/OSM: Holy Cross Hospital, 1500, Forest Glen Road, Sanford, Silver Spring, Montgomery County, Maryland, 20910, United States"
+      },
+      "when": "24/7 (kosher food, Shabbat and holiday supplies)",
+      "how": "2nd floor, inside the cafeteria on the right.",
+      "phone": "202-331-4481",
+      "website": "https://www.bikurcholimgw.org/services",
+      "run_by": "Bikur Cholim of Greater Washington",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.bikurcholimgw.org/services",
+          "kind": "own_site",
+          "says": "Hospital kosher pantries and respite rooms, open 24/7 - 2nd floor, inside the cafeteria on the right."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim Kosher Pantry at Adventist HealthCare Shady Grove Medical Center",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Rockville, MD",
+      "country": "United States",
+      "address": "9901 Medical Center Drive, Rockville, MD 20850",
+      "lat": 39.0984534,
+      "lon": -77.198546,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Shady%20Grove%20Medical%20Center%2C%209901%20Medical%20Center%20Drive%2C%20Rockville",
+        "says": "Nominatim/OSM: Adventist HealthCare Shady Grove Medical Center, 9901, Medical Center Drive, Rockville, Montgomery County, Maryland, 20850, United States"
+      },
+      "when": "24/7 (kosher food, Shabbat and holiday supplies)",
+      "how": "3rd floor, opposite the elevators near the Evergreen Family Lounge and Neonatal Unit.",
+      "phone": "202-331-4481",
+      "website": "https://www.bikurcholimgw.org/services",
+      "run_by": "Bikur Cholim of Greater Washington",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.bikurcholimgw.org/services",
+          "kind": "own_site",
+          "says": "Hospital kosher pantries and respite rooms, open 24/7 - 3rd floor, opposite the elevators near the Evergreen Family Lounge and Neonatal Unit."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim Kosher Pantry at Adventist HealthCare White Oak Medical Center",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Silver Spring, MD",
+      "country": "United States",
+      "address": "11890 Healing Way, Silver Spring, MD 20904",
+      "lat": 39.0496138,
+      "lon": -76.9575785,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Adventist%20HealthCare%20White%20Oak%20Medical%20Center",
+        "says": "Nominatim/OSM: Adventist HealthCare White Oak Medical Center, Healing Way, Fairland, Montgomery County, Maryland, 20993, United States"
+      },
+      "when": "24/7 (kosher food, Shabbat and holiday supplies)",
+      "how": "Level 2, up the stairs behind the Surgery Reception desk.",
+      "phone": "202-331-4481",
+      "website": "https://www.bikurcholimgw.org/services",
+      "run_by": "Bikur Cholim of Greater Washington",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.bikurcholimgw.org/services",
+          "kind": "own_site",
+          "says": "Hospital kosher pantries and respite rooms, open 24/7 - Level 2, up the stairs behind the Surgery Reception desk."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim Kosher Pantry at the Children's Inn at NIH",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Bethesda, MD",
+      "country": "United States",
+      "address": "7 West Drive, Bethesda, MD 20814",
+      "lat": 39.0044258,
+      "lon": -77.1052172,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=7%20West%20Drive%2C%20Bethesda%2C%20MD",
+        "says": "Nominatim/OSM: 7, West Drive, Maplewood, Pooks Hill, Bethesda, Montgomery County, Maryland, 20892, United States"
+      },
+      "when": "24/7 (kosher food, Shabbat and holiday supplies)",
+      "how": "2nd floor; directions and access code at the front desk.",
+      "phone": "202-331-4481",
+      "website": "https://www.bikurcholimgw.org/services",
+      "run_by": "Bikur Cholim of Greater Washington",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.bikurcholimgw.org/services",
+          "kind": "own_site",
+          "says": "Hospital kosher pantries and respite rooms, open 24/7 - 2nd floor; directions and access code at the front desk."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim Kosher Pantry at MedStar Montgomery Medical Center",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Olney, MD",
+      "country": "United States",
+      "address": "18101 Prince Philip Drive, Olney, MD 20832",
+      "lat": 39.1535381,
+      "lon": -77.0547209,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=MedStar%20Montgomery%20Medical%20Center%2C%2018101%20Prince%20Philip%20Drive%2C%20Olney",
+        "says": "Nominatim/OSM: Medstar Montgomery Medical Center, 18101, Prince Philip Drive, Timberland Estates, Olney, Montgomery County, Maryland, 20932, United States"
+      },
+      "when": "24/7 (kosher food, Shabbat and holiday supplies)",
+      "how": "5th floor.",
+      "phone": "202-331-4481",
+      "website": "https://www.bikurcholimgw.org/services",
+      "run_by": "Bikur Cholim of Greater Washington",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.bikurcholimgw.org/services",
+          "kind": "own_site",
+          "says": "Hospital kosher pantries and respite rooms, open 24/7 - 5th floor."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim Kosher Pantry at Suburban Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Bethesda, MD",
+      "country": "United States",
+      "address": "8600 Old Georgetown Road, Bethesda, MD 20814",
+      "lat": 38.9981765,
+      "lon": -77.1108442,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Suburban%20Hospital%2C%208600%20Old%20Georgetown%20Road%2C%20Bethesda",
+        "says": "Nominatim/OSM: Suburban Hospital North Building, 8600, Old Georgetown Road, Sonoma, Pooks Hill, Bethesda, Montgomery County, Maryland, 20814, United States"
+      },
+      "when": "24/7 (kosher food, Shabbat and holiday supplies)",
+      "how": "2nd floor, South Building near the ER: past the C elevators to the 2100 unit, through the doors, turn right; signed. (The same page also mentions a 1st-floor pantry.)",
+      "phone": "202-331-4481",
+      "website": "https://www.bikurcholimgw.org/services",
+      "run_by": "Bikur Cholim of Greater Washington",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.bikurcholimgw.org/services",
+          "kind": "own_site",
+          "says": "Hospital kosher pantries and respite rooms, open 24/7 - 2nd floor, South Building near the ER: past the C elevators to the 2100 unit, through the doors, turn right; signed. (The same page also mentions a 1st-floor pantry.)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim Kosher Pantry at Sibley Memorial Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Washington, DC",
+      "country": "United States",
+      "address": "5255 Loughboro Road NW, Washington, DC 20016",
+      "lat": 38.9367698,
+      "lon": -77.1088795,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Sibley%20Memorial%20Hospital%2C%205255%20Loughboro%20Road%20NW%2C%20Washington",
+        "says": "Nominatim/OSM: Sibley Memorial Hospital, 5255, Loughboro Road Northwest, The Palisades, Ward 3, Washington, District of Columbia, 20016, United States"
+      },
+      "when": "24/7 (kosher food, Shabbat and holiday supplies)",
+      "how": "1st floor near the Spiritual Care Department.",
+      "phone": "202-331-4481",
+      "website": "https://www.bikurcholimgw.org/services",
+      "run_by": "Bikur Cholim of Greater Washington",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.bikurcholimgw.org/services",
+          "kind": "own_site",
+          "says": "Hospital kosher pantries and respite rooms, open 24/7 - 1st floor near the Spiritual Care Department."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim Kosher Hospitality Room at Johns Hopkins Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Baltimore, MD",
+      "country": "United States",
+      "address": "1800 Orleans Street, Baltimore, MD 21287",
+      "lat": 39.2964392,
+      "lon": -76.5923927,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Johns%20Hopkins%20Hospital%2C%201800%20Orleans%20Street%2C%20Baltimore",
+        "says": "Nominatim/OSM: Johns Hopkins Hospital, 1800, Orleans Street, Dunbar-Broadway, Baltimore, Maryland, 21287, United States"
+      },
+      "when": "24/7",
+      "how": "Blalock Building, room 175: kosher pantry with Shabbos meals, coffee, snacks, lounge, havdalah supplies and electric candles.",
+      "phone": "410-999-3700",
+      "website": null,
+      "run_by": "Bikur Cholim of Baltimore",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.theyeshivaworld.com/news/headlines-breaking-stories/215670/dedication-of-bikur-cholim-room-in-johns-hopkins-hospital.html",
+          "kind": "news",
+          "says": "Feb 26, 2014: dedication of the Bikur Cholim room, Room 175 of the Blalock Building; kosher pantry with fresh Shabbos meals"
+        },
+        {
+          "url": "https://wherewhatwhen.com/article/bikur-cholim-of-baltimore-s-hospitality-rooms",
+          "kind": "news",
+          "says": "Nov 25, 2018: Bikur Cholim of Baltimore hospitality rooms include Johns Hopkins Hospital"
+        }
+      ],
+      "notes": "Coordinates are the Johns Hopkins Hospital (Blalock is part of the main hospital complex). No 2024+ confirmation found."
+    },
+    {
+      "name": "Bikur Cholim Kosher Hospitality Room at GBMC",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Towson, MD",
+      "country": "United States",
+      "address": "6701 North Charles Street, Towson, MD 21204",
+      "lat": 39.3908339,
+      "lon": -76.6247699,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Greater%20Baltimore%20Medical%20Center",
+        "says": "Nominatim/OSM: Greater Baltimore Medical Center, 6701, Charles Street, Towson, Baltimore County, Maryland, 21204, United States"
+      },
+      "when": "Listed as open 24/7 (page also shows weekday office hours)",
+      "how": "Off the new main lobby in the Louis and Phyllis Friedman Building (main hospital), near the Berman Parking Garage; Hebrew door code, separate meat/dairy sinks, fridges and microwaves.",
+      "phone": "443-849-2054",
+      "website": "https://www.gbmc.org/kosher",
+      "run_by": "Bikur Cholim of Baltimore with GBMC",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.gbmc.org/kosher",
+          "kind": "org",
+          "says": "Kosher Hospitality Room off the new main lobby in the Louis and Phyllis Friedman Building, run with Bikur Cholim of Baltimore; open 24/7"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim Room at Sinai Hospital of Baltimore",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Baltimore, MD",
+      "country": "United States",
+      "address": "2401 West Belvedere Avenue, Baltimore, MD 21215",
+      "lat": 39.3528965,
+      "lon": -76.6622872,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Sinai%20Hospital%2C%202401%20West%20Belvedere%20Avenue%2C%20Baltimore",
+        "says": "Nominatim/OSM: Sinai Hospital of Baltimore, 2401, West Belvedere Avenue, Levindale, Baltimore, Maryland, 21215, United States"
+      },
+      "when": "24/7",
+      "how": "Bikur Cholim hospitality room stocked with kosher meals and snacks (also a pantry in the Emergency Department). Ask at the main desk.",
+      "phone": "410-999-3700",
+      "website": null,
+      "run_by": "Bikur Cholim of Baltimore with LifeBridge Health",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://wherewhatwhen.com/article/bikur-cholim-of-baltimore-s-hospitality-rooms",
+          "kind": "news",
+          "says": "Nov 25, 2018: rooms at Sinai Hospital and the Sinai Emergency Room"
+        },
+        {
+          "url": "https://www.lifebridgehealth.org/news/sinai-hospital-expands-resources-sabbath-observant-jewish-patients-and-families",
+          "kind": "org",
+          "says": "Sinai's own news item (search-result summary; page returned 403): the Bikur Cholim Room, a hospitality room stocked with kosher meals and snacks, around-the-clock kosher food options"
+        }
+      ],
+      "notes": "Exact room location not read."
+    },
+    {
+      "name": "Bikur Cholim Room at University of Maryland Medical Center",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Baltimore, MD",
+      "country": "United States",
+      "address": "22 South Greene Street, Baltimore, MD 21201",
+      "lat": 39.2882737,
+      "lon": -76.6243944,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=University%20of%20Maryland%20Medical%20Center%2C%2022%20South%20Greene%20Street%2C%20Baltimore",
+        "says": "Nominatim/OSM: University of Maryland Medical Center, 22, South Greene Street, Chinatown, Sowebo, Baltimore, Maryland, 21201, United States"
+      },
+      "when": null,
+      "how": "6th floor of the Gudelsky building (per an older report).",
+      "phone": "410-999-3700",
+      "website": null,
+      "run_by": "Bikur Cholim of Baltimore",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://wherewhatwhen.com/article/bikur-cholim-of-baltimore-s-hospitality-rooms",
+          "kind": "news",
+          "says": "Nov 25, 2018: Bikur Cholim of Baltimore hospitality room at UMMC"
+        },
+        {
+          "url": "https://www.theyeshivaworld.com/?p=114896",
+          "kind": "news",
+          "says": "older YWN report: one of the older Bikur Cholim rooms is on the 6th floor of the Gudelsky Pavilion (search-result summary)"
+        }
+      ],
+      "notes": "No 2024+ confirmation found."
+    },
+    {
+      "name": "Kosher Pantry at Children's Hospital of Philadelphia (CHOP)",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Philadelphia, PA",
+      "country": "United States",
+      "address": "3401 Civic Center Boulevard, Philadelphia, PA 19104",
+      "lat": 39.9476976,
+      "lon": -75.1949802,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Children%27s%20Hospital%20of%20Philadelphia%2C%203401%20Civic%20Center%20Boulevard",
+        "says": "Nominatim/OSM: Children's Hospital of Philadelphia, 3401, Civic Center Boulevard, University City, West Philadelphia, Philadelphia, Philadelphia County, Pe"
+      },
+      "when": "24/7",
+      "how": "Two pantries: Main Hospital near the Food Court, and inside the Welcome Center of the Buerger Center for Advanced Pediatric Care.",
+      "phone": "732-719-1700",
+      "website": "https://www.chop.edu/philadelphia-campus-visit/on-campus-dining",
+      "run_by": "Chai Lifeline (NJ/PA region)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chop.edu/philadelphia-campus-visit/on-campus-dining",
+          "kind": "org",
+          "says": "CHOP offers two Kosher Pantry locations stocked by Chai Lifeline: Main Hospital near the Food Court; Buerger Center inside the Welcome Center"
+        }
+      ],
+      "notes": "Chai Lifeline also runs a family apartment ('Chai House') about three blocks from CHOP - address not published; and opened a pantry at CHOP King of Prussia (not mapped)."
+    },
+    {
+      "name": "Kosher Pantry at Hospital of the University of Pennsylvania (HUP)",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Philadelphia, PA",
+      "country": "United States",
+      "address": "3400 Spruce Street, Philadelphia, PA 19104",
+      "lat": 39.9499481,
+      "lon": -75.1941014,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Hospital%20of%20the%20University%20of%20Pennsylvania%2C%203400%20Spruce%20Street%2C%20Philadelphia",
+        "says": "Nominatim/OSM: Hospital of the University of Pennsylvania, 3400, Spruce Street, University City, West Philadelphia, Philadelphia, Philadelphia County, Penn"
+      },
+      "when": null,
+      "how": "Kosher food pantry, food provided free by Bikkur Cholim (location inside the hospital not read).",
+      "phone": null,
+      "website": null,
+      "run_by": "Bikkur Cholim of Philadelphia",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.inquirer.com/news/shabbat-pantry-hospitals-lankenau-jefferson-university-pennsylvania-childrens-bikur-cholim-20190426.html",
+          "kind": "news",
+          "says": "Apr 25, 2019: HUP pantry dedicated in 2018, with Bikkur Cholim of Philadelphia"
+        },
+        {
+          "url": "https://pennmedicine.org/news/internal-newsletters/hupdate/2019/february/kosher-pantry-opens",
+          "kind": "org",
+          "says": "Penn Medicine, Feb 2019 (search-result summary): kosher pantry opens; all food provided free of charge by Bikkur Cholim"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Shabbat Suite at Lankenau Medical Center",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "both",
+      "town": "Wynnewood, PA",
+      "country": "United States",
+      "address": "100 East Lancaster Avenue, Wynnewood, PA 19096",
+      "lat": 39.9881335,
+      "lon": -75.2624226,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Lankenau%20Medical%20Center%2C%20100%20East%20Lancaster%20Avenue%2C%20Wynnewood",
+        "says": "Nominatim/OSM: Lankenau Medical Center, 100, East Lancaster Avenue, Indian Creek, Wynnewood, Ardmore, Lower Merion Township, Montgomery County, Pennsylvani"
+      },
+      "when": "Shabbos and Yom Tov",
+      "how": "Behind a locked door near the surgical ICU on the 4th floor: kosher food, warming trays, fridge, and two sleeping rooms with twin beds.",
+      "phone": null,
+      "website": null,
+      "run_by": "Main Line Health with Bikkur Cholim of Philadelphia",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.inquirer.com/news/shabbat-pantry-hospitals-lankenau-jefferson-university-pennsylvania-childrens-bikur-cholim-20190426.html",
+          "kind": "news",
+          "says": "Apr 25, 2019: Lankenau's 'Shabbat Suite' (since 2015) near the surgical ICU on the fourth floor, with two sleeping rooms with twin beds"
+        }
+      ],
+      "notes": "Only a 2019 source."
+    },
+    {
+      "name": "Kosher Pantry at Shriners Children's Philadelphia",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Philadelphia, PA",
+      "country": "United States",
+      "address": "3551 North Broad Street, Philadelphia, PA 19140",
+      "lat": 40.0068091,
+      "lon": -75.1511474,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Shriners%20Hospitals%20for%20Children%20Philadelphia",
+        "says": "Nominatim/OSM: Shriners Hospitals for Children, 3551, North Broad Street, North Philadelphia, Philadelphia, Philadelphia County, Pennsylvania, 19140, Unite"
+      },
+      "when": null,
+      "how": "Kosher pantry for Jewish patients and families; restocked weekly by Bikur Cholim volunteers.",
+      "phone": null,
+      "website": "https://www.shrinerschildrens.org/en/news-and-media/news/2022/09/kosher-pantry-opens",
+      "run_by": "Shriners Children's Philadelphia with Bikur Cholim of Philadelphia",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://www.shrinerschildrens.org/en/news-and-media/news/2022/09/kosher-pantry-opens",
+          "kind": "org",
+          "says": "Sept 2022: Shriners Children's Philadelphia opens kosher pantry; Bikur Cholim volunteers deliver food weekly (search-result summary)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "ROFEH hospitality rooms at Bais Pinchas (Bostoner Rebbe's shul)",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "lodging",
+      "town": "Brookline, MA",
+      "country": "United States",
+      "address": "1710 Beacon Street, Brookline, MA 02445",
+      "lat": 42.3388344,
+      "lon": -71.1394422,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=1710%20Beacon%20Street%2C%20Brookline%2C%20MA",
+        "says": "Nominatim/OSM: Beth Pinchas Chassidic Center, 1710, Beacon Street, Aspinwall Hill, North Brookline, Chestnut Hill, Brookline, Norfolk County, Massachusetts"
+      },
+      "when": "Year-round",
+      "how": "Seven hospitality rooms above Congregation Bais Pinchas (twin beds, linens, AC, shared bath per floor) for patients and families coming to Boston hospitals; ROFEH also has 8 apartments in a Beacon Street building. Inquire: (617) 566-1900.",
+      "phone": "617-566-1900",
+      "website": "https://rofehint.org/services",
+      "run_by": "ROFEH International",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://rofehint.org/services",
+          "kind": "own_site",
+          "says": "seven hospitality rooms available above Congregation Bais Pinchas; eight apartments on Beacon Street; main office 1710 Beacon St., Brookline"
+        },
+        {
+          "url": "https://pluralism.org/congregation-bais-pinchas-bostoner-rebbe-shlita",
+          "kind": "other",
+          "says": "Congregation Bais Pinchas of the Bostoner Rebbe, 1710 Beacon Street, Brookline"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "ROFEH Kosher Cabinet at Boston Children's Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Boston, MA",
+      "country": "United States",
+      "address": "300 Longwood Avenue, Boston, MA 02115",
+      "lat": 42.3371715,
+      "lon": -71.1056791,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Boston%20Children%27s%20Hospital",
+        "says": "Nominatim/OSM: Boston Children's Hospital, 300, Shattuck Street, Longwood, Boston, Suffolk County, Massachusetts, 02115, United States"
+      },
+      "when": "24/7",
+      "how": "One floor above the lobby in the Bader area near Hale: from the lobby go left to the end of the hall, left toward Hale, first right at Bader, immediate left; door on the left, Hebrew-letter code posted on ROFEH's page.",
+      "phone": "617-566-1900",
+      "website": "https://www.rofehint.org/?p=72",
+      "run_by": "ROFEH International (with Agudath Israel of New England)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.rofehint.org/?p=72",
+          "kind": "own_site",
+          "says": "Longwood Kosher Spaces - Boston Children's Hospital kosher cabinet (open): fresh cold food, Cholov Yisrael dairy, microwavable meals, coffee; BIDMC Kosher Corner temporarily closed"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim Kosher Lounge at Cleveland Clinic (Main Campus)",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Cleveland, OH",
+      "country": "United States",
+      "address": "9500 Euclid Avenue, Cleveland, OH 44195",
+      "lat": 41.502172,
+      "lon": -81.6198195,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Cleveland%20Clinic%2C%209500%20Euclid%20Avenue%2C%20Cleveland",
+        "says": "Nominatim/OSM: Cleveland Clinic, 9500, Euclid Avenue, Fairfax, Cleveland, Cuyahoga County, Ohio, 44195, United States"
+      },
+      "when": "24/7, with Shabbos provisions",
+      "how": "Lobby of the M Building, first floor, Room M1-006 (across from the elevators). Door code posted above the doorknob (in Hebrew).",
+      "phone": "216-320-1771",
+      "website": "https://www.bikurcholimcleveland.org/affiliate-hospitals",
+      "run_by": "Lev Miriam Bikur Cholim of Cleveland",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.bikurcholimcleveland.org/affiliate-hospitals",
+          "kind": "own_site",
+          "says": "Hospital Locations: 9500 Euclid Avenue, Cleveland, OH 44195 - Lobby of the M Building, first floor, Room M1-006 (across from the elevators)."
+        },
+        {
+          "url": "https://www.bikurcholimcleveland.org/kosher-lounges",
+          "kind": "own_site",
+          "says": "lounges at 6 major hospitals, fully stocked with food, beverages and Shabbos provisions, open 24/7"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim Kosher Lounge at University Hospitals Cleveland Medical Center",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Cleveland, OH",
+      "country": "United States",
+      "address": "11100 Euclid Avenue, Cleveland, OH 44106",
+      "lat": 41.5057921,
+      "lon": -81.606233,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=University%20Hospitals%20Cleveland%20Medical%20Center%2C%2011100%20Euclid%20Avenue%2C%20Cleveland",
+        "says": "Nominatim/OSM: University Hospitals Cleveland Medical Center, 11100, Euclid Avenue, Uptown, University Circle, Cleveland, Cuyahoga County, Ohio, 44106, Uni"
+      },
+      "when": "24/7, with Shabbos provisions",
+      "how": "Lakeside Building, first floor, Room 1118 (across from the chapel); also cabinets in Labor & Delivery (MacDonald Women's, 2nd floor) and the ER. Door code posted above the doorknob (in Hebrew).",
+      "phone": "216-320-1771",
+      "website": "https://www.bikurcholimcleveland.org/affiliate-hospitals",
+      "run_by": "Lev Miriam Bikur Cholim of Cleveland",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.bikurcholimcleveland.org/affiliate-hospitals",
+          "kind": "own_site",
+          "says": "Hospital Locations: 11100 Euclid Avenue, Cleveland, OH 44106 - Lakeside Building, first floor, Room 1118 (across from the chapel); also cabinets in Labor & Delivery (MacDonald Women's, 2nd floor) and the ER."
+        },
+        {
+          "url": "https://www.bikurcholimcleveland.org/kosher-lounges",
+          "kind": "own_site",
+          "says": "lounges at 6 major hospitals, fully stocked with food, beverages and Shabbos provisions, open 24/7"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim Kosher Lounge at UH Beachwood Medical Center",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Beachwood, OH",
+      "country": "United States",
+      "address": "25501 Chagrin Boulevard, Beachwood, OH 44122",
+      "lat": 41.4649708,
+      "lon": -81.4990068,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=25501%20Chagrin%20Boulevard%2C%20Beachwood%2C%20Ohio",
+        "says": "Nominatim/OSM: Lake Health Beachwood Medical Center, 25501, Chagrin Boulevard, Hampshire Park Country Estates, Beachwood, Cuyahoga County, Ohio, 44122, Uni (OSM name differs; address matches)"
+      },
+      "when": "24/7, with Shabbos provisions",
+      "how": "2nd floor, last room down the hall to the right. Door code posted above the doorknob (in Hebrew).",
+      "phone": "216-320-1771",
+      "website": "https://www.bikurcholimcleveland.org/affiliate-hospitals",
+      "run_by": "Lev Miriam Bikur Cholim of Cleveland",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.bikurcholimcleveland.org/affiliate-hospitals",
+          "kind": "own_site",
+          "says": "Hospital Locations: 25501 Chagrin Boulevard, Beachwood, OH 44122 - 2nd floor, last room down the hall to the right."
+        },
+        {
+          "url": "https://www.bikurcholimcleveland.org/kosher-lounges",
+          "kind": "own_site",
+          "says": "lounges at 6 major hospitals, fully stocked with food, beverages and Shabbos provisions, open 24/7"
+        }
+      ],
+      "notes": "OSM names the building at 25501 Chagrin Blvd 'Lake Health Beachwood Medical Center'; Bikur Cholim lists it as UH Beachwood Medical Center (same address)."
+    },
+    {
+      "name": "Bikur Cholim Kosher Lounge at UH Ahuja Medical Center",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Beachwood, OH",
+      "country": "United States",
+      "address": "3999 Richmond Road, Beachwood, OH 44122",
+      "lat": 41.4531106,
+      "lon": -81.4952894,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Ahuja%20Medical%20Center%2C%20Beachwood",
+        "says": "Nominatim/OSM: Ahuja Medical Center, 3999, Richmond Road, Chagrin Highlands, Beachwood, Cuyahoga County, Ohio, 44122, United States"
+      },
+      "when": "24/7, with Shabbos provisions",
+      "how": "Main floor, past the reception desk in the main lobby. Door code posted above the doorknob (in Hebrew).",
+      "phone": "216-320-1771",
+      "website": "https://www.bikurcholimcleveland.org/affiliate-hospitals",
+      "run_by": "Lev Miriam Bikur Cholim of Cleveland",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.bikurcholimcleveland.org/affiliate-hospitals",
+          "kind": "own_site",
+          "says": "Hospital Locations: 3999 Richmond Road, Beachwood, OH 44122 - Main floor, past the reception desk in the main lobby."
+        },
+        {
+          "url": "https://www.bikurcholimcleveland.org/kosher-lounges",
+          "kind": "own_site",
+          "says": "lounges at 6 major hospitals, fully stocked with food, beverages and Shabbos provisions, open 24/7"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim Kosher Lounge at Hillcrest Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Mayfield Heights, OH",
+      "country": "United States",
+      "address": "6780 Mayfield Road, Mayfield Heights, OH 44124",
+      "lat": 41.5190156,
+      "lon": -81.4356885,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Hillcrest%20Hospital%2C%206780%20Mayfield%20Road%2C%20Mayfield%20Heights",
+        "says": "Nominatim/OSM: Hillcrest Hospital, 6780, Mayfield Road, Mayfield Heights, Cuyahoga County, Ohio, 44124, United States"
+      },
+      "when": "24/7, with Shabbos provisions",
+      "how": "Seidman Tower, first floor across from the chapel; Labor & Delivery 2nd floor has snack cabinets only. Door code posted above the doorknob (in Hebrew).",
+      "phone": "216-320-1771",
+      "website": "https://www.bikurcholimcleveland.org/affiliate-hospitals",
+      "run_by": "Lev Miriam Bikur Cholim of Cleveland",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.bikurcholimcleveland.org/affiliate-hospitals",
+          "kind": "own_site",
+          "says": "Hospital Locations: 6780 Mayfield Road, Mayfield Heights, OH 44124 - Seidman Tower, first floor across from the chapel; Labor & Delivery 2nd floor has snack cabinets only."
+        },
+        {
+          "url": "https://www.bikurcholimcleveland.org/kosher-lounges",
+          "kind": "own_site",
+          "says": "lounges at 6 major hospitals, fully stocked with food, beverages and Shabbos provisions, open 24/7"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim Kosher Lounge at MetroHealth Cleveland Heights Medical Center",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Cleveland Heights, OH",
+      "country": "United States",
+      "address": "10 Severance Circle, Cleveland Heights, OH 44118",
+      "lat": 41.5139705,
+      "lon": -81.5506107,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=MetroHealth%20Cleveland%20Heights%20Medical%20Center%2C%2010%20Severance%20Circle",
+        "says": "Nominatim/OSM: MetroHealth Cleveland Heights Medical Center, 10, Severance Circle, Severance Town Center, Cleveland Heights, Cuyahoga County, Ohio, 44118, "
+      },
+      "when": "24/7, with Shabbos provisions",
+      "how": "Main inpatient building, 2nd floor, to the right of the open lounge area across from the elevators. Door code posted above the doorknob (in Hebrew).",
+      "phone": "216-320-1771",
+      "website": "https://www.bikurcholimcleveland.org/affiliate-hospitals",
+      "run_by": "Lev Miriam Bikur Cholim of Cleveland",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.bikurcholimcleveland.org/affiliate-hospitals",
+          "kind": "own_site",
+          "says": "Hospital Locations: 10 Severance Circle, Cleveland Heights, OH 44118 - Main inpatient building, 2nd floor, to the right of the open lounge area across from the elevators."
+        },
+        {
+          "url": "https://www.bikurcholimcleveland.org/kosher-lounges",
+          "kind": "own_site",
+          "says": "lounges at 6 major hospitals, fully stocked with food, beverages and Shabbos provisions, open 24/7"
+        }
+      ],
+      "notes": "Bikur Cholim says it no longer has a lounge at MetroHealth's main campus."
+    },
+    {
+      "name": "Bikur Cholim of Cleveland guest homes",
+      "name_he": null,
+      "kind": "guest_house",
+      "ho_type": "both",
+      "town": "Cleveland Heights, OH",
+      "country": "United States",
+      "address": null,
+      "lat": 41.5200518,
+      "lon": -81.556235,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Cleveland%20Heights%2C%20Ohio",
+        "says": "Nominatim/OSM: Cleveland Heights, Cuyahoga County, Ohio, United States"
+      },
+      "when": "Year-round, including Shabbos",
+      "how": "Free guest homes (Dessler, Zaidman, Bendemeer, Blanche, Groveland) a short drive from the major Cleveland hospitals, with kosher meals including Shabbos meals. Call the 24-hour hotline (216) 320-1771.",
+      "phone": "216-320-1771",
+      "website": "https://www.bikurcholimcleveland.org/guest-homes",
+      "run_by": "Lev Miriam Bikur Cholim of Cleveland",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.bikurcholimcleveland.org/guest-homes",
+          "kind": "own_site",
+          "says": "We place patients and families in one of our guest homes ... Our hospitality is FREE; kosher meals, including Shabbos meals"
+        }
+      ],
+      "notes": "Addresses not published (page says 4 homes but lists 5 names). Mapped at Cleveland Heights, where the organization is based (1845 South Taylor Road)."
+    },
+    {
+      "name": "Moussia Hospitality - Bikur Cholim Mayo (Chabad of Southern Minnesota)",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Rochester, MN",
+      "country": "United States",
+      "address": "730 2nd Street SW, Rochester, MN 55902",
+      "lat": 44.0215208,
+      "lon": -92.4737075,
+      "location_precision": "address",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=730%202nd%20Street%20SW%2C%20Rochester%2C%20MN",
+        "says": "Nominatim/OSM: 730, 2nd Street Southwest, Rochester, Olmsted County, Minnesota, 55902, United States"
+      },
+      "when": "Grab & Go pantry Mon-Fri 9am-5pm; Shabbos food pickup Fridays 3-5pm",
+      "how": "Between St. Mary's Hospital and the downtown Mayo campus. Drop-in space to pray, rest and study; Grab & Go kosher pantry and coffee bar; Shabbos food pickup; Shabbat kits delivered; helps patients find subsidized apartments (Moussia Hospitality Apartments, with partner properties).",
+      "phone": "507-288-7500",
+      "website": "https://www.chabadrochestermn.com/templates/articlecco_cdo/aid/6337572/jewish/General-Information.htm",
+      "run_by": "Chabad of Southern Minnesota",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chabadrochestermn.com/templates/articlecco_cdo/aid/6337572/jewish/General-Information.htm",
+          "kind": "own_site",
+          "says": "The Chabad house is home to Moussia Hospitality - Bikur Cholim Mayo; Grab & Go pantry M-F 9-5; Shabbos items Fridays 3-5pm"
+        },
+        {
+          "url": "https://www.chabadrochestermn.com/templates/articlecco_cdo/aid/6004250/jewish/Moussia-HospitalityApartments.htm",
+          "kind": "own_site",
+          "says": "Quality subsidized lodging in the Mayo Clinic area via community partners, for patients and caregivers"
+        }
+      ],
+      "notes": "A Chabad house, but its main purpose is hospitality for Mayo Clinic patients, so included here. Lodging is arranged in partner apartments, not on site."
+    },
+    {
+      "name": "Aishel House - Chabad at the Texas Medical Center",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "both",
+      "town": "Houston, TX",
+      "country": "United States",
+      "address": "1955 University Boulevard, Houston, TX 77030",
+      "lat": 29.7122024,
+      "lon": -95.4032476,
+      "location_precision": "address",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=1955%20University%20Boulevard%2C%20Houston%2C%20TX",
+        "says": "Nominatim/OSM: 1955, University Boulevard, Southgate, University Place, Houston, Harris County, Texas, 77030, United States"
+      },
+      "when": "Year-round",
+      "how": "Hospitality house near the Texas Medical Center (MD Anderson etc.): apartments for patients' families (short or long stays) and daily kosher meals, many delivered to hospitals. Call 713-522-2004.",
+      "phone": "713-522-2004",
+      "website": "https://www.chabadtmc.org/",
+      "run_by": "Chabad at the Texas Medical Center",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.chabadtmc.org/",
+          "kind": "own_site",
+          "says": "Aishel House - 'A home with a heart in the Texas Medical Center'; Chabad House 1955 University Blvd, Houston, TX 77030 (site current, 2026)"
+        },
+        {
+          "url": "https://crownheights.info/shlichus/37363/houston-patients-find-a-caring-embrace-in-aishel-house",
+          "kind": "news",
+          "says": "Aishel House hosts 23 apartments where families can stay for days or months; prepares kosher meals daily (undated in summary)"
+        }
+      ],
+      "notes": "Apartment count and cost come from an older article."
+    },
+    {
+      "name": "Kosher pantry at Endeavor Health Evanston Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Evanston, IL",
+      "country": "United States",
+      "address": "2650 Ridge Avenue, Evanston, IL 60201",
+      "lat": 42.0660173,
+      "lon": -87.6843385,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Evanston%20Hospital%2C%202650%20Ridge%20Avenue%2C%20Evanston",
+        "says": "Nominatim/OSM: Evanston Hospital, 2650, Ridge Avenue, Evanston, Evanston Township, Cook County, Illinois, 60201, United States"
+      },
+      "when": null,
+      "how": "Emergency room (family consultation room); Labor & Delivery (ask a nurse); 3rd floor Women's Hospital nourishment room 3615A (Women's Hospital patients only, code on fridge). Food prepared in The Chicago Center's kitchen (cRc).",
+      "phone": "773-508-0311",
+      "website": "https://www.thechicagocenter.org",
+      "run_by": "The Chicago Center (In Hospital Services)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.thechicagocenter.org/wp-content/uploads/flipbook/4/files/basic-html/page191.html",
+          "kind": "own_site",
+          "says": "Acheinu Community Directory 2025-5785, Pantries: Emergency room (family consultation room); Labor & Delivery (ask a nurse); 3rd floor Women's Hospital nourishment room 3615A (Women's Hospital patients only, code on fridge)."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Kosher pantry at Endeavor Health Glenbrook Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Glenview, IL",
+      "country": "United States",
+      "address": "2100 Pfingsten Road, Glenview, IL 60026",
+      "lat": 42.0925073,
+      "lon": -87.852697,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Glenbrook%20Hospital%2C%202100%20Pfingsten%20Road%2C%20Glenview",
+        "says": "Nominatim/OSM: Glenbrook Hospital, 2100, Pfingsten Road, Glenview, Northfield Township, Cook County, Illinois, 60026, United States"
+      },
+      "when": null,
+      "how": "2nd floor, room 2301A near elevator banks B and C; code on the door; frozen meals in the freezer. Food prepared in The Chicago Center's kitchen (cRc).",
+      "phone": "773-508-0311",
+      "website": "https://www.thechicagocenter.org",
+      "run_by": "The Chicago Center (In Hospital Services)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.thechicagocenter.org/wp-content/uploads/flipbook/4/files/basic-html/page191.html",
+          "kind": "own_site",
+          "says": "Acheinu Community Directory 2025-5785, Pantries: 2nd floor, room 2301A near elevator banks B and C; code on the door; frozen meals in the freezer."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Kosher pantry at UChicago Comer Children's Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Chicago, IL",
+      "country": "United States",
+      "address": "5721 South Maryland Avenue, Chicago, IL 60637",
+      "lat": 41.7902851,
+      "lon": -87.6045838,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Comer%20Children%27s%20Hospital%2C%205721%20South%20Maryland%20Avenue%2C%20Chicago",
+        "says": "Nominatim/OSM: Comer Children's Hospital, 5721, South Maryland Avenue, Hyde Park, Chicago, Hyde Park Township, Cook County, Illinois, 60637, United States"
+      },
+      "when": null,
+      "how": "Comer Hospital lobby, in the hallway between the main entrance and the ER, just past Panera. Food prepared in The Chicago Center's kitchen (cRc).",
+      "phone": "773-508-0311",
+      "website": "https://www.thechicagocenter.org",
+      "run_by": "The Chicago Center (In Hospital Services)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.thechicagocenter.org/wp-content/uploads/flipbook/4/files/basic-html/page191.html",
+          "kind": "own_site",
+          "says": "Acheinu Community Directory 2025-5785, Pantries: Comer Hospital lobby, in the hallway between the main entrance and the ER, just past Panera."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim House (Hancock Park)",
+      "name_he": null,
+      "kind": "guest_house",
+      "ho_type": "lodging",
+      "town": "Los Angeles, CA",
+      "country": "United States",
+      "address": null,
+      "lat": 34.0736782,
+      "lon": -118.335055,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Hancock%20Park%2C%20Los%20Angeles",
+        "says": "Nominatim/OSM: Hancock Park, Fairfax, Los Angeles, Los Angeles County, California, 90038, United States"
+      },
+      "when": "Year-round",
+      "how": "10 furnished one-bedroom apartments for patients and their guests, at no charge, walking distance to shuls and kosher markets, near the major medical centers (Cedars-Sinai etc.). Lodging requests (323) 852-1900, 10am-4pm PT.",
+      "phone": "323-852-1900",
+      "website": "https://www.bikurcholim.net/services",
+      "run_by": "Bikur Cholim (Los Angeles)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.bikurcholim.net/services",
+          "kind": "own_site",
+          "says": "Bikur Cholim House: 10 fully furnished one-bedroom apartments in Hancock Park; office 8489 West Third Street, Suite 1005, LA 90048"
+        }
+      ],
+      "notes": "Street address not published; mapped at the Hancock Park neighborhood point."
+    },
+    {
+      "name": "Bikur Cholim Room at Mount Sinai Medical Center (Miami Beach)",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "both",
+      "town": "Miami Beach, FL",
+      "country": "United States",
+      "address": "4300 Alton Road, Miami Beach, FL 33140",
+      "lat": 25.8133808,
+      "lon": -80.1408734,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Mount%20Sinai%20Medical%20Center%2C%204300%20Alton%20Road%2C%20Miami%20Beach",
+        "says": "Nominatim/OSM: Mount Sinai Medical Center, 4300, Alton Road, Miami Beach, Miami-Dade County, Florida, 33140, United States"
+      },
+      "when": "Shabbos and Yom Tov",
+      "how": "Studio-style room with two twin beds, kitchenette, dining area and bath for observant families staying over Shabbos/Yom Tov; reserve through the Volunteer Office, 305-674-2080.",
+      "phone": "305-674-2080",
+      "website": null,
+      "run_by": "Mount Sinai Medical Center volunteers / Bikur Cholim",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://jewishpress.com/sections/community/south-florida/rabbi-schreiber-spearheads-mount-sinai-bikur-cholim-room/2014/12/17",
+          "kind": "news",
+          "says": "Dec 2014: room opened Oct 8, 2013; more of a studio apartment - two twin beds, kitchenette, dining area, full bath"
+        },
+        {
+          "url": "https://www.msmc.com/?p=104692",
+          "kind": "org",
+          "says": "hospital patients & visitors page (search-result summary): kosher food on request; Bikur Cholim volunteers help with kosher meals; Sabbath candles via Volunteer Department"
+        }
+      ],
+      "notes": "No 2024+ confirmation that the overnight room is still offered."
+    },
+    {
+      "name": "Bikur Cholim kosher pantry at The Hospital for Sick Children (SickKids)",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Toronto, ON",
+      "country": "Canada",
+      "address": "555 University Avenue, Toronto, ON",
+      "lat": 43.6572672,
+      "lon": -79.3875622,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Hospital%20for%20Sick%20Children%2C%20Toronto",
+        "says": "Nominatim/OSM: Hospital for Sick Children, 555, University Avenue, Yonge-Bay Corridor, Downtown, University—Rosedale, Toronto, Ontario, M5G 1X3, Canada"
+      },
+      "when": "24/7 (non-perishable kosher food and Shabbos provisions)",
+      "how": "'Main Street' inside the hospital across from the Specialty Food shop (street level); also ER East Wing nursing station (ask a nurse) and the Meditation & Contemplation room, 2nd floor Atrium, Room 2713.",
+      "phone": "416-783-7983",
+      "website": "https://bikurcholim.ca/hospital-kosher-pantries/",
+      "run_by": "Bikur Cholim (Toronto)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://bikurcholim.ca/hospital-kosher-pantries/",
+          "kind": "own_site",
+          "says": "Hospital kosher pantries: 'Main Street' inside the hospital across from the Specialty Food shop (street level); also ER East Wing nursing station (ask a nurse) and the Meditation & Contemplation room, 2nd floor Atrium, Room 2713."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Nussie Werner Hospitality Room at Mount Sinai Hospital (Toronto)",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Toronto, ON",
+      "country": "Canada",
+      "address": "600 University Avenue, Toronto, ON",
+      "lat": 43.6574502,
+      "lon": -79.3903211,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Mount%20Sinai%20Hospital%2C%20600%20University%20Avenue%2C%20Toronto",
+        "says": "Nominatim/OSM: Mount Sinai Hospital, 600, University Avenue, Discovery District, Downtown, Kensington-Chinatown, University—Rosedale, Toronto, Ontario, M5G"
+      },
+      "when": "24/7 (non-perishable kosher food and Shabbos provisions)",
+      "how": "16th floor elevator lobby; also in the hospital synagogue next to the food court (key #14 from security at the Murray Street entrance).",
+      "phone": "416-783-7983",
+      "website": "https://bikurcholim.ca/hospital-kosher-pantries/",
+      "run_by": "Bikur Cholim (Toronto)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://bikurcholim.ca/hospital-kosher-pantries/",
+          "kind": "own_site",
+          "says": "Hospital kosher pantries: 16th floor elevator lobby; also in the hospital synagogue next to the food court (key #14 from security at the Murray Street entrance)."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim kosher pantry at Toronto General Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Toronto, ON",
+      "country": "Canada",
+      "address": "200 Elizabeth Street, Toronto, ON",
+      "lat": 43.6585958,
+      "lon": -79.3881616,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Toronto%20General%20Hospital%2C%20200%20Elizabeth%20Street%2C%20Toronto",
+        "says": "Nominatim/OSM: Toronto General Hospital, 200, Elizabeth Street, Yonge-Bay Corridor, Downtown, University—Rosedale, Toronto, Ontario, M5G 2C4, Canada"
+      },
+      "when": "24/7 (non-perishable kosher food and Shabbos provisions)",
+      "how": "Ground floor of the R. Fraser Elliott wing at the Emergency entrance, across from the patient elevator (corner of Gerrard and Elizabeth).",
+      "phone": "416-783-7983",
+      "website": "https://bikurcholim.ca/hospital-kosher-pantries/",
+      "run_by": "Bikur Cholim (Toronto)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://bikurcholim.ca/hospital-kosher-pantries/",
+          "kind": "own_site",
+          "says": "Hospital kosher pantries: Ground floor of the R. Fraser Elliott wing at the Emergency entrance, across from the patient elevator (corner of Gerrard and Elizabeth)."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim kosher pantry at Princess Margaret Cancer Centre",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Toronto, ON",
+      "country": "Canada",
+      "address": "610 University Avenue, Toronto, ON",
+      "lat": 43.6581636,
+      "lon": -79.3906322,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Princess%20Margaret%20Cancer%20Centre%2C%20610%20University%20Avenue%2C%20Toronto",
+        "says": "Nominatim/OSM: Princess Margaret Cancer Centre, 610, University Avenue, Discovery District, Downtown, Kensington-Chinatown, University—Rosedale, Toronto, O"
+      },
+      "when": "24/7 (non-perishable kosher food and Shabbos provisions)",
+      "how": "Main floor near the Magic Castle and the Boyd Family Lounge, by the emergency exit.",
+      "phone": "416-783-7983",
+      "website": "https://bikurcholim.ca/hospital-kosher-pantries/",
+      "run_by": "Bikur Cholim (Toronto)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://bikurcholim.ca/hospital-kosher-pantries/",
+          "kind": "own_site",
+          "says": "Hospital kosher pantries: Main floor near the Magic Castle and the Boyd Family Lounge, by the emergency exit."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim kosher pantry at Toronto Western Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Toronto, ON",
+      "country": "Canada",
+      "address": "399 Bathurst Street, Toronto, ON",
+      "lat": 43.653567,
+      "lon": -79.405496,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Toronto%20Western%20Hospital%2C%20399%20Bathurst%20Street%2C%20Toronto",
+        "says": "Nominatim/OSM: Toronto Western Hospital, 399, Bathurst Street, Kensington Market, Downtown, Trinity-Bellwoods, University—Rosedale, Toronto, Ontario, M5T 2"
+      },
+      "when": "24/7 (non-perishable kosher food and Shabbos provisions)",
+      "how": "From Bathurst Street turn right toward Emergency; cabinet on the right.",
+      "phone": "416-783-7983",
+      "website": "https://bikurcholim.ca/hospital-kosher-pantries/",
+      "run_by": "Bikur Cholim (Toronto)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://bikurcholim.ca/hospital-kosher-pantries/",
+          "kind": "own_site",
+          "says": "Hospital kosher pantries: From Bathurst Street turn right toward Emergency; cabinet on the right."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim kosher pantry at St. Michael's Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Toronto, ON",
+      "country": "Canada",
+      "address": "30 Bond Street, Toronto, ON",
+      "lat": 43.6536408,
+      "lon": -79.3778068,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=St.%20Michael%27s%20Hospital%2C%2030%20Bond%20Street%2C%20Toronto",
+        "says": "Nominatim/OSM: St. Michael's Hospital, 30, Bond Street, Downtown Yonge East, Downtown, Toronto Centre, Toronto, Ontario, M5B 1X3, Canada"
+      },
+      "when": "24/7 (non-perishable kosher food and Shabbos provisions)",
+      "how": "Acute Emergency Department hallway, Zone C; ask at the main nursing station / request entry at the info desk.",
+      "phone": "416-783-7983",
+      "website": "https://bikurcholim.ca/hospital-kosher-pantries/",
+      "run_by": "Bikur Cholim (Toronto)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://bikurcholim.ca/hospital-kosher-pantries/",
+          "kind": "own_site",
+          "says": "Hospital kosher pantries: Acute Emergency Department hallway, Zone C; ask at the main nursing station / request entry at the info desk."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim kosher pantries at Sunnybrook Health Sciences Centre",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Toronto, ON",
+      "country": "Canada",
+      "address": "2075 Bayview Avenue, Toronto, ON",
+      "lat": 43.7227482,
+      "lon": -79.3755416,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Sunnybrook%20Hospital%2C%20Toronto",
+        "says": "Nominatim/OSM: Sunnybrook Health Sciences Centre - Bayview Campus, 2075, Bayview Avenue, Bridle Path-Sunnybrook-York Mills, Don Valley West, North York, To"
+      },
+      "when": "24/7 (non-perishable kosher food and Shabbos provisions)",
+      "how": "M wing ground floor past the service elevators (food court stairs down); M wing 2nd, 4th and 6th floors beside the patient elevators; K wing lounge.",
+      "phone": "416-783-7983",
+      "website": "https://bikurcholim.ca/hospital-kosher-pantries/",
+      "run_by": "Bikur Cholim (Toronto)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://bikurcholim.ca/hospital-kosher-pantries/",
+          "kind": "own_site",
+          "says": "Hospital kosher pantries: M wing ground floor past the service elevators (food court stairs down); M wing 2nd, 4th and 6th floors beside the patient elevators; K wing lounge."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim kosher pantry at North York General Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Toronto, ON",
+      "country": "Canada",
+      "address": "4001 Leslie Street, Toronto, ON",
+      "lat": 43.7691855,
+      "lon": -79.3625797,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=North%20York%20General%20Hospital%2C%204001%20Leslie%20Street%2C%20Toronto",
+        "says": "Nominatim/OSM: North York General Hospital, 4001, Leslie Street, Bayview Village, Don Valley North, North York, Toronto, Ontario, M2K 2W1, Canada"
+      },
+      "when": "24/7 (non-perishable kosher food and Shabbos provisions)",
+      "how": "Main Emergency Department entrance, right side of the doors; 4 North Pediatric Wing nursing station (pediatric use, ask a nurse).",
+      "phone": "416-783-7983",
+      "website": "https://bikurcholim.ca/hospital-kosher-pantries/",
+      "run_by": "Bikur Cholim (Toronto)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://bikurcholim.ca/hospital-kosher-pantries/",
+          "kind": "own_site",
+          "says": "Hospital kosher pantries: Main Emergency Department entrance, right side of the doors; 4 North Pediatric Wing nursing station (pediatric use, ask a nurse)."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim kosher pantry at Humber River Health",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Toronto, ON",
+      "country": "Canada",
+      "address": "1235 Wilson Avenue, Toronto, ON",
+      "lat": 43.7231725,
+      "lon": -79.4894205,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=1235%20Wilson%20Avenue%2C%20Toronto",
+        "says": "Nominatim/OSM: Hennick Humber Hospital, 1235, Wilson Avenue, Oakdale-Beverley Heights, York Centre, North York, Toronto, Ontario, M3M 0B2, Canada"
+      },
+      "when": "24/7 (non-perishable kosher food and Shabbos provisions)",
+      "how": "Spiritual Centre, 1st floor, across from the Rexall pharmacy (press 3R in the elevator).",
+      "phone": "416-783-7983",
+      "website": "https://bikurcholim.ca/hospital-kosher-pantries/",
+      "run_by": "Bikur Cholim (Toronto)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://bikurcholim.ca/hospital-kosher-pantries/",
+          "kind": "own_site",
+          "says": "Hospital kosher pantries: Spiritual Centre, 1st floor, across from the Rexall pharmacy (press 3R in the elevator)."
+        }
+      ],
+      "notes": "OSM now names the building 'Hennick Humber Hospital' (Humber River Health)."
+    },
+    {
+      "name": "Bikur Cholim kosher pantry at Holland Bloorview Kids Rehabilitation Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Toronto, ON",
+      "country": "Canada",
+      "address": "150 Kilgour Road, Toronto, ON",
+      "lat": 43.7186594,
+      "lon": -79.373579,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Holland%20Bloorview%20Kids%20Rehabilitation%20Hospital",
+        "says": "Nominatim/OSM: Holland Bloorview Kids Rehabilitation Hospital, 150, Kilgour Road, Northlea, Bridle Path-Sunnybrook-York Mills, Don Valley West, North York,"
+      },
+      "when": "24/7 (non-perishable kosher food and Shabbos provisions)",
+      "how": "Family lounge, 3rd floor, Room 3W 115.",
+      "phone": "416-783-7983",
+      "website": "https://bikurcholim.ca/hospital-kosher-pantries/",
+      "run_by": "Bikur Cholim (Toronto)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://bikurcholim.ca/hospital-kosher-pantries/",
+          "kind": "own_site",
+          "says": "Hospital kosher pantries: Family lounge, 3rd floor, Room 3W 115."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim kosher pantry at Michael Garron Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Toronto, ON",
+      "country": "Canada",
+      "address": "825 Coxwell Avenue, Toronto, ON",
+      "lat": 43.6901603,
+      "lon": -79.3250179,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Michael%20Garron%20Hospital%2C%20825%20Coxwell%20Avenue%2C%20Toronto",
+        "says": "Nominatim/OSM: Michael Garron Hospital, 825, Coxwell Avenue, East York, Danforth East York, Beaches—East York, Toronto, Ontario, M4J 2B3, Canada"
+      },
+      "when": "24/7 (non-perishable kosher food and Shabbos provisions)",
+      "how": "G wing, ground floor, corridor near the cashier office and Emergency (from the Coxwell main entrance).",
+      "phone": "416-783-7983",
+      "website": "https://bikurcholim.ca/hospital-kosher-pantries/",
+      "run_by": "Bikur Cholim (Toronto)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://bikurcholim.ca/hospital-kosher-pantries/",
+          "kind": "own_site",
+          "says": "Hospital kosher pantries: G wing, ground floor, corridor near the cashier office and Emergency (from the Coxwell main entrance)."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim kosher pantries at Mackenzie Richmond Hill Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Richmond Hill, ON",
+      "country": "Canada",
+      "address": "10 Trench Street, Richmond Hill, ON",
+      "lat": 43.8710725,
+      "lon": -79.4508633,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Mackenzie%20Richmond%20Hill%20Hospital%2C%2010%20Trench%20Street%2C%20Richmond%20Hill",
+        "says": "Nominatim/OSM: MacKenzie Health - Richmond Hill, 10, Trench Street, Richmond Hill, York Region, Ontario, L4C 4Z3, Canada"
+      },
+      "when": "24/7 (non-perishable kosher food and Shabbos provisions)",
+      "how": "ER Yellow Zone behind the nurses' station (cabinet labeled 'Kosher Food'); outside the ICU, D wing, 5th floor.",
+      "phone": "416-783-7983",
+      "website": "https://bikurcholim.ca/hospital-kosher-pantries/",
+      "run_by": "Bikur Cholim (Toronto)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://bikurcholim.ca/hospital-kosher-pantries/",
+          "kind": "own_site",
+          "says": "Hospital kosher pantries: ER Yellow Zone behind the nurses' station (cabinet labeled 'Kosher Food'); outside the ICU, D wing, 5th floor."
+        }
+      ],
+      "notes": "Bikur Cholim lists it as 'Mackenzie Health' (separately from Cortellucci Vaughan, also Mackenzie Health); mapped at the Richmond Hill hospital - assumption."
+    },
+    {
+      "name": "Bikur Cholim kosher pantries at Cortellucci Vaughan Hospital",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Vaughan, ON",
+      "country": "Canada",
+      "address": "3200 Major Mackenzie Drive West, Vaughan, ON",
+      "lat": 43.8501357,
+      "lon": -79.5400869,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Cortellucci%20Vaughan%20Hospital",
+        "says": "Nominatim/OSM: Cortellucci Vaughan Hospital, 3200, Major Mackenzie Drive West, Maple, Vaughan, York Region, Ontario, L6A 1S1, Canada"
+      },
+      "when": "24/7 (non-perishable kosher food and Shabbos provisions)",
+      "how": "Acute Care Unit, Team Lead Room behind the nursing station (ask a nurse); Spiritual Room, Level 2, Room 2.102, cabinet left of the door.",
+      "phone": "416-783-7983",
+      "website": "https://bikurcholim.ca/hospital-kosher-pantries/",
+      "run_by": "Bikur Cholim (Toronto)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://bikurcholim.ca/hospital-kosher-pantries/",
+          "kind": "own_site",
+          "says": "Hospital kosher pantries: Acute Care Unit, Team Lead Room behind the nursing station (ask a nurse); Spiritual Room, Level 2, Room 2.102, cabinet left of the door."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Bikur Cholim Toronto hospitality apartments (5 locations near hospitals)",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "lodging",
+      "town": "Toronto, ON",
+      "country": "Canada",
+      "address": null,
+      "lat": 43.6534817,
+      "lon": -79.3839347,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Toronto%2C%20Ontario",
+        "says": "Nominatim/OSM: Toronto, Ontario, Canada"
+      },
+      "when": "Year-round, including Shabbos",
+      "how": "Bikur Cholim House (3 apartments, south of Bathurst & Lawrence); Maidy & Lipman Heller Apartment downtown (~5 min walk to Mount Sinai, Toronto General, SickKids); townhouse across from Sunnybrook; Mandelbaum Apartment ~10 min walk to North York General; Anhang Bikur Cholim Home across from Humber River Hospital. Call (416) 783-7983 / after hours (416) 831-6757.",
+      "phone": "416-783-7983",
+      "website": "https://bikurcholim.ca/accommodations/",
+      "run_by": "Bikur Cholim (Toronto)",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://bikurcholim.ca/accommodations/",
+          "kind": "own_site",
+          "says": "accommodations near hospitals for family members or patients over Shabbos: five locations listed"
+        }
+      ],
+      "notes": "No street addresses published; one combined entry mapped at Toronto city centre. Could be split per hospital if the user wants approximate pins."
+    },
+    {
+      "name": "Chabad Care Hospitality Centre (across from MUHC Glen site)",
+      "name_he": null,
+      "kind": "bikur_cholim",
+      "ho_type": "meals",
+      "town": "Montreal, QC",
+      "country": "Canada",
+      "address": null,
+      "lat": 45.5031824,
+      "lon": -73.5698065,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Montreal%2C%20Quebec",
+        "says": "Nominatim/OSM: Montréal, Agglomération de Montréal, Montréal (région administrative), Québec, Canada"
+      },
+      "when": null,
+      "how": "Across the street from the MUHC Glen site (Royal Victoria / Montreal Children's, 1001 Décarie): kosher kitchen preparing Shabbos meals and packages, café, lounge, workspace, kids' area; a hospitality apartment was planned.",
+      "phone": null,
+      "website": null,
+      "run_by": "Chabad Care (Chabad on Call), Rabbi Shimon and Rivkah Partouche",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://collive.com/new-chabad-care-centre-for-montreals-mega-hospital/",
+          "kind": "news",
+          "says": "Oct 31, 2022: Chabad Care Hospitality Centre opened just across the street from the hospitals, with kosher kitchen, café, workspace and lounge"
+        }
+      ],
+      "notes": "Street address not found; mapped at Montreal city only. Only a 2022 source."
+    },
+    {
+      "name": "Ohel Chabad-Lubavitch Visitor Center",
+      "name_he": null,
+      "kind": "kever_kitchen",
+      "ho_type": "meals",
+      "town": "Cambria Heights, NY",
+      "country": "United States",
+      "address": "226-20 Francis Lewis Boulevard, Cambria Heights, NY 11411",
+      "lat": 40.6865291,
+      "lon": -73.7376271,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=226-20%20Francis%20Lewis%20Boulevard%2C%20Cambria%20Heights%2C%20NY",
+        "says": "Nominatim/OSM: Ohel Chabad-Lubavitch, 226-20, Francis Lewis Boulevard, Queens, Queens County, New York, 11411, United States"
+      },
+      "when": "Open 24 hours a day, six days a week",
+      "how": "Visitor center next to the Rebbe's Ohel (Montefiore Cemetery): free light refreshments, small synagogue, library, place to write a pan; staff on site. 718-723-4545.",
+      "phone": "718-723-4545",
+      "website": "https://www.ohelchabad.org/templates/articlecco_cdo/aid/85168/jewish/The-Visitor-Center.htm",
+      "run_by": "Ohel Chabad-Lubavitch Center",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "url": "https://www.ohelchabad.org/templates/articlecco_cdo/aid/85168/jewish/The-Visitor-Center.htm",
+          "kind": "own_site",
+          "says": "Visitor Center offers light refreshments, siddurim, a synagogue, library; open 24 hours a day, six days a week; 226-20 Francis Lewis Blvd"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ohel_(Chabad-Lubavitch)",
+          "kind": "other",
+          "says": "house bought in 1995 and turned into a 24-hour visitors center with refreshments"
+        }
+      ],
+      "notes": "Refreshments only, not full meals or lodging (Shabbos meals/farbrengens mentioned only in a third-party guide)."
+    },
+    {
+      "name": "Eshel Hachnosas Orchim (Crown Heights, Tishrei guests)",
+      "name_he": null,
+      "kind": "hostel",
+      "ho_type": "both",
+      "town": "Brooklyn, NY",
+      "country": "United States",
+      "address": null,
+      "lat": 40.667471,
+      "lon": -73.9435662,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/search?q=Crown%20Heights%2C%20Brooklyn%2C%20New%20York",
+        "says": "Nominatim/OSM: Crown Heights, Brooklyn, Kings County, New York, 11213, United States"
+      },
+      "when": "Mainly Tishrei (and other peak times at 770)",
+      "how": "Meals and lodging for the thousands of guests (bochurim, girls, families) who come to 770 Eastern Parkway for Tishrei; bochurim's meals were held in a tent in the Oholei Torah parking lot, girls and families in the Eshel building on Kingston Avenue.",
+      "phone": null,
+      "website": null,
+      "run_by": "Eshel Hachnosas Orchim (Rabbi Menachem Mendel Hendel)",
+      "confidence": "likely",
+      "evidence": [
+        {
+          "url": "https://collive.com/eshel-hosts-meals-in-large-tent-as-tishrei-guests-grow/",
+          "kind": "news",
+          "says": "Sept 14, 2021: Eshel serves bochurim in a tent in the Oholei Torah parking lot; girls and families in the Eshel building on Kingston Avenue"
+        }
+      ],
+      "notes": "Seasonal; Eshel building street number not found; mapped at Crown Heights only. Whether guests pay is not stated."
+    }
+  ],
+  "left_out": [
+    {
+      "name": "Chesed Room at Albert Einstein (Weiler) Hospital, Bronx",
+      "why": "Chesed 24/7 marks it 'Temporarily Closed'"
+    },
+    {
+      "name": "Chesed Room at Henry J. Carter Specialty Hospital, Manhattan",
+      "why": "Chesed 24/7 marks it 'Temporarily Closed'"
+    },
+    {
+      "name": "Chesed Room at Ziv Medical Center, Safed",
+      "why": "In Israel - outside this region (belongs in the Israel file)"
+    },
+    {
+      "name": "Satmar Bikur Cholim visitor rooms and lodging contacts for Manhattan hospitals (Beth Israel, NYU, Columbia, Montefiore, North Shore, Lenox Hill)",
+      "why": "satmarlbc.org lists only private contact people/phone numbers, no public facility addresses; private hosts are not listed"
+    },
+    {
+      "name": "Ezras Cholim lodging near Mount Sinai (Mrs. Fekete, 718-427-6480)",
+      "why": "Phone placement only, run through a private person; no facility address"
+    },
+    {
+      "name": "Chai House (Chai Lifeline apartment ~3 blocks from CHOP, Philadelphia)",
+      "why": "Own page returned 403; no address; noted on the CHOP pantry entry"
+    },
+    {
+      "name": "Bikkur Cholim of Philadelphia apartment in University City",
+      "why": "Only a 2019 news mention, no location; could be a private-style apartment"
+    },
+    {
+      "name": "Thomas Jefferson University Hospital kosher pantry, Philadelphia",
+      "why": "Only a 2019 news mention without a location in the hospital"
+    },
+    {
+      "name": "Einstein Medical Center (Philadelphia) pantry",
+      "why": "2019 article said it was still being developed"
+    },
+    {
+      "name": "University of Miami Hospital Bikur Cholim room (8th floor)",
+      "why": "Only a 2012 source; current status unknown"
+    },
+    {
+      "name": "Bikur Cholim Shabbat rooms at Saint Barnabas (Livingston, NJ) and Zichron Dovid guest home in West Orange",
+      "why": "Only a 2016 article; current status and location unknown"
+    },
+    {
+      "name": "Saint Peter's University Hospital Jewish patient services (New Brunswick, NJ)",
+      "why": "Hospital page returned 403; could not read details"
+    },
+    {
+      "name": "BIDMC Kosher Corner, Boston",
+      "why": "ROFEH marks it temporarily closed"
+    },
+    {
+      "name": "Chicago Center pantries at Endeavor Skokie (ER nourishment room) and Endeavor Swedish (waiting room, ask security)",
+      "why": "ER/ask-security cabinets only; kept the three with clearer public access"
+    },
+    {
+      "name": "Bikur Cholim of Lakewood (Lev Rochel) hospital pantries (Monmouth, Jersey Shore, etc.) and Manhattan-area guest apartments",
+      "why": "Could not read a current list of hospitals/locations (article body not served); search budget ran out"
+    },
+    {
+      "name": "Chesed 24/7 Chesed Apartments",
+      "why": "Apartment addresses not published (request by phone)"
+    },
+    {
+      "name": "Westchester Medical Center (Valhalla) Shabbos house",
+      "why": "No source found"
+    },
+    {
+      "name": "Kiryas Joel / New Square / Monsey / Williamsburg / Boro Park / Lakewood hachnasas orchim houses",
+      "why": "No verifiable public facility address found before the web-search budget ran out; not guessed"
+    },
+    {
+      "name": "Palm Beach Health Network Shabbos Room (Florida)",
+      "why": "Page returned 403; hospital and location unread"
+    },
+    {
+      "name": "Cedars-Sinai (Los Angeles) hospitality room",
+      "why": "Hospital page mentions kosher meals and guest cots, no Bikur Cholim room found"
+    },
+    {
+      "name": "Montreal Jewish General Hospital Shabbat room",
+      "why": "No source found"
+    }
+  ]
+}
