@@ -80,6 +80,8 @@ data class Place(
     val notes: String? = null,
     val photos: List<String>? = null,
     @SerialName("external_photo") val externalPhoto: ExternalPhoto? = null,
+    @SerialName("city_id") val cityId: Long? = null,
+    @SerialName("neighborhood_id") val neighborhoodId: Long? = null,
 ) {
     val placeCategory: PlaceCategory?
         get() = PlaceCategory.fromApi(category)
@@ -137,4 +139,32 @@ data class NearbyPlacesRequest(
     @SerialName("p_lng") val lng: Double,
     @SerialName("p_radius_m") val radiusM: Int,
     @SerialName("p_category") val category: String? = null,
+)
+
+/** A city or neighborhood row from `public.areas` / `rpc/area_counts` (GeoNames). */
+@Serializable
+data class Area(
+    val id: Long,
+    val kind: String, // "city" | "neighborhood"
+    val name: String,
+    @SerialName("name_he") val nameHe: String? = null,
+    @SerialName("country_code") val countryCode: String? = null,
+    val admin1: String? = null,
+    @SerialName("city_id") val cityId: Long? = null,
+    val latitude: Double = 0.0,
+    val longitude: Double = 0.0,
+    val places: Int = 0,
+) {
+    val isCity: Boolean
+        get() = kind == "city"
+
+    val isNeighborhood: Boolean
+        get() = kind == "neighborhood"
+}
+
+@Serializable
+data class AreaCountsRequest(
+    @SerialName("p_category") val category: String? = null,
+    @SerialName("p_country") val country: String? = null,
+    @SerialName("p_city") val city: Long? = null,
 )

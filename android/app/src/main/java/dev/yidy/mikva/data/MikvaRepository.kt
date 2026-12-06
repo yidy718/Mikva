@@ -2,8 +2,10 @@ package dev.yidy.mikva.data
 
 import dev.yidy.mikva.data.model.Town
 import dev.yidy.mikva.data.search.SearchRanking
+import dev.yidy.mikva.data.cache.CachedAreaCounts
 import dev.yidy.mikva.data.cache.MemoryOfflineCache
 import dev.yidy.mikva.data.cache.OfflineCache
+import dev.yidy.mikva.data.model.Area
 import dev.yidy.mikva.data.model.Hechsher
 import dev.yidy.mikva.data.model.MikvahForFilter
 import dev.yidy.mikva.data.model.Minyan
@@ -11,7 +13,9 @@ import dev.yidy.mikva.data.model.Place
 import dev.yidy.mikva.data.model.PlaceCategory
 import dev.yidy.mikva.data.network.SupabaseApi
 import kotlinx.coroutines.async
+import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.coroutineScope
+import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.TimeUnit
 
 data class DataResult<T>(
@@ -27,12 +31,22 @@ data class PlaceDetails(
     val fromCache: Boolean = false,
 )
 
+data class CitySummary(
+    val city: Area,
+    val neighborhoods: List<Area>,
+    val kindCounts: Map<PlaceCategory, Int>,
+)
+
 class MikvaRepository(
     private val api: SupabaseApi,
     private val cache: OfflineCache = MemoryOfflineCache(),
 ) {
     @Volatile
     private var hechshersMemory: Map<String, Hechsher>? = null
+
+    private val areaCountsMemory = ConcurrentHashMap<PlaceCategory, CachedAreaCounts>()
+    private val citySummaryMemory = ConcurrentHashMap<Long, CitySummary>()
+    private val cityPlacesMemory = ConcurrentHashMap<Pair<Long, PlaceCategory>, List<Place>>()
 
     suspend fun getHechshers(forceRefresh: Boolean = false): Map<String, Hechsher> {
         if (!forceRefresh) {
@@ -230,7 +244,129 @@ class MikvaRepository(
             DataResult(data = emptyList(), fromCache = false, errorMessage = e.message)
         }
 
+    /**
+     * All cities with approved places of [category], cached in memory + disk for 24 hours.
+     * Falls back to stale cache when offline.
+     */
+    suspend fun getCityCounts(
+        category: PlaceCategory,
+        forceRefresh: Boolean = false,
+    ): DataResult<List<Area>> {
+        val now = System.currentTimeMillis()
+        if (!forceRefresh) {
+            areaCountsMemory[category]?.let { mem ->
+                if (now - mem.savedAtMs < AREA_COUNTS_TTL_MS) {
+                    return DataResult(data = mem.areas, fromCache = false)
+                }
+            }
+            cache.loadAreaCounts(category)?.let { disk ->
+                if (now - disk.savedAtMs < AREA_COUNTS_TTL_MS) {
+                    val cities = disk.areas.filter { it.isCity }
+                    areaCountsMemory[category] = disk.copy(areas = cities)
+                    return DataResult(data = cities, fromCache = false)
+                }
+            }
+        }
+        return try {
+            val cities = api.areaCounts(category = category).filter { it.isCity }
+            val entry = CachedAreaCounts(areas = cities, savedAtMs = System.currentTimeMillis())
+            areaCountsMemory[category] = entry
+            cache.saveAreaCounts(category, cities)
+            DataResult(data = cities, fromCache = false)
+        } catch (e: Exception) {
+            val fallback = areaCountsMemory[category]?.areas
+                ?: cache.loadAreaCounts(category)?.areas?.filter { it.isCity }
+            if (!fallback.isNullOrEmpty()) {
+                DataResult(data = fallback, fromCache = true, errorMessage = e.message)
+            } else {
+                DataResult(data = emptyList(), fromCache = false, errorMessage = e.message)
+            }
+        }
+    }
+
+    /**
+     * Loads a city's neighborhoods and per-category counts using `rpc/area_counts` with `p_city`,
+     * reusing any already-cached global category counts to minimize round-trips.
+     */
+    suspend fun getCitySummary(city: Area): CitySummary = coroutineScope {
+        citySummaryMemory[city.id]?.let { return@coroutineScope it }
+        val now = System.currentTimeMillis()
+
+        val allAreasDeferred = async {
+            runCatching { api.areaCounts(category = null, cityId = city.id) }.getOrDefault(emptyList())
+        }
+
+        val perKindDeferred = PlaceCategory.entries.map { cat ->
+            async {
+                val cachedList = areaCountsMemory[cat]?.takeIf { now - it.savedAtMs < AREA_COUNTS_TTL_MS }?.areas
+                    ?: cache.loadAreaCounts(cat)?.takeIf { now - it.savedAtMs < AREA_COUNTS_TTL_MS }?.areas
+                        ?.also { areaCountsMemory[cat] = CachedAreaCounts(it, now) }
+                if (cachedList != null) {
+                    val count = cachedList.firstOrNull { it.id == city.id }?.places ?: 0
+                    cat to (count to emptyList<Area>())
+                } else {
+                    val rows = runCatching { api.areaCounts(category = cat, cityId = city.id) }
+                        .getOrDefault(emptyList())
+                    val count = rows.firstOrNull { it.isCity && it.id == city.id }?.places ?: 0
+                    cat to (count to rows.filter { it.isNeighborhood })
+                }
+            }
+        }
+
+        val allAreas = allAreasDeferred.await()
+        val perKindResults = perKindDeferred.awaitAll()
+
+        val resolvedCity = allAreas.firstOrNull { it.isCity && it.id == city.id } ?: city
+        val hoodsById = linkedMapOf<Long, Area>()
+        for (row in allAreas) {
+            if (row.isNeighborhood) hoodsById[row.id] = row
+        }
+        val kindCounts = linkedMapOf<PlaceCategory, Int>()
+        for ((cat, pair) in perKindResults) {
+            val (count, hoods) = pair
+            if (count > 0) kindCounts[cat] = count
+            for (h in hoods) {
+                hoodsById.putIfAbsent(h.id, h)
+            }
+        }
+
+        CitySummary(
+            city = resolvedCity,
+            neighborhoods = hoodsById.values.toList(),
+            kindCounts = kindCounts,
+        ).also {
+            if (kindCounts.isNotEmpty() || hoodsById.isNotEmpty()) {
+                citySummaryMemory[city.id] = it
+            }
+        }
+    }
+
+    /** Approved places of [category] in [cityId], ordered by `name_en` (cached in memory for the session). */
+    suspend fun getPlacesInCity(
+        cityId: Long,
+        category: PlaceCategory,
+        forceRefresh: Boolean = false,
+    ): DataResult<List<Place>> {
+        val key = cityId to category
+        if (!forceRefresh) {
+            cityPlacesMemory[key]?.let { return DataResult(data = it, fromCache = false) }
+        }
+        return try {
+            val places = api.placesInCity(cityId = cityId, category = category)
+            cityPlacesMemory[key] = places
+            DataResult(data = places, fromCache = false)
+        } catch (e: Exception) {
+            val fallback = cityPlacesMemory[key]
+            if (fallback != null) {
+                DataResult(data = fallback, fromCache = true, errorMessage = e.message)
+            } else {
+                DataResult(data = emptyList(), fromCache = false, errorMessage = e.message)
+            }
+        }
+    }
+
     companion object {
         private val HECHSHER_TTL_MS = TimeUnit.HOURS.toMillis(24)
+        private val AREA_COUNTS_TTL_MS = TimeUnit.HOURS.toMillis(24)
     }
 }

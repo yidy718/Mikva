@@ -1,5 +1,6 @@
 package dev.yidy.mikva.data.cache
 
+import dev.yidy.mikva.data.model.Area
 import dev.yidy.mikva.data.model.Hechsher
 import dev.yidy.mikva.data.model.Minyan
 import dev.yidy.mikva.data.model.Place
@@ -35,6 +36,12 @@ data class CachedPlace(
     val savedAtMs: Long,
 )
 
+@Serializable
+data class CachedAreaCounts(
+    val areas: List<Area>,
+    val savedAtMs: Long,
+)
+
 interface OfflineCache {
     fun saveNearby(category: PlaceCategory?, lat: Double, lng: Double, places: List<Place>)
     fun loadNearby(category: PlaceCategory?): CachedNearby?
@@ -47,6 +54,9 @@ interface OfflineCache {
 
     fun saveHechshers(hechshers: List<Hechsher>)
     fun loadHechshers(): CachedHechshers?
+
+    fun saveAreaCounts(category: PlaceCategory?, areas: List<Area>)
+    fun loadAreaCounts(category: PlaceCategory?): CachedAreaCounts?
 }
 
 class MemoryOfflineCache : OfflineCache {
@@ -54,6 +64,7 @@ class MemoryOfflineCache : OfflineCache {
     private val places = mutableMapOf<String, CachedPlace>()
     private val minyanim = mutableMapOf<String, CachedMinyanim>()
     private var hechshers: CachedHechshers? = null
+    private val areaCounts = mutableMapOf<String, CachedAreaCounts>()
 
     private fun key(category: PlaceCategory?) = category?.apiValue ?: "all"
 
@@ -80,6 +91,13 @@ class MemoryOfflineCache : OfflineCache {
     }
 
     override fun loadHechshers(): CachedHechshers? = hechshers
+
+    override fun saveAreaCounts(category: PlaceCategory?, areas: List<Area>) {
+        areaCounts[key(category)] = CachedAreaCounts(areas, System.currentTimeMillis())
+    }
+
+    override fun loadAreaCounts(category: PlaceCategory?): CachedAreaCounts? =
+        areaCounts[key(category)]
 }
 
 class DiskOfflineCache(private val cacheDir: File) : OfflineCache {
@@ -127,6 +145,16 @@ class DiskOfflineCache(private val cacheDir: File) : OfflineCache {
 
     override fun loadHechshers(): CachedHechshers? =
         readOrNull(File(rootDir, "hechshers.json"))
+
+    private fun areaCountsFile(category: PlaceCategory?): File =
+        File(rootDir, "area_counts_${category?.apiValue ?: "all"}.json")
+
+    override fun saveAreaCounts(category: PlaceCategory?, areas: List<Area>) {
+        writeAtomic(areaCountsFile(category), CachedAreaCounts(areas, System.currentTimeMillis()))
+    }
+
+    override fun loadAreaCounts(category: PlaceCategory?): CachedAreaCounts? =
+        readOrNull(areaCountsFile(category))
 
     private inline fun <reified T> writeAtomic(target: File, value: T) {
         runCatching {

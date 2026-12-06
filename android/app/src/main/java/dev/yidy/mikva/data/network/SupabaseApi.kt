@@ -2,6 +2,8 @@ package dev.yidy.mikva.data.network
 
 import dev.yidy.mikva.BuildConfig
 import dev.yidy.mikva.data.auth.UnauthorizedException
+import dev.yidy.mikva.data.model.Area
+import dev.yidy.mikva.data.model.AreaCountsRequest
 import dev.yidy.mikva.data.model.Hechsher
 import dev.yidy.mikva.data.model.Minyan
 import dev.yidy.mikva.data.model.NearbyPlacesRequest
@@ -157,11 +159,7 @@ class SupabaseApi(
         val cleanedTown = town?.replace(Regex("[%_,()]"), " ")?.trim().orEmpty()
         if (cleanedQuery.isEmpty() && cleanedTown.isEmpty()) return@withContext emptyList()
 
-        val selectFields = "id,category,name_en,name_he,address,latitude,longitude,phone,website," +
-            "mikvah_type,food_types,meat_dairy,kosher_tags,hechsher_ids,hechsher_other," +
-            "nusach,mens_mikvah,mens_mikvah_when,mens_mikvah_notes,yahrzeit,kever_type," +
-            "ho_type,hours_of_operation,shabbat_meals,directions_parking" +
-            if (!BuildConfig.IS_KOSHER_FLAVOR) ",photos,external_photo" else ""
+        val selectFields = placeSelectFields()
         val urlBuilder = "$baseUrl/rest/v1/places".toHttpUrl().newBuilder()
             .addQueryParameter("status", "eq.approved")
             .addQueryParameter("select", selectFields)
@@ -189,6 +187,58 @@ class SupabaseApi(
         val request = baseRequest(urlBuilder.build()).get().build()
         executeAndDecode(request)
     }
+
+    /**
+     * Cities and/or neighborhoods with place counts via `POST /rest/v1/rpc/area_counts`.
+     * With [cityId] set, returns that city plus its neighborhoods.
+     */
+    suspend fun areaCounts(
+        category: PlaceCategory? = null,
+        country: String? = null,
+        cityId: Long? = null,
+    ): List<Area> = withContext(Dispatchers.IO) {
+        requireConfigured()
+        val payload = json.encodeToString(
+            AreaCountsRequest(
+                category = category?.apiValue,
+                country = country,
+                city = cityId,
+            )
+        )
+        val url = "$baseUrl/rest/v1/rpc/area_counts".toHttpUrl()
+        val request = baseRequest(url)
+            .post(payload.toRequestBody(JSON_MEDIA_TYPE))
+            .build()
+        executeAndDecode(request)
+    }
+
+    /**
+     * Approved places in a city for one category, ordered by `name_en`.
+     */
+    suspend fun placesInCity(
+        cityId: Long,
+        category: PlaceCategory,
+        limit: Int = 3000,
+    ): List<Place> = withContext(Dispatchers.IO) {
+        requireConfigured()
+        val url = "$baseUrl/rest/v1/places".toHttpUrl().newBuilder()
+            .addQueryParameter("select", placeSelectFields())
+            .addQueryParameter("city_id", "eq.$cityId")
+            .addQueryParameter("status", "eq.approved")
+            .addQueryParameter("category", "eq.${category.apiValue}")
+            .addQueryParameter("order", "name_en")
+            .addQueryParameter("limit", limit.coerceIn(1, 3000).toString())
+            .build()
+        val request = baseRequest(url).get().build()
+        executeAndDecode(request)
+    }
+
+    private fun placeSelectFields(): String =
+        "id,category,name_en,name_he,address,latitude,longitude,phone,website," +
+            "mikvah_type,food_types,meat_dairy,kosher_tags,hechsher_ids,hechsher_other," +
+            "nusach,mens_mikvah,mens_mikvah_when,mens_mikvah_notes,yahrzeit,kever_type," +
+            "ho_type,hours_of_operation,shabbat_meals,directions_parking,city_id,neighborhood_id" +
+            if (!BuildConfig.IS_KOSHER_FLAVOR) ",photos,external_photo" else ""
 
     /**
      * Address autocomplete via our own site (`mikva.yidy.dev/api/geocode?q=...&lang=en|he`).
