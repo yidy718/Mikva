@@ -4,13 +4,13 @@ developer account. Needs python websocket-client.
 
 Usage (once Yidy creates the Mikva app in Play Console and replaces APP_ID below):
   python3 tools/play.py start
-  python3 tools/play.py upload app/build/outputs/bundle/fullRelease/app-full-release.aab "1 (0.1.0)"
+  python3 tools/play.py upload app/build/outputs/bundle/kosherRelease/app-kosher-release.aab "1 (0.1.0)"
   python3 tools/play.py notes "<en-US>\nInitial internal test release.\n</en-US>"
   python3 tools/play.py next && python3 tools/play.py publish && python3 tools/play.py check
 
 Build first:
-  JAVA_HOME=~/Android/jdk-21 ANDROID_HOME=~/Android/Sdk ./gradlew -Pplay bundleFullRelease
-  (or bundleKosherRelease for the kosher package once created in Play Console).
+  JAVA_HOME=~/Android/jdk-21 ANDROID_HOME=~/Android/Sdk ./gradlew -Pplay bundleKosherRelease
+  (the kosher flavor is the published dev.yidy.mikva; full = dev.yidy.mikva.full, not published).
 Bump versionCode + versionName in app/build.gradle.kts for every upload.
 """
 import json, sys, time, urllib.request, websocket

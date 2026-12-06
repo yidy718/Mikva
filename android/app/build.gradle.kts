@@ -63,15 +63,17 @@ android {
 
     flavorDimensions += "edition"
     productFlavors {
+        // "full" = dev/side builds only (website button). Not published.
         create("full") {
             dimension = "edition"
+            applicationIdSuffix = ".full"
+            versionNameSuffix = "-full"
             buildConfigField("boolean", "IS_KOSHER_FLAVOR", "false")
             buildConfigField("boolean", "ALLOW_WEBSITE_LINKS", "true")
         }
+        // "kosher" is THE published app (dev.yidy.mikva): one listing, safe for filtered phones.
         create("kosher") {
             dimension = "edition"
-            applicationIdSuffix = ".kosher"
-            versionNameSuffix = "-kosher"
             buildConfigField("boolean", "IS_KOSHER_FLAVOR", "true")
             buildConfigField("boolean", "ALLOW_WEBSITE_LINKS", "false")
         }
