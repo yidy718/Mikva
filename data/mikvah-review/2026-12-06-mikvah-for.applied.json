@@ -1,0 +1,1274 @@
+[
+ {
+  "id": "00609e47-4420-4f4f-99ee-c0c4bf42691e",
+  "name": "Mikvah Chabad",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "07e26c74-f7d8-47ec-92fc-391876e1d825",
+  "name": "Mikvah Jovita Cojab",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "website": "chabad.gr"
+  }
+ },
+ {
+  "id": "0b427ccf-57be-42cc-9c7b-bac2908aabde",
+  "name": "The Seattle Mikvah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "0eb9c485-b2cd-4673-b6ca-b50605c3b293",
+  "name": "Taharat AL",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "website": "https://www.chabadominican.com/3447908"
+  }
+ },
+ {
+  "id": "0fc9afdd-f407-4682-9397-7bddf2973520",
+  "name": "Drs. Miriam & Felix Glaubach Mikvah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "0fe0d3ae-3f62-467f-8ea1-6e20cd2c530b",
+  "name": "Gitta Ganz Mikvah (Chabad Mikvah North)",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "11782660-2512-49e4-aa42-0fcda94a5c2b",
+  "name": "Mikvah Loubavitch - Place Des Fetes",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "11d06191-c850-4b5d-8651-c6d7ee308689",
+  "name": "Mikvah Well of Miriam & Yaffa",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "145c2ae7-c9ad-422a-88f3-ac3e886c3621",
+  "name": "Mikvah: United Orthodox Synagogue",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "14c63431-a944-4b4e-9432-c74ed6d38a00",
+  "name": "Mikvah In Synagogue Lungotever Cenci",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "18505324-8899-4b4e-9d9b-c6375b3fd6ae",
+  "name": "Mikvah Mei Menachem for Women",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "188a5c94-4006-4fb7-a164-99c2b431230a",
+  "name": "Mikvah for Women",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "1a5f1907-9ef0-41c0-bd6a-100d27d56b8d",
+  "name": "Mikvah Armentieres En Brie",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "1bba8f81-afbb-430f-996d-ca2be8469c53",
+  "name": "Mikvah Golda",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "1eb6a7f3-a1e6-46b1-b87b-efa163a01b9e",
+  "name": "Chabad Lubavitch Mikvah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "1f4e89b6-005b-4b42-8554-6efc79b50aa0",
+  "name": "Mikvah Chaya Mushka",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "1f7699d5-7dee-45bb-adab-2842206e2e33",
+  "name": "Dryan Family Mikvah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "2436cc90-c1f5-418d-97ad-ec9abf30e46d",
+  "name": "Chabad Mikvah",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "website": "https://chabadnj.org"
+  }
+ },
+ {
+  "id": "24aafc1a-7633-4771-bbac-3d4c60f7d360",
+  "name": "National Capital Mikvah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "250113c6-2ca8-45a9-bdd2-9377504968c9",
+  "name": "San Francisco Mikvah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "2520178b-944f-44bf-ae33-be0ac1fd8529",
+  "name": "Mikvah Vitry Sur Seine",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "2ca1c73f-bd58-4c34-9a81-149272c5a9f1",
+  "name": "Mei Sarah Park Slope Mikvah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "2cdc6963-1ff6-4433-9c99-27162a2f7f72",
+  "name": "Mikvah Mobile Alabama",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "311e34aa-4c0f-47e6-8871-4c3662736cfc",
+  "name": "Mikvah Taharas Yisroel",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "31fe1567-d938-4d9d-93c7-866c5ab46740",
+  "name": "Mikvah Shomrei Hadass",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "https://shomre-hadas.be/en/home"
+  }
+ },
+ {
+  "id": "320a902e-593c-402e-a264-29424452791f",
+  "name": "Mikvah, Ofarim",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "324ef81e-37c9-429a-8584-0f5eb7184f6b",
+  "name": "Mikvah Chaya Mushkah Schneerson",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "35de35c2-c5db-4d2f-ab69-7623af480e9f",
+  "name": "Lubavitch Mikvah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "36856dc4-cb41-4064-b0b7-c9501e154288",
+  "name": "Mikvah Massy",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "374432a8-95cb-461f-99d3-cf09493363ad",
+  "name": "Mikvah Young Israel Synagogue",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "https://www.chabadtucson.com/templates/articlecco_cdo/aid/4650840/jewish/Chabad-Mikvah-of-Tucson-Men.htm"
+  }
+ },
+ {
+  "id": "3901c740-00ed-4195-bd3a-cb5d334d3678",
+  "name": "Mikvah Le Raincy",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "3ce0ba02-4ae7-4616-b4c9-f1d09ee2cb23",
+  "name": "Mikveh Chabad Chiapas",
+  "before": {
+   "website": null
+  },
+  "after": {
+   "website": "chabadcristobal.com"
+  }
+ },
+ {
+  "id": "3d7d91bb-1290-4f26-b1ec-4cdf9a07fd70",
+  "name": "Mallor Walder Mikvah Center",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "40dcaee8-ab9d-4023-9655-3cc6e0ba9006",
+  "name": "Mikvah Choisy le roi",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "41e1bf56-11d3-4a2c-a811-5396b9338456",
+  "name": "Mikvah Les Eaux d'Eden",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "41fcaff9-ac41-44d5-90c2-dbbcfee9927c",
+  "name": "Mikve De Creteil",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "4254682e-212c-43e3-a132-753edd3c0939",
+  "name": "Chabad Mikvah",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "https://www.chabadtucson.com/templates/articlecco_cdo/aid/4650840/jewish/Chabad-Mikvah-of-Tucson-Men.htm"
+  }
+ },
+ {
+  "id": "4328b132-6b37-4004-af4a-09799c360107",
+  "name": "The Sterling Mikvah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "44357441-0b68-40f9-8d79-8868ab86f548",
+  "name": "Mikvah Savigny Sur Orge",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "473b12fc-2318-4615-afbd-429fe7db43ee",
+  "name": "Mikvah Asher V'chaya",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "479c2114-bed3-4881-a4ef-8507307d7e8f",
+  "name": "Mikvah Enghien les Bains",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "4b70de40-123c-4a61-b8ea-978b1064bb4a",
+  "name": "Irving & Elizabeth Weiss Mikvah Building",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "4bc4696b-a571-442e-8671-b84c3e9e26a3",
+  "name": "Mikvah Mei Menachem",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "4cabfa3c-2a84-4396-97e2-6a566a7d34f8",
+  "name": "Mikvah of Buffalo",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "https://www.yibuffalo.org/mikvah"
+  }
+ },
+ {
+  "id": "4ff92864-8965-4744-a2d8-e8b40ad4e640",
+  "name": "Mikve LeChaim",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "53ec6d8d-d43a-4603-b333-839571370860",
+  "name": "Mikvah Du Rabbinat Sepharade",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "542f5340-4501-4437-afa4-4b9b7dff1641",
+  "name": "Westend Synagogue",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "55d5ab13-9032-428b-980d-9f562025081a",
+  "name": "Mikvah Society Of San Jose",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "5e0f7518-2d71-4715-b911-6c8abf23b815",
+  "name": "Skokie Mikvah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "60d31762-7166-457a-801b-4a643c8e7bab",
+  "name": "Adas Yesurun Mikvah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "66595508-d5eb-49b5-8449-a055ecd4a81c",
+  "name": "Mikvah Little Rock",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "6874f668-1637-4e49-bb3c-1de4fd6c7916",
+  "name": "Mikvah Chaim",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "69a55c5a-ecc7-4cc9-b523-7b0cf2ccd6f5",
+  "name": "Whitefield Mikvah",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "https://thewhc.co.uk"
+  }
+ },
+ {
+  "id": "6a679eee-1630-41d5-a8b2-571d5cfcffb7",
+  "name": "Mikvah Korea",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "6bf70d8e-4ed1-451d-9e9b-eb9d0edad95f",
+  "name": "Mikvah Boulogne Billancourt",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "6ce45f86-9035-457f-9358-1b5f6d37d6bb",
+  "name": "Mikva Chaya Mouchka",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "6d807c3a-b945-4ed8-b584-6a9b2480e7e9",
+  "name": "Mikvah Chaya Mushka Canberra",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "website": "https://www.chabadact.com.au"
+  }
+ },
+ {
+  "id": "6dbfc73e-74c5-43b1-beb3-b301f1c692a0",
+  "name": "Mikvah Champigny",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "6ddfa0e6-ffe9-4057-86b6-6cb8821fde4f",
+  "name": "Mikvah Chana",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "website": "https://www.chabadvi.org"
+  }
+ },
+ {
+  "id": "6e1692ac-16e0-4e0b-af98-7ecaa0009489",
+  "name": "Mikvah Rue Michelet",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "709476a0-c61b-42c0-9986-fdb833583578",
+  "name": "Mei Menachem Western Well Mikvah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "70ee5308-eaf0-4e20-bdfc-378762db8e41",
+  "name": "Mikvah Maayan Hasimcha",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "72e85278-10c7-401d-9c10-10cd1428f5f0",
+  "name": "Woodside Mikvah at Georgia and Ballard",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "7350c07b-1953-433e-a34b-645d9d3d2dad",
+  "name": "Mikve De Pantin ?????",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "74113850-8522-478e-93c7-7a39e3cccf4c",
+  "name": "Mikvah Rue De Montevideo",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "74de8f8a-e82d-4081-a525-6c2f11ab1bf3",
+  "name": "Mikvah Mei Tova",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "76bb810d-b0eb-4d7b-bc17-c143bf7b98d8",
+  "name": "Mikvah Terenure Synagogue",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "website": "dublinhebrew.org"
+  }
+ },
+ {
+  "id": "78ac70e9-0a19-49ef-b923-7c9a0cdc954c",
+  "name": "Mikva Tahara Sinai Loubavitch",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "78ef4b7f-5bcc-4d89-8342-afd180e898a8",
+  "name": "Mikvah Taharat Aleb",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "79d52699-eb10-4a7b-98d1-86535f5abd22",
+  "name": "Mikvah Of Denver",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "7f10390d-14aa-4b7e-a7f7-92b03ab5f587",
+  "name": "Mikvah Villeneuve la Garenne",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "80ff8360-3b5b-4f81-ab67-3b025701d73e",
+  "name": "Mikvah Haya Moushka",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "8d146ff3-7d97-4810-9dce-3f95923ca7b0",
+  "name": "Mikve Chabad Nurnberg",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "kaj-nuernberg.de"
+  }
+ },
+ {
+  "id": "8d799dda-488b-4418-ac3c-c1c06193c1af",
+  "name": "Peterson Park Mikvah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "9449a8ed-2ab6-4005-8393-6bacda4f2ad9",
+  "name": "Mikvah Rohr Chabad at University of Chicago Hyde Park",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "9507a409-45b4-4d0d-97e8-46e599d057cb",
+  "name": "Norfolk Area Community Mikvah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "95df4008-f75b-4645-9c0b-a9db950d9c1d",
+  "name": "Mikvah Cong. Of Georgian Jews From Russia",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "961d8d11-1a5a-4743-9d17-736502b419c4",
+  "name": "Englewood Mikvah Association",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "96d65765-c0d0-4c36-9463-7e2d8df51f3e",
+  "name": "Mikvah Rue du Temple",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "96f402be-d4ab-4f90-8716-837651e10f03",
+  "name": "White Oak Mikvah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "9dec0b32-4c6d-42d4-b6ce-93390341ae1d",
+  "name": "Tbilsili Mikvah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "a22f5c8e-0438-42f0-9210-9142fa0e5bc2",
+  "name": "Kansas City Community Mikvah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "a6544895-3fff-4b89-8e18-b2ebe093313e",
+  "name": "Mikvah Shoshana",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "a712f596-0748-490a-962f-2badc094590f",
+  "name": "Mikvah Chabad Mayan Tamar",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "a8c37eb1-293f-422f-9314-a3fb0b3e1c7d",
+  "name": "The Maddie Leventhal Mikveh Centre",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "a9b043d8-d3ed-4e83-b13c-f9d41e4a7500",
+  "name": "Mikvah Cape Coral",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "a9c07866-42d0-4c44-b535-1dc32210a5ca",
+  "name": "Mikve Villiers Le Bel",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "abb7afb5-0591-4eb9-8c36-69c79bc3a8e7",
+  "name": "Women's Mikvah of Tel Mond",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "ad6d08ab-3c44-4df9-a219-8d3fb543a8e5",
+  "name": "Mikvat Esther",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "ae05eed9-5ace-4a6d-823f-4f35ad262a68",
+  "name": "Mikvah Mayanot Rachel",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "afc10c0b-1675-4651-8272-a48870fd2242",
+  "name": "Mizel Community Mikvah at Aish Denver",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "https://aishrockies.org/southeast-mikvah/"
+  }
+ },
+ {
+  "id": "b2d9b9a0-34fa-4cd4-970f-5a97284f88db",
+  "name": "Mikvah Le Vesinet",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "b39c58fc-00f7-43a7-896e-0043f0089f40",
+  "name": "Mikvah La Varenne S Hilaire",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "bc14c6e1-dc60-4c5e-859b-082d9b5d3474",
+  "name": "Mikvah Of Baltimore",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "bc476731-6e52-487b-877a-3be7442a7ec2",
+  "name": "The Claire Lifshitz Women's Mikvah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "bc745abb-0cb9-4a94-bed9-99ff224e1237",
+  "name": "Mikvah Mei Chaya",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "bc9838f7-5060-4914-a4a5-64e8f1bfeec5",
+  "name": "Mikvah Chava Faiga",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "fairlawnmikvah.org"
+  }
+ },
+ {
+  "id": "beceed20-5a57-433e-bb4b-9e55dee51342",
+  "name": "Mikvah Levallois",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "c0227a46-f5b6-4d63-997a-4ae8f6a94b09",
+  "name": "Mikveh Yisrael of New Hyde Park",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "c1245779-4757-478e-8cfa-afd365c8da0e",
+  "name": "Mikvah, Safed",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "men_only"
+  }
+ },
+ {
+  "id": "c3b75ed9-918a-456f-a84a-9436c73fd035",
+  "name": "Boca Raton Mikvah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "c3caf2ec-d69e-4a5f-a22b-f385c94dfa0b",
+  "name": "Mikvah Eliahu Fadlun de Piazza Bologna",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "c8044168-033d-41e0-9be0-ba18b95c8651",
+  "name": "Mikvah Mei Menachem Maor",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "c8660344-5499-453f-a06c-a185ce4fcf94",
+  "name": "Mikvah Of Kew Gardens",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "c89efa53-d4a8-4e15-9ddf-eba4b472e6f5",
+  "name": "Mikvah Hadar Yosef",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "ca5c0d8f-ee10-4738-b814-5ed71c7a268c",
+  "name": "Mikvah Beth Hatvillah Wolf Family Mikvah",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "website": "https://www.torahrochester.com/?p=11"
+  }
+ },
+ {
+  "id": "cddafae2-115b-43d0-b72f-ff33b9ff79d6",
+  "name": "Mikvah 16 E",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "d060bbe7-f0ac-45a1-8a25-b30912bac19f",
+  "name": "Mikvah Chabad of Korea",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "d16561a2-1a3d-4668-8ac4-da11bd2b62d7",
+  "name": "Mikvah Rue Julien Lacroix",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "d2396b68-4efd-4ebc-833e-ac62af74cb68",
+  "name": "Chabad House of San Francisco Mikvah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "d97e8fde-0eb4-4a42-8f03-3633ee4ae960",
+  "name": "Mikveh Mei Menachem",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "d9e5c180-bfaa-44a4-bbf8-a5567aed0b75",
+  "name": "The Young Family Mikvah Mei Menachem",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "daa39890-69ee-4f81-b7d0-1cbdb3af160c",
+  "name": "Mikvah Ismah Israel",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "dffd3487-f6e9-46b7-9a55-01cb087bf51b",
+  "name": "Mikvah Rue Galvani",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "e8bbceed-6c95-462e-8fb3-06a5c45a2346",
+  "name": "Mikvah La Celle St Cloud",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "eeab4a4f-17cb-4280-9463-0df1fa9e44e3",
+  "name": "The West Side Mikvah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "ef4a5f73-ef1f-4c9a-bbb4-7155068b9754",
+  "name": "Mikvah Chaya Rivkah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "f1f456d7-3573-4ace-a127-961173e389fa",
+  "name": "Mikvah Chana",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "f39de1a2-30a2-4f7d-bfea-3777695acd7d",
+  "name": "Mikvah Altabe",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "f69b3f5a-497f-4a0a-863c-ae1326e8ebce",
+  "name": "Mikvah Rue Des Cordelieres",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "f831cc42-e3ae-4365-a401-513544cb63f1",
+  "name": "Mikvah St Mande",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "fbf04e61-e2b5-4644-a31f-ad61e8254f33",
+  "name": "Mikvah Rue De Crimee",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "fd07db21-ab9f-4951-87bb-043521fcb2c7",
+  "name": "Mikvah, Ner Israel Yeshiva",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "fdc16caa-bae9-4093-b8dd-b9c806c18e7d",
+  "name": "Mikvah Yisroel Mei Menachem",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "https://www.chabadofseattle.org"
+  }
+ }
+]
