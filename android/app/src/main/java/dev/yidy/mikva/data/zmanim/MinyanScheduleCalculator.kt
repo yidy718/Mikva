@@ -60,10 +60,23 @@ object MinyanScheduleCalculator {
         }
 
         val zmanKey = minyan.zman ?: return null
+        val base = computeZmanTime(zmanKey, lat, lng, date, zoneId) ?: return null
+        return base.plusMinutes(minyan.offsetMinutes.toLong())
+    }
+
+    /**
+     * Computes a solar/zman timestamp on [date] at ([lat], [lng]) in [zoneId].
+     * Supports the 7 Mikva zman keys plus OSM aliases `dawn` and `dusk`.
+     */
+    fun computeZmanTime(
+        zmanKey: String,
+        lat: Double,
+        lng: Double,
+        date: LocalDate,
+        zoneId: ZoneId = ZoneId.systemDefault(),
+    ): ZonedDateTime? {
         val baseDate = computeZman(zmanKey, lat, lng, date, zoneId) ?: return null
-        return baseDate.toInstant()
-            .atZone(zoneId)
-            .plusMinutes(minyan.offsetMinutes.toLong())
+        return baseDate.toInstant().atZone(zoneId)
     }
 
     private fun computeZman(
@@ -88,13 +101,13 @@ object MinyanScheduleCalculator {
         }
         cal.calendar = javaCal
         return when (zmanKey) {
-            "alos" -> cal.alos16Point1Degrees
+            "alos", "dawn" -> cal.alos16Point1Degrees
             "sunrise" -> cal.sunrise
             "chatzos" -> cal.chatzos
             "mincha_gedola" -> cal.minchaGedola
             "plag" -> cal.plagHamincha
             "sunset" -> cal.sunset
-            "tzeis" -> cal.tzaisGeonim8Point5Degrees
+            "tzeis", "dusk" -> cal.tzaisGeonim8Point5Degrees
             else -> null
         }
     }

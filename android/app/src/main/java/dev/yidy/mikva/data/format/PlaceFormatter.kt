@@ -1,5 +1,6 @@
 package dev.yidy.mikva.data.format
 
+import dev.yidy.mikva.data.hours.OpeningHoursParser
 import dev.yidy.mikva.data.model.Hechsher
 import dev.yidy.mikva.data.model.Minyan
 import dev.yidy.mikva.data.model.Place
@@ -257,7 +258,15 @@ object PlaceFormatter {
     fun formatHours(hours: JsonElement?, he: Boolean = false): String? {
         if (hours == null || hours is JsonNull) return null
         return when (hours) {
-            is JsonPrimitive -> hours.content.trim().takeIf { it.isNotEmpty() && it != "null" }
+            is JsonPrimitive -> {
+                val raw = hours.content.trim().takeIf { it.isNotEmpty() && it != "null" } ?: return null
+                val parsed = OpeningHoursParser.parseOsmString(raw)
+                if (parsed != null && parsed.hasStructuredDays) {
+                    parsed.formatPlainText(he) ?: raw
+                } else {
+                    raw
+                }
+            }
             is JsonObject -> {
                 if (hours.isEmpty()) return null
                 // If there is a single "notes" or "text" field, return it directly
