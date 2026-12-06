@@ -1157,7 +1157,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Women's directory listing only; no men's info found."
+  "notes": "Women's directory listing only; no men's info found.",
+  "searched": {
+   "query": "Koson Mikva Spring Valley Andover Rd mikvah men",
+   "saw": "Mikvah.org Rockland listings, general mikvah articles; nothing on Koson mikvah or men",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "137906a7-a408-4a6a-8d5f-843e24f26f17",
@@ -1173,7 +1178,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Women's directory listing only; no men's info found."
+  "notes": "Women's directory listing only; no men's info found.",
+  "searched": {
+   "query": "\"Mikvah of the Birds\" Birchas Yitzchak Spring Valley Eagle St men's mikvah",
+   "saw": "Mikvah.org Rockland County/New Square listings and unrelated men's mikvah news; nothing on this mikvah",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "138bfa82-c3e7-4f01-93a1-001f4adade25",
@@ -1658,7 +1668,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Women's directory listing only; no men's info found."
+  "notes": "Women's directory listing only; no men's info found.",
+  "searched": {
+   "query": "New Springville Jewish Center Staten Island mikvah men",
+   "saw": "mikvah.org listing, totallyjewishtravel listing, other Staten Island mikvahs; none mention men",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "1a5f1907-9ef0-41c0-bd6a-100d27d56b8d",
@@ -1786,7 +1801,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found.",
+  "searched": {
+   "query": "Satmar Boro Park Yetev Lev mikvah 437 Dahill Rd men's mikvah",
+   "saw": "atly.com listing 'Mikvah Tahara of Satmar BP' 437 Dahill Rd, mikvah.org Boro Park pages, Satmar shul pages; no men info",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "1ba174dd-4868-4563-ab82-28d836a31005",
@@ -2298,7 +2318,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "",
+  "searched": {
+   "query": "\"Mikvah of Lakeview\" Lakewood NJ Boulder Way men",
+   "saw": "Other Lakewood mikvah.org listings (Coventry Square, Prospect Vines, Yesodei); no listing for Lakeview, nothing on men.",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "2170216a-68b8-4701-b773-482af129265f",
@@ -2346,7 +2371,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found.",
+  "searched": {
+   "query": "Kiryas Joel Yetev Lev mikvah 509 Forest Street Monroe men's mikvah hours",
+   "saw": "Other communities' mikvah hours pages (Queens Vaad, NJ); nothing for KJ Yetev Lev",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "223b05dd-9963-442a-80ae-fcf90481c401",
@@ -2554,7 +2584,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found.",
+  "searched": {
+   "query": "\"Mikvah Taharah of East Flatbush\" Brooklyn men",
+   "saw": "COLlive/anash items on other East Flatbush mikvahs, mikvah.org; no page for this one",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "24f08a72-e2ba-4914-aac1-28f688216ab2",
@@ -3028,7 +3063,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "",
+  "searched": {
+   "query": "\"Chesterfield Mikvah\" Lakewood NJ Walnut Avenue men",
+   "saw": "Only a mikvah.org Cherry Hill directory page listing Chesterfield Mikvah with phone; no hours or men info.",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "2a116d90-2839-42e7-870d-3025c293a79e",
@@ -3800,7 +3840,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "",
+  "searched": {
+   "query": "\"Mikvah Sterling Forest\" Lakewood NJ Hadassah Lane men",
+   "saw": "Other Lakewood mikvah.org listings (Satmar, Yesodei); nothing for Sterling Forest.",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "357251b9-c3e3-4211-9487-8b4d9bbd92fb",
@@ -4253,7 +4298,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "",
+  "searched": {
+   "query": "\"Mikvah Stamford Meadows\" Lakewood NJ Golders Green Road men",
+   "saw": "Other Lakewood mikvah.org listings and general articles; nothing for Stamford Meadows.",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "3cca2260-c30d-4a36-88fc-841d75a91c3e",
@@ -5316,7 +5366,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "",
+  "searched": {
+   "query": "\"Mikvah Taharah\" 1101 Madison Avenue Lakewood NJ men",
+   "saw": "Other Lakewood mikvah.org listings; nothing at Madison Avenue.",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "4cabfa3c-2a84-4396-97e2-6a566a7d34f8",
@@ -5651,7 +5706,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "",
+  "searched": {
+   "query": "\"Mikvah Ohel Pessel\" Lakewood NJ Central Avenue men",
+   "saw": "Other Lakewood mikvah.org listings; nothing for Ohel Pessel.",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "50202a53-b9f8-4b1a-aaa8-46e64fb2e0a7",
@@ -5859,7 +5919,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "",
+  "searched": {
+   "query": "\"Zichron Yoel\" mikvah Lawrence Avenue Lakewood NJ men",
+   "saw": "Other Lakewood mikvah.org listings and men's mikvah news elsewhere; nothing for Zichron Yoel.",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "53151e93-662d-4e1a-8441-3fbc9413942d",
@@ -7329,7 +7394,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "",
+  "searched": {
+   "query": "\"Brook Road Mikvah\" Lakewood NJ men",
+   "saw": "Other Lakewood mikvah.org listings; nothing on Brook Road.",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "69e39784-c0ac-400a-a613-dc9842b43470",
@@ -7851,7 +7921,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Same address as Congregation Zichron Yisroel Mikvah (121 East 9th) - likely duplicate."
+  "notes": "Same address as Congregation Zichron Yisroel Mikvah (121 East 9th) - likely duplicate.",
+  "searched": {
+   "query": "\"Mikvah Yisroel\" 121 East 9th Street Lakewood NJ men",
+   "saw": "mikvah.org Yesodei listing (shul Mikvah Yisroel Mazkeres Malka, 1 Yesodei Court) and Springfield NJ Mikvah Yisroel; nothing at 121 East 9th.",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "6f076b2f-3c58-4a90-bf57-9cae8e20714e",
@@ -8101,7 +8176,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Same address as Raintree Mikvah - likely duplicate."
+  "notes": "Same address as Raintree Mikvah - likely duplicate.",
+  "searched": {
+   "query": "\"Raintree Mikvah\" Lakewood NJ Red Oak Drive men",
+   "saw": "Other Lakewood mikvah.org listings; nothing for Raintree.",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "72842359-edc2-4b7d-a737-ec9a33df09b4",
@@ -8953,7 +9033,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "",
+  "searched": {
+   "query": "\"Mikvah Blushif\" Lakewood NJ Bradhurst men",
+   "saw": "Other Lakewood mikvah.org listings; nothing for Blushif.",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "7d46303b-9d98-441d-b825-f4c09fc65009",
@@ -9117,7 +9202,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "",
+  "searched": {
+   "query": "\"Chateau Park Mikvah\" Lakewood NJ Cushman Road men",
+   "saw": "mikvah.org listing (48h notice, shul Chateau Park) and parcel notice for Congregation Chateau Park Sfard; no men's info.",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "80301b38-af4f-4cbc-a341-ac748aec3344",
@@ -9197,7 +9287,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "",
+  "searched": {
+   "query": "\"Mayan Ruchel\" mikvah Belz Lakewood NJ Harmony Drive men",
+   "saw": "Yeshiva World 2016 photo caption of Belz 'Mayan Rochel' mikvah dedication; no men info.",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "81974961-f27f-4089-838f-cdef4672915a",
@@ -9277,7 +9372,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "",
+  "searched": {
+   "query": "\"Mikvah Cedarwood Hills\" Lakewood NJ Flannery Avenue men",
+   "saw": "Other Lakewood mikvah.org listings; nothing for Cedarwood Hills.",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "823f790c-e44f-49b1-800a-130022e3f021",
@@ -10992,7 +11092,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found.",
+  "searched": {
+   "query": "\"Mikvah Shaarei Zion\" 3210 Kings Highway Brooklyn men mikvah",
+   "saw": "Jewish Echo feature on Marine Park mikvah at 3210 Kings Hwy describing a women's mikveh built 1989; no men mentioned.",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "9c2c7e44-84d5-4f69-96b8-212a0757cbf5",
@@ -12025,7 +12130,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found.",
+  "searched": {
+   "query": "Grove Street Mikvah Be'er Rochel Cedarhurst men's mikvah hours",
+   "saw": "Directory listings (totallyjewishtravel, queensvaad); men's hours seen belonged to other mikvahs.",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "ad9c242b-6cf1-4364-92c3-c3c2464ab34c",
@@ -12323,7 +12433,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found.",
+  "searched": {
+   "query": "Mikvah Mayim Chaim Satmar 38 Wallworth Street Brooklyn men mikvah",
+   "saw": "Generic mikvah articles and other Brooklyn directory listings; nothing on Wallworth St.",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "b2f2162a-495e-4763-9f6f-1c9d5fc12bdc",
@@ -12483,7 +12598,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found.",
+  "searched": {
+   "query": "Sephardic Mikvah Israel 810 Avenue S Brooklyn men's hours",
+   "saw": "totallyjewishtravel listing confirms address, no schedule; men's hours shown were B'nai Sephardim (different place).",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "b5304457-f5d6-44e2-93de-37202c920799",
@@ -12541,7 +12661,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found.",
+  "searched": {
+   "query": "Zichron Rabbeinu Moshe Feinstein 6315 Strickland Avenue Brooklyn mikvah men",
+   "saw": "Nothing naming this shul/address; a COLlive item on an unnamed East Flatbush mikvah with one men's pool, not tied to this address.",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "b68bb26e-6a52-4e71-abcf-4a3cddc9dad3",
@@ -12989,7 +13114,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found.",
+  "searched": {
+   "query": "Mikvah Taharah Hatzolas Yisrael 928 44th Street Brooklyn men",
+   "saw": "No result for this name or address; only other Boro Park mikvah listings.",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "bd2ece51-f9af-4a9a-a8cf-cf5475abb1fe",
@@ -13175,7 +13305,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "Women's directory listing only; no men's info found."
+  "notes": "Women's directory listing only; no men's info found.",
+  "searched": {
+   "query": "Mikvah New Square 33 Truman Avenue men's mikvah",
+   "saw": "mikvah.org listing matches address; type blank; other results unrelated.",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "c05180dd-7398-4d02-bbfe-66771be53894",
@@ -13537,7 +13672,12 @@
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "No men's info found.",
+  "searched": {
+   "query": "Mikvah Divrei Chaim Sanz 1249 52nd Street Brooklyn men's mikvah",
+   "saw": "No result for this name or address; only other Brooklyn mikvah listings.",
+   "date": "2026-12-06"
+  }
  },
  {
   "id": "c3caf2ec-d69e-4a5f-a22b-f385c94dfa0b",
