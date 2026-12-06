@@ -69,7 +69,12 @@ object FlavorInit {
                 .crossfade(true)
                 .build()
         }
-        HttpRequestUtil.setOkHttpClient(client)
-        MapLibre.getInstance(application)
+        // Order matters: MapLibre.getInstance must run BEFORE HttpRequestUtil is touched, because
+        // HttpRequestUtil's static init reads MapLibre's context (v2-on-v3 launch crash, 2026-12-06).
+        // A map failure must never stop the app from opening: the map tab just shows no tiles.
+        runCatching {
+            MapLibre.getInstance(application)
+            HttpRequestUtil.setOkHttpClient(client)
+        }.onFailure { android.util.Log.e("MikvaFlavorInit", "MapLibre init failed", it) }
     }
 }
