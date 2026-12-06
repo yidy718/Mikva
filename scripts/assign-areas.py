@@ -24,7 +24,7 @@ def sql(q):
     r = subprocess.run(['python3', str(ROOT / 'scripts/apply-migration.py'), str(f)], capture_output=True, text=True)
     if r.returncode: sys.exit(r.stdout + r.stderr)
     return r.stdout
-places = ast.literal_eval(sql("select id, category::text cat, latitude::float lat, longitude::float lng from places "
+places = ast.literal_eval(sql("select id, category::text cat, latitude::float lat, longitude::float lng, address from places "
                               "where status in ('approved','pending') and latitude is not null"))
 CELL = 0.25
 def cell(lat, lng): return (int(math.floor(lat / CELL)), int(math.floor(lng / CELL)))
@@ -74,6 +74,7 @@ boro = {}
 for cellv in grid.values():
     for g in cellv:
         if g['cc'] == 'US' and g['a1'] == 'New York' and g['name'] in NYC_BORO.values() and g['code'].startswith('PPLA'): boro[g['name']] = g
+heb_names = {gid: sorted(v)[0][-1] for gid, v in alt.items()}
 out = []; used = {}
 for p in places:
     best = None; hood = None
@@ -87,6 +88,13 @@ for p in places:
         score = dist / (1 + 0.5 * math.log10(1 + g['pop'] / 1000))
         if best is None or score < best[0]: best = (score, g)
     c = best[1] if best else None; h = hood[1] if hood else None
+    # the address names the town ("352 Laurel Ave, Lakewood, NJ"): trust it over a tiny GeoNames place nearby
+    segs = {x.strip().lower() for x in (p.get('address') or '').split(',') if x.strip()}
+    named = [g for dist, g in near(p['lat'], p['lng']) if dist <= 20 and g['code'] not in ('PPLX', 'PPLL')
+             and (g['name'].lower() in segs or (heb_names.get(g['id']) or '') in segs) and (not c or g['cc'] == c['cc'])]
+    if named:
+        g = max(named, key=lambda g: g['pop'])
+        if not c or g['id'] != c['id']: c = g
     # a small "town" inside a big city (Qiryat HaYovel in Jerusalem): use the big city
     if c and c['pop'] < 30000:
         for dist, g in near(p['lat'], p['lng']):
@@ -111,8 +119,14 @@ print('places', len(out), 'with city', sum(1 for o in out if o['city_id']), 'wit
       sum(1 for o in out if o['hood_id']), 'areas', len(used))
 if '--dry-run' in sys.argv: sys.exit()
 
+import unicodedata
+def tidy(n):  # GeoNames' scholarly spellings -> everyday English (Petaẖ Tiqva -> Petah Tiqva)
+    n = unicodedata.normalize('NFC', n)
+    for a, b in {'ẖ': 'h', 'Ḥ': 'H', 'ḥ': 'h', 'Ẕ': 'Tz', 'ẕ': 'tz', '‘': "'", '’': "'", 'ʼ': "'", 'ʻ': "'", 'ʿ': "'", 'ʾ': "'"}.items():
+        n = n.replace(a, b)
+    return unicodedata.normalize('NFC', n.replace('\u0331', ''))
 def q(v): return 'null' if v is None else "'" + str(v).replace("'", "''") + "'"
-rows = [f"({g['id']},{q('neighborhood' if g['code'] == 'PPLX' else 'city')},{q(g['name'])},{q(g['he'])},{q(g['cc'])},"
+rows = [f"({g['id']},{q('neighborhood' if g['code'] == 'PPLX' else 'city')},{q(tidy(g['name']))},{q(g['he'])},{q(g['cc'])},"
         f"{q(g['a1'])},{g['lat']},{g['lng']},{g['pop']})" for g in used.values()]
 for i in range(0, len(rows), 2000):
     sql("insert into areas (id, kind, name, name_he, country_code, admin1, latitude, longitude, population) values "
