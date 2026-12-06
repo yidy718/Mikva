@@ -260,7 +260,10 @@
     "tabs": {
       "mikvah": "מקווה",
       "food": "אוכל כשר",
-      "shul": "בית כנסת"
+      "shul": "בית כנסת",
+      "kever": "קברי צדיקים",
+      "hachnasat_orchim": "הכנסת אורחים",
+      "more": "עוד"
     },
     "details": "פרטים",
     "loadFailed": "לא הצלחנו לטעון את המקומות",
@@ -356,7 +359,10 @@
     "tabsShort": {
       "mikvah": "מקווה",
       "food": "אוכל",
-      "shul": "בית כנסת"
+      "shul": "בית כנסת",
+      "kever": "קברים",
+      "hachnasat_orchim": "הכנ״א",
+      "more": "עוד"
     },
     "count": {
       "mikvah_one": "מקווה אחד",
@@ -422,7 +428,23 @@
     "inside": {
       "in": "בתוך",
       "here": "בתוך המקום:"
-    }
+    },
+    "kever": {
+      "ohel": "אוהל",
+      "grave": "קבר",
+      "cemetery": "בית עלמין",
+      "unknown": "לא ידוע"
+    },
+    "ho": {
+      "meals": "ארוחות",
+      "lodging": "לינה",
+      "both": "ארוחות ולינה",
+      "unknown": "לא ידוע"
+    },
+    "keverTypeLabel": "סוג",
+    "yahrzeit": "יום ההילולא",
+    "yahrzeitHint": "למשל כ״א אדר",
+    "hoTypeLabel": "מה מציעים"
   },
   "minyan": {
     "tefillah": "תפילה",

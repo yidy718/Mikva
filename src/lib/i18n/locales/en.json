@@ -271,7 +271,10 @@
     "tabs": {
       "mikvah": "Mikvah",
       "food": "Kosher food",
-      "shul": "Shul"
+      "shul": "Shul",
+      "kever": "Kivrei Tzadikim",
+      "hachnasat_orchim": "Hachnasat Orchim",
+      "more": "More"
     },
     "details": "Details",
     "loadFailed": "Could not load the places",
@@ -367,7 +370,10 @@
     "tabsShort": {
       "mikvah": "Mikvah",
       "food": "Food",
-      "shul": "Shul"
+      "shul": "Shul",
+      "kever": "Kevarim",
+      "hachnasat_orchim": "Orchim",
+      "more": "More"
     },
     "count": {
       "mikvah_one": "{{count}} mikvah",
@@ -433,7 +439,23 @@
     "inside": {
       "in": "Inside",
       "here": "Inside here:"
-    }
+    },
+    "kever": {
+      "ohel": "Ohel",
+      "grave": "Kever",
+      "cemetery": "Beis olam",
+      "unknown": "Not known"
+    },
+    "ho": {
+      "meals": "Meals",
+      "lodging": "Place to sleep",
+      "both": "Meals and a place to sleep",
+      "unknown": "Not known"
+    },
+    "keverTypeLabel": "Kind",
+    "yahrzeit": "Yahrzeit",
+    "yahrzeitHint": "e.g. 21 Adar",
+    "hoTypeLabel": "What they offer"
   },
   "minyan": {
     "tefillah": "Tefillah",

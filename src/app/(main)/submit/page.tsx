@@ -21,7 +21,7 @@ import { type GeocodingResult } from '@/lib/geocoding'
 import { Spinner } from '@/components/ui/spinner'
 import { MIKVAH_TYPES, MIKVAH_TYPE_LABEL_KEY } from '@/lib/mikvah-types'
 import { ProgressSteps } from '@/components/ui/progress-steps'
-import { CATEGORIES, CATEGORY_ICON, CATEGORY_LABEL_KEY, FOOD_KINDS, NUSACHS, isCategory } from '@/lib/place-categories'
+import { CATEGORIES, CATEGORY_ICON, CATEGORY_LABEL_KEY, FOOD_KINDS, HO_TYPES, KEVER_TYPES, NUSACHS, isCategory } from '@/lib/place-categories'
 import { HechsherPicker } from '@/components/food/HechsherPicker'
 import { MinyanEditor, toSchedule, draftsValid, type MinyanDraft } from '@/components/minyanim/MinyanEditor'
 import { resizeImage } from '@/lib/images'
@@ -172,12 +172,16 @@ export default function SubmitPage() {
 
       // only the fields of the chosen type
       const { category: cat, mikvah_type, food_types, meat_dairy, kosher_tags, hechsher_ids, hechsher_other, nusach,
-        price_info, directions_parking, accessibility_info, ...common } = data
+        kever_type, yahrzeit, ho_type, price_info, directions_parking, accessibility_info, ...common } = data
       const typeFields = cat === 'mikvah'
         ? { mikvah_type, price_info, directions_parking, accessibility_info }
         : cat === 'food'
           ? { mikvah_type: null, food_types, meat_dairy: meat_dairy || null, kosher_tags, hechsher_ids, hechsher_other: hechsher_other?.trim() || null }
-          : { mikvah_type: null, nusach: nusach || null }
+          : cat === 'shul'
+            ? { mikvah_type: null, nusach: nusach || null }
+            : cat === 'kever'
+              ? { mikvah_type: null, kever_type: kever_type || null, yahrzeit: yahrzeit?.trim() || null, directions_parking, accessibility_info }
+              : { mikvah_type: null, ho_type: ho_type || null, directions_parking, accessibility_info }
       const { data: created, error } = await supabase.from('places').insert({
         ...common,
         ...typeFields,
@@ -331,6 +335,40 @@ export default function SubmitPage() {
                   </div>
                 )}
 
+                {category === 'kever' && (
+                  <div className="grid sm:grid-cols-2 gap-4">
+                    <div className="space-y-2">
+                      <Label>{t('places.keverTypeLabel')}</Label>
+                      <Select value={watch('kever_type') || 'unknown'} onValueChange={v => setValue('kever_type', v === 'unknown' ? null : v as any)}>
+                        <SelectTrigger><SelectValue /></SelectTrigger>
+                        <SelectContent>
+                          {[...KEVER_TYPES, 'unknown'].map(v => (
+                            <SelectItem key={v} value={v}>{t(`places.kever.${v}`)}</SelectItem>
+                          ))}
+                        </SelectContent>
+                      </Select>
+                    </div>
+                    <div className="space-y-2">
+                      <Label htmlFor="yahrzeit">{t('places.yahrzeit')}</Label>
+                      <Input id="yahrzeit" dir="auto" placeholder={t('places.yahrzeitHint')} {...register('yahrzeit')} />
+                    </div>
+                  </div>
+                )}
+
+                {category === 'hachnasat_orchim' && (
+                  <div className="space-y-2">
+                    <Label>{t('places.hoTypeLabel')}</Label>
+                    <Select value={watch('ho_type') || 'unknown'} onValueChange={v => setValue('ho_type', v === 'unknown' ? null : v as any)}>
+                      <SelectTrigger><SelectValue /></SelectTrigger>
+                      <SelectContent>
+                        {[...HO_TYPES, 'unknown'].map(v => (
+                          <SelectItem key={v} value={v}>{t(`places.ho.${v}`)}</SelectItem>
+                        ))}
+                      </SelectContent>
+                    </Select>
+                  </div>
+                )}
+
                 {category === 'shul' && (
                   <div className="space-y-2">
                     <Label>{t('places.nusachLabel')}</Label>
@@ -462,6 +500,20 @@ export default function SubmitPage() {
                 <div className="space-y-2">
                   <Label htmlFor="accessibility_info">{t('submit.accessibility')}</Label>
                   <Textarea id="accessibility_info" {...register('accessibility_info')} />
+                </div>
+              </div>
+            )}
+
+            {/* Step 3: Details - kever / hachnasat orchim: how to get there, access */}
+            {step === 3 && (category === 'kever' || category === 'hachnasat_orchim') && (
+              <div className="space-y-4 animate-in fade-in slide-in-from-right-4 duration-300">
+                <div className="space-y-2">
+                  <Label htmlFor="directions_parking">{t('submit.parking')}</Label>
+                  <Textarea id="directions_parking" dir="auto" {...register('directions_parking')} />
+                </div>
+                <div className="space-y-2">
+                  <Label htmlFor="accessibility_info">{t('submit.accessibility')}</Label>
+                  <Textarea id="accessibility_info" dir="auto" {...register('accessibility_info')} />
                 </div>
               </div>
             )}

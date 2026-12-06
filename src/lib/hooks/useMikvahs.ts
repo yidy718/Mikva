@@ -5,7 +5,7 @@ import type { PlaceCategory } from '@/lib/supabase/database.types'
 
 // Map / list fields only; the details window loads the whole row (useMikvah).
 const MAP_FIELDS = 'id,category,name_en,name_he,address,latitude,longitude,phone,mikvah_type,food_types,' +
-  'meat_dairy,kosher_tags,hechsher_ids,hechsher_other,nusach,mens_mikvah,status,source,created_at,verification_count'
+  'meat_dairy,kosher_tags,hechsher_ids,hechsher_other,nusach,kever_type,yahrzeit,ho_type,mens_mikvah,status,source,created_at,verification_count'
 const PAGE = 1000 // the API returns at most 1000 rows per request
 
 /** Approved places of one map tab (a few thousand shuls: loaded in parallel pages). */

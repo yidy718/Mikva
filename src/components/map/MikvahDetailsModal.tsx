@@ -277,6 +277,33 @@ export function MikvahDetailsModal({ mikvah: light, isOpen, onClose, onNavigate 
 
                 <PlaceInside place={mikvah} />
 
+                {/* Kever: ohel / grave / cemetery + yahrzeit */}
+                {category === 'kever' && (() => {
+                  const KeverIcon = CATEGORY_ICON.kever
+                  return (
+                    <div className="flex items-start gap-3">
+                      <KeverIcon className="h-5 w-5 text-muted-foreground mt-0.5" />
+                      <div className="space-y-1 min-w-0">
+                        {mikvah.kever_type && <Badge variant="outline">{t(kindLabelKey('kever', mikvah.kever_type))}</Badge>}
+                        {mikvah.yahrzeit && (
+                          <p className="text-sm"><span className="font-medium">{t('places.yahrzeit')}:</span> <span dir="auto">{mikvah.yahrzeit}</span></p>
+                        )}
+                      </div>
+                    </div>
+                  )
+                })()}
+
+                {/* Hachnasat orchim: meals / lodging */}
+                {category === 'hachnasat_orchim' && mikvah.ho_type && (() => {
+                  const HoIcon = CATEGORY_ICON.hachnasat_orchim
+                  return (
+                    <div className="flex items-start gap-3">
+                      <HoIcon className="h-5 w-5 text-muted-foreground mt-0.5" />
+                      <Badge variant="outline">{t(kindLabelKey('hachnasat_orchim', mikvah.ho_type))}</Badge>
+                    </div>
+                  )
+                })()}
+
                 {/* Kosher food: kind, meat/dairy, hechsher */}
                 {category === 'food' && (() => {
                   const FoodIcon = CATEGORY_ICON.food

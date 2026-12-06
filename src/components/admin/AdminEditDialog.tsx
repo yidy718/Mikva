@@ -11,7 +11,7 @@ import { MIKVAH_TYPES, MIKVAH_TYPE_LABEL_KEY } from '@/lib/mikvah-types'
 import { AdminPhotoEditor } from './AdminPhotoEditor'
 import { AdminSourcesEditor } from './AdminSourcesEditor'
 import { AdminMergeNearby } from './AdminMergeNearby'
-import { FOOD_KINDS, NUSACHS } from '@/lib/place-categories'
+import { FOOD_KINDS, HO_TYPES, KEVER_TYPES, NUSACHS } from '@/lib/place-categories'
 import { HechsherPicker } from '@/components/food/HechsherPicker'
 import { MinyanEditor, toDrafts, toSchedule, draftsValid, type MinyanDraft } from '@/components/minyanim/MinyanEditor'
 import { createClient } from '@/lib/supabase/client'
@@ -215,6 +215,50 @@ export function AdminEditDialog({ mikvah, open, onOpenChange, onSave, limited = 
                 <SelectContent>
                   {[...NUSACHS, 'unknown'].map(v => (
                     <SelectItem key={v} value={v}>{t(`places.nusach.${v}`)}</SelectItem>
+                  ))}
+                </SelectContent>
+              </Select>
+            </div>
+            )}
+            {editForm.category === 'kever' && (
+            <>
+            <div>
+              <Label>{t('places.keverTypeLabel')}</Label>
+              <Select
+                value={editForm.kever_type || 'unknown'}
+                onValueChange={v => setEditForm({ ...editForm, kever_type: v === 'unknown' ? null : v as any })}
+              >
+                <SelectTrigger><SelectValue /></SelectTrigger>
+                <SelectContent>
+                  {[...KEVER_TYPES, 'unknown'].map(v => (
+                    <SelectItem key={v} value={v}>{t(`places.kever.${v}`)}</SelectItem>
+                  ))}
+                </SelectContent>
+              </Select>
+            </div>
+            <div>
+              <Label htmlFor="yahrzeit">{t('places.yahrzeit')}</Label>
+              <Input
+                id="yahrzeit"
+                dir="auto"
+                placeholder={t('places.yahrzeitHint')}
+                value={editForm.yahrzeit || ''}
+                onChange={(e) => setEditForm({ ...editForm, yahrzeit: e.target.value || null })}
+              />
+            </div>
+            </>
+            )}
+            {editForm.category === 'hachnasat_orchim' && (
+            <div>
+              <Label>{t('places.hoTypeLabel')}</Label>
+              <Select
+                value={editForm.ho_type || 'unknown'}
+                onValueChange={v => setEditForm({ ...editForm, ho_type: v === 'unknown' ? null : v as any })}
+              >
+                <SelectTrigger><SelectValue /></SelectTrigger>
+                <SelectContent>
+                  {[...HO_TYPES, 'unknown'].map(v => (
+                    <SelectItem key={v} value={v}>{t(`places.ho.${v}`)}</SelectItem>
                   ))}
                 </SelectContent>
               </Select>

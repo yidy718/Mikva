@@ -23,7 +23,7 @@ const side = (p: Pair, s: 'a' | 'b'): Side => s === 'a'
 const GENERATED = /^(shul|synagogue|mikvah)\s*,/i
 const host = (w: string) => { try { return new URL(w.startsWith('http') ? w : `https://${w}`).hostname } catch { return w } }
 const DISTANCES = [5, 15, 40, 100]
-const KINDS = [['', 'All'], ['shul', 'Shuls'], ['food', 'Food'], ['mikvah', 'Mikvahs']] as const
+const KINDS = [['', 'All'], ['shul', 'Shuls'], ['food', 'Food'], ['mikvah', 'Mikvahs'], ['kever', 'Kevarim'], ['hachnasat_orchim', 'Hachnasat orchim']] as const
 
 /**
  * Admin > Duplicates: places of the same kind close together (duplicate_candidates), nearest first. For each pair:

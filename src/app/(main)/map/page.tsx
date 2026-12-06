@@ -62,11 +62,13 @@ export default function MapPage() {
     window.history.replaceState(null, '', url)
   }
 
-  // all three tabs load at once (light rows), so search finds any place
+  // all tabs load at once (light rows), so search finds any place
   const mikvah = usePlaces('mikvah')
   const food = usePlaces('food')
   const shul = usePlaces('shul')
-  const byTab = { mikvah, food, shul }
+  const kever = usePlaces('kever')
+  const ho = usePlaces('hachnasat_orchim')
+  const byTab: Record<PlaceCategory, typeof mikvah> = { mikvah, food, shul, kever, hachnasat_orchim: ho }
   const active = byTab[category]
   // the mikvah tab also shows shuls that have a men's mikvah (it is part of the shul, not its own place)
   const mikvahTab = useMemo(
@@ -77,12 +79,12 @@ export default function MapPage() {
     [mikvah.data, shul.data]
   )
   const all = useMemo(
-    () => [...(mikvah.data || []), ...(food.data || []), ...(shul.data || [])],
-    [mikvah.data, food.data, shul.data]
+    () => [...(mikvah.data || []), ...(food.data || []), ...(shul.data || []), ...(kever.data || []), ...(ho.data || [])],
+    [mikvah.data, food.data, shul.data, kever.data, ho.data]
   )
 
   // a link to a place that was merged into another (admin > Duplicates): open the one it became
-  const loaded = !!(mikvah.data && food.data && shul.data)
+  const loaded = !!(mikvah.data && food.data && shul.data && kever.data && ho.data)
   useEffect(() => {
     if (!openPlaceId || !loaded || all.some(p => p.id === openPlaceId)) return
     let live = true

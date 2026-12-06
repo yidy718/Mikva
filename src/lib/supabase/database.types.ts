@@ -9,7 +9,7 @@ export type Json =
 export type MikvahType = 'men_only' | 'women_only' | 'separate_hours' | 'family' | 'unknown'
 export type MikvahStatus = 'pending' | 'approved' | 'rejected'
 export type UserRole = 'user' | 'admin'
-export type PlaceCategory = 'mikvah' | 'food' | 'shul'
+export type PlaceCategory = 'mikvah' | 'food' | 'shul' | 'kever' | 'hachnasat_orchim'
 export type MeatDairy = 'meat' | 'dairy' | 'pareve' | 'fish' | 'mixed'
 export type Prayer = 'shacharis' | 'vasikin' | 'mincha' | 'maariv' | 'mincha_maariv' | 'kabbalas_shabbos'
 export type Zman = 'alos' | 'sunrise' | 'chatzos' | 'mincha_gedola' | 'plag' | 'sunset' | 'tzeis'
@@ -45,6 +45,9 @@ export interface Database {
           hechsher_ids: string[]
           hechsher_other: string | null
           nusach: string | null
+          kever_type: 'ohel' | 'grave' | 'cemetery' | null
+          yahrzeit: string | null // as written, e.g. "21 Adar"
+          ho_type: 'meals' | 'lodging' | 'both' | null // hachnasat orchim
           mens_mikvah: boolean | null // a shul with a men's mikvah (null = nobody said)
           mens_mikvah_when: string[] // weekday_mornings, weekdays_all_day, shabbat_morning, erev_shabbat, erev_yom_tov, by_arrangement
           mens_mikvah_notes: string | null
@@ -83,6 +86,9 @@ export interface Database {
           hechsher_ids?: string[]
           hechsher_other?: string | null
           nusach?: string | null
+          kever_type?: 'ohel' | 'grave' | 'cemetery' | null
+          yahrzeit?: string | null
+          ho_type?: 'meals' | 'lodging' | 'both' | null
           mens_mikvah?: boolean | null // a shul with a men's mikvah (null = nobody said)
           mens_mikvah_when?: string[] // weekday_mornings, weekdays_all_day, shabbat_morning, erev_shabbat, erev_yom_tov, by_arrangement
           mens_mikvah_notes?: string | null
@@ -116,6 +122,9 @@ export interface Database {
           hechsher_ids?: string[]
           hechsher_other?: string | null
           nusach?: string | null
+          kever_type?: 'ohel' | 'grave' | 'cemetery' | null
+          yahrzeit?: string | null
+          ho_type?: 'meals' | 'lodging' | 'both' | null
           mens_mikvah?: boolean | null // a shul with a men's mikvah (null = nobody said)
           mens_mikvah_when?: string[] // weekday_mornings, weekdays_all_day, shabbat_morning, erev_shabbat, erev_yom_tov, by_arrangement
           mens_mikvah_notes?: string | null
