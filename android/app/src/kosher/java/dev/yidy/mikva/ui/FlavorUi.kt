@@ -34,6 +34,10 @@ object FlavorUi {
 
     @Composable
     @Suppress("UNUSED_PARAMETER")
+    fun PlaceDetailGoogleMapsAction(place: Place, isHebrew: Boolean) = Unit
+
+    @Composable
+    @Suppress("UNUSED_PARAMETER")
     fun PlaceDetailShabbatAction(
         place: Place,
         isHebrew: Boolean,

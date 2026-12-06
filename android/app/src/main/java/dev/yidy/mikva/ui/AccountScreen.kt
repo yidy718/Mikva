@@ -64,6 +64,13 @@ enum class AuthMode {
     FORGOT_PASSWORD,
 }
 
+enum class AuthContinueReason {
+    NONE,
+    ADD_PLACE,
+    UPDATE_HOURS,
+    UPDATE_MINYANIM,
+}
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun AccountScreen(
@@ -72,7 +79,7 @@ fun AccountScreen(
     authBusy: Boolean,
     authError: String?,
     authNotice: String?,
-    continueToAddPlace: Boolean,
+    continueReason: AuthContinueReason,
     myPlaces: List<SubmittedPlace>,
     myPlacesLoading: Boolean,
     myPlacesError: String?,
@@ -131,7 +138,7 @@ fun AccountScreen(
                     authBusy = authBusy,
                     authError = authError,
                     authNotice = authNotice,
-                    continueToAddPlace = continueToAddPlace,
+                    continueReason = continueReason,
                     isHebrew = isHebrew,
                     onChangeAuthMode = onChangeAuthMode,
                     onSignIn = onSignIn,
@@ -162,7 +169,7 @@ private fun SignedOutContent(
     authBusy: Boolean,
     authError: String?,
     authNotice: String?,
-    continueToAddPlace: Boolean,
+    continueReason: AuthContinueReason,
     isHebrew: Boolean,
     onChangeAuthMode: (AuthMode) -> Unit,
     onSignIn: (String, String) -> Unit,
@@ -173,14 +180,23 @@ private fun SignedOutContent(
     var password by rememberSaveable { mutableStateOf("") }
     var passwordVisible by rememberSaveable { mutableStateOf(false) }
 
-    if (continueToAddPlace) {
+    if (continueReason != AuthContinueReason.NONE) {
+        val reasonText = when (continueReason) {
+            AuthContinueReason.ADD_PLACE ->
+                if (isHebrew) "יש להתחבר כדי להוסיף מקום." else "Sign in to add a place."
+            AuthContinueReason.UPDATE_HOURS ->
+                if (isHebrew) "יש להתחבר כדי לעדכן שעות פעילות." else "Sign in to update opening hours."
+            AuthContinueReason.UPDATE_MINYANIM ->
+                if (isHebrew) "יש להתחבר כדי לעדכן זמני מניינים." else "Sign in to update minyan times."
+            AuthContinueReason.NONE -> ""
+        }
         Surface(
             color = MaterialTheme.colorScheme.secondaryContainer,
             shape = MaterialTheme.shapes.medium,
             modifier = Modifier.fillMaxWidth(),
         ) {
             Text(
-                text = if (isHebrew) "יש להתחבר כדי להוסיף מקום." else "Sign in to add a place.",
+                text = reasonText,
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSecondaryContainer,
                 modifier = Modifier.padding(14.dp),

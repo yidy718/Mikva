@@ -13,6 +13,7 @@ import dev.yidy.mikva.data.model.Place
 object ExternalActions {
     const val allowsWebsiteLinks: Boolean = false
     const val supportsShare: Boolean = false
+    const val supportsGoogleMapsSearch: Boolean = false
 
     fun openGoogleMaps(context: Context, place: Place, he: Boolean) {
         val navIntent = Intent(
@@ -78,6 +79,11 @@ object ExternalActions {
     @Suppress("UNUSED_PARAMETER")
     fun sharePlace(context: Context, place: Place, he: Boolean) {
         // Intentionally disabled in the kosher flavor.
+    }
+
+    @Suppress("UNUSED_PARAMETER")
+    fun openGoogleMapsPlace(context: Context, place: Place, he: Boolean) {
+        // Intentionally disabled in the kosher flavor (no browser or web Maps links).
     }
 
     private fun tryStart(context: Context, intent: Intent): Boolean {

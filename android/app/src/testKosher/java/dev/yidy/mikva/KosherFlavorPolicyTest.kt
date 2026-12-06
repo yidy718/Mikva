@@ -20,6 +20,7 @@ class KosherFlavorPolicyTest {
         assertFalse("ALLOW_WEBSITE_LINKS must be false in kosher flavor", BuildConfig.ALLOW_WEBSITE_LINKS)
         assertFalse("ExternalActions.allowsWebsiteLinks must be false in kosher flavor", ExternalActions.allowsWebsiteLinks)
         assertFalse("ExternalActions.supportsShare must be false in kosher flavor", ExternalActions.supportsShare)
+        assertFalse("ExternalActions.supportsGoogleMapsSearch must be false in kosher flavor", ExternalActions.supportsGoogleMapsSearch)
         assertFalse("FlavorUi.hasMapTab must be false in kosher flavor", FlavorUi.hasMapTab)
         assertFalse("FlavorUi.hasShabbatTab must be false in kosher flavor", FlavorUi.hasShabbatTab)
         assertFalse("FlavorUi.allowsWebsiteField must be false in kosher flavor", FlavorUi.allowsWebsiteField)

@@ -20,6 +20,7 @@ class FullFlavorPolicyTest {
         assertTrue("ALLOW_WEBSITE_LINKS must be true in full flavor", BuildConfig.ALLOW_WEBSITE_LINKS)
         assertTrue("ExternalActions.allowsWebsiteLinks must be true in full flavor", ExternalActions.allowsWebsiteLinks)
         assertTrue("ExternalActions.supportsShare must be true in full flavor", ExternalActions.supportsShare)
+        assertTrue("ExternalActions.supportsGoogleMapsSearch must be true in full flavor", ExternalActions.supportsGoogleMapsSearch)
         assertTrue("FlavorUi.hasMapTab must be true in full flavor", FlavorUi.hasMapTab)
         assertTrue("FlavorUi.hasShabbatTab must be true in full flavor", FlavorUi.hasShabbatTab)
         assertTrue("FlavorUi.allowsWebsiteField must be true in full flavor", FlavorUi.allowsWebsiteField)
@@ -58,6 +59,22 @@ class FullFlavorPolicyTest {
         assertEquals(
             "מקווה לייקווד\nhttps://mikva.yidy.dev/map?place=abc-123",
             ExternalActions.placeShareText(place, he = true),
+        )
+    }
+
+    @Test
+    fun googleMapsSearchUrlEncodesNameAndAddress() {
+        val place = Place(
+            id = "p-gm",
+            category = "food",
+            nameEn = "Bagel & Grill",
+            address = "123 Main St, Lakewood, NJ",
+            latitude = 40.09,
+            longitude = -74.21,
+        )
+        assertEquals(
+            "https://www.google.com/maps/search/?api=1&query=Bagel+%26+Grill+123+Main+St%2C+Lakewood%2C+NJ",
+            ExternalActions.googleMapsSearchUrl(place, he = false),
         )
     }
 

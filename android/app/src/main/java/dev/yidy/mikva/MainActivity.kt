@@ -50,12 +50,18 @@ class MainActivity : ComponentActivity() {
                 }
 
                 BackHandler(
-                    enabled = state.selectedPlace != null || state.showAddPlaceScreen || state.showAccountScreen
+                    enabled = state.updateHours != null ||
+                        state.updateMinyanim != null ||
+                        state.showAddPlaceScreen ||
+                        state.showAccountScreen ||
+                        state.selectedPlace != null
                 ) {
                     when {
-                        state.selectedPlace != null -> viewModel.closePlace()
+                        state.updateHours != null -> viewModel.closeUpdateHours()
+                        state.updateMinyanim != null -> viewModel.closeUpdateMinyanim()
                         state.showAddPlaceScreen -> viewModel.closeAddPlace()
                         state.showAccountScreen -> viewModel.closeAccount()
+                        state.selectedPlace != null -> viewModel.closePlace()
                     }
                 }
 
@@ -98,6 +104,16 @@ class MainActivity : ComponentActivity() {
                     onAddPlaceSubmit = { viewModel.submitAddPlace(ignoreDuplicates = false) },
                     onAddPlaceDismissDuplicates = viewModel::dismissAddPlaceDuplicates,
                     onAddPlaceConfirmDuplicates = { viewModel.submitAddPlace(ignoreDuplicates = true) },
+                    onOpenUpdateHours = viewModel::openUpdateHours,
+                    onCloseUpdateHours = viewModel::closeUpdateHours,
+                    onUpdateHoursDraftChange = viewModel::updateHoursDraft,
+                    onUpdateHoursNoteChange = viewModel::updateHoursNote,
+                    onSubmitUpdateHours = viewModel::submitUpdateHours,
+                    onOpenUpdateMinyanim = viewModel::openUpdateMinyanim,
+                    onCloseUpdateMinyanim = viewModel::closeUpdateMinyanim,
+                    onUpdateMinyanimDraftsChange = viewModel::updateMinyanimDrafts,
+                    onUpdateMinyanimNoteChange = viewModel::updateMinyanimNote,
+                    onSubmitUpdateMinyanim = viewModel::submitUpdateMinyanim,
                 )
             }
         }

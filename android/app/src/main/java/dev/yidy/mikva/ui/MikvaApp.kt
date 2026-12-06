@@ -68,12 +68,15 @@ import androidx.compose.ui.unit.dp
 import dev.yidy.mikva.BuildConfig
 import dev.yidy.mikva.R
 import dev.yidy.mikva.data.format.PlaceFormatter
+import dev.yidy.mikva.data.hours.WeeklyHoursDraft
 import dev.yidy.mikva.data.model.Hechsher
 import dev.yidy.mikva.data.model.MikvahForFilter
+import dev.yidy.mikva.data.model.Minyan
 import dev.yidy.mikva.data.model.Place
 import dev.yidy.mikva.data.model.Town
 import dev.yidy.mikva.data.model.PlaceCategory
 import dev.yidy.mikva.data.submit.GeocodeResult
+import dev.yidy.mikva.data.submit.MinyanDraft
 import dev.yidy.mikva.data.submit.PlaceSubmissionDraft
 import dev.yidy.mikva.data.submit.SubmittedPlace
 
@@ -118,21 +121,41 @@ fun MikvaAppRoot(
     onAddPlaceSubmit: () -> Unit = {},
     onAddPlaceDismissDuplicates: () -> Unit = {},
     onAddPlaceConfirmDuplicates: () -> Unit = {},
+    onOpenUpdateHours: (Place) -> Unit = {},
+    onCloseUpdateHours: () -> Unit = {},
+    onUpdateHoursDraftChange: (WeeklyHoursDraft) -> Unit = {},
+    onUpdateHoursNoteChange: (String) -> Unit = {},
+    onSubmitUpdateHours: () -> Unit = {},
+    onOpenUpdateMinyanim: (Place, List<Minyan>) -> Unit = { _, _ -> },
+    onCloseUpdateMinyanim: () -> Unit = {},
+    onUpdateMinyanimDraftsChange: (List<MinyanDraft>) -> Unit = {},
+    onUpdateMinyanimNoteChange: (String) -> Unit = {},
+    onSubmitUpdateMinyanim: () -> Unit = {},
 ) {
     val layoutDirection = if (state.isHebrew) LayoutDirection.Rtl else LayoutDirection.Ltr
     CompositionLocalProvider(LocalLayoutDirection provides layoutDirection) {
-        val selected = state.selectedPlace
-        if (selected != null) {
-            PlaceDetailScreen(
-                initialPlace = selected,
-                details = state.placeDetails,
-                loading = state.detailLoading,
-                hechshers = state.hechshers,
-                isFavorite = selected.id in state.favoriteIds,
+        val updateHoursState = state.updateHours
+        if (updateHoursState != null) {
+            UpdateHoursScreen(
+                uiState = updateHoursState,
                 isHebrew = state.isHebrew,
-                onBack = onClosePlace,
-                onToggleFavorite = onToggleFavorite,
-                onPlanShabbat = if (FlavorUi.hasShabbatTab) onPlanShabbatAt else null,
+                onBack = onCloseUpdateHours,
+                onDraftChange = onUpdateHoursDraftChange,
+                onNoteChange = onUpdateHoursNoteChange,
+                onSubmit = onSubmitUpdateHours,
+            )
+            return@CompositionLocalProvider
+        }
+
+        val updateMinyanimState = state.updateMinyanim
+        if (updateMinyanimState != null) {
+            UpdateMinyanimScreen(
+                uiState = updateMinyanimState,
+                isHebrew = state.isHebrew,
+                onBack = onCloseUpdateMinyanim,
+                onDraftsChange = onUpdateMinyanimDraftsChange,
+                onNoteChange = onUpdateMinyanimNoteChange,
+                onSubmit = onSubmitUpdateMinyanim,
             )
             return@CompositionLocalProvider
         }
@@ -163,7 +186,7 @@ fun MikvaAppRoot(
                 authBusy = state.authBusy,
                 authError = state.authError,
                 authNotice = state.authNotice,
-                continueToAddPlace = state.continueToAddPlaceAfterSignIn,
+                continueReason = state.authContinueReason,
                 myPlaces = state.myPlaces,
                 myPlacesLoading = state.myPlacesLoading,
                 myPlacesError = state.myPlacesError,
@@ -177,6 +200,24 @@ fun MikvaAppRoot(
                 onAddPlace = onOpenAddPlaceFromAccount,
                 onRefreshMyPlaces = onRefreshMyPlaces,
                 onOpenApprovedPlace = onOpenApprovedPlace,
+            )
+            return@CompositionLocalProvider
+        }
+
+        val selected = state.selectedPlace
+        if (selected != null) {
+            PlaceDetailScreen(
+                initialPlace = selected,
+                details = state.placeDetails,
+                loading = state.detailLoading,
+                hechshers = state.hechshers,
+                isFavorite = selected.id in state.favoriteIds,
+                isHebrew = state.isHebrew,
+                onBack = onClosePlace,
+                onToggleFavorite = onToggleFavorite,
+                onPlanShabbat = if (FlavorUi.hasShabbatTab) onPlanShabbatAt else null,
+                onUpdateHours = onOpenUpdateHours,
+                onUpdateMinyanim = onOpenUpdateMinyanim,
             )
             return@CompositionLocalProvider
         }

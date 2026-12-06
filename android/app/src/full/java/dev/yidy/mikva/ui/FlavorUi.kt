@@ -5,12 +5,14 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Map
 import androidx.compose.material.icons.filled.NightsStay
 import androidx.compose.material3.Icon
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import dev.yidy.mikva.data.auth.AuthSessionManager
 import dev.yidy.mikva.data.model.MikvahForFilter
@@ -57,6 +59,16 @@ object FlavorUi {
             lng = place.longitude,
             isHebrew = isHebrew,
         )
+    }
+
+    @Composable
+    fun PlaceDetailGoogleMapsAction(place: Place, isHebrew: Boolean) {
+        val context = LocalContext.current
+        OutlinedButton(onClick = { ExternalActions.openGoogleMapsPlace(context, place, isHebrew) }) {
+            Icon(Icons.Filled.Map, contentDescription = null, modifier = Modifier.size(18.dp))
+            Spacer(Modifier.width(6.dp))
+            Text("Google Maps")
+        }
     }
 
     @Composable

@@ -9,12 +9,19 @@ import dev.yidy.mikva.data.auth.AuthApiException
 import dev.yidy.mikva.data.auth.AuthErrorMapper
 import dev.yidy.mikva.data.auth.AuthSession
 import dev.yidy.mikva.data.auth.SignUpResult
+import dev.yidy.mikva.data.hours.HoursValidationError
+import dev.yidy.mikva.data.hours.OpeningHoursParser
+import dev.yidy.mikva.data.hours.WeeklyHoursDraft
 import dev.yidy.mikva.data.model.Hechsher
 import dev.yidy.mikva.data.model.MikvahForFilter
+import dev.yidy.mikva.data.model.Minyan
 import dev.yidy.mikva.data.model.Place
 import dev.yidy.mikva.data.model.PlaceCategory
 import dev.yidy.mikva.data.model.Town
 import dev.yidy.mikva.data.submit.GeocodeResult
+import dev.yidy.mikva.data.submit.HoursSuggestionBuilder
+import dev.yidy.mikva.data.submit.MinyanDraft
+import dev.yidy.mikva.data.submit.MinyanScheduleBuilder
 import dev.yidy.mikva.data.submit.PlaceInsertBuilder
 import dev.yidy.mikva.data.submit.PlaceSubmissionDraft
 import dev.yidy.mikva.data.submit.SubmittedPlace
@@ -79,13 +86,16 @@ data class MikvaUiState(
     val authBusy: Boolean = false,
     val authError: String? = null,
     val authNotice: String? = null,
-    val continueToAddPlaceAfterSignIn: Boolean = false,
+    val authContinueReason: AuthContinueReason = AuthContinueReason.NONE,
     val myPlaces: List<SubmittedPlace> = emptyList(),
     val myPlacesLoading: Boolean = false,
     val myPlacesError: String? = null,
     // Add a place
     val showAddPlaceScreen: Boolean = false,
     val addPlace: AddPlaceUiState = AddPlaceUiState(),
+    // Update existing place hours / minyanim
+    val updateHours: UpdateHoursUiState? = null,
+    val updateMinyanim: UpdateMinyanimUiState? = null,
 ) {
     val favoriteIds: Set<String>
         get() = favorites.map { it.id }.toSet()
@@ -125,6 +135,8 @@ class MikvaViewModel(application: Application) : AndroidViewModel(application) {
     private var geocodeJob: Job? = null
     private var addPlaceGpsJob: Job? = null
     private var pendingAddPlaceCategory: PlaceCategory = PlaceCategory.MIKVAH
+    private var pendingUpdateHoursPlace: Place? = null
+    private var pendingUpdateMinyanimTarget: Pair<Place, List<Minyan>>? = null
     private var pendingGpsForAddPlace: Boolean = false
 
     init {
@@ -371,6 +383,8 @@ class MikvaViewModel(application: Application) : AndroidViewModel(application) {
     // --- Account & Auth ---
 
     fun openAccount() {
+        pendingUpdateHoursPlace = null
+        pendingUpdateMinyanimTarget = null
         _uiState.update {
             it.copy(
                 showAccountScreen = true,
@@ -378,7 +392,7 @@ class MikvaViewModel(application: Application) : AndroidViewModel(application) {
                 authMode = AuthMode.SIGN_IN,
                 authError = null,
                 authNotice = null,
-                continueToAddPlaceAfterSignIn = false,
+                authContinueReason = AuthContinueReason.NONE,
             )
         }
         if (authManager.currentSession != null) {
@@ -387,12 +401,14 @@ class MikvaViewModel(application: Application) : AndroidViewModel(application) {
     }
 
     fun closeAccount() {
+        pendingUpdateHoursPlace = null
+        pendingUpdateMinyanimTarget = null
         _uiState.update {
             it.copy(
                 showAccountScreen = false,
                 authError = null,
                 authNotice = null,
-                continueToAddPlaceAfterSignIn = false,
+                authContinueReason = AuthContinueReason.NONE,
             )
         }
     }
@@ -407,30 +423,80 @@ class MikvaViewModel(application: Application) : AndroidViewModel(application) {
         }
     }
 
+    private fun handlePostSignIn() {
+        val reason = _uiState.value.authContinueReason
+        when (reason) {
+            AuthContinueReason.ADD_PLACE -> {
+                _uiState.update {
+                    it.copy(
+                        authBusy = false,
+                        showAccountScreen = false,
+                        showAddPlaceScreen = true,
+                        authContinueReason = AuthContinueReason.NONE,
+                        addPlace = AddPlaceUiState(
+                            draft = PlaceSubmissionDraft(category = pendingAddPlaceCategory)
+                        ),
+                    )
+                }
+                ensureHechshersLoaded()
+            }
+
+            AuthContinueReason.UPDATE_HOURS -> {
+                val place = pendingUpdateHoursPlace
+                pendingUpdateHoursPlace = null
+                if (place != null) {
+                    val initialDraft = OpeningHoursParser.parse(place.hoursOfOperation)?.toEditableDraft()
+                        ?: WeeklyHoursDraft()
+                    _uiState.update {
+                        it.copy(
+                            authBusy = false,
+                            showAccountScreen = false,
+                            authContinueReason = AuthContinueReason.NONE,
+                            updateHours = UpdateHoursUiState(place = place, draft = initialDraft),
+                        )
+                    }
+                } else {
+                    _uiState.update { it.copy(authBusy = false, authContinueReason = AuthContinueReason.NONE) }
+                    refreshMyPlaces()
+                }
+            }
+
+            AuthContinueReason.UPDATE_MINYANIM -> {
+                val target = pendingUpdateMinyanimTarget
+                pendingUpdateMinyanimTarget = null
+                if (target != null) {
+                    val (place, minyanim) = target
+                    _uiState.update {
+                        it.copy(
+                            authBusy = false,
+                            showAccountScreen = false,
+                            authContinueReason = AuthContinueReason.NONE,
+                            updateMinyanim = UpdateMinyanimUiState(
+                                place = place,
+                                drafts = MinyanScheduleBuilder.toDrafts(minyanim),
+                            ),
+                        )
+                    }
+                } else {
+                    _uiState.update { it.copy(authBusy = false, authContinueReason = AuthContinueReason.NONE) }
+                    refreshMyPlaces()
+                }
+            }
+
+            AuthContinueReason.NONE -> {
+                _uiState.update { it.copy(authBusy = false) }
+                refreshMyPlaces()
+            }
+        }
+    }
+
     fun signIn(email: String, password: String) {
         val he = _uiState.value.isHebrew
         viewModelScope.launch {
             _uiState.update { it.copy(authBusy = true, authError = null, authNotice = null) }
             try {
                 authManager.signIn(email, password)
-                val shouldContinue = _uiState.value.continueToAddPlaceAfterSignIn
-                if (shouldContinue) {
-                    _uiState.update {
-                        it.copy(
-                            authBusy = false,
-                            showAccountScreen = false,
-                            showAddPlaceScreen = true,
-                            continueToAddPlaceAfterSignIn = false,
-                            addPlace = AddPlaceUiState(
-                                draft = PlaceSubmissionDraft(category = pendingAddPlaceCategory)
-                            ),
-                        )
-                    }
-                    ensureHechshersLoaded()
-                } else {
-                    _uiState.update { it.copy(authBusy = false) }
-                    refreshMyPlaces()
-                }
+                handlePostSignIn()
             } catch (e: Exception) {
                 _uiState.update {
                     it.copy(
@@ -464,24 +530,7 @@ class MikvaViewModel(application: Application) : AndroidViewModel(application) {
                     }
 
                     is SignUpResult.SignedIn -> {
-                        val shouldContinue = _uiState.value.continueToAddPlaceAfterSignIn
-                        if (shouldContinue) {
-                            _uiState.update {
-                                it.copy(
-                                    authBusy = false,
-                                    showAccountScreen = false,
-                                    showAddPlaceScreen = true,
-                                    continueToAddPlaceAfterSignIn = false,
-                                    addPlace = AddPlaceUiState(
-                                        draft = PlaceSubmissionDraft(category = pendingAddPlaceCategory)
-                                    ),
-                                )
-                            }
-                            ensureHechshersLoaded()
-                        } else {
-                            _uiState.update { it.copy(authBusy = false) }
-                            refreshMyPlaces()
-                        }
+                        handlePostSignIn()
                     }
                 }
             } catch (e: Exception) {
@@ -536,6 +585,8 @@ class MikvaViewModel(application: Application) : AndroidViewModel(application) {
                     myPlacesLoading = false,
                     myPlacesError = null,
                     showAddPlaceScreen = false,
+                    updateHours = null,
+                    updateMinyanim = null,
                 )
             }
         }
@@ -571,6 +622,7 @@ class MikvaViewModel(application: Application) : AndroidViewModel(application) {
 
     fun openApprovedSubmittedPlace(place: SubmittedPlace) {
         if (!place.isApproved) return
+        _uiState.update { it.copy(showAccountScreen = false) }
         openPlace(place.toStubPlace())
     }
 
@@ -587,7 +639,7 @@ class MikvaViewModel(application: Application) : AndroidViewModel(application) {
                     authMode = AuthMode.SIGN_IN,
                     authError = null,
                     authNotice = null,
-                    continueToAddPlaceAfterSignIn = true,
+                    authContinueReason = AuthContinueReason.ADD_PLACE,
                 )
             }
             return
@@ -598,7 +650,7 @@ class MikvaViewModel(application: Application) : AndroidViewModel(application) {
             it.copy(
                 showAddPlaceScreen = true,
                 showAccountScreen = false,
-                continueToAddPlaceAfterSignIn = false,
+                authContinueReason = AuthContinueReason.NONE,
                 addPlace = AddPlaceUiState(
                     draft = PlaceSubmissionDraft(category = chosen)
                 ),
@@ -846,7 +898,7 @@ class MikvaViewModel(application: Application) : AndroidViewModel(application) {
                     )
                 }
 
-                authManager.withValidSession { session ->
+                val createdId = authManager.withValidSession { session ->
                     val payload = PlaceInsertBuilder.buildJson(
                         draft = addState.draft,
                         userId = session.userId,
@@ -857,6 +909,36 @@ class MikvaViewModel(application: Application) : AndroidViewModel(application) {
                     api.submitPlace(payload, session.accessToken)
                 }
 
+                var postNotice: String? = null
+                if (addState.draft.category == PlaceCategory.SHUL &&
+                    addState.draft.minyanim.isNotEmpty() &&
+                    !createdId.isNullOrBlank()
+                ) {
+                    _uiState.update {
+                        it.copy(
+                            addPlace = it.addPlace.copy(
+                                submitting = true,
+                                submittingStep = if (he) "שומר זמני מניינים..." else "Saving minyan times...",
+                            )
+                        )
+                    }
+                    try {
+                        authManager.withValidSession { session ->
+                            api.replaceMinyanim(
+                                placeId = createdId,
+                                drafts = addState.draft.minyanim,
+                                accessToken = session.accessToken,
+                            )
+                        }
+                    } catch (_: Exception) {
+                        postNotice = if (he) {
+                            "המקום נשלח, אך לא ניתן היה לשמור את זמני המניינים. ניתן להוסיף אותם שוב לאחר האישור."
+                        } else {
+                            "Place submitted, but minyan times could not be saved yet."
+                        }
+                    }
+                }
+
                 _uiState.update {
                     it.copy(
                         addPlace = it.addPlace.copy(
@@ -864,6 +946,7 @@ class MikvaViewModel(application: Application) : AndroidViewModel(application) {
                             submittingStep = null,
                             errorMessage = null,
                             submittedSuccessfully = true,
+                            postSubmitNotice = postNotice,
                         )
                     )
                 }
@@ -887,6 +970,272 @@ class MikvaViewModel(application: Application) : AndroidViewModel(application) {
                                 "לא ניתן היה לשלוח את המקום. בדקו חיבור ונסו שוב."
                             } else {
                                 "Could not submit place. Check your connection and try again."
+                            },
+                        )
+                    )
+                }
+            }
+        }
+    }
+
+    // --- Update Existing Place Hours & Minyanim ---
+
+    fun openUpdateHours(place: Place) {
+        if (place.placeCategory == PlaceCategory.KEVER) return
+        if (authManager.currentSession == null) {
+            pendingUpdateHoursPlace = place
+            pendingUpdateMinyanimTarget = null
+            _uiState.update {
+                it.copy(
+                    showAccountScreen = true,
+                    authMode = AuthMode.SIGN_IN,
+                    authError = null,
+                    authNotice = null,
+                    authContinueReason = AuthContinueReason.UPDATE_HOURS,
+                )
+            }
+            return
+        }
+        val initialDraft = OpeningHoursParser.parse(place.hoursOfOperation)?.toEditableDraft()
+            ?: WeeklyHoursDraft()
+        _uiState.update {
+            it.copy(
+                updateHours = UpdateHoursUiState(place = place, draft = initialDraft),
+                updateMinyanim = null,
+            )
+        }
+    }
+
+    fun closeUpdateHours() {
+        _uiState.update { it.copy(updateHours = null) }
+    }
+
+    fun updateHoursDraft(draft: WeeklyHoursDraft) {
+        _uiState.update { state ->
+            val current = state.updateHours ?: return@update state
+            state.copy(updateHours = current.copy(draft = draft, errorMessage = null))
+        }
+    }
+
+    fun updateHoursNote(note: String) {
+        _uiState.update { state ->
+            val current = state.updateHours ?: return@update state
+            state.copy(updateHours = current.copy(note = note, errorMessage = null))
+        }
+    }
+
+    fun submitUpdateHours() {
+        val state = _uiState.value
+        val screen = state.updateHours ?: return
+        if (screen.submitting) return
+        val he = state.isHebrew
+
+        if (!screen.draft.hasAnyHours()) {
+            _uiState.update {
+                it.copy(
+                    updateHours = screen.copy(
+                        errorMessage = if (he) "נא להזין שעות לפחות ליום אחד." else "Enter hours for at least one day."
+                    )
+                )
+            }
+            return
+        }
+        when (screen.draft.validate()) {
+            HoursValidationError.INCOMPLETE_DAY -> {
+                _uiState.update {
+                    it.copy(
+                        updateHours = screen.copy(
+                            errorMessage = if (he) {
+                                "נא למלא גם שעת פתיחה וגם שעת סגירה לכל יום פתוח."
+                            } else {
+                                "Enter both open and close times for each open day."
+                            }
+                        )
+                    )
+                }
+                return
+            }
+            HoursValidationError.INVALID_TIME_FORMAT -> {
+                _uiState.update {
+                    it.copy(
+                        updateHours = screen.copy(
+                            errorMessage = if (he) "נא להזין שעות תקינות (HH:MM)." else "Enter valid times (HH:MM)."
+                        )
+                    )
+                }
+                return
+            }
+            null -> Unit
+        }
+
+        viewModelScope.launch {
+            _uiState.update {
+                val cur = it.updateHours ?: return@update it
+                it.copy(updateHours = cur.copy(submitting = true, errorMessage = null))
+            }
+            try {
+                val body = HoursSuggestionBuilder.buildHoursCorrectionBody(
+                    placeId = screen.place.id,
+                    currentHours = screen.place.hoursOfOperation,
+                    newHours = screen.draft,
+                    note = screen.note,
+                )
+                authManager.withValidSession { session ->
+                    api.submitHoursCorrection(body, session.accessToken)
+                }
+                _uiState.update {
+                    val cur = it.updateHours ?: return@update it
+                    it.copy(
+                        updateHours = cur.copy(
+                            submitting = false,
+                            errorMessage = null,
+                            submittedSuccessfully = true,
+                        )
+                    )
+                }
+            } catch (e: AuthApiException) {
+                _uiState.update {
+                    val cur = it.updateHours ?: return@update it
+                    it.copy(
+                        updateHours = cur.copy(
+                            submitting = false,
+                            errorMessage = AuthErrorMapper.userMessage(e, he),
+                        )
+                    )
+                }
+            } catch (_: Exception) {
+                _uiState.update {
+                    val cur = it.updateHours ?: return@update it
+                    it.copy(
+                        updateHours = cur.copy(
+                            submitting = false,
+                            errorMessage = if (he) {
+                                "לא ניתן היה לשלוח את השעות. בדקו חיבור ונסו שוב."
+                            } else {
+                                "Could not submit hours. Check your connection and try again."
+                            },
+                        )
+                    )
+                }
+            }
+        }
+    }
+
+    fun openUpdateMinyanim(place: Place, currentMinyanim: List<Minyan>) {
+        if (place.placeCategory != PlaceCategory.SHUL) return
+        if (authManager.currentSession == null) {
+            pendingUpdateMinyanimTarget = place to currentMinyanim
+            pendingUpdateHoursPlace = null
+            _uiState.update {
+                it.copy(
+                    showAccountScreen = true,
+                    authMode = AuthMode.SIGN_IN,
+                    authError = null,
+                    authNotice = null,
+                    authContinueReason = AuthContinueReason.UPDATE_MINYANIM,
+                )
+            }
+            return
+        }
+        val initialDrafts = MinyanScheduleBuilder.toDrafts(currentMinyanim)
+        _uiState.update {
+            it.copy(
+                updateMinyanim = UpdateMinyanimUiState(place = place, drafts = initialDrafts),
+                updateHours = null,
+            )
+        }
+    }
+
+    fun closeUpdateMinyanim() {
+        _uiState.update { it.copy(updateMinyanim = null) }
+    }
+
+    fun updateMinyanimDrafts(drafts: List<MinyanDraft>) {
+        _uiState.update { state ->
+            val current = state.updateMinyanim ?: return@update state
+            state.copy(updateMinyanim = current.copy(drafts = drafts, errorMessage = null))
+        }
+    }
+
+    fun updateMinyanimNote(note: String) {
+        _uiState.update { state ->
+            val current = state.updateMinyanim ?: return@update state
+            state.copy(updateMinyanim = current.copy(note = note, errorMessage = null))
+        }
+    }
+
+    fun submitUpdateMinyanim() {
+        val state = _uiState.value
+        val screen = state.updateMinyanim ?: return
+        if (screen.submitting) return
+        val he = state.isHebrew
+
+        if (screen.drafts.isEmpty() && state.placeDetails?.minyanim.isNullOrEmpty()) {
+            _uiState.update {
+                it.copy(
+                    updateMinyanim = screen.copy(
+                        errorMessage = if (he) "נא להוסיף לפחות מניין אחד." else "Add at least one minyan time."
+                    )
+                )
+            }
+            return
+        }
+        val err = MinyanScheduleBuilder.validate(screen.drafts, screen.note)
+        if (err != null) {
+            _uiState.update {
+                it.copy(
+                    updateMinyanim = screen.copy(
+                        errorMessage = MinyanScheduleBuilder.errorMessage(err, he)
+                    )
+                )
+            }
+            return
+        }
+
+        viewModelScope.launch {
+            _uiState.update {
+                val cur = it.updateMinyanim ?: return@update it
+                it.copy(updateMinyanim = cur.copy(submitting = true, errorMessage = null))
+            }
+            try {
+                val body = MinyanScheduleBuilder.buildMinyanSuggestionBody(
+                    placeId = screen.place.id,
+                    drafts = screen.drafts,
+                    note = screen.note,
+                )
+                authManager.withValidSession { session ->
+                    api.submitMinyanSuggestion(body, session.accessToken)
+                }
+                _uiState.update {
+                    val cur = it.updateMinyanim ?: return@update it
+                    it.copy(
+                        updateMinyanim = cur.copy(
+                            submitting = false,
+                            errorMessage = null,
+                            submittedSuccessfully = true,
+                        )
+                    )
+                }
+            } catch (e: AuthApiException) {
+                _uiState.update {
+                    val cur = it.updateMinyanim ?: return@update it
+                    it.copy(
+                        updateMinyanim = cur.copy(
+                            submitting = false,
+                            errorMessage = AuthErrorMapper.userMessage(e, he),
+                        )
+                    )
+                }
+            } catch (_: Exception) {
+                _uiState.update {
+                    val cur = it.updateMinyanim ?: return@update it
+                    it.copy(
+                        updateMinyanim = cur.copy(
+                            submitting = false,
+                            errorMessage = if (he) {
+                                "לא ניתן היה לשלוח את זמני המניינים. בדקו חיבור ונסו שוב."
+                            } else {
+                                "Could not submit minyan times. Check your connection and try again."
                             },
                         )
                     )

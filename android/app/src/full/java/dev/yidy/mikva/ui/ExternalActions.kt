@@ -5,6 +5,8 @@ import android.content.Intent
 import android.net.Uri
 import android.widget.Toast
 import dev.yidy.mikva.data.model.Place
+import java.net.URLEncoder
+import java.nio.charset.StandardCharsets
 
 /**
  * Full-flavor outgoing actions: Google Maps, Waze, Dialer, and external Website links.
@@ -12,9 +14,35 @@ import dev.yidy.mikva.data.model.Place
 object ExternalActions {
     const val allowsWebsiteLinks: Boolean = true
     const val supportsShare: Boolean = true
+    const val supportsGoogleMapsSearch: Boolean = true
 
     fun placeShareUrl(placeId: String): String =
         "https://mikva.yidy.dev/map?place=$placeId"
+
+    fun googleMapsSearchUrl(place: Place, he: Boolean = false): String {
+        val parts = listOfNotNull(
+            place.displayName(he).trim().takeIf { it.isNotEmpty() },
+            place.address?.trim()?.takeIf { it.isNotEmpty() },
+        )
+        val rawQuery = if (parts.isNotEmpty()) {
+            parts.joinToString(" ")
+        } else {
+            "${place.latitude},${place.longitude}"
+        }
+        val encoded = URLEncoder.encode(rawQuery, StandardCharsets.UTF_8.name())
+        return "https://www.google.com/maps/search/?api=1&query=$encoded"
+    }
+
+    fun openGoogleMapsPlace(context: Context, place: Place, he: Boolean) {
+        val intent = Intent(Intent.ACTION_VIEW, Uri.parse(googleMapsSearchUrl(place, he)))
+        if (!tryStart(context, intent)) {
+            Toast.makeText(
+                context,
+                if (he) "לא ניתן לפתוח את Google Maps" else "Could not open Google Maps",
+                Toast.LENGTH_SHORT
+            ).show()
+        }
+    }
 
     fun placeShareText(place: Place, he: Boolean): String {
         val name = place.displayName(he).ifBlank { place.address.orEmpty() }.trim()

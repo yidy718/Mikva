@@ -81,6 +81,7 @@ data class AddPlaceUiState(
     val submittingStep: String? = null,
     val errorMessage: String? = null,
     val submittedSuccessfully: Boolean = false,
+    val postSubmitNotice: String? = null,
 )
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
@@ -198,15 +199,13 @@ fun AddPlaceScreen(
                             style = MaterialTheme.typography.titleMedium,
                             fontWeight = FontWeight.Bold,
                         )
-                        Text(
-                            text = if (isHebrew) {
-                                "שעות פתיחה וזמני מניינים ניתן להוסיף באתר mikva.yidy.dev."
-                            } else {
-                                "Opening hours and minyan times can be added on mikva.yidy.dev."
-                            },
-                            style = MaterialTheme.typography.bodyMedium,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        )
+                        uiState.postSubmitNotice?.takeIf { it.isNotBlank() }?.let { notice ->
+                            Text(
+                                text = notice,
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                        }
                         Spacer(Modifier.height(4.dp))
                         Button(
                             onClick = onBack,
@@ -457,6 +456,30 @@ fun AddPlaceScreen(
                     enabled = !uiState.submitting,
                     isHebrew = isHebrew,
                     onDraftChange = onDraftChange,
+                )
+            }
+
+            // 4b. Opening hours (all kinds except kever)
+            if (draft.category != PlaceCategory.KEVER) {
+                HorizontalDivider()
+                SectionHeader(if (isHebrew) "שעות פתיחה (אופציונלי)" else "Opening hours (optional)")
+                HoursEditor(
+                    value = draft.hours,
+                    enabled = !uiState.submitting,
+                    isHebrew = isHebrew,
+                    onChange = { onDraftChange(draft.copy(hours = it)) },
+                )
+            }
+
+            // 4c. Minyan times (shul only)
+            if (draft.category == PlaceCategory.SHUL) {
+                HorizontalDivider()
+                SectionHeader(if (isHebrew) "זמני מניינים (אופציונלי)" else "Minyan times (optional)")
+                MinyanEditor(
+                    value = draft.minyanim,
+                    enabled = !uiState.submitting,
+                    isHebrew = isHebrew,
+                    onChange = { onDraftChange(draft.copy(minyanim = it)) },
                 )
             }
 
