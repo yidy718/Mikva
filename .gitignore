@@ -1,4 +1,7 @@
 local.properties
+.env
+keys/*.jks
+keys/*.keystore
 .gradle/
 build/
 */build/
