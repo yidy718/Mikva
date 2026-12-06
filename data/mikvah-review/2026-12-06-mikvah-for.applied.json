@@ -1270,5 +1270,377 @@
    "mikvah_type": "separate_hours",
    "website": "https://www.chabadofseattle.org"
   }
+ },
+ {
+  "id": "09c34482-77c6-4776-a93a-b73de8c149e2",
+  "name": "Mikvah, Mahgain Aboth Syn.",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "https://singaporejews.com/"
+  }
+ },
+ {
+  "id": "0dbef284-3693-4f3d-982e-55199f359bbb",
+  "name": "Mikvah Hebrew Community Service",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "1479f331-f57c-4b35-bf77-2ffc65cfec23",
+  "name": "Mikvah Pearls",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "website": "https://pearlsmikvah.co.uk/"
+  }
+ },
+ {
+  "id": "17309fdc-3b8f-4005-8799-d43b5fe5310a",
+  "name": "Mikvah St. Petersburg",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "https://en.jeps.ru"
+  }
+ },
+ {
+  "id": "1ac8dcb1-e21b-481c-ba9e-881edf28cc4a",
+  "name": "Mikvah of New Rochelle",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "https://mikvahofnewrochelle.org"
+  }
+ },
+ {
+  "id": "1acb4a9a-f334-4c4a-a8b4-b160eb83bdd6",
+  "name": "Cardiff United Synagogue Mikvah",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "https://cardiffshul.org/?p=133"
+  }
+ },
+ {
+  "id": "263f7c33-c0ee-4055-8f18-05b11a1edb0f",
+  "name": "Mikvah, La Fraternite",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "2d2936dc-77a9-4b71-a533-6ff997d76b41",
+  "name": "Congregation Bnei Reuven Comm Mikvah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "2fa47c9c-6f85-4de5-aa2c-6fa7bcf6be0d",
+  "name": "Edinburgh Mikvah",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "https://www.ehcong.com/our-community/mikveh/"
+  }
+ },
+ {
+  "id": "377541a3-f583-46a9-ba19-8e20331854bc",
+  "name": "Mikvah Tahara of Toronto",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "38b33cc5-73f8-463f-be89-a6a3a5ee2d32",
+  "name": "Mikvah Cong. Anshi Hashoran",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "3b31039b-fa1e-4844-a38e-0b4157687cfd",
+  "name": "Mikvah Mei Shifra",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "3d7c075d-b6d2-48aa-ab51-1dc272bff519",
+  "name": "Essex County Ritualarium",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "https://westorangemikvah.org"
+  }
+ },
+ {
+  "id": "4160b88e-fe6b-483c-83be-5feede377b01",
+  "name": "Lefkovits Family Park Mikvah",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "website": "https://parkmikvah.org"
+  }
+ },
+ {
+  "id": "486e7292-a993-45ae-9e8f-3ac215b449a7",
+  "name": "Mikvah Israel",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "https://bronnaya.ru"
+  }
+ },
+ {
+  "id": "4d61eb06-c55f-460b-bfca-10602ac9ff7e",
+  "name": "Mikvah, Hekhal Haness",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "https://hekhalhaness.ch/"
+  }
+ },
+ {
+  "id": "4f25ea22-554f-4a85-9292-4e7b58944e39",
+  "name": "Crown Heights Mikvah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "5b4a46a5-d52b-48f1-bb2a-b827c96e794c",
+  "name": "Beth Jacob Mikvah Association",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "women_only"
+  }
+ },
+ {
+  "id": "5f669b19-91b5-45cf-bd18-a5bc8efba64e",
+  "name": "Mikvah in Prague",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "women_only",
+   "website": "https://www.kehilaprag.cz"
+  }
+ },
+ {
+  "id": "6066a3c4-e481-4c9b-8a42-e931e4eba5c9",
+  "name": "Young Israel of Bedford Bay",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "men_only",
+   "website": "https://www.yibb.org/mikve/"
+  }
+ },
+ {
+  "id": "66b2c3cc-018e-4a5c-998a-eff502a05327",
+  "name": "Batsheva Chaya Esther Mikvah",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "7545cba1-9e42-40cf-ae3d-db85f5857bfa",
+  "name": "Mikvah Chana",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "7c08c11e-5802-4c1d-b059-3c3acc9e0e3c",
+  "name": "Mikvah Robinson Road",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "https://ohelleah.hk/pages/the-hong-kong-mikvah"
+  }
+ },
+ {
+  "id": "81a56032-5743-4df3-863f-2921bf692c73",
+  "name": "Mikvah Ohel Leah at Sons Of Israel",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "8fb5cc07-f108-4321-b8f3-24e23ae0c277",
+  "name": "Marina Roscha Mikvah",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "https://mjcc.ru"
+  }
+ },
+ {
+  "id": "a8e1cca9-f44a-4f38-9069-b4932aab2dfb",
+  "name": "Glasgow Mikvah Giffnock and Newlands",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "https://gnms.org.uk/our-shul/"
+  }
+ },
+ {
+  "id": "af8fef93-0338-43f6-807b-1b4d71d4af7f",
+  "name": "Mikvah at Grand Choral Synagogue",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "https://en.jeps.ru"
+  }
+ },
+ {
+  "id": "b68bb26e-6a52-4e71-abcf-4a3cddc9dad3",
+  "name": "Mikvah Eden",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "https://cibr.fr/mikve"
+  }
+ },
+ {
+  "id": "ba5c9ce5-c934-4890-b5fc-6f9bebe9d27f",
+  "name": "The Shalom Mikvah Complex",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "https://www.mikvahrocks.co.za"
+  }
+ },
+ {
+  "id": "d335bac0-c5ef-427c-b746-75cc4016a2e5",
+  "name": "Mikvah of Swan Lake",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "https://swanlakemikvah.org"
+  }
+ },
+ {
+  "id": "d4942771-1cd1-45d7-9112-eee11d639159",
+  "name": "MIKVAH MANIA LOYTER JOANES",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "https://www.cilisboa.org/inicio/mikve/"
+  }
+ },
+ {
+  "id": "eba3bbab-24c2-4d90-8230-d1615a12b42e",
+  "name": "Mikvah: Young Israel Of Scarsdale",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
+ },
+ {
+  "id": "f6fcdce9-a3f9-4a5d-8998-55167b4c2b9d",
+  "name": "Mikvah Hotel Eden",
+  "before": {
+   "mikvah_type": "unknown",
+   "website": null
+  },
+  "after": {
+   "mikvah_type": "separate_hours",
+   "website": "https://www.hoteleden.pl/en/mikveh"
+  }
  }
 ]

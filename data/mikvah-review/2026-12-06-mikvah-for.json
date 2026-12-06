@@ -598,23 +598,18 @@
  {
   "id": "09c34482-77c6-4776-a93a-b73de8c149e2",
   "name": "Mikvah, Mahgain Aboth Syn.",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://singaporejews.com/?p=108",
-    "says": "Singaporejews.com says the men's mikvah is on level 2 of the JBC (Jacob Ballas Centre), daily 7am-12pm, key at Kosher Shop - a different building from",
-    "date": null
-   },
-   {
-    "url": "https://mikvah.org/mikvaos/462/singapore/singapore/mikvah-mahgain-aboth-syn",
-    "says": "mikvah.org listing",
+    "url": "https://singaporejews.com/mikvah-men/",
+    "says": "The Men's Mikvah is located on the second level of the JBC. It is open daily from 7:00 AM - 12:00 PM. The key is available at the Kosher Shop.",
     "date": null
    }
   ],
-  "website": null,
+  "website": "https://singaporejews.com/",
   "phone": null,
-  "notes": "Singaporejews.com says the men's mikvah is on level 2 of the JBC (Jacob Ballas Centre), daily 7am-12pm, key at Kosher Shop - a different building from Waterloo St; Maghain Aboth listing is women's."
+  "notes": "Separate men's mikvah on level 2 of the Jacob Ballas Centre (24 Waterloo St, next to Maghain Aboth), daily 7am-12pm, key at Kosher Shop. Women's mikvah on ground floor of JBC, by appointment (singaporejews.com/mikvah)."
  },
  {
   "id": "0a756de8-afc1-4ee3-9bd4-c202e4b11677",
@@ -805,18 +800,18 @@
  {
   "id": "0dbef284-3693-4f3d-982e-55199f359bbb",
   "name": "Mikvah Hebrew Community Service",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "likely",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/186/ny/far-rockaway/mikvah-hebrew-community-service",
-    "says": "Listed on mikvah.org (women's directory); no sign of men's use found",
-    "date": null
+    "url": "https://5townscentral.com/?p=26873",
+    "says": "On Erev Rosh Hashanah and on Erev Yom Kippur the community men's mikvah, located on Sage street in Far Rockaway ... parking lot entrance Empire street, exit Sage street",
+    "date": "2022-10-03"
    }
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "Community men's mikvah on Sage Street (no house number given); matched to the HCS mikvah complex at 1121 Sage St by street only"
  },
  {
   "id": "0df6d445-c8ef-449b-a808-6a34b2fefa37",
@@ -1248,17 +1243,22 @@
   "id": "1479f331-f57c-4b35-bf77-2ffc65cfec23",
   "name": "Mikvah Pearls",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "likely",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/310/england/leeds/mikvah-pearls",
-    "says": "listed in mikvah.org women's directory; no mention of men found",
+    "url": "https://etzchaim.co.uk/mikvah/",
+    "says": "In 1994, Etz Chaim founded the only ladies Mikvah in Leeds. This is located on-site within the grounds of Etz Chaim ... visit the Pearls Mikvah website",
+    "date": null
+   },
+   {
+    "url": "https://pearlsmikvah.co.uk/",
+    "says": "Pearls Mikvah - The Leeds Mikvah for Ladies",
     "date": null
    }
   ],
-  "website": null,
+  "website": "https://pearlsmikvah.co.uk/",
   "phone": null,
-  "notes": ""
+  "notes": "Both the host synagogue and the mikvah site call it the ladies mikvah; no men s use mentioned. Labelled ladies mikvah rather than explicitly closed to men, hence confidence likely."
  },
  {
   "id": "14c63431-a944-4b4e-9432-c74ed6d38a00",
@@ -1407,18 +1407,18 @@
  {
   "id": "17309fdc-3b8f-4005-8799-d43b5fe5310a",
   "name": "Mikvah St. Petersburg",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/459/russia/st-petersburg/mikvah-st-petersburg",
-    "says": "Listed on mikvah.org (women's directory)",
+    "url": "https://en.jeps.ru/synagogue-and-community/mikveh-saint-petersburg.html",
+    "says": "Grand Choral Synagogue (JEP) page: 'The mikvah is located in the synagogue complex at ... 2, Lermontovsky Avenue' and 'The two-storey mikvah, with its two sections (men's and women's), meets all the requirements of Jewish law'",
     "date": null
    }
   ],
-  "website": null,
-  "phone": null,
-  "notes": ""
+  "website": "https://en.jeps.ru",
+  "phone": "+7 950 005-93-05",
+  "notes": "Separate men's and women's sections in the synagogue complex, 2 Lermontovsky Ave. Appointments at least 24 hours ahead: +7 950 005-93-05 (weekdays), +7 964 375-62-10 (weekend), obchina@jeps.ru. Duplicate pair: 17309fdc and af8fef93 are the same mikvah."
  },
  {
   "id": "17722e04-31df-44aa-b668-d4f67bcc845b",
@@ -1679,34 +1679,34 @@
  {
   "id": "1ac8dcb1-e21b-481c-ba9e-881edf28cc4a",
   "name": "Mikvah of New Rochelle",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/778/ny/new-rochelle/mikvah-of-new-rochelle",
-    "says": "listed on mikvah.org (women's mikvah directory)",
+    "url": "https://mikvahofnewrochelle.org/",
+    "says": "Throughout the year we operate as a women's mikvah. Men's mikvah hours are provided Erev Rosh Hashanah and Erev Yom Kippur.",
     "date": null
    }
   ],
-  "website": null,
+  "website": "https://mikvahofnewrochelle.org",
   "phone": null,
-  "notes": "Women's directory listing only; no men's info found."
+  "notes": "Men only Erev Rosh Hashanah and Erev Yom Kippur"
  },
  {
   "id": "1acb4a9a-f334-4c4a-a8b4-b160eb83bdd6",
   "name": "Cardiff United Synagogue Mikvah",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/599/wales/cardiff/cardiff-united-synagogue-mikvah",
-    "says": "listed in mikvah.org women's directory; no mention of men found",
-    "date": null
+    "url": "https://cardiffshul.org/?p=133",
+    "says": "MEN S MIKVAH HOURS: The Mikvah will be open for men to use on Erev Rosh Hashanah and Erev Yom Kippur From 10:00am - 1 hour before services",
+    "date": "page archived under August 2014"
    }
   ],
-  "website": null,
-  "phone": null,
-  "notes": ""
+  "website": "https://cardiffshul.org/?p=133",
+  "phone": "+44 7443 639893",
+  "notes": "Men: Erev Rosh Hashanah and Erev Yom Kippur, 10:00 until 1 hour before services. Women by appointment (Rebbetzin Rose 07443 639893)."
  },
  {
   "id": "1adbcd42-03ca-4a6c-8066-e089621276f6",
@@ -2729,18 +2729,18 @@
  {
   "id": "263f7c33-c0ee-4055-8f18-05b11a1edb0f",
   "name": "Mikvah, La Fraternite",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/400/france/villeurbanne/mikvah-la-fraternite",
-    "says": "Listed on mikvah.org (women's mikvah directory); searches found nothing about men",
-    "date": null
+    "url": "https://www.consistoireregionaldelyon.org/la-vie-juive/",
+    "says": "C.I.V Malherbe Beer Myriam - Hommes, femmes et tevilath kelim (vaisselle) - 4, rue Malherbe 69100 Villeurbanne",
+    "date": "page modified 2025-10-30"
    }
   ],
   "website": null,
-  "phone": null,
-  "notes": "No men's information found."
+  "phone": "+33 6 51 65 95 27",
+  "notes": "Consistoire de Lyon lists it for men, women and kelim; women contact Mme Sellem."
  },
  {
   "id": "266c6d04-9089-4eb7-8aae-3b5be5424390",
@@ -3347,18 +3347,18 @@
  {
   "id": "2d2936dc-77a9-4b71-a533-6ff997d76b41",
   "name": "Congregation Bnei Reuven Comm Mikvah",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/98/il/chicago/congregation-bnei-reuven-comm-mikvah",
-    "says": "Listed on mikvah.org (women's directory); search found nothing about men",
+    "url": "https://www.totallyjewishtravel.com/bnei_reuven-TE54268-Mikvah-chicago_illinois.html",
+    "says": "Bnei Reuven, 6350 N Whipple St, Chicago: contacts listed for 'Womens Mikva' (Mrs. Menucha Gershon) and 'Mens Mikva'",
     "date": null
    }
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Listing has separate Women's Mikva and Men's Mikva contacts at the same address; women by appointment (JUF guide)"
  },
  {
   "id": "2d68647e-6a55-4519-ba8e-6faeb6aebc15",
@@ -3469,18 +3469,18 @@
  {
   "id": "2fa47c9c-6f85-4de5-aa2c-6fa7bcf6be0d",
   "name": "Edinburgh Mikvah",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/589/scotland/edinburgh/edinburgh-mikvah",
-    "says": "listed in mikvah.org women's directory; no mention of men found",
+    "url": "https://www.ehcong.com/our-community/mikveh/",
+    "says": "The use of the mikveh is exclusively for orthodox Jewish rituals for men and women ... open to visitors by appointment. Bookings at least five days in advance",
     "date": null
    }
   ],
-  "website": null,
+  "website": "https://www.ehcong.com/our-community/mikveh/",
   "phone": null,
-  "notes": ""
+  "notes": "Edinburgh Hebrew Congregation mikveh (Salisbury Road); used by men and women, by appointment only (5 days notice, online form)."
  },
  {
   "id": "30b5f80a-7a9b-49fa-83ac-aafe1f5a49bf",
@@ -3955,17 +3955,17 @@
   "id": "377541a3-f583-46a9-ba19-8e20331854bc",
   "name": "Mikvah Tahara of Toronto",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/280/on/downsview/mikvah-tahara-of-toronto",
-    "says": "mikvah.org listing (women's directory); no sign of men found",
+    "url": "https://www.jewishtoronto.com/directory/mikvah-society-for-family-sanctity",
+    "says": "Mikvah Society For Family Sanctity, 694 Sheppard Avenue West: 'For women only.'",
     "date": null
    }
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "UJA Federation of Greater Toronto directory"
  },
  {
   "id": "37991157-35d1-4777-b371-83a89ac446ab",
@@ -4018,18 +4018,18 @@
  {
   "id": "38b33cc5-73f8-463f-be89-a6a3a5ee2d32",
   "name": "Mikvah Cong. Anshi Hashoran",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/609/ny/tannersville/mikvah-cong-anshi-hashoran",
-    "says": "listed on mikvah.org (women's mikvah directory)",
+    "url": "https://koshertravelinfo.com/listings/tannersville-mikvah-congregation-anshei-hashoron/",
+    "says": "36-38 Tompkins St, Tannersville: Men's Mikveh: open every morning and every Erev Shabbos during the summer season ... Daily 7:00am-10:00am",
     "date": null
    }
   ],
   "website": null,
   "phone": null,
-  "notes": "Women's directory listing only; no men's info found."
+  "notes": "Summer season only (late June-Labor Day): men daily 7-10am and Erev Shabbos; women evenings by appointment"
  },
  {
   "id": "38b79913-09ae-434e-abee-bccb4efa81c9",
@@ -4162,18 +4162,18 @@
  {
   "id": "3b31039b-fa1e-4844-a38e-0b4157687cfd",
   "name": "Mikvah Mei Shifra",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/823/nj/cherry-hill/mikvah-mei-shifra",
-    "says": "Listed on mikvah.org women's directory; search found nothing about men",
+    "url": "https://checkoutcherryhill.com/mikvah.shtml",
+    "says": "Mei Shifra, 1925 Kresson Rd: The rear portion of the building houses a separate men's facility.",
     "date": null
    }
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Separate men's facility in rear of building; men's hours not stated"
  },
  {
   "id": "3b8700f5-75be-4569-b943-46584d4459f0",
@@ -4322,18 +4322,18 @@
  {
   "id": "3d7c075d-b6d2-48aa-ab51-1dc272bff519",
   "name": "Essex County Ritualarium",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/157/nj/west-orange/essex-county-ritualarium",
-    "says": "Listed on mikvah.org women's directory; search found nothing about men",
+    "url": "https://westorangemikvah.org/mens_roshhashana.asp",
+    "says": "West Orange Mikvah (717 Pleasant Valley Way; checks payable to Essex County Ritualarium): The West Orange Mikvah will be open for ... men on Erev Rosh Hashana and again on Erev Yom Kippur. Usage will be by appointment only",
     "date": null
    }
   ],
-  "website": null,
+  "website": "https://westorangemikvah.org",
   "phone": null,
-  "notes": ""
+  "notes": "Men: Erev Rosh Hashana and Erev Yom Kippur, by appointment"
  },
  {
   "id": "3d7d91bb-1290-4f26-b1ec-4cdf9a07fd70",
@@ -4531,17 +4531,17 @@
   "id": "4160b88e-fe6b-483c-83be-5feede377b01",
   "name": "Lefkovits Family Park Mikvah",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/141/nj/highland-park/lefkovits-family-park-mikvah",
-    "says": "Listed on mikvah.org women's directory; search found nothing about men",
-    "date": null
+    "url": "https://parkmikvah.org/resources/",
+    "says": "Park Mikvah (112 South 1st Ave, Highland Park) resources page: Men's Mikvah - RJJ Yeshiva, 1 Plainfield Avenue, Edison, NJ",
+    "date": "2026"
    }
   ],
-  "website": null,
+  "website": "https://parkmikvah.org",
   "phone": null,
-  "notes": ""
+  "notes": "Park Mikvah's own site sends men to the RJJ Yeshiva men's mikvah in Edison"
  },
  {
   "id": "418775b8-3c40-4fd7-a6e3-338b0964e11a",
@@ -5029,18 +5029,18 @@
  {
   "id": "486e7292-a993-45ae-9e8f-3ac215b449a7",
   "name": "Mikvah Israel",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/572/russia/moscow/mikvah-israel",
-    "says": "Listed on mikvah.org (women's directory)",
+    "url": "https://bronnaya.ru/services/muzhskaya-mikva/",
+    "says": "Bolshaya Bronnaya synagogue site has both 'Мужская Миква' (men's mikvah: 'Вход со второго этажа. Часы работы с 6:00-13:00' = entrance from the 2nd floor, open 6:00-13:00) and 'Миква женская' (women's mikvah at the synagogue since 2005, bronnaya.ru/services/mikva-zhenskaya/)",
     "date": null
    }
   ],
-  "website": null,
+  "website": "https://bronnaya.ru",
   "phone": null,
-  "notes": ""
+  "notes": "Separate men's mikvah in the synagogue building (6 Bolshaya Bronnaya), entrance from 2nd floor, daily 6:00-13:00."
  },
  {
   "id": "48bbe315-ddc6-4672-b6bf-97c0f2464f05",
@@ -5401,18 +5401,23 @@
  {
   "id": "4d61eb06-c55f-460b-bfca-10602ac9ff7e",
   "name": "Mikvah, Hekhal Haness",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/483/switzerland/geneva/mikvah-hekhal-haness",
-    "says": "Listed on mikvah.org (women's directory); nothing about men found (web search budget ran out before this place was searched).",
+    "url": "https://hekhalhaness.ch/",
+    "says": "Le Mikvé - Toutes les informations concernant le Mikvé hommes et dames",
+    "date": null
+   },
+   {
+    "url": "https://hekhalhaness.ch/contact/",
+    "says": "Mikvé dames: Mme Gisèle Lévy +41 79 265 44 79; Adresse 54ter Route de Malagnou 1208 Genève",
     "date": null
    }
   ],
-  "website": null,
-  "phone": null,
-  "notes": ""
+  "website": "https://hekhalhaness.ch/",
+  "phone": "+41 22 736 28 94",
+  "notes": "Hekhal Haness site describes a mikvé for men and women (hommes et dames); men hours not published; women contact Mme Gisèle Lévy +41 79 265 44 79."
  },
  {
   "id": "4df1660b-d934-4b4f-a9a9-6de63db5c0fd",
@@ -5546,17 +5551,17 @@
   "id": "4f25ea22-554f-4a85-9292-4e7b58944e39",
   "name": "Crown Heights Mikvah",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "likely",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/176/ny/brooklyn/crown-heights-mikvah",
-    "says": "Listed on mikvah.org (women's directory); no sign of men's use found",
-    "date": null
+    "url": "https://crownheights.info/photo-galleries/637264/crown-heights-womans-mikvah-completes-renovations-after-nearly-ten-years",
+    "says": "The Crown Heights Womans' Mikvah ('the Rebbe's mikvah on Union Street'), 1506 Union Street Brooklyn NY 11213",
+    "date": "2019-03-31"
    }
   ],
   "website": null,
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "Named as the community women's mikvah; Crown Heights men's mikvaos are separate buildings (Mei Meir on Kingston Ave, Mikvah Mashbak at 578 Albany Ave)"
  },
  {
   "id": "4f4e6863-cc27-402d-a00c-8055cf05749e",
@@ -6430,17 +6435,17 @@
   "id": "5b4a46a5-d52b-48f1-bb2a-b827c96e794c",
   "name": "Beth Jacob Mikvah Association",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/95/ga/atlanta/beth-jacob-mikvah-association",
-    "says": "listed on mikvah.org (women's directory); search found nothing about men",
-    "date": null
+    "url": "https://sites.google.com/site/atljewishlife/institutions/mikvah",
+    "says": "Florence and Seymour Gerson Mikvah, Lavista Road, Atlanta GA 30329, 404-728-0441 (Women Only); men use the separate Beth Jacob Men's Mikvah, 1858 Lavista Road",
+    "date": "2019"
    }
   ],
   "website": null,
   "phone": null,
-  "notes": "Not researched beyond mikvah.org listing: web search budget ran out. Men's use unchecked."
+  "notes": "Matched by phone 404-728-0441 and street; men's mikvah is a separate listing (Beth Jacob Men's Mikvah, 1858 Lavista Rd, 404-633-0551)"
  },
  {
   "id": "5be339d8-8739-4c78-894d-4e9c5798d0ed",
@@ -6664,17 +6669,17 @@
   "id": "5f669b19-91b5-45cf-bd18-a5bc8efba64e",
   "name": "Mikvah in Prague",
   "verdict": "women_only",
-  "confidence": "listing_only",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/2/czech-republic/prague/mikvah-in-prague",
-    "says": "Listed on mikvah.org (women's directory)",
+    "url": "https://www.kehilaprag.cz/cs/stranka/rabinat-zop/mikve_131",
+    "says": "Jewish Community of Prague rabbinate mikve page: '2. MIKVE PRO ŽENY u PINKASOVY SYNAGOGY' (mikveh for women at the Pinkas Synagogue); the other community mikveh is also 'pro ženy' (Hotel King David spa, Hybernská 42). No men's mikveh mentioned.",
     "date": null
    }
   ],
-  "website": null,
-  "phone": null,
-  "notes": "Listed at Siroka 1 by the entrance to the Jewish Cemetery; a search only found the historic mikvah beside the Pinkas Synagogue (museum, Siroka 3), which may be a different object. Men's use not found."
+  "website": "https://www.kehilaprag.cz",
+  "phone": "+420 731 136 013",
+  "notes": "Community rabbinate designates both its mikvaot as for women; booking by SMS/WhatsApp +420 731 136 013 at least one day ahead. Pinkas Synagogue is at Široká 3 by the Old Cemetery entrance."
  },
  {
   "id": "5f6967c8-7a6b-40e5-8e53-c63e8e1e1a85",
@@ -6727,18 +6732,18 @@
  {
   "id": "6066a3c4-e481-4c9b-8a42-e931e4eba5c9",
   "name": "Young Israel of Bedford Bay",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "men_only",
+  "confidence": "likely",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/702/ny/brooklyn/young-israel-of-bedford-bay",
-    "says": "Listed on mikvah.org (women's directory); no sign of men's use found",
+    "url": "https://www.yibb.org/mikve/",
+    "says": "Our Haring St. building houses a mikve. The mikve may be used for utensils year-round. Prior to the High Holidays, the mikve is open to men during specific hours for $5 per person. We may reopen the mikve for women year-round should enough interest be expressed.",
     "date": null
    }
   ],
-  "website": null,
+  "website": "https://www.yibb.org/mikve/",
   "phone": null,
-  "notes": "No men's info found."
+  "notes": "Women's use currently suspended; men only before the High Holidays; keilim year-round. Mikvah is in the shul's Haring St building (2113 Haring St, back-to-back with 2114 Brown St)"
  },
  {
   "id": "60d31762-7166-457a-801b-4a643c8e7bab",
@@ -7137,18 +7142,18 @@
  {
   "id": "66b2c3cc-018e-4a5c-998a-eff502a05327",
   "name": "Batsheva Chaya Esther Mikvah",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/716/nj/hillside/batsheva-chaya-esther-mikvah",
-    "says": "Listed on mikvah.org women's directory; search found nothing about men",
+    "url": "https://koshertravelinfo.com/listings/batsheva-chaya-esther-mikvah/",
+    "says": "Batsheva Chaya Esther Mikvah, 824 Salem Avenue, Hillside NJ: Separate women's and men's mikvot.",
     "date": null
    }
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Separate men's mikvah in the same facility; men's hours not stated"
  },
  {
   "id": "66dbd9ac-8b2f-4bab-85a6-2c75cbf30568",
@@ -8373,18 +8378,18 @@
  {
   "id": "7545cba1-9e42-40cf-ae3d-db85f5857bfa",
   "name": "Mikvah Chana",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/726/nj/livingston/mikvah-chana",
-    "says": "Listed on mikvah.org women's directory; search found nothing about men",
-    "date": null
+    "url": "https://mikvahchana.com/mens-mikvah/",
+    "says": "The men's mikvah is located on the side entrance of the mikvah building facing North Livingston Avenue. Member's hours are 6:30am-1... On Friday ... open for members from 6:30am until candle-lighting.",
+    "date": "2026"
    }
   ],
-  "website": "https://www.mikvahchana.org",
+  "website": "https://mikvahchana.com",
   "phone": null,
-  "notes": ""
+  "notes": "Separate men's mikvah in same building (side entrance), members from 6:30am; Friday 6:30am to candle-lighting; non-members contact"
  },
  {
   "id": "75a57c1d-8b40-46ae-a37c-11a2257970be",
@@ -8841,18 +8846,18 @@
  {
   "id": "7c08c11e-5802-4c1d-b059-3c3acc9e0e3c",
   "name": "Mikvah Robinson Road",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/409/hong-kong/mid-level/mikvah-robinson-road",
-    "says": "Listed in mikvah.org women's directory; no men's use found",
+    "url": "https://ohelleah.hk/pages/the-hong-kong-mikvah",
+    "says": "Ohel Leah 'The Hong Kong Mikvah': women 7-9pm by appointment (+852 9656 7377); Men: 'Regular hours: 7 to 11 am', Friday and holidays 'From 2 pm until one hour before candle lighting'; men and dishes access through the Jewish Community Center",
     "date": null
    }
   ],
-  "website": null,
-  "phone": null,
-  "notes": "Web search budget exhausted; not researched beyond listing."
+  "website": "https://ohelleah.hk/pages/the-hong-kong-mikvah",
+  "phone": "+852 2589 2621",
+  "notes": "Same mikvah (Ohel Leah / JCC, 70 Robinson Rd). Men 7-11am daily; Fri/Yom Tov 2pm to 1 hr before candle lighting; key from JCC reception/security; HK$40 members / HK$80 non-members."
  },
  {
   "id": "7cbeeeea-b308-4e01-b2e9-25fd6319b564",
@@ -9213,18 +9218,18 @@
  {
   "id": "81a56032-5743-4df3-863f-2921bf692c73",
   "name": "Mikvah Ohel Leah at Sons Of Israel",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/136/nj/cherry-hill/mikvah-ohel-leah-at-sons-of-israel",
-    "says": "Listed on mikvah.org women's directory; search found nothing about men",
+    "url": "https://checkoutcherryhill.com/mikvah.shtml",
+    "says": "Mikvah Ohel Leah, 720 Cooper Landing Rd: There is a separate Men's Mikvah available for daily use on the lower level of the Sons of Israel Synagogue.",
     "date": null
    }
   ],
   "website": null,
   "phone": null,
-  "notes": ""
+  "notes": "Separate men's mikvah, daily, lower level of the same synagogue building"
  },
  {
   "id": "81c8b1f9-ba4c-4e62-be1a-a6b21e4da31d",
@@ -10214,18 +10219,18 @@
  {
   "id": "8fb5cc07-f108-4321-b8f3-24e23ae0c277",
   "name": "Marina Roscha Mikvah",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/458/russia/moscow/marina-roscha-mikvah",
-    "says": "Listed on mikvah.org (women's directory)",
-    "date": null
+    "url": "https://mjcc.ru/news/remont-mikvyi-v-evreyskom-tsentre/",
+    "says": "MJCC (Marina Roshcha, 2-oy Vysheslavtsev per. 5a): 'Ежедневно мужскую микву в московском еврейском общинном центре посещают около 250 человек' (about 250 men use the men's mikvah daily, 300-700 before Shabbat/holidays); 'Миква в МЕОЦ была открыта в 2001 году'",
+    "date": "2015-11-11"
    }
   ],
-  "website": null,
+  "website": "https://mjcc.ru",
   "phone": null,
-  "notes": ""
+  "notes": "Men's mikvah in the same Moscow Jewish Community Centre building as the women's mikvah (mikvah.org). Men's hours not stated; a 2026 MJCC article says the Marina Roshcha synagogue mikve closes only on Tisha B'Av and Yom Kippur."
  },
  {
   "id": "8fed39c9-0a87-469d-8d68-7719f0d6db97",
@@ -11711,18 +11716,18 @@
  {
   "id": "a8e1cca9-f44a-4f38-9069-b4932aab2dfb",
   "name": "Glasgow Mikvah Giffnock and Newlands",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/461/scotland/glasgow/glasgow-mikvah-giffnock-and-newlands",
-    "says": "listed in mikvah.org women's directory; no mention of men found",
+    "url": "https://gnms.org.uk/our-shul/",
+    "says": "The only Mikveh in Glasgow is found at our shul. Open for ladies, men and keilim. There is a men s and ladies Mikveh situated in the Shul complex. Mens Mikveh: Open every morning and all of Erev Shabbat (Rabbi Rubin 0141 577 8251). Ladies Mikveh: by appointment (Rebbetzin Rubin 07932 835337)",
     "date": null
    }
   ],
-  "website": null,
-  "phone": null,
-  "notes": ""
+  "website": "https://gnms.org.uk/our-shul/",
+  "phone": "+44 141 577 8251",
+  "notes": "Separate men s mikveh in the Giffnock Newton Mearns Synagogue complex (222 Fenwick Rd, Giffnock; Maryville Ave side). Men every morning and all Erev Shabbat, fee 4.50 GBP; ladies by appointment 3 days ahead. Page says it is the only mikveh in Glasgow, so matched to this place."
  },
  {
   "id": "a930c66a-a9ef-4b83-84c3-dfa320bfe31b",
@@ -12131,18 +12136,18 @@
  {
   "id": "af8fef93-0338-43f6-807b-1b4d71d4af7f",
   "name": "Mikvah at Grand Choral Synagogue",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/1002/russia/s-petersburg/mikvah-at-grand-choral-synagogue",
-    "says": "Listed on mikvah.org (women's directory)",
+    "url": "https://en.jeps.ru/synagogue-and-community/mikveh-saint-petersburg.html",
+    "says": "Grand Choral Synagogue (JEP) page: 'The mikvah is located in the synagogue complex at ... 2, Lermontovsky Avenue' and 'The two-storey mikvah, with its two sections (men's and women's), meets all the requirements of Jewish law'",
     "date": null
    }
   ],
-  "website": null,
-  "phone": null,
-  "notes": ""
+  "website": "https://en.jeps.ru",
+  "phone": "+7 950 005-93-05",
+  "notes": "Separate men's and women's sections in the synagogue complex, 2 Lermontovsky Ave. Appointments at least 24 hours ahead: +7 950 005-93-05 (weekdays), +7 964 375-62-10 (weekend), obchina@jeps.ru. Duplicate pair: 17309fdc and af8fef93 are the same mikvah."
  },
  {
   "id": "afc10c0b-1675-4651-8272-a48870fd2242",
@@ -12541,18 +12546,18 @@
  {
   "id": "b68bb26e-6a52-4e71-abcf-4a3cddc9dad3",
   "name": "Mikvah Eden",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/393/france/strasbourg/mikvah-eden",
-    "says": "Listed on mikvah.org (women's mikvah directory); searches found nothing about men",
-    "date": null
+    "url": "https://cibr.fr/mikve",
+    "says": "Au Centre Communautaire de la Paix, Eden Mikvé accueille les femmes sur rendez-vous, les hommes et l immersion de la vaisselle. Mikvé Hommes: dimanche-jeudi 7h-10h, vendredi et veille de fête 7h-17h, Chabbat 7h-9h",
+    "date": "2025-05-20"
    }
   ],
-  "website": null,
-  "phone": null,
-  "notes": "Consistoire lists mikvah at 1 rue Rene Hirschler, Strasbourg; no gender info."
+  "website": "https://cibr.fr/mikve",
+  "phone": "+33 6 75 46 91 01",
+  "notes": "Men: Sun-Thu 7-10, Fri/erev Yom Tov 7-17, Shabbat 7-9 (free access). Women by appointment (06 75 46 91 01), entrance via Les Contades."
  },
  {
   "id": "b6a62c7c-2271-491a-ba6e-dbbc2a144dde",
@@ -12781,18 +12786,18 @@
  {
   "id": "ba5c9ce5-c934-4890-b5fc-6f9bebe9d27f",
   "name": "The Shalom Mikvah Complex",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/1014/south-africa/umhlanga-rocks/the-shalom-mikvah-complex",
-    "says": "mikvah.org women's listing; no sign of men's use found in search.",
+    "url": "https://jhbbethdin.co.za/mikvaot/",
+    "says": "Listed under Women's Mikvaot (Durban: Chabad in Umhlanga, Shalom Mikvah Complex, Devorah Wainer 072 775-7753) AND under Men's Mikvaot (Chabad in Umhlanga, Shalom Mikvah Complex, Shlomo Wainer 082 550-0503); keilim mikvah open all hours",
     "date": null
    }
   ],
-  "website": null,
-  "phone": null,
-  "notes": "mikvah.org women's listing; no sign of men's use found in search."
+  "website": "https://www.mikvahrocks.co.za",
+  "phone": "+27 31 561 2487",
+  "notes": "Men's mikvah contact Shlomo Wainer 082 550-0503; Chabad office (031) 561-2487. Men's hours not stated on the list."
  },
  {
   "id": "baa29da3-6352-40cd-9801-10f1fd571758",
@@ -14552,18 +14557,18 @@
  {
   "id": "d335bac0-c5ef-427c-b746-75cc4016a2e5",
   "name": "Mikvah of Swan Lake",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "likely",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/761/ny/swan-lake/mikvah-of-swan-lake",
-    "says": "listed on mikvah.org (women's mikvah directory)",
+    "url": "https://swanlakemikvah.org/",
+    "says": "The Swan Lake Mikvah: Its shul and mikvahs are used by hundreds of people that come every summer ... Donation opportunities: Men - bor tevilah includes showers and changing area; Women - bor tevilah, lobby, changing room",
     "date": null
    }
   ],
-  "website": null,
+  "website": "https://swanlakemikvah.org",
   "phone": null,
-  "notes": "Women's directory listing only; no men's info found."
+  "notes": "Summer-season community mikvah with separate men's and women's pools (under renovation since 2022); website linked from the mikvah.org record"
  },
  {
   "id": "d34522d7-c92e-428a-89c6-7db54885f0e2",
@@ -14664,18 +14669,18 @@
  {
   "id": "d4942771-1cd1-45d7-9112-eee11d639159",
   "name": "MIKVAH MANIA LOYTER JOANES",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/898/portugal/lisbon/mikvah-mania-loyter-joanes",
-    "says": "Listed on mikvah.org (women's directory); nothing about men found (web search budget ran out before this place was searched).",
+    "url": "https://www.cilisboa.org/inicio/mikve/",
+    "says": "Mikveh Mania Loyter Joanes - c) Homens: A utilização para homens será somente em carácter excecional e somente antes do Yom Kippur, mediante a prévia autorização e agendamento.",
     "date": null
    }
   ],
-  "website": null,
-  "phone": null,
-  "notes": ""
+  "website": "https://www.cilisboa.org/inicio/mikve/",
+  "phone": "+351 213 931 130",
+  "notes": "Men only before Yom Kippur, by prior authorization and appointment with the Rabbi; women nightly after tzeis by appointment with the Rabbanit (2 days notice)."
  },
  {
   "id": "d49ec523-170f-4b2f-8e69-8bbd0eed7721",
@@ -16012,18 +16017,18 @@
  {
   "id": "eba3bbab-24c2-4d90-8230-d1615a12b42e",
   "name": "Mikvah: Young Israel Of Scarsdale",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/214/ny/scarsdale/mikvah-young-israel-of-scarsdale",
-    "says": "listed on mikvah.org (women's mikvah directory)",
+    "url": "https://koshertravelinfo.com/listings/young-israel-of-scarsdale-mikvah/",
+    "says": "1313 Weaver Street, Scarsdale: The Mikvah is open by appointment only. Men's use of the Mikveh is Fridays 12:00 noon - closing.",
     "date": null
    }
   ],
   "website": null,
   "phone": null,
-  "notes": "Women's directory listing only; no men's info found."
+  "notes": "Men: Fridays 12 noon to closing; appointment via 914-472-0946"
  },
  {
   "id": "ebd48947-15e6-460c-917b-e05eab08b2dd",
@@ -16699,18 +16704,18 @@
  {
   "id": "f6fcdce9-a3f9-4a5d-8998-55167b4c2b9d",
   "name": "Mikvah Hotel Eden",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/455/poland/krakow/mikvah-hotel-eden",
-    "says": "Listed on mikvah.org (women's directory)",
+    "url": "https://www.hoteleden.pl/en/mikveh",
+    "says": "Hotel Eden mikveh page: 'used by both women and men'; hours '6:00 AM - 10:00 PM'; 'Prior booking is required for female guests due to the need to change the water'; price 'men: 50,- PLN / person', 'women: 100,- PLN / person'",
     "date": null
    }
   ],
-  "website": null,
+  "website": "https://www.hoteleden.pl/en/mikveh",
   "phone": null,
-  "notes": "Mikvah inside Hotel Eden (Ciemna 15), the hotel advertises it as the only hotel mikvah in Poland; no men/women schedule found."
+  "notes": "Men 50 PLN, women 100 PLN (women must book ahead); open 6am-10pm; pay at hotel reception (Ciemna 15, Krakow)."
  },
  {
   "id": "f721f970-6665-4802-9d93-dfd8dd4081a7",
