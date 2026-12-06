@@ -34,13 +34,25 @@ export function AdminDuplicates() {
   const qc = useQueryClient()
   const [maxM, setMaxM] = useState(15)
   const [kind, setKind] = useState<string>('')
+  const [city, setCity] = useState<{ id: number; label: string } | null>(null)
+  const [cityQ, setCityQ] = useState('')
+  const { data: cityHits = [] } = useQuery({
+    queryKey: ['admin-duplicates-cities', cityQ],
+    enabled: cityQ.trim().length >= 2,
+    queryFn: async () => {
+      const { data } = await createClient().from('areas')
+        .select('id, name, admin1, country_code').eq('kind', 'city').ilike('name', `${cityQ.trim()}%`)
+        .order('population', { ascending: false }).limit(8)
+      return (data || []) as { id: number; name: string; admin1: string | null; country_code: string }[]
+    },
+  })
   const [busy, setBusy] = useState<string | null>(null)
   const [done, setDone] = useState<Set<string>>(new Set())
   const { data: pairs = [], isLoading, error, refetch } = useQuery({
-    queryKey: ['admin-duplicates', maxM, kind],
+    queryKey: ['admin-duplicates', maxM, kind, city?.id],
     queryFn: async (): Promise<Pair[]> => {
       const { data, error } = await createClient().rpc('duplicate_candidates' as never,
-        { p_max_m: maxM, p_category: kind || null, p_limit: 200 } as never)
+        { p_max_m: maxM, p_category: kind || null, p_limit: 200, p_city: city?.id ?? null } as never)
       if (error) throw error
       return (data || []) as Pair[]
     },
@@ -64,7 +76,8 @@ export function AdminDuplicates() {
     act(p, () => sb().from('places').update({ inside_place_id: parent.id } as never).eq('id', child.id),
       `"${child.name || child.he}" is inside "${parent.name || parent.he}"`)
   const notDup = (p: Pair) =>
-    act(p, () => sb().from('place_not_duplicates').insert({ a: p.a_id, b: p.b_id } as never), 'Marked as two different places')
+    act(p, () => sb().from('place_not_duplicates')
+      .insert({ a: p.a_id < p.b_id ? p.a_id : p.b_id, b: p.a_id < p.b_id ? p.b_id : p.a_id } as never), 'Marked as two different places')
 
   const card = (s: Side) => (
     <div className="min-w-0 flex-1 rounded-md border p-2 text-sm space-y-0.5">
@@ -92,6 +105,21 @@ export function AdminDuplicates() {
           <Button key={k} size="sm" variant={kind === k ? 'default' : 'outline'} onClick={() => setKind(k)}>{label}</Button>
         ))}
         <Button size="sm" variant="ghost" onClick={() => { setDone(new Set()); refetch() }}>Refresh</Button>
+      </div>
+      <div className="flex flex-wrap items-center gap-2 text-sm">
+        <span className="text-muted-foreground">City</span>
+        {city ? (
+          <Button size="sm" variant="secondary" onClick={() => { setCity(null); setCityQ('') }}>{city.label} ✕</Button>
+        ) : (
+          <>
+            <input value={cityQ} onChange={e => setCityQ(e.target.value)} placeholder="Everywhere (type a city)"
+                   className="h-8 w-56 rounded-md border bg-background px-2 text-sm" dir="auto" />
+            {cityHits.map(c => {
+              const label = [c.name, c.admin1, c.country_code].filter(Boolean).join(', ')
+              return <Button key={c.id} size="sm" variant="outline" onClick={() => setCity({ id: c.id, label })}>{label}</Button>
+            })}
+          </>
+        )}
       </div>
       <p className="text-sm text-muted-foreground">
         {isLoading ? 'Looking...' : error ? `Could not load: ${(error as Error).message}` :
