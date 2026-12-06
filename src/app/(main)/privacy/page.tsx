@@ -68,6 +68,16 @@ export default function PrivacyPage() {
       </section>
 
       <section className="space-y-2">
+        <h2 className="text-lg font-semibold">Where the listings come from</h2>
+        <p>
+          Places come from our users, community and kashrut-agency lists, and{' '}
+          <a href="https://www.openstreetmap.org/copyright" className="text-primary hover:underline">© OpenStreetMap contributors</a>{' '}
+          (ODbL). City and neighborhood names are from{' '}
+          <a href="https://www.geonames.org" className="text-primary hover:underline">GeoNames</a> (CC BY 4.0).
+        </p>
+      </section>
+
+      <section className="space-y-2">
         <h2 className="text-lg font-semibold">Children</h2>
         <p>The app and website are not directed at children and we do not knowingly collect their data.</p>
       </section>
