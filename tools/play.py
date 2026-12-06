@@ -16,8 +16,8 @@ Bump versionCode + versionName in app/build.gradle.kts for every upload.
 import json, sys, time, urllib.request, websocket
 
 DEVELOPER_ID = "8426550334088417348"
-# TODO(Yidy): Replace REPLACE_WITH_MIKVA_APP_ID after creating the Mikva app in Play Console.
-APP_ID = "REPLACE_WITH_MIKVA_APP_ID"
+# Play Console app: Mikva: Kosher Traveler (dev.yidy.mikva).
+APP_ID = "4975409339088786422"  # Mikva: Kosher Traveler (dev.yidy.mikva), created 2026-12-06
 TRACK = f"https://play.google.com/console/u/1/developers/{DEVELOPER_ID}/app/{APP_ID}/tracks/internal-testing"
 
 if APP_ID == "REPLACE_WITH_MIKVA_APP_ID":
