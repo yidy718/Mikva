@@ -23,6 +23,7 @@ import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.FavoriteBorder
 import androidx.compose.material.icons.filled.Language
 import androidx.compose.material.icons.filled.Navigation
+import androidx.compose.material.icons.filled.Share
 import androidx.compose.material3.AssistChip
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
@@ -64,6 +65,7 @@ fun PlaceDetailScreen(
     isHebrew: Boolean,
     onBack: () -> Unit,
     onToggleFavorite: (Place) -> Unit,
+    onPlanShabbat: ((Place) -> Unit)? = null,
 ) {
     val context = LocalContext.current
     val place = details?.place ?: initialPlace
@@ -90,6 +92,14 @@ fun PlaceDetailScreen(
                     }
                 },
                 actions = {
+                    if (ExternalActions.supportsShare) {
+                        IconButton(onClick = { ExternalActions.sharePlace(context, place, isHebrew) }) {
+                            Icon(
+                                imageVector = Icons.Filled.Share,
+                                contentDescription = if (isHebrew) "שיתוף" else "Share",
+                            )
+                        }
+                    }
                     IconButton(onClick = { onToggleFavorite(place) }) {
                         Icon(
                             imageVector = if (isFavorite) Icons.Filled.Favorite else Icons.Filled.FavoriteBorder,
@@ -112,6 +122,9 @@ fun PlaceDetailScreen(
             if (loading) {
                 LinearProgressIndicator(modifier = Modifier.fillMaxWidth())
             }
+
+            // Photos strip / external_photo with credit (full flavor only; no-op in kosher)
+            FlavorUi.PlaceDetailPhotos(place = place, isHebrew = isHebrew)
 
             // Header summary
             Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
@@ -186,6 +199,20 @@ fun PlaceDetailScreen(
                         Text(if (isHebrew) "אתר" else "Website")
                     }
                 }
+                if (ExternalActions.supportsShare) {
+                    OutlinedButton(onClick = { ExternalActions.sharePlace(context, place, isHebrew) }) {
+                        Icon(Icons.Filled.Share, contentDescription = null, modifier = Modifier.size(18.dp))
+                        Spacer(Modifier.width(6.dp))
+                        Text(if (isHebrew) "שתף" else "Share")
+                    }
+                }
+                if (onPlanShabbat != null) {
+                    FlavorUi.PlaceDetailShabbatAction(
+                        place = place,
+                        isHebrew = isHebrew,
+                        onPlanShabbat = { onPlanShabbat(place) },
+                    )
+                }
             }
 
             // Category-specific primary details
@@ -197,6 +224,9 @@ fun PlaceDetailScreen(
                 PlaceCategory.HACHNASAT_ORCHIM -> OrchimDetailsSection(place, isHebrew)
                 null -> Unit
             }
+
+            // Local community groups near this place (full flavor only; no-op in kosher)
+            FlavorUi.PlaceDetailCommunityLinks(place = place, isHebrew = isHebrew)
 
             // General info card: Address, Phone, Hours (if not already shown), Directions, Website text
             Card(

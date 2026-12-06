@@ -1,0 +1,103 @@
+package dev.yidy.mikva.ui
+
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.NightsStay
+import androidx.compose.material3.Icon
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import dev.yidy.mikva.data.model.MikvahForFilter
+import dev.yidy.mikva.data.model.Place
+import dev.yidy.mikva.data.model.PlaceCategory
+import dev.yidy.mikva.full.map.MapTabScreen as FullMapTabScreen
+import dev.yidy.mikva.full.shabbat.ShabbatTabScreen as FullShabbatTabScreen
+import dev.yidy.mikva.full.ui.CommunityLinksSection
+import dev.yidy.mikva.full.ui.PlaceDetailPhotosStrip
+import dev.yidy.mikva.full.ui.PlaceListThumbnailView
+import dev.yidy.mikva.full.ui.PrefetchListPhotosEffect
+
+/**
+ * Full-flavor UI hooks: Photos (Coil), Community Links, MapLibre Map tab, and Shabbat Planner tab.
+ */
+object FlavorUi {
+    const val hasMapTab: Boolean = true
+    const val hasShabbatTab: Boolean = true
+
+    @Composable
+    fun PrefetchListPhotos(places: List<Place>) {
+        PrefetchListPhotosEffect(places)
+    }
+
+    @Composable
+    fun PlaceListThumbnail(place: Place) {
+        PlaceListThumbnailView(place)
+    }
+
+    @Composable
+    fun PlaceDetailPhotos(place: Place, isHebrew: Boolean) {
+        PlaceDetailPhotosStrip(place = place, isHebrew = isHebrew)
+    }
+
+    @Composable
+    fun PlaceDetailCommunityLinks(place: Place, isHebrew: Boolean) {
+        CommunityLinksSection(
+            lat = place.latitude,
+            lng = place.longitude,
+            isHebrew = isHebrew,
+        )
+    }
+
+    @Composable
+    fun PlaceDetailShabbatAction(
+        place: Place,
+        isHebrew: Boolean,
+        onPlanShabbat: () -> Unit,
+    ) {
+        OutlinedButton(onClick = onPlanShabbat) {
+            Icon(Icons.Filled.NightsStay, contentDescription = null, modifier = Modifier.size(18.dp))
+            Spacer(Modifier.width(6.dp))
+            Text(if (isHebrew) "שבת כאן" else "Shabbat here")
+        }
+    }
+
+    @Composable
+    fun MapTabContent(
+        state: MikvaUiState,
+        onSelectCategory: (PlaceCategory) -> Unit,
+        onSelectMikvahFilter: (MikvahForFilter) -> Unit,
+        onSelectMeatDairyFilter: (String?) -> Unit,
+        onRequestLocationPermission: () -> Unit,
+        onOpenPlace: (Place) -> Unit,
+        onToggleFavorite: (Place) -> Unit,
+    ) {
+        FullMapTabScreen(
+            state = state,
+            onSelectCategory = onSelectCategory,
+            onSelectMikvahFilter = onSelectMikvahFilter,
+            onSelectMeatDairyFilter = onSelectMeatDairyFilter,
+            onRequestLocationPermission = onRequestLocationPermission,
+            onOpenPlace = onOpenPlace,
+            onToggleFavorite = onToggleFavorite,
+        )
+    }
+
+    @Composable
+    fun ShabbatTabContent(
+        state: MikvaUiState,
+        onRequestLocationPermission: () -> Unit,
+        onOpenPlace: (Place) -> Unit,
+        onClearTargetPlace: () -> Unit,
+    ) {
+        FullShabbatTabScreen(
+            state = state,
+            onRequestLocationPermission = onRequestLocationPermission,
+            onOpenPlace = onOpenPlace,
+            onClearTargetPlace = onClearTargetPlace,
+        )
+    }
+}

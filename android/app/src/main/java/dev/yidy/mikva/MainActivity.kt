@@ -72,6 +72,8 @@ class MainActivity : ComponentActivity() {
                     onOpenPlace = viewModel::openPlace,
                     onClosePlace = viewModel::closePlace,
                     onToggleFavorite = viewModel::toggleFavorite,
+                    onPlanShabbatAt = viewModel::openShabbatForPlace,
+                    onClearShabbatTarget = viewModel::clearShabbatTargetPlace,
                 )
             }
         }

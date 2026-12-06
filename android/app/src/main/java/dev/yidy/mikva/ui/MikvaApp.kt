@@ -25,8 +25,10 @@ import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.FavoriteBorder
 import androidx.compose.material.icons.filled.Hotel
 import androidx.compose.material.icons.filled.LocationOn
+import androidx.compose.material.icons.filled.Map
 import androidx.compose.material.icons.filled.MyLocation
 import androidx.compose.material.icons.filled.NearMe
+import androidx.compose.material.icons.filled.NightsStay
 import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Restaurant
 import androidx.compose.material.icons.filled.Search
@@ -86,6 +88,8 @@ fun MikvaAppRoot(
     onOpenPlace: (Place) -> Unit,
     onClosePlace: () -> Unit,
     onToggleFavorite: (Place) -> Unit,
+    onPlanShabbatAt: (Place) -> Unit = {},
+    onClearShabbatTarget: () -> Unit = {},
 ) {
     val layoutDirection = if (state.isHebrew) LayoutDirection.Rtl else LayoutDirection.Ltr
     CompositionLocalProvider(LocalLayoutDirection provides layoutDirection) {
@@ -100,6 +104,7 @@ fun MikvaAppRoot(
                 isHebrew = state.isHebrew,
                 onBack = onClosePlace,
                 onToggleFavorite = onToggleFavorite,
+                onPlanShabbat = if (FlavorUi.hasShabbatTab) onPlanShabbatAt else null,
             )
             return@CompositionLocalProvider
         }
@@ -156,13 +161,29 @@ fun MikvaAppRoot(
                         selected = state.activeTab == MainTab.NEARBY,
                         onClick = { onSelectTab(MainTab.NEARBY) },
                         icon = { Icon(Icons.Filled.NearMe, contentDescription = null) },
-                        label = { Text(if (he) "קרוב אלי" else "Nearby") },
+                        label = { Text(if (he) "קרוב" else "Nearby", maxLines = 1, overflow = TextOverflow.Ellipsis) },
                     )
+                    if (FlavorUi.hasMapTab) {
+                        NavigationBarItem(
+                            selected = state.activeTab == MainTab.MAP,
+                            onClick = { onSelectTab(MainTab.MAP) },
+                            icon = { Icon(Icons.Filled.Map, contentDescription = null) },
+                            label = { Text(if (he) "מפה" else "Map", maxLines = 1, overflow = TextOverflow.Ellipsis) },
+                        )
+                    }
+                    if (FlavorUi.hasShabbatTab) {
+                        NavigationBarItem(
+                            selected = state.activeTab == MainTab.SHABBAT,
+                            onClick = { onSelectTab(MainTab.SHABBAT) },
+                            icon = { Icon(Icons.Filled.NightsStay, contentDescription = null) },
+                            label = { Text(if (he) "שבת" else "Shabbat", maxLines = 1, overflow = TextOverflow.Ellipsis) },
+                        )
+                    }
                     NavigationBarItem(
                         selected = state.activeTab == MainTab.SEARCH,
                         onClick = { onSelectTab(MainTab.SEARCH) },
                         icon = { Icon(Icons.Filled.Search, contentDescription = null) },
-                        label = { Text(if (he) "חיפוש" else "Search") },
+                        label = { Text(if (he) "חיפוש" else "Search", maxLines = 1, overflow = TextOverflow.Ellipsis) },
                     )
                     NavigationBarItem(
                         selected = state.activeTab == MainTab.FAVORITES,
@@ -170,12 +191,17 @@ fun MikvaAppRoot(
                         icon = { Icon(Icons.Filled.Favorite, contentDescription = null) },
                         label = {
                             val count = state.favorites.size
+                            val compact = FlavorUi.hasMapTab || FlavorUi.hasShabbatTab
                             Text(
-                                if (he) {
-                                    if (count > 0) "מועדפים ($count)" else "מועדפים"
+                                text = if (he) {
+                                    if (!compact && count > 0) "מועדפים ($count)" else "מועדפים"
                                 } else {
-                                    if (count > 0) "Favorites ($count)" else "Favorites"
-                                }
+                                    if (!compact && count > 0) "Favorites ($count)"
+                                    else if (compact) "Saved"
+                                    else "Favorites"
+                                },
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis,
                             )
                         },
                     )
@@ -198,6 +224,21 @@ fun MikvaAppRoot(
                         onOpenSearchTab = { onSelectTab(MainTab.SEARCH) },
                         onOpenPlace = onOpenPlace,
                         onToggleFavorite = onToggleFavorite,
+                    )
+                    MainTab.MAP -> FlavorUi.MapTabContent(
+                        state = state,
+                        onSelectCategory = onSelectCategory,
+                        onSelectMikvahFilter = onSelectMikvahFilter,
+                        onSelectMeatDairyFilter = onSelectMeatDairyFilter,
+                        onRequestLocationPermission = onRequestLocationPermission,
+                        onOpenPlace = onOpenPlace,
+                        onToggleFavorite = onToggleFavorite,
+                    )
+                    MainTab.SHABBAT -> FlavorUi.ShabbatTabContent(
+                        state = state,
+                        onRequestLocationPermission = onRequestLocationPermission,
+                        onOpenPlace = onOpenPlace,
+                        onClearTargetPlace = onClearShabbatTarget,
                     )
                     MainTab.SEARCH -> SearchTabContent(
                         state = state,
@@ -375,6 +416,7 @@ private fun NearbyTabContent(
                 )
             }
             else -> {
+                FlavorUi.PrefetchListPhotos(state.filteredNearbyPlaces)
                 LazyColumn(
                     modifier = Modifier.fillMaxSize(),
                     contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
@@ -537,6 +579,7 @@ private fun FavoritesTabContent(
         return
     }
 
+    FlavorUi.PrefetchListPhotos(state.favorites)
     LazyColumn(
         modifier = Modifier.fillMaxSize(),
         contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
@@ -579,6 +622,7 @@ private fun PlaceRowCard(
                 .padding(horizontal = 14.dp, vertical = 12.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
+            FlavorUi.PlaceListThumbnail(place = place)
             Column(
                 modifier = Modifier.weight(1f),
                 verticalArrangement = Arrangement.spacedBy(3.dp),

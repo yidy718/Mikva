@@ -22,6 +22,8 @@ import java.util.Locale
 
 enum class MainTab {
     NEARBY,
+    MAP,
+    SHABBAT,
     SEARCH,
     FAVORITES,
 }
@@ -54,6 +56,8 @@ data class MikvaUiState(
     val selectedPlace: Place? = null,
     val detailLoading: Boolean = false,
     val placeDetails: PlaceDetails? = null,
+    // Shabbat planner target (full flavor)
+    val shabbatTargetPlace: Place? = null,
 ) {
     val favoriteIds: Set<String>
         get() = favorites.map { it.id }.toSet()
@@ -276,5 +280,22 @@ class MikvaViewModel(application: Application) : AndroidViewModel(application) {
     fun toggleFavorite(place: Place) {
         val updated = favoritesStore.toggle(place)
         _uiState.update { it.copy(favorites = updated) }
+    }
+
+    fun openShabbatForPlace(place: Place) {
+        detailJob?.cancel()
+        _uiState.update {
+            it.copy(
+                selectedPlace = null,
+                detailLoading = false,
+                placeDetails = null,
+                shabbatTargetPlace = place,
+                activeTab = MainTab.SHABBAT,
+            )
+        }
+    }
+
+    fun clearShabbatTargetPlace() {
+        _uiState.update { it.copy(shabbatTargetPlace = null) }
     }
 }
