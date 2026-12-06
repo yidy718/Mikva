@@ -1642,5 +1642,15 @@
    "mikvah_type": "separate_hours",
    "website": "https://www.hoteleden.pl/en/mikveh"
   }
+ },
+ {
+  "id": "02e6aff7-06c7-4334-b695-79268296c5b0",
+  "name": "Mikvah St Brice",
+  "before": {
+   "mikvah_type": "unknown"
+  },
+  "after": {
+   "mikvah_type": "separate_hours"
+  }
  }
 ]

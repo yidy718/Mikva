@@ -1,0 +1,340 @@
+{
+ "checked": "2026-12-06",
+ "note": "Men's mikvahs (and both-use ones) seen on community lists that may be missing from the map. scripts/import-mens-mikvahs.py adds those with no mikvah within 80 m.",
+ "places": [
+  {
+   "name": "Mikvé Centre Michelet (Nice)",
+   "address": "22 rue Michelet, 06000 Nice, France",
+   "for": "separate_hours",
+   "hours": "women: Mme Yaël Teboul 06 23 25 68 20; men and kelim: M. Marc Yaiche 06 03 22 73 95",
+   "phone": "+33 6 03 22 73 95",
+   "source_url": "https://www.consistoire.org/pdf/Mikvaots_5783.pdf",
+   "location_precision": "address"
+  },
+  {
+   "name": "Mikvé Saint-Brice, Centre Communautaire Villa Marlière",
+   "address": "Rue de la Marlière, 95350 Saint-Brice-sous-Forêt, France",
+   "for": "separate_hours",
+   "hours": "women: Mme Sultan 06 49 88 99 44; men: Rabbin Touitou 06 64 37 52 52; kelim",
+   "phone": "+33 6 64 37 52 52",
+   "source_url": "https://www.consistoire.org/pdf/Mikvaots_5783.pdf",
+   "location_precision": "address"
+  },
+  {
+   "name": "Mikvé Aubervilliers (École)",
+   "address": "150 rue André Karman, 93300 Aubervilliers, France",
+   "for": "men_only",
+   "hours": "Hommes",
+   "phone": "+33 1 43 52 54 20",
+   "source_url": "https://www.consistoire.org/pdf/Mikvaots_5783.pdf",
+   "location_precision": "address"
+  },
+  {
+   "name": "Miqwe Tempio Maggiore (Lungotevere Cenci)",
+   "address": "Lungotevere de Cenci, 00186 Roma, Italy",
+   "for": "separate_hours",
+   "hours": "Women every evening by appointment; men who want tevila contact the attendant (Gli uomini che desiderino fare Tevilà, contattino l addetta); kelim Tue 8:45-9:30",
+   "phone": "+39 333 461 8750",
+   "source_url": "https://romaebraica.it/servizi-rituali/",
+   "location_precision": "address"
+  },
+  {
+   "name": "Mikve Eliyahu Fadlun",
+   "address": "Via Famiano Nardini 15, Roma, Italy",
+   "for": "separate_hours",
+   "hours": "Women bookings 392 2558870; men bookings 392 0590413; kelim by appointment",
+   "phone": "+39 392 059 0413",
+   "source_url": "https://romaebraica.it/servizi-rituali/",
+   "location_precision": "address"
+  },
+  {
+   "name": "Shomre Hadas Mikwa heren (men)",
+   "address": "Provinciestraat 310, 2018 Antwerpen, Belgium",
+   "for": "men_only",
+   "hours": "Call the secretariat for opening hours and access cards (women: Provinciestraat 308, separate building)",
+   "phone": "+32 3 232 01 87",
+   "source_url": "https://shomre-hadas.be/nl/mikvaot",
+   "location_precision": "address"
+  },
+  {
+   "name": "Machzikei Hadas Mikvah (Men and Utensils)",
+   "address": "Oostenstraat 45, 2018 Antwerpen, Belgium",
+   "for": "men_only",
+   "hours": "not stated",
+   "phone": "+32 3 239 75 88",
+   "source_url": "https://www.totallyjewishtravel.com/machzikei_hadas_men_and_utensils-TE54118-Mikvah-amsterdam_the_netherlands.html",
+   "location_precision": "address",
+   "not_same_as_near": "Men's and utensils mikvah at Oostenstraat 45; the map's 'Mikvah Machzikei Hadass' is the women's listing at Oostenstraat 48 (mikvah.org)"
+  },
+  {
+   "name": "Men's Mikvat Ariel",
+   "address": "66-35 108th Street, Forest Hills, NY 11375, USA",
+   "for": "men_only",
+   "hours": "Sun-Thu 4am-11:45am; Fri 4am-6:30pm; Sat 4am-10am",
+   "phone": null,
+   "source_url": "https://queensvaad.org/community/mikvah-directory/",
+   "location_precision": "none",
+   "note": "Same address as 'Mikvah Well of Miriam & Yaffa' (separate_hours, men's Mikvat Ariel noted there)"
+  },
+  {
+   "name": "Kew Gardens Shabbos Council Mikvah",
+   "address": "Audley Street & Beverly Road, Kew Gardens, NY 11415, USA",
+   "for": "separate_hours",
+   "hours": "Men: Erev Yom Tov by appointment only; women Friday night and Yom Tov by appointment",
+   "phone": "718-849-0065",
+   "source_url": "https://queensvaad.org/community/mikvah-directory/",
+   "location_precision": "none",
+   "note": "Already on the map as 'Mikvah Of Kew Gardens' (separate_hours)"
+  },
+  {
+   "name": "Mikvah - Congregation of Georgian Jews",
+   "address": "63-04 Yellowstone Blvd, Forest Hills, NY 11375, USA",
+   "for": "separate_hours",
+   "hours": "Men: by appointment only; women evenings",
+   "phone": "718-897-9370",
+   "source_url": "https://queensvaad.org/community/mikvah-directory/",
+   "location_precision": "address"
+  },
+  {
+   "name": "Men's Mikvah at RJJ Yeshiva",
+   "address": "1 Plainfield Avenue, Edison, NJ 08817, USA",
+   "for": "men_only",
+   "hours": "call for information",
+   "phone": "732-985-6533",
+   "source_url": "https://parkmikvah.org/resources/",
+   "location_precision": "address"
+  },
+  {
+   "name": "Mikvah Mashbak (Anshei Lubavitch men's mikvah)",
+   "address": "578 Albany Avenue, Brooklyn, NY 11203, USA",
+   "for": "men_only",
+   "hours": "not stated (inaugurated March 2022)",
+   "phone": null,
+   "source_url": "https://crownheights.info/videos/765101/anshei-lubavitch-inaugurates-new-mens-mikvah",
+   "location_precision": "address"
+  },
+  {
+   "name": "Mei Meir men's mikvah (Kingston Avenue)",
+   "address": "Kingston Avenue between Crown St and Montgomery St, Brooklyn, NY 11213, USA",
+   "for": "men_only",
+   "hours": "about 4:30am-11:00am (2007 article)",
+   "phone": null,
+   "source_url": "https://crownheights.info/general/5001/luxury-and-hiddur-combine-in-new-kingston-avenue-mikveh",
+   "location_precision": "none"
+  },
+  {
+   "name": "Touhy Mikvah (Chicago Mikvah Association, Joseph & Rose Robinson Memorial Building)",
+   "address": "3110 W. Touhy Ave., Chicago, IL 60645, USA",
+   "for": "separate_hours",
+   "hours": "women and men; open daily, appt Shabbos/Yom Tov",
+   "phone": "773-274-7425",
+   "source_url": "https://www.juf.org/guide-category/mikva-ot/",
+   "location_precision": "address"
+  },
+  {
+   "name": "Peterson Park Mikvah (Chicago Mikvah Association)",
+   "address": "3541 W. Peterson Ave., Chicago, IL 60659, USA",
+   "for": "separate_hours",
+   "hours": "women (Friday night and Yom Tov night) and men",
+   "phone": "773-267-8520",
+   "source_url": "https://www.juf.org/guide-category/mikva-ot/",
+   "location_precision": "address"
+  },
+  {
+   "name": "Minneapolis Men's Mikvah",
+   "address": "4330 W. 28th St., St. Louis Park, MN 55416, USA",
+   "for": "men_only",
+   "hours": "not listed; ask at your synagogue",
+   "phone": null,
+   "source_url": "https://www.ajwnews.com/mikvaot/",
+   "location_precision": "address"
+  },
+  {
+   "name": "Maayanot Community Mikveh of Minnesota",
+   "address": "1065 Overlook Rd, Mendota Heights, MN 55118, USA",
+   "for": "separate_hours",
+   "hours": "pluralist community mikveh, open to every gender, by appointment",
+   "phone": "651-335-9577",
+   "source_url": "https://www.ajwnews.com/mikvaot/",
+   "location_precision": "address"
+  },
+  {
+   "name": "Woodside Mikvah - Mikvah Emunah Society of Greater Washington",
+   "address": "8901 Georgia Ave., Silver Spring (Woodside), MD, USA",
+   "for": "separate_hours",
+   "hours": "men: Sun-Thu before 9 AM, Fri until 1 hour before candle lighting; women by appointment",
+   "phone": "301-565-3737",
+   "source_url": "https://koshertravelinfo.com/listings/woodside-mikvah-mikvah-emunah-society-of-greater-washington/",
+   "location_precision": "address"
+  },
+  {
+   "name": "Chevra Shas Mikvah for Men",
+   "address": "3545 Bathurst Street, Toronto, ON M6A 2C7, Canada",
+   "for": "men_only",
+   "hours": "Men's mikvah, available for daily use",
+   "phone": "416-782-3420",
+   "source_url": "https://www.jewishtoronto.com/directory/chevra-shas-mikvah-for-men",
+   "location_precision": "address"
+  },
+  {
+   "name": "Clanton Park Mikvah",
+   "address": "11 Lowesmoor Avenue, Toronto, ON M3H 3H6, Canada",
+   "for": "men_only",
+   "hours": "Men's mikvah, also used for tevelling",
+   "phone": "416-633-4193",
+   "source_url": "https://www.jewishtoronto.com/directory/clanton-park-mikvah",
+   "location_precision": "address"
+  },
+  {
+   "name": "Kollel Avreichim Mikvah",
+   "address": "515 Coldstream Avenue, Toronto, ON M6B 2K7, Canada",
+   "for": "men_only",
+   "hours": "Mikvah for men and ritual submersion of dishes",
+   "phone": "416-789-1853",
+   "source_url": "https://www.jewishtoronto.com/directory/kollel-avreichim-mikvah",
+   "location_precision": "address"
+  },
+  {
+   "name": "Torah Emeth Mikvah (in Eitz Chaim School)",
+   "address": "1 Viewmount Avenue, Toronto, ON M6B 1T2, Canada",
+   "for": "men_only",
+   "hours": "For men; also used for tevelling",
+   "phone": "416-782-9621",
+   "source_url": "https://www.jewishtoronto.com/directory/torah-emeth-mikvah",
+   "location_precision": "address"
+  },
+  {
+   "name": "Shomrai Shabbos Mikvah",
+   "address": "585 Glengrove Avenue West, Toronto, ON M6B 2H6, Canada",
+   "for": "men_only",
+   "hours": "Used by men; also used for dishes",
+   "phone": "416-782-8849",
+   "source_url": "https://www.jewishtoronto.com/directory/shomrai-shabboth-mikvah",
+   "location_precision": "address",
+   "geocode_query": "Shomrai Shabboth, Glengrove Avenue West, Toronto"
+  },
+  {
+   "name": "Ner Israel Mikvah (Ner Israel Yeshiva College)",
+   "address": "8950 Bathurst Street, Thornhill, ON L4J 8A7, Canada",
+   "for": "separate_hours",
+   "hours": "For women, men and tevelling",
+   "phone": "905-731-4243",
+   "source_url": "https://www.jewishtoronto.com/directory/ner-israel-mikvah",
+   "location_precision": "none",
+   "note": "Already on the map as 'Mikvah, Ner Israel Yeshiva' (separate_hours)"
+  },
+  {
+   "name": "Chabad Lubavitch North Mikvah",
+   "address": "770 Chabad Gate, Thornhill, ON L4J 3V9, Canada",
+   "for": "separate_hours",
+   "hours": "Mikvah for men, women and tevelling (may be the same building as Mikvah Mei Menachem, 8001 Bathurst St - check)",
+   "phone": "905-731-4068",
+   "source_url": "https://www.jewishtoronto.com/directory/chabad-lubavitch-north-mikvah",
+   "location_precision": "address"
+  },
+  {
+   "name": "Lower Merion Community Mikvah (LMC Mikvah, Young Israel of Lower Merion)",
+   "address": "111 Union Avenue, Bala Cynwyd, PA 19004, USA",
+   "for": "separate_hours",
+   "hours": "men: about 4:00-11:00 AM Sun-Thu and Shabbos morning, Friday also afternoon until before candle lighting; women by appointment (lmcmikvah.org)",
+   "phone": null,
+   "source_url": "https://www.yiml.org/lmcmikvah",
+   "location_precision": "address"
+  },
+  {
+   "name": "Lyons Men's Mikvah at Boca Raton Synagogue",
+   "address": "7900 Montoya Circle North, Boca Raton, FL 33433, USA",
+   "for": "men_only",
+   "hours": "daily 5-10 AM, donation requested (address from BRS, verify)",
+   "phone": null,
+   "source_url": "https://brsonline.shulcloud.com/faqs",
+   "location_precision": "address",
+   "geocode_query": "Boca Raton Synagogue, Montoya Circle"
+  },
+  {
+   "name": "Chabad of Cleveland Mikvah Israel (Waxman Chabad Center)",
+   "address": "2479 South Green Road, Beachwood, OH 44122, USA",
+   "for": "separate_hours",
+   "hours": "two separate mikvahs; women's, men's (mornings only) and dishes",
+   "phone": "216-381-3870",
+   "source_url": "https://www.accessjewishcleveland.org/programs/chabad-of-cleveland-mikvah-israel/",
+   "location_precision": "address"
+  },
+  {
+   "name": "Beth Jacob Men's Mikvah",
+   "address": "1858 Lavista Road, Atlanta, GA 30329, USA",
+   "for": "men_only",
+   "hours": "not listed",
+   "phone": "404-633-0551",
+   "source_url": "https://sites.google.com/site/atljewishlife/institutions/mikvah",
+   "location_precision": "address",
+   "geocode_query": "Beth Jacob Synagogue, Lavista Road, Atlanta"
+  },
+  {
+   "name": "MACoM - Metro Atlanta Community Mikvah (at Congregation B'nai Torah)",
+   "address": "700-A Mount Vernon Highway NE, Sandy Springs (Atlanta), GA 30328, USA",
+   "for": "separate_hours",
+   "hours": "pluralist; women evenings, men early mornings and Friday afternoons (2015 article)",
+   "phone": "404-549-9679",
+   "source_url": "https://www.atlantajewishtimes.com/community-mikvah-nourishes-interest-ritual-new-uses/",
+   "location_precision": "address",
+   "geocode_query": "Congregation B'nai Torah, Sandy Springs, Georgia"
+  },
+  {
+   "name": "Chabad Centre Sea Point men's mikvah",
+   "address": "20 St. Johns Road, Sea Point, Cape Town 8005, South Africa",
+   "for": "men_only",
+   "hours": null,
+   "phone": "+27 21 434 3740; 078 706 6959; reception@chabad.co.za",
+   "source_url": "https://jhbbethdin.co.za/mikvaot/",
+   "location_precision": "address",
+   "geocode_query": "Chabad, Saint Johns Road, Sea Point, Cape Town"
+  },
+  {
+   "name": "Beit Yisrael (Sydenham) men's mikvah",
+   "address": "Sydenham, Johannesburg, South Africa (Beit Israel Institute; mikvah.org places Beit Israel Institute's women's mikvah 'Mikvah Chaya Mushka' at 46 Dunrobin Street, Sydenham)",
+   "for": "men_only",
+   "hours": null,
+   "phone": "+27 11 485 4307",
+   "source_url": "https://jhbbethdin.co.za/mikvaot/",
+   "location_precision": "none"
+  },
+  {
+   "name": "Yeshiva Maharsha men's mikvah",
+   "address": "Cnr Sandler Road & Elray Street, Fairmount, Johannesburg 2192, South Africa",
+   "for": "men_only",
+   "hours": null,
+   "phone": "+27 11 485 5663; 087 330 0667; 082 541 0194",
+   "source_url": "https://jhbbethdin.co.za/mikvaot/",
+   "location_precision": "address"
+  },
+  {
+   "name": "Torah Academy men's mikvah",
+   "address": "Johannesburg, South Africa (Torah Academy; street address not on list)",
+   "for": "men_only",
+   "hours": null,
+   "phone": "082 854 6582; 082 929 3540; 082 777 7434",
+   "source_url": "https://jhbbethdin.co.za/mikvaot/",
+   "location_precision": "none"
+  },
+  {
+   "name": "Dnipro men's mikvah (Jewish Community of Dnipro)",
+   "address": "Sholom Aleichem Street 4/26, Dnipro, Ukraine",
+   "for": "men_only",
+   "hours": "Sun-Thu 06:00-12:00; Friday and erev Yom Tov 06:00-10:30 and 12:00 to 30 min after candle lighting; Shabbat and Yom Tov 06:00-12:00",
+   "phone": null,
+   "source_url": "https://djc.com.ua/en/mikvah/",
+   "location_precision": "address",
+   "geocode_query": "Шолом-Алейхема 4, Дніпро"
+  },
+  {
+   "name": "Warsaw Jewish Community mikvah (Nożyk Synagogue building)",
+   "address": "Twarda 6, 00-105 Warszawa, Poland",
+   "for": "separate_hours",
+   "hours": "By appointment at least one day ahead",
+   "phone": "mykwa@jewish.waw.pl",
+   "source_url": "https://warszawa.jewish.org.pl/pl/community/religion",
+   "location_precision": "address"
+  }
+ ]
+}

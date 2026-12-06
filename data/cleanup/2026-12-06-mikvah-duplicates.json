@@ -1,0 +1,434 @@
+[
+ {
+  "kept": {
+   "id": "891942ee-b24a-4bdb-b54e-8c4a8c7eefc9",
+   "name_en": "Mikvah Esther",
+   "address": "5712 Lorraine Rd, Bradenton, FL 34211, USA",
+   "source": "mikvah_org"
+  },
+  "kept_before": {},
+  "kept_after": {},
+  "hidden": {
+   "id": "12f3a6e7-696f-425b-b94c-b97bcba25b5b",
+   "name_en": "Mikvah Esther",
+   "address": "5712 Lorraine Rd, Bradenton, FL 34211, USA",
+   "source": "mikvah_usa",
+   "status": "approved",
+   "mikvah_type": "unknown"
+  },
+  "match": [
+   "street"
+  ],
+  "pins_apart_m": 239
+ },
+ {
+  "kept": {
+   "id": "32e9e1fb-c4c5-4347-97e1-e0e9a05ce71f",
+   "name_en": "Mikvah Rouen",
+   "address": "45 Rue des Bons Enfants, Rouen, 76000, France",
+   "source": "mikvah_org"
+  },
+  "kept_before": {
+   "website": null
+  },
+  "kept_after": {
+   "website": "https://www.chabadrouen.com/mikve"
+  },
+  "hidden": {
+   "id": "473fb0c4-acd2-455f-a89b-f7464cff8192",
+   "name_en": "Mikve",
+   "address": "45 Rue des Bons Enfants, Rouen, 76000, France",
+   "source": "chabad",
+   "status": "approved",
+   "mikvah_type": "unknown"
+  },
+  "match": [
+   "phone",
+   "street"
+  ],
+  "pins_apart_m": 312
+ },
+ {
+  "kept": {
+   "id": "374432a8-95cb-461f-99d3-cf09493363ad",
+   "name_en": "Mikvah Young Israel Synagogue",
+   "address": "2443 E Fourth Street, Tucson, AZ 85719, USA",
+   "source": "mikvah_org"
+  },
+  "kept_before": {},
+  "kept_after": {},
+  "hidden": {
+   "id": "4254682e-212c-43e3-a132-753edd3c0939",
+   "name_en": "Chabad Mikvah",
+   "address": "2443 E Fourth Street, Tucson, AZ 85719, USA",
+   "source": "mikvah_org",
+   "status": "approved",
+   "mikvah_type": "separate_hours"
+  },
+  "match": [
+   "street",
+   "pin<60m"
+  ],
+  "pins_apart_m": 0
+ },
+ {
+  "kept": {
+   "id": "788c9eba-e00e-4db7-ad4b-9fd7d9bac650",
+   "name_en": "Mikvah Bukhara",
+   "address": "Tukaeva Str. 97, Bukhara, Uzbekistan",
+   "source": "mikvah_org"
+  },
+  "kept_before": {},
+  "kept_after": {},
+  "hidden": {
+   "id": "49a35034-16a3-4d9f-a698-349e525a2acc",
+   "name_en": "Mikvah",
+   "address": "Tukaeva Street 97, Bukhara, Uzbekistan",
+   "source": "chabad",
+   "status": "approved",
+   "mikvah_type": "unknown"
+  },
+  "match": [
+   "phone"
+  ],
+  "pins_apart_m": 2519
+ },
+ {
+  "kept": {
+   "id": "596861e6-913e-497d-8219-e7199e19c1c9",
+   "name_en": "Mikvah Yisroel of Scranton",
+   "address": "917 East Gibson Street, Scranton, 18510",
+   "source": "osm"
+  },
+  "kept_before": {},
+  "kept_after": {},
+  "hidden": {
+   "id": "4a338807-de16-4996-8e19-2f476b3d1592",
+   "name_en": "Mikveh Yisroel",
+   "address": "917 E Gibson St, Scranton, Pa 18510, Usa",
+   "source": "mikvah_org",
+   "status": "approved",
+   "mikvah_type": "unknown"
+  },
+  "match": [
+   "phone",
+   "pin<60m"
+  ],
+  "pins_apart_m": 48
+ },
+ {
+  "kept": {
+   "id": "4bc4696b-a571-442e-8671-b84c3e9e26a3",
+   "name_en": "Mikvah Mei Menachem",
+   "address": "Diogenous 7B, Larnaca, 6020, Cyprus",
+   "source": "mikvah_org"
+  },
+  "kept_before": {},
+  "kept_after": {},
+  "hidden": {
+   "id": "d97e8fde-0eb4-4a42-8f03-3633ee4ae960",
+   "name_en": "Mikveh Mei Menachem",
+   "address": "Diogenous 7 B, Larnaca, 6020, Cyprus",
+   "source": "chabad",
+   "status": "approved",
+   "mikvah_type": "women_only"
+  },
+  "match": [
+   "street"
+  ],
+  "pins_apart_m": 263
+ },
+ {
+  "kept": {
+   "id": "55a20107-6e81-4e1b-a26b-56c6d944a54e",
+   "name_en": "Riverside Mikvah",
+   "address": "889 S University Drive, Riverside, CA 92507, US",
+   "source": "mikvah_org"
+  },
+  "kept_before": {},
+  "kept_after": {},
+  "hidden": {
+   "id": "87c627cc-6eab-4b15-89a3-253d0d1d4688",
+   "name_en": "Riverside Mikvah",
+   "address": "889 South University Drive, Riverside, CA 92507, USA",
+   "source": "mikvah_org",
+   "status": "approved",
+   "mikvah_type": "unknown"
+  },
+  "match": [
+   "pin<60m"
+  ],
+  "pins_apart_m": 0
+ },
+ {
+  "kept": {
+   "id": "5c897afb-a344-4d1e-b8af-5e13a9a5c29b",
+   "name_en": "Charleston Community Mikvah at BSBI",
+   "address": "182 Rutledge Ave, Charleston, SC 29403, USA",
+   "source": "mikvah_org"
+  },
+  "kept_before": {},
+  "kept_after": {},
+  "hidden": {
+   "id": "9acc3c49-4288-456f-a20e-5a0ac9ebd5c9",
+   "name_en": "Mikvah: Brith Sholom Beth Israel",
+   "address": "182 Rutledge Avenue, Charleston, SC 29403, USA",
+   "source": "mikvah_org",
+   "status": "approved",
+   "mikvah_type": "unknown"
+  },
+  "match": [
+   "street",
+   "pin<60m"
+  ],
+  "pins_apart_m": 29
+ },
+ {
+  "kept": {
+   "id": "63aa8e93-7f76-40fb-9e8c-4f11471ee7d1",
+   "name_en": "Ziga Roshanski Mikvah of Linden",
+   "address": "1000 Orchard Terrace, Linden, NJ 07036, USA",
+   "source": "mikvah_org"
+  },
+  "kept_before": {},
+  "kept_after": {},
+  "hidden": {
+   "id": "76671084-1d8a-4e08-901b-2ec77ba9ce1f",
+   "name_en": "Ziga Roshanski Linden Mikvah",
+   "address": "1000 Orchard Terrace, Linden, New Jersey 07036, USA",
+   "source": "mikvah_org",
+   "status": "approved",
+   "mikvah_type": "unknown"
+  },
+  "match": [
+   "phone",
+   "street"
+  ],
+  "pins_apart_m": 73
+ },
+ {
+  "kept": {
+   "id": "6a679eee-1630-41d5-a8b2-571d5cfcffb7",
+   "name_en": "Mikvah Korea",
+   "address": "35-10 Itaewon-ro 49-gil, Yongsan-Gu, Seoul 04348, Korea",
+   "source": "mikvah_org"
+  },
+  "kept_before": {},
+  "kept_after": {},
+  "hidden": {
+   "id": "d060bbe7-f0ac-45a1-8a25-b30912bac19f",
+   "name_en": "Mikvah Chabad of Korea",
+   "address": "35-10 Itaewon-ro 49-gil, Yongsan-Gu, Seoul, South Korea",
+   "source": "mikvah_org",
+   "status": "approved",
+   "mikvah_type": "women_only"
+  },
+  "match": [
+   "phone"
+  ],
+  "pins_apart_m": 748
+ },
+ {
+  "kept": {
+   "id": "6eea8921-28d9-4c35-a6fe-60fe178b9b48",
+   "name_en": "Mikvah Yisroel",
+   "address": "121 East 9th, Lakewood, NJ 08701, USA",
+   "source": "mikvah_org"
+  },
+  "kept_before": {},
+  "kept_after": {},
+  "hidden": {
+   "id": "c28a31c2-c7e9-4bc7-ab8b-7d5c236068c8",
+   "name_en": "Congregation Zichron Yisroel Mikvah",
+   "address": "121 East 9th Street, Lakewood, NJ 08701, USA",
+   "source": "mikvah_org",
+   "status": "approved",
+   "mikvah_type": "unknown"
+  },
+  "match": [
+   "phone",
+   "street",
+   "pin<60m"
+  ],
+  "pins_apart_m": 11
+ },
+ {
+  "kept": {
+   "id": "71fad5c4-a70a-406e-8bae-351b2c1d4dae",
+   "name_en": "Raintree Mikvah on Long Beach",
+   "address": "1378 Red Oak Drive, Lakewood, NJ 08701, USA",
+   "source": "mikvah_org"
+  },
+  "kept_before": {},
+  "kept_after": {},
+  "hidden": {
+   "id": "fb6168d2-fb0e-468f-a4b1-404f6f09bf5e",
+   "name_en": "Raintree Mikvah",
+   "address": "1378 Red Oak Drive, Lakewood, NJ 08701, USA",
+   "source": "mikvah_org",
+   "status": "approved",
+   "mikvah_type": "unknown"
+  },
+  "match": [
+   "phone",
+   "street"
+  ],
+  "pins_apart_m": 191
+ },
+ {
+  "kept": {
+   "id": "c96cd725-55b0-4b4b-ac1c-30ee4e64e0fb",
+   "name_en": "Yesodei Mikvah",
+   "address": "1 Yesodei Court, Lakewood, NJ 08701, USA",
+   "source": "mikvah_org"
+  },
+  "kept_before": {},
+  "kept_after": {},
+  "hidden": {
+   "id": "73d547a2-769b-4efb-82ba-b04302ae6054",
+   "name_en": "Mikvah Yesodei Court",
+   "address": "1 Yesodei Court, Lakewood, NJ 08701, USA",
+   "source": "mikvah_org",
+   "status": "approved",
+   "mikvah_type": "unknown"
+  },
+  "match": [
+   "street"
+  ],
+  "pins_apart_m": 163
+ },
+ {
+  "kept": {
+   "id": "81c8b1f9-ba4c-4e62-be1a-a6b21e4da31d",
+   "name_en": "Ruchel and Shterna Mikvah of Elkins Park",
+   "address": "7715 Montgomery Ave, Elkins Park, Pennsylvania 19027, USA",
+   "source": "mikvah_org"
+  },
+  "kept_before": {},
+  "kept_after": {},
+  "hidden": {
+   "id": "9bc409ea-9832-48a1-86aa-77545864c3f0",
+   "name_en": "Mikvah Young Israel of Elkins Park",
+   "address": "7715 Montgomery Avenue, Elkins Park, PA 19027, USA",
+   "source": "mikvah_org",
+   "status": "approved",
+   "mikvah_type": "unknown"
+  },
+  "match": [
+   "street",
+   "pin<60m"
+  ],
+  "pins_apart_m": 29
+ },
+ {
+  "kept": {
+   "id": "89bdd910-51a7-4681-a516-bace0037265a",
+   "name_en": "Orange County Mikvah",
+   "address": "19045 Yorba Linda Boulevard, Yorba Linda, CA 92886, USA",
+   "source": "mikvah_org"
+  },
+  "kept_before": {},
+  "kept_after": {},
+  "hidden": {
+   "id": "c1df012e-81f0-40c8-af33-d1453cb2dc50",
+   "name_en": "Orange County Mikvah",
+   "address": "19045 Yorba Linda Blvd, Yorba Linda, California 92886, USA",
+   "source": "mikvah_org",
+   "status": "approved",
+   "mikvah_type": "unknown"
+  },
+  "match": [
+   "street",
+   "pin<60m"
+  ],
+  "pins_apart_m": 11
+ },
+ {
+  "kept": {
+   "id": "8b0aaeae-2684-4b65-8522-83f167b95113",
+   "name_en": "Mikvah Bucharest",
+   "address": "Str. Popa Soare 18, Bucharest, Romania",
+   "source": "mikvah_org"
+  },
+  "kept_before": {},
+  "kept_after": {},
+  "hidden": {
+   "id": "c615a8b8-67be-4b1e-b0e6-c0ce81120386",
+   "name_en": "Mikvah",
+   "address": "Str. Popa Soare nr.18, Bucharest, Romania",
+   "source": "chabad",
+   "status": "approved",
+   "mikvah_type": "unknown"
+  },
+  "match": [
+   "phone"
+  ],
+  "pins_apart_m": 240
+ },
+ {
+  "kept": {
+   "id": "a774f688-a011-45ec-a082-51acfc2cd2ae",
+   "name_en": "Mikvah Young Israel Of East Brunswick",
+   "address": "193 Dunhams Corner Road, East Brunswick, NJ 08816, USA",
+   "source": "mikvah_org"
+  },
+  "kept_before": {},
+  "kept_after": {},
+  "hidden": {
+   "id": "b5304457-f5d6-44e2-93de-37202c920799",
+   "name_en": "Mikvah Young Israel Of East Brunswick",
+   "address": "193 Dunhams Corner Road, East Brunswick, NJ, USA",
+   "source": "mikvah_usa",
+   "status": "approved",
+   "mikvah_type": "unknown"
+  },
+  "match": [
+   "street"
+  ],
+  "pins_apart_m": 209
+ },
+ {
+  "kept": {
+   "id": "af00e5d4-2c35-4e65-b26b-12bc337ce91f",
+   "name_en": "Mikvah Shaare Tzedek",
+   "address": "carrera 55 No. 74-71, Barranquilla, Colombia",
+   "source": "mikvah_org"
+  },
+  "kept_before": {},
+  "kept_after": {},
+  "hidden": {
+   "id": "b77e11bb-d826-48ec-8056-f13046a6354e",
+   "name_en": "Mikvah Baranquilla",
+   "address": "Carera 55 #74-71, Baranquilla, Colombia",
+   "source": "mikvah_org",
+   "status": "approved",
+   "mikvah_type": "unknown"
+  },
+  "match": [
+   "phone"
+  ],
+  "pins_apart_m": 2300
+ },
+ {
+  "kept": {
+   "id": "dae796b3-633e-44a8-9639-241862335c77",
+   "name_en": "Sephardic Kollel Mikvah",
+   "address": "213 Lenox Avenue, Long Branch, NJ 07740, USA",
+   "source": "mikvah_org"
+  },
+  "kept_before": {},
+  "kept_after": {},
+  "hidden": {
+   "id": "b47a107b-45e8-4307-ab74-9901b4f82694",
+   "name_en": "Mikvah Sephardic Torah Center",
+   "address": "213 Lenox Avenue, Long Branch, NJ 07740, USA",
+   "source": "mikvah_org",
+   "status": "approved",
+   "mikvah_type": "unknown"
+  },
+  "match": [
+   "street"
+  ],
+  "pins_apart_m": 86
+ }
+]

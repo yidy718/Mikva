@@ -290,18 +290,18 @@
  {
   "id": "02e6aff7-06c7-4334-b695-79268296c5b0",
   "name": "Mikvah St Brice",
-  "verdict": "women_only",
-  "confidence": "listing_only",
+  "verdict": "separate_hours",
+  "confidence": "confirmed",
   "evidence": [
    {
-    "url": "https://mikvah.org/mikvaos/990/france/st-brice/mikvah-st-brice",
-    "says": "Listed on mikvah.org (women's directory); not named as men's/mixed in Consistoire list 5783 or searches",
+    "url": "https://www.consistoire.org/pdf/Mikvaots_5783.pdf",
+    "says": "Saint-Brice, Centre Communautaire Villa Marlière: women Mme Sultan; men Rabbin Touitou",
     "date": null
    }
   ],
   "website": null,
   "phone": null,
-  "notes": "No sign of men's use found."
+  "notes": "Men by contact with Rabbin Touitou (Consistoire list 5783)."
  },
  {
   "id": "02e82484-073d-4448-b1ea-ad52733ede72",
