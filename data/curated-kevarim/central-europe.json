@@ -1,0 +1,1825 @@
+{
+  "region": "Central and Western Europe",
+  "checked": "2026-12-06",
+  "kevarim": [
+    {
+      "name": "The Chasam Sofer",
+      "name_he": "החתם סופר",
+      "tzadik": "R' Moshe Sofer, Chasam Sofer (1762-1839)",
+      "town": "Bratislava (Pressburg)",
+      "country": "Slovakia",
+      "address": "Chatam Sofer Memorial, Nábrežie arm. gen. L. Svobodu, 811 02 Bratislava (tour site gives no. 24)",
+      "lat": 48.1419366,
+      "lon": 17.0919299,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/11560061272",
+        "says": "OSM node 'Chatam Sofer', cemetery=grave, buried:wikidata=Q707498, inside the 'Mauzóleum Chatama Sofera' building (way 926904860)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "25 Tishrei",
+      "yahrzeit_he": "כ״ה תשרי",
+      "confidence": "confirmed",
+      "visiting": "Underground mausoleum by the tram tunnel on the Danube embankment. Tour site: open Sunday-Friday 09:00-17:00, phone +421948554442. Hachnasat orchim in the adjacent building (Nábrežie arm. gen. L. Svobodu 4511/24).",
+      "phone": "+421948554442",
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/11560061272",
+          "kind": "osm",
+          "says": "grave node 'Chatam Sofer' in the Chatam Sofer Memorial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Chatam_Sofer_Memorial",
+          "kind": "wikipedia",
+          "says": "burial place and memorial of Moses Sofer; 23 rabbis' graves around his tomb preserved on the original site"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/החתם_סופר",
+          "kind": "wikipedia",
+          "says": "died 25 Tishrei 5600 in Bratislava; an ohel over his grave is a pilgrimage site"
+        },
+        {
+          "url": "https://sites.google.com/site/zadikimtoursineurope/slovakia-zadikim/slovkia",
+          "kind": "other",
+          "says": "Old Cemetery (Chatam Sofer), open Sunday-Friday 09:00-17:00, phone +421948554442"
+        }
+      ],
+      "notes": "About 23 graves of Pressburg rabbis were preserved around his tomb in the same memorial."
+    },
+    {
+      "name": "The Ksav Sofer and the Shevet Sofer (Orthodox cemetery, Žižkova)",
+      "name_he": "הכתב סופר והשבט סופר",
+      "tzadik": "R' Avraham Shmuel Binyamin Sofer, Ksav Sofer (1815-1871); R' Simcha Bunim Sofer, Shevet Sofer (1842-1906)",
+      "town": "Bratislava (Pressburg)",
+      "country": "Slovakia",
+      "address": "Žižkova 36, 811 02 Bratislava",
+      "lat": 48.1436163,
+      "lon": 17.088123,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/55636051",
+        "says": "OSM 'Ortodoxný židovský cintorín', Žižkova 36 (Nominatim centroid)"
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": "19 Teves",
+      "yahrzeit_he": "י״ט טבת",
+      "confidence": "confirmed",
+      "visiting": "OSM opening hours: Su-Th 08:00-16:00, Fr 08:00-12:00, closed Shabbos. Tour site: Sunday-Friday 08:00-16:00, phone +421254416949.",
+      "phone": "+421254416949",
+      "website": "http://www.jewishcemetery.sk/",
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/55636051",
+          "kind": "osm",
+          "says": "Orthodox Jewish cemetery, Žižkova 36, opening_hours Su-Th 08:00-16:00; Fr 08:00-12:00"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Chatam_Sofer_Memorial",
+          "kind": "wikipedia",
+          "says": "old cemetery used until 1847; since then the community used the cemetery on Žižkova Street"
+        },
+        {
+          "url": "https://sites.google.com/site/zadikimtoursineurope/slovakia-zadikim/slovkia",
+          "kind": "other",
+          "says": "New Cemetery (Shevet Sofer), Žižkova 1860/36, open Sunday-Friday 08:00-16:00"
+        },
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/bratislava-orthodox-jewish-cemetery/",
+          "kind": "other",
+          "says": "search summary: son and grandson of the Chatam Sofer (Ksav Sofer, Shevet Sofer) buried there"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/שמחה_בונם_סופר",
+          "kind": "wikipedia",
+          "says": "Shevet Sofer died 15 Kislev 5667 in Frankfurt; Pressburg insisted and he was buried in its cemetery"
+        }
+      ],
+      "notes": "Yahrzeit field is the Ksav Sofer's (19 Teves, he.wikipedia). Shevet Sofer: 15 Kislev (ט״ו כסלו). Exact positions of the two graves inside the cemetery not found."
+    },
+    {
+      "name": "The Mahari Asad",
+      "name_he": "המהרי״א (רבי יהודה אסאד)",
+      "tzadik": "R' Yehuda Asad (Aszód), Mahari Asad (1794-1866)",
+      "town": "Dunajská Streda (Dunaszerdahely)",
+      "country": "Slovakia",
+      "address": "Jewish cemetery, A. S. Aszáda street, Dunajská Streda",
+      "lat": 48.0044519,
+      "lon": 17.6121761,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/302805011",
+        "says": "OSM Jewish cemetery polygon, wikidata Q139718823; matches ESJF/JewishGen GPS 48.00449, 17.61225"
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": "23 Sivan",
+      "yahrzeit_he": "כ״ג סיון",
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q139718823",
+          "kind": "other",
+          "says": "Wikidata: Judah ben Israel Aszod place of burial = Jewish cemetery in Dunajská Streda"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יהודה_אסאד",
+          "kind": "wikipedia",
+          "says": "died 23 Sivan 5626; av beis din of Dunaszerdahely (Duna-Szerdahely) with a large yeshiva"
+        },
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/dunajska-streda-jewish-cemetery/",
+          "kind": "other",
+          "says": "search summary: cemetery on A.S. Aszáda Street, GPS 48.00449, 17.61225, >2500 stones"
+        }
+      ],
+      "notes": "The cemetery's street is named after him. No source found describing an ohel or the exact grave position."
+    },
+    {
+      "name": "Ohel of R' Moshe Halberstam of Bardejov",
+      "name_he": "אוהל רבי משה הלברשטאם מברדיוב",
+      "tzadik": "R' Moshe Halberstam of Bardiov (1848-1903), grandson of the Divrei Chaim; with his son R' Yechiel Nosson Halberstam (1866-1934)",
+      "town": "Bardejov (Bardiov)",
+      "country": "Slovakia",
+      "address": "Jewish cemetery, Ľudová street, Bardejov",
+      "lat": 49.304219,
+      "lon": 21.2838908,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/55640336",
+        "says": "OSM 'Židovský cintorín', Bardejov, wikidata Q112096972 (Nominatim centroid)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "20 Tishrei",
+      "yahrzeit_he": "כ׳ תשרי",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": "https://bardejov.org/",
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/bardejov-jewish-cemetery/",
+          "kind": "other",
+          "says": "search summary: brick ohel of Moshe Halberstam (1848-1903) of the Sanz dynasty, wife Rachel Feiga and son Yechiel Natan Halberstam (1866-1934); cemetery on Ľudová street"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/חסידות_ברדיוב",
+          "kind": "wikipedia",
+          "says": "founder R' Moshe Halberstam, son of R' Baruch of Gorlitz; died 20 Tishrei 5664"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/55640336",
+          "kind": "osm",
+          "says": "Jewish cemetery polygon in Bardejov"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Ohel of R' Shmuel Rosenberg of Unsdorf",
+      "name_he": "אוהל רבי שמואל רוזנברג מאונסדורף",
+      "tzadik": "R' Shmuel Rosenberg, rav and rosh yeshiva of Unsdorf (1842-1919)",
+      "town": "Huncovce (Unsdorf)",
+      "country": "Slovakia",
+      "address": null,
+      "lat": 49.117484,
+      "lon": 20.3835716,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/55640343",
+        "says": "OSM landuse=cemetery religion=jewish at the east edge of Huncovce (untagged name)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "11 Sivan",
+      "yahrzeit_he": "י״א סיון",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://blog.sme.sk/jangurnik/kultura/100th-yahrzeit-of-rabbi-samuel-rosenberg-from-unsdorf",
+          "kind": "news",
+          "says": "buried in the Jewish cemetery in Huncovce; plaque installed on the ohel of his tomb; died 11 Sivan 5679; family pilgrimage for the 100th yahrzeit"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/שמואל_רוזנברג",
+          "kind": "wikipedia",
+          "says": "rav of Unsdorf, died 11 Sivan 5679"
+        }
+      ],
+      "notes": "Buried next to his son Efraim Yehuda and son-in-law Yehuda Horowitz. Only one Jewish cemetery polygon is mapped in Huncovce; not verified that the ohel is in that polygon."
+    },
+    {
+      "name": "The Maharal of Prague",
+      "name_he": "המהר״ל מפראג",
+      "tzadik": "R' Yehuda Loew ben Bezalel, the Maharal (c.1520-1609)",
+      "town": "Prague",
+      "country": "Czechia",
+      "address": "Old Jewish Cemetery, Široká 3, Josefov, Prague 1 (entrance via the Pinkas Synagogue)",
+      "lat": 50.0897981,
+      "lon": 14.4167047,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.wikidata.org/wiki/Q363513",
+        "says": "Wikidata: place of burial Old Jewish Cemetery (Q438026) with coordinate qualifier 50.0897981, 14.4167047 for his grave"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "18 Elul",
+      "yahrzeit_he": "י״ח אלול",
+      "confidence": "confirmed",
+      "visiting": "Part of the Jewish Museum in Prague (ticket). OSM opening hours: Jan 2-Mar 31 and Oct 19-Dec 31 09:00-16:30, Apr and Sep 1-Oct 18 09:00-18:00, May-Aug 09:00-19:00; closed Shabbos and Jewish holidays.",
+      "phone": null,
+      "website": "https://www.jewishmuseum.cz/",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q363513",
+          "kind": "other",
+          "says": "burial place Old Jewish Cemetery with grave coordinates"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/מהר\"ל_מפראג",
+          "kind": "wikipedia",
+          "says": "died 18 Elul 5369 (17 September 1609)"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/27376003",
+          "kind": "osm",
+          "says": "Starý židovský hřbitov, access=customers, opening_hours, website jewishmuseum.cz"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Old Jewish Cemetery, Prague: the Kli Yakar and other gedolim",
+      "name_he": "בית הקברות היהודי העתיק בפראג",
+      "tzadik": "R' Shlomo Ephraim Luntschitz, Kli Yakar (d. 1619); R' Dovid Oppenheim (d. 1736); R' Avigdor Kara (d. 1439); R' Yitzchak HaKohen Katz (d. 1624); R' Eliyahu Shapira, Eliyahu Rabbah (d. 1712); R' Yonah Landsofer (d. 1712)",
+      "town": "Prague",
+      "country": "Czechia",
+      "address": "Široká 3, Josefov, Prague 1",
+      "lat": 50.0897816,
+      "lon": 14.4172191,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/27376003",
+        "says": "OSM way 'Starý židovský hřbitov' (centroid of nodes from OSM API)"
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": "Same entry and hours as the Maharal (Jewish Museum ticket; closed Shabbos and Jewish holidays).",
+      "phone": null,
+      "website": "https://www.jewishmuseum.cz/",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q438026",
+          "kind": "other",
+          "says": "Wikidata lists Kli Yakar, David Oppenheim, Avigdor Kara, Yitzchak Katz, Eliyahu Spira, Yonah Landsofer as buried here"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/שלמה_אפרים_מלונטשיץ",
+          "kind": "wikipedia",
+          "says": "Kli Yakar died 7 Adar 5379; buried in the old cemetery in Prague near the Maharal"
+        },
+        {
+          "url": "https://sites.google.com/site/zadikimtoursineurope/czech/cz",
+          "kind": "other",
+          "says": "tour site lists the Maharal and the Kli Yakar for Prague"
+        }
+      ],
+      "notes": "Kli Yakar yahrzeit 7 Adar (ז׳ אדר) per he.wikipedia; his grave is near the Maharal's. Wikidata has grave-point qualifiers for R' Dovid Oppenheim (50.0895281, 14.4169022) and R' Avigdor Kara (50.0894953, 14.4177228)."
+    },
+    {
+      "name": "The Noda BeYehuda",
+      "name_he": "הנודע ביהודה",
+      "tzadik": "R' Yechezkel Landau, Noda BeYehuda (1713-1793); his son R' Shmuel Landau is in the same cemetery",
+      "town": "Prague (Žižkov)",
+      "country": "Czechia",
+      "address": "Old Jewish Cemetery Žižkov, Fibichova street, Prague 3 (under the TV tower)",
+      "lat": 50.0815937,
+      "lon": 14.4510334,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/relation/1515628",
+        "says": "OSM 'Starý židovský hřbitov' (Žižkov), wikidata Q127697, Nominatim centroid"
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": "17 Iyar",
+      "yahrzeit_he": "י״ז אייר",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q127697",
+          "kind": "other",
+          "says": "Wikidata: Yechezkel Landau and Samuel Landau buried at the Old Jewish Cemetery Žižkov"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יחזקאל_לנדא",
+          "kind": "wikipedia",
+          "says": "died 17 Iyar 5553 (29 April 1793)"
+        },
+        {
+          "url": "https://sites.google.com/site/zadikimtoursineurope/czech/cz",
+          "kind": "other",
+          "says": "tour site lists the Noda BeYehuda and R' Shmuel Landau, and 'the old Cemetery in Zizkov'"
+        }
+      ],
+      "notes": "Opening times not verified; the cemetery is usually locked and open only on set days - check with the Jewish Community of Prague before going."
+    },
+    {
+      "name": "R' Shmelke of Nikolsburg and R' Mordechai Banet",
+      "name_he": "רבי שמעלקא מניקלשבורג ומהר״ם בנעט",
+      "tzadik": "R' Shmuel Shmelke HaLevi Horowitz of Nikolsburg (1726-1778); R' Mordechai Banet (1753-1829)",
+      "town": "Mikulov (Nikolsburg)",
+      "country": "Czechia",
+      "address": "Jewish cemetery, Mikulov (entrance from Brněnská street area)",
+      "lat": 48.810999,
+      "lon": 16.6379069,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/relation/8318749",
+        "says": "OSM Jewish cemetery multipolygon, Nominatim centroid; Wikidata cemetery Q258093 at 48.810562, 16.636863"
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": "1 Iyar",
+      "yahrzeit_he": "א׳ אייר",
+      "confidence": "confirmed",
+      "visiting": "Cemetery site gives seasonal hours: May Fri-Sun 10:00-16:00; June Tue-Sun 10:00-17:00; July-September daily 10:00-18:00; October Thu-Sun 10:00-17:00. Admission fee.",
+      "phone": null,
+      "website": "https://www.zidovskyhrbitovmikulov.cz/",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q258093",
+          "kind": "other",
+          "says": "Wikidata: Shmelke of Nikolsburg and Mordecai Benet buried at the Jewish Cemetery, Mikulov"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/שמואל_שמלקה_הורוביץ",
+          "kind": "wikipedia",
+          "says": "died 1 Iyar 5538 and buried in Nikolsburg"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/מרדכי_בנט",
+          "kind": "wikipedia",
+          "says": "died 13 Av 5589 in Karlsbad; remains brought to Nikolsburg to be buried near R' Shmelke as he asked"
+        },
+        {
+          "url": "https://sites.google.com/site/zadikimtoursineurope/czech/nikolsburg",
+          "kind": "other",
+          "says": "tour site: R' Shmelke and R' Mordechai Benet, Old Jewish Cemetery Mikulov"
+        }
+      ],
+      "notes": "Yahrzeit field is R' Shmelke's. R' Mordechai Banet: 13 Av (י״ג אב). Exact grave positions not found in OSM."
+    },
+    {
+      "name": "The Shach",
+      "name_he": "הש״ך",
+      "tzadik": "R' Shabsai HaKohen, the Shach (1622-1663)",
+      "town": "Holešov",
+      "country": "Czechia",
+      "address": "Jewish cemetery, Holešov (near the Shach synagogue)",
+      "lat": 49.3358997,
+      "lon": 17.5764915,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/13031038682",
+        "says": "OSM node 'Sabbatai ben Meir Ha-Kohen', cemetery=grave, baroque tumba tombstone with priestly hands"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "1 Adar",
+      "yahrzeit_he": "א׳ אדר",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/13031038682",
+          "kind": "osm",
+          "says": "grave node inside the Holešov Jewish cemetery (way 51750024)"
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q6335758",
+          "kind": "other",
+          "says": "Wikidata: Shabbatai ha-Kohen buried at the Jewish cemetery in Holešov"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/שבתי_הכהן",
+          "kind": "wikipedia",
+          "says": "died 1 Adar I 5423 (8 February 1663); another version 1 Adar 5422; was rav of Holešov"
+        },
+        {
+          "url": "https://sites.google.com/site/zadikimtoursineurope/czech/holesov-cemetery",
+          "kind": "other",
+          "says": "tour site: the Shach, old Jewish cemetery in Holešov"
+        }
+      ],
+      "notes": "he.wikipedia gives 1 Adar I 5423 (other version 1 Adar 5422). The 'Shach synagogue' (Šachova synagoga) is about 200 m south."
+    },
+    {
+      "name": "The Machatzis HaShekel",
+      "name_he": "המחצית השקל",
+      "tzadik": "R' Shmuel HaLevi Kelin (Kolin), Machatzis HaShekel (1724-1806)",
+      "town": "Boskovice",
+      "country": "Czechia",
+      "address": null,
+      "lat": 49.4848683,
+      "lon": 16.6489911,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/relation/8318657",
+        "says": "OSM 'židovský hřbitov' Boskovice, wikidata Q9193751 (Nominatim centroid)"
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": "1 Nisan",
+      "yahrzeit_he": "א׳ ניסן",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/שמואל_קעלין",
+          "kind": "wikipedia",
+          "says": "died Rosh Chodesh Nisan 5566 (20 March 1806) in Boskovice; head of the Boskovice yeshiva"
+        },
+        {
+          "url": "https://sites.google.com/site/zadikimtoursineurope/czech/boskovice",
+          "kind": "other",
+          "says": "tour site: Machtzit HaShekel, the Old Jewish Cemetery in Boskovice"
+        }
+      ],
+      "notes": "Burial in Boskovice inferred from death there plus the tour site; exact grave position not found."
+    },
+    {
+      "name": "The Kalever Rebbe",
+      "name_he": "רבי אייזיק'ל מקאליב",
+      "tzadik": "R' Yitzchak Isaac Taub of Kalov (1751-1821)",
+      "town": "Nagykálló (Kalov)",
+      "country": "Hungary",
+      "address": "Old Jewish cemetery (Régi zsidó temető), Kiskálló, Nagykálló",
+      "lat": 47.8704661,
+      "lon": 21.8473161,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/10052173582",
+        "says": "OSM node 'Taub Eizik Izsák' / 'יצחק אייזיק טויב', historic=tomb, buried:wikidata Q36362842"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "7 Adar",
+      "yahrzeit_he": "ז׳ אדר",
+      "confidence": "confirmed",
+      "visiting": "Tour site: shomer phone +36302247349 (comes from Budapest), fee USD 5 per person; open Mon-Thu 08:00-17:00, Fri and Sun 09:00-14:00.",
+      "phone": "+36302247349",
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/10052173582",
+          "kind": "osm",
+          "says": "tomb node in the old Jewish cemetery (way 697460122)"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יצחק_אייזיק_טויב",
+          "kind": "wikipedia",
+          "says": "rav of Kalov, died 7 Adar (II) 5581, 21 March 1821"
+        },
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/nagykallo-old-jewish-cemetery/",
+          "kind": "other",
+          "says": "search summary: important place of pilgrimage, ohel of Isaac Eizik Taub"
+        },
+        {
+          "url": "https://sites.google.com/site/zadikimtoursineurope/hungary-1/nagykallo-קאליב",
+          "kind": "other",
+          "says": "old and new cemeteries; shomer phone, hours and fee"
+        }
+      ],
+      "notes": "he.wikipedia lead says 7 Adar II 5581 (a leap year); in a regular year the yahrzeit is 7 Adar."
+    },
+    {
+      "name": "Reb Shayale Kerestirer",
+      "name_he": "רבי ישעיה'לה קערעסטירער",
+      "tzadik": "R' Yeshaya Steiner of Kerestir (1852-1925)",
+      "town": "Bodrogkeresztúr (Kerestir)",
+      "country": "Hungary",
+      "address": null,
+      "lat": 48.1661033,
+      "lon": 21.3592931,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/4927283880",
+        "says": "OSM node 'Steiner Jesájá' / 'ישעיה שטיינר', historic=tomb, inside the Jewish cemetery (relation 17292403)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "3 Iyar",
+      "yahrzeit_he": "ג׳ אייר",
+      "confidence": "confirmed",
+      "visiting": "Tens of thousands come for the yahrzeit. Tour site lists Reb Shayale's house / guesthouses at Kossuth u. 98 and Kossuth u. 67, Bodrogkeresztúr.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/4927283880",
+          "kind": "osm",
+          "says": "tomb node Yeshaya Steiner"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/ישעיה_שטיינר",
+          "kind": "wikipedia",
+          "says": "died 3 Iyar 5685 (27 April 1925); ohel renovated and enlarged 2012-2013"
+        },
+        {
+          "url": "https://www.jta.org/2023/04/25/global/tens-of-thousands-of-hasidic-jews-flood-tiny-hungarian-town-for-miracle-rabbi-pilgrimage",
+          "kind": "news",
+          "says": "tens of thousands of Hasidic Jews come to the town for the pilgrimage"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "The Yismach Moshe of Ujhel",
+      "name_he": "הישמח משה",
+      "tzadik": "R' Moshe Teitelbaum, Yismach Moshe (1759-1841)",
+      "town": "Sátoraljaújhely (Ujhel)",
+      "country": "Hungary",
+      "address": "Jewish cemetery, Esze Tamás utca, Sátoraljaújhely (next to the Orthodox synagogue at no. 83)",
+      "lat": 48.389103,
+      "lon": 21.655056,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/4924834442",
+        "says": "OSM node 'Teitelbaum Mózes' / 'רבי משה טייטלבוים', historic=tomb, buried:wikidata Q726783"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "28 Tammuz",
+      "yahrzeit_he": "כ״ח תמוז",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/4924834442",
+          "kind": "osm",
+          "says": "tomb node inside the Jewish cemetery (way 304540372)"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/משה_טייטלבוים_(ישמח_משה)",
+          "kind": "wikipedia",
+          "says": "died 28 Tammuz 5601 and buried in Sátoraljaújhely"
+        },
+        {
+          "url": "https://www.tokaj-turizmus.hu/Jewish-memorials",
+          "kind": "other",
+          "says": "Sátoraljaújhely: sepulchre of Teitelbaum Mózes, Lőw Jeremiás and his son Lázár"
+        },
+        {
+          "url": "https://ujhelyizsidosag.hu/?p=3480",
+          "kind": "org",
+          "says": "search summary: grave of Rabbi Mózes Teitelbaum under an ohel that also holds his wife and Rabbi Alexander Szafrin of Komárom"
+        },
+        {
+          "url": "https://sites.google.com/site/zadikimtoursineurope/hungary-1/hungary---ijhel",
+          "kind": "other",
+          "says": "Ijhel cemetery, Rabbi Moshe ben Tzvi Hirsch Teitelbaum the Yismach Moshe"
+        }
+      ],
+      "notes": "The ohel also holds his wife and R' Alexander Shafran of Komárom (ujhelyizsidosag.hu, via search summary). Tokaj tourism also lists R' Yirmiyahu Löw (Lőw Jeremiás) and his son at this cemetery."
+    },
+    {
+      "name": "Reb Hershele Lisker",
+      "name_he": "רבי הערשל'ע ליסקער",
+      "tzadik": "R' Tzvi Hirsch Friedman of Liska, Ach Pri Tevuah (1808-1874); with his son-in-law R' Chaim Friedlander, Tal Chaim (d. 1904)",
+      "town": "Olaszliszka (Liska)",
+      "country": "Hungary",
+      "address": null,
+      "lat": 48.2430418,
+      "lon": 21.4247889,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/8893018982",
+        "says": "OSM node 'Friedmann Cvi Hirsch', historic=tomb, tourism=attraction"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "14 Av",
+      "yahrzeit_he": "י״ד אב",
+      "confidence": "confirmed",
+      "visiting": "Tour site: shomer phone +36205431283.",
+      "phone": "+36205431283",
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/8893018982",
+          "kind": "osm",
+          "says": "tomb node in the Jewish cemetery (relation 12918847)"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/צבי_הירש_פרידמן",
+          "kind": "wikipedia",
+          "says": "died 14 Av 5634 and buried in Liska"
+        },
+        {
+          "url": "https://sites.google.com/site/zadikimtoursineurope/hungary-1/olaszliszka-ליסקא",
+          "kind": "other",
+          "says": "ohel of R' Tzvi Hirsch Friedman (14 Av 5634) and R' Chaim Friedlander, Tal Chaim (9 Iyar 5664); shomer +36205431283"
+        }
+      ],
+      "notes": "R' Chaim Friedlander (Tal Chaim) yahrzeit 9 Iyar (ט׳ אייר) per the tour site."
+    },
+    {
+      "name": "Mád: the Kol Aryeh and the Levushei Mordechai",
+      "name_he": "מאד: הקול אריה והלבושי מרדכי",
+      "tzadik": "R' Avraham Yehuda HaKohen Schwartz, Kol Aryeh (1824-1883) with his son R' Naftali HaKohen Schwartz, Beis Naftali; R' Mordechai Yehuda Leib Winkler, Levushei Mordechai (1844-1932) with R' Chaim Tzvi Ehrenreich, Ketzeh HaMateh",
+      "town": "Mád",
+      "country": "Hungary",
+      "address": null,
+      "lat": 48.2016111,
+      "lon": 21.2831667,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://sites.google.com/site/zadikimtoursineurope/hungary-1/mad-מאד",
+        "says": "Google Maps link labelled 'Cemetery Mad', 48°12'05.8\"N 21°16'59.4\"E (48.2016111, 21.2831667); cemetery not mapped in OSM"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "24 Tishrei",
+      "yahrzeit_he": "כ״ד תשרי",
+      "confidence": "confirmed",
+      "visiting": "Mád synagogue (start of the 'Footsteps of the Wonder Rabbis' route) has set hours and needs registration (tokaj-turizmus.hu). The cemetery and ohalim have a door code (not published here; ask locally or the tour operator).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://sites.google.com/site/zadikimtoursineurope/hungary-1/mad-מאד",
+          "kind": "other",
+          "says": "two ohalim: Kol Aryeh (24 Tishrei 5644) with his son Beis Naftali, and Levushei Mordechai (17 Tammuz 5692) with the Ketzeh HaMateh (18 Kislev 5697)"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/אברהם_יהודה_שוורץ",
+          "kind": "wikipedia",
+          "says": "Kol Aryeh, rav of Beregszász and Mád, died 24 Tishrei 5644"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/מרדכי_יהודה_ליב_וינקלר",
+          "kind": "wikipedia",
+          "says": "Levushei Mordechai, rav and rosh yeshiva in Mád, died 17 Tammuz 5692"
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q1018357",
+          "kind": "other",
+          "says": "Wikidata: Mordechai Winkler buried in Mád"
+        }
+      ],
+      "notes": "Yahrzeit field is the Kol Aryeh's. Levushei Mordechai: 17 Tammuz (י״ז תמוז). Two separate ohalim in one cemetery; individual positions not found. Location is from a tour operator's map pin, not OSM."
+    },
+    {
+      "name": "Ohel of the Tosher Rebbe, Nyírtass",
+      "name_he": "אוהל האדמו״ר מטאהש",
+      "tzadik": "R' Meshulam Feish Segal-Lowy, first Tosher Rebbe (1821-1873); with R' Elimelech Segal-Lowy",
+      "town": "Nyírtass (Tosh)",
+      "country": "Hungary",
+      "address": null,
+      "lat": 48.1188712,
+      "lon": 22.0292727,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/relation/14770339",
+        "says": "OSM landuse=cemetery religion=jewish in Nyírtass (Nominatim centroid); tour-site pin 48.1185833, 22.0285833 falls on its edge"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "28 Sivan",
+      "yahrzeit_he": "כ״ח סיון",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://sites.google.com/site/zadikimtoursineurope/hungary-1/nyirtass-tosh-טאהש",
+          "kind": "other",
+          "says": "'Ohel Rabbi Meshulam Feish Segal Lowy', 'Rabbi Elimelech Segal Lowy', map pin 'Nyirtass - Tosh בית החיים טאהש'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/חסידות_טאש",
+          "kind": "wikipedia",
+          "says": "founder R' Meshulam Feish Segal-Lowy (1821 - 28 Sivan 5633, 1873), dynasty originated in Nyírtass"
+        },
+        {
+          "url": "https://www.openstreetmap.org/relation/14770339",
+          "kind": "osm",
+          "says": "Jewish cemetery polygon"
+        }
+      ],
+      "notes": "Which R' Elimelech Segal-Lowy is buried with him is not stated by the source."
+    },
+    {
+      "name": "The Pupa Rav (Vayechi Yaakov)",
+      "name_he": "האדמו״ר מפאפא",
+      "tzadik": "R' Yaakov Yechezkiya Grunwald, rav of Pupa (d. 1941), son of the Arugas HaBosem",
+      "town": "Pápa (Pupa)",
+      "country": "Hungary",
+      "address": null,
+      "lat": 47.3202778,
+      "lon": 17.4780556,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://sites.google.com/site/zadikimtoursineurope/hungary-1/papa-פאפא",
+        "says": "Google Maps link labelled 'Cemetery Papa', 47°19'13.0\"N 17°28'41.0\"E"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "2 Adar",
+      "yahrzeit_he": "ב׳ אדר",
+      "confidence": "confirmed",
+      "visiting": "Tour site: the cemetery key is at Veszprémi utca 27.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://sites.google.com/site/zadikimtoursineurope/hungary-1/papa-פאפא",
+          "kind": "other",
+          "says": "R' Yaakov Chizkiyahu, son of R' Moshe Grunwald of Chust (Arugas HaBosem), 2 Adar 5701; key at house no. 27"
+        },
+        {
+          "url": "https://www.jewishgen.org/yizkor/papa/pap040.html",
+          "kind": "other",
+          "says": "Pápa yizkor book: R. Yechezkiel Grünwald, whose grave had been covered by an ohel built by his followers"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Yaakov_Yechezkiya_Greenwald",
+          "kind": "wikipedia",
+          "says": "rabbi of Pápa, died 1941 (2 Adar 5701), buried in Pápa"
+        }
+      ],
+      "notes": "Pápa has two Jewish cemeteries in OSM (Új Zsidó Temető, relation 3151277; Régi Zsidó Temető, way 1052459381). The tour pin is about 100 m from the new one's NE corner; which cemetery holds the ohel is not stated by any source found."
+    },
+    {
+      "name": "The Shemen Rokeach of Santov",
+      "name_he": "השמן רוקח",
+      "tzadik": "R' Elazar Löw ben Aryeh Leib, Shemen Rokeach (d. 1837), rav of Santov; with R' Aryeh Leib Lipschitz and others",
+      "town": "Abaújszántó (Santov)",
+      "country": "Hungary",
+      "address": null,
+      "lat": 48.2813611,
+      "lon": 21.1946944,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://sites.google.com/site/zadikimtoursineurope/hungary-1/סאנטוב-abaujszanto",
+        "says": "Google Maps link 'Abaujszanto Cemetery' 48.2813611, 21.1946944; inside OSM Jewish cemetery way 961393892"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "27 Shevat",
+      "yahrzeit_he": "כ״ז שבט",
+      "confidence": "confirmed",
+      "visiting": "Tour site: the cemetery key is in a lockbox (code on that site).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://sites.google.com/site/zadikimtoursineurope/hungary-1/סאנטוב-abaujszanto",
+          "kind": "other",
+          "says": "ohel of R' Eliezer ben R' Aryeh Leib, author of Shemen Rokeach, died 27 Shevat 5597; also R' Yoel (Shaarei Binah) and Rosenberg rabbis"
+        },
+        {
+          "url": "https://www.tokaj-turizmus.hu/Jewish-memorials",
+          "kind": "other",
+          "says": "Abaújszántó: synagogue and sepulchre of Lőw Eleázár and Lipschütz Arje Lőb"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/961393892",
+          "kind": "osm",
+          "says": "Jewish cemetery polygon, Abaújszántó"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "The Be'er Yitzchak of Tolcsva",
+      "name_he": "הבאר יצחק מטאלשעווע",
+      "tzadik": "R' Avraham Yitzchak Glück, Be'er Yitzchak / Yad Yitzchak (d. 1909)",
+      "town": "Tolcsva",
+      "country": "Hungary",
+      "address": null,
+      "lat": 48.2854167,
+      "lon": 21.4430833,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://sites.google.com/site/zadikimtoursineurope/hungary-1/tolcsva-טאלשעווע",
+        "says": "Google Maps link, cemetery address 48°17'07.5\"N 21°26'35.1\"E"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "2 Iyar",
+      "yahrzeit_he": "ב׳ אייר",
+      "confidence": "likely",
+      "visiting": "Tour site: shomer (key) phone +36302882396.",
+      "phone": "+36302882396",
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://sites.google.com/site/zadikimtoursineurope/hungary-1/tolcsva-טאלשעווע",
+          "kind": "other",
+          "says": "R' Avraham Yitzchak ben R' Shmai, author of Be'er Yitzchak and Yad Yitzchak, 2 Iyar 5669"
+        },
+        {
+          "url": "https://www.tokaj-turizmus.hu/Jewish-memorials",
+          "kind": "other",
+          "says": "Tolcsva: sepulchre of Glück Ábrahám Izsák"
+        }
+      ],
+      "notes": "Not checked against OSM: the only cemetery polygon nearby (relation 22231858) has no religion tag."
+    },
+    {
+      "name": "R' Yaakov HaLevi Shapira of Tarcal",
+      "name_he": "רבי יעקב הלוי שפירא אב״ד טערצאל",
+      "tzadik": "R' Yaakov HaLevi Shapira, av beis din of Tarcal",
+      "town": "Tarcal",
+      "country": "Hungary",
+      "address": "Keresztúri u. 30, Tarcal (per tour site)",
+      "lat": 48.1365231,
+      "lon": 21.3465142,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/203751095",
+        "says": "OSM 'Zsidó temető', Tarcal (centroid); tour-site pin 48.1353134, 21.345881 is about 130 m south at the street"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": "Tour site: shomer phone +36202148600.",
+      "phone": "+36202148600",
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://sites.google.com/site/zadikimtoursineurope/hungary-1/tarcal-טערצאל",
+          "kind": "other",
+          "says": "Rabbi Yaakov Ha-Levi Shapira, av beis din Tarcal; address Keresztúri u. 30; shomer +36202148600"
+        },
+        {
+          "url": "https://www.tokaj-turizmus.hu/Jewish-memorials",
+          "kind": "other",
+          "says": "Tarcal: synagogue and sepulchre of Spira Jakab rabbi"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/203751095",
+          "kind": "osm",
+          "says": "Jewish cemetery polygon, Tarcal"
+        }
+      ],
+      "notes": "No yahrzeit found in a source."
+    },
+    {
+      "name": "Kisvárda: the Lechem Rav and the Tosafos Chaim",
+      "name_he": "קליינווארדיין: הלחם רב והתוספות חיים",
+      "tzadik": "R' Moshe Chaim Litsch-Rosenbaum, Lechem Rav, rav of Kleinwardein (d. 1942); R' Chaim Yosef Brockstein(?), Tosafos Chaim (d. 1864)",
+      "town": "Kisvárda (Kleinwardein)",
+      "country": "Hungary",
+      "address": null,
+      "lat": 48.2123137,
+      "lon": 22.0865292,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/relation/18448844",
+        "says": "OSM 'Zsidó temető', Kisvárda (Nominatim centroid); tour-site pin 48°12'43.4\"N 22°05'08.7\"E is inside it"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "28 Kislev",
+      "yahrzeit_he": "כ״ח כסלו",
+      "confidence": "likely",
+      "visiting": "Tour site: a caretaker lives on site.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://sites.google.com/site/zadikimtoursineurope/hungary-1/kisvarda-קליין-ווארדיין",
+          "kind": "other",
+          "says": "ohel of the Lechem Rav, R' Moshe Chaim 'Litsch-Rosenbaum' (28 Kislev 5703); ohel of the Tosafos Chaim (24 Cheshvan 5625); many other rabbis"
+        },
+        {
+          "url": "https://www.openstreetmap.org/relation/18448844",
+          "kind": "osm",
+          "says": "Jewish cemetery polygon, Kisvárda"
+        }
+      ],
+      "notes": "Yahrzeit field is the Lechem Rav's. Tosafos Chaim: 24 Cheshvan (כ״ד חשון). Surname of the Tosafos Chaim transcribed from the tour site's Hebrew; not verified. Two ohalim, positions not found."
+    },
+    {
+      "name": "Ohel of R' Yisrael Ephraim Fishel Sofer, Hajdúnánás",
+      "name_he": "אוהל רבי ישראל אפרים פישל סופר, נאנאש",
+      "tzadik": "R' Yisrael Ephraim Fishel Sofer, rav of Hajdúnánás (d. 1898), son of R' Tzvi Hirsch",
+      "town": "Hajdúnánás (Nanash)",
+      "country": "Hungary",
+      "address": null,
+      "lat": 47.8581667,
+      "lon": 21.4136944,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://sites.google.com/site/zadikimtoursineurope/hungary-1/hajdunanash-נאנאש",
+        "says": "Google Maps link 'Hajdunanash Cemetery', 47°51'29.4\"N 21°24'49.3\"E; not mapped in OSM"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "15 Kislev",
+      "yahrzeit_he": "ט״ו כסלו",
+      "confidence": "likely",
+      "visiting": "Tour site lists a shomer number '+366306087351' (looks mistyped) and a general number +3652383252.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://sites.google.com/site/zadikimtoursineurope/hungary-1/hajdunanash-נאנאש",
+          "kind": "other",
+          "says": "ohel of R' Yisrael Ephraim Fishel Sofer ben R' Tzvi Hirsch, 15 Kislev 5659; also R' Ben Zion Halperin (12 Tammuz 5679) and many others"
+        }
+      ],
+      "notes": "Only one source (tour operator). Location not confirmed in OSM."
+    },
+    {
+      "name": "Ohel of the Sigheter Rebbes",
+      "name_he": "אוהל אדמו\"רי סיגט",
+      "tzadik": "R' Yekusiel Yehuda Teitelbaum, Yetev Lev (1808-1883); his son R' Chananya Yom Tov Lipa Teitelbaum, Kedushas Yom Tov (1836-1904); his grandson R' Chaim Tzvi Teitelbaum, Atzei Chaim (1879-1926); and their rebbetzins",
+      "town": "Sighetu Marmației (Sighet)",
+      "country": "Romania",
+      "address": "Old Jewish cemetery, Strada Szilágyi István, Sighetu Marmației",
+      "lat": 47.9236,
+      "lon": 23.88823,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/1034811336",
+        "says": "landuse=cemetery, religion=jewish, Sighetu Marmației, beside Strada Szilágyi István; Overpass center 47.9236, 23.88823. The ohel itself is not mapped."
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "6 Elul (Yetev Lev); 29 Shevat (Kedushas Yom Tov); 6 Shevat (Atzei Chaim)",
+      "yahrzeit_he": "ו׳ אלול; כ״ט שבט; ו׳ שבט",
+      "confidence": "confirmed",
+      "visiting": "Visits by appointment through the Jewish Community Centre (next to the synagogue); an entry fee was charged and the gatekeeper lived opposite the main gate (JewishGen CDP, older report). Community phone (+40) 0262 311 652 per the Romanian tourism site. Satmar groups come for the Kedushas Yom Tov's yahrzeit (29 Shevat).",
+      "phone": "+40 262 311 652",
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://vinnews.com/?p=71850",
+          "kind": "news",
+          "says": "2010: ohel built over the Yetev Lev's grave; the Kedushas Yom Tov and the Atzei Chaim and their rebbetzins also buried there; ohel rebuilt and fortified by the Satmar Rebbe's agents; 350-person delegation for the 29 Shevat yahrzeit"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יקותיאל_יהודה_טייטלבוים_(ייטב_לב)",
+          "kind": "wikipedia",
+          "says": "Died ו' באלול ה'תרמ\"ג; buried in the Sighet Jewish cemetery where an ohel was built over his grave"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/חנניה_יום_טוב_ליפא_טייטלבוים",
+          "kind": "wikipedia",
+          "says": "Died כ\"ט בשבט ה'תרס\"ד, buried in the Sighet Jewish cemetery"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/חיים_צבי_טייטלבוים",
+          "kind": "wikipedia",
+          "says": "Died ו' בשבט תרפ\"ו in Kleinwardein, brought for burial in the Sighet Jewish cemetery"
+        },
+        {
+          "url": "https://romaniatourism.com/he/mvrsht-yhvdyt.html",
+          "kind": "other",
+          "says": "Old Jewish cemetery, Str. Silagi Istvan; pilgrims still visit the graves of tzadikim; tickets at the Jewish community centre, phone (+4) 0262 311.652"
+        },
+        {
+          "url": "https://cdp.jewishgen.org/kpxx",
+          "kind": "other",
+          "says": "Access by appointment; report to the Jewish Community Centre; gatekeeper lives across from the main gate; many ohels in the cemetery"
+        }
+      ],
+      "notes": "The last Sigheter Rav, R' Moshe Teitelbaum, is buried in Kiryas Joel, not here (vinnews)."
+    },
+    {
+      "name": "Kever of Rabbi Zvi ben David Oppenheim",
+      "name_he": "קבר רבי צבי בן דוד אופנהיים",
+      "tzadik": "Rabbi Zwi (Zvi) ben David Oppenheim, Timișoara",
+      "town": "Timișoara",
+      "country": "Romania",
+      "address": "Jewish Cemetery, Calea Sever Bocu / Strada Liniștei, Timișoara",
+      "lat": 45.77194444,
+      "lon": 21.22944444,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://en.wikipedia.org/wiki/Jewish_Cemetery,_Timi%C8%99oara",
+        "says": "Article coordinates 45.77194444, 21.22944444 (cemetery); matches OSM way 97721759 'Cimitirul Evreiesc' (center 45.772015, 21.229517)"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": "Romanian tourism site notes some Jewish cemeteries can be visited only by advance arrangement with the local community.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jewish_Cemetery,_Timi%C8%99oara",
+          "kind": "wikipedia",
+          "says": "The tomb of Rabbi Zwi ben David Oppenheim is a site of pilgrimage for people of all faiths, believed to perform miracles (legend told by Rabbi Jakab Singer)"
+        },
+        {
+          "url": "https://romaniatourism.com/he/mvrsht-yhvdyt.html",
+          "kind": "other",
+          "says": "Grave of Azriel Assael (d. 1636), oldest grave, Strada Liniștei; Google Maps link 45°46'18.5\"N 21°13'39.0\"E"
+        }
+      ],
+      "notes": "Single source for the pilgrimage, and it is described as a folk tradition for people of all faiths, not an organised Jewish pilgrimage. The same cemetery holds the 1636 grave of Azriel Assael (rabbi and physician per tradition), located by the tourism site's Google Maps link at about 45.771806, 21.2275."
+    },
+    {
+      "name": "Ohel of the Vilna Gaon",
+      "name_he": "אוהל הגאון מווילנא",
+      "tzadik": "R' Eliyahu ben Shlomo Zalman, the Vilna Gaon (Gra) (1720-1797); in the same ohel per a 1996 reading of the stones: his brother R' Yissachar Ber, R' Zvi Hirsch Pesseles, R' Noach Mindes Lipshutz, family members, and (by tradition) the Ger Tzedek Avraham ben Avraham",
+      "town": "Vilnius",
+      "country": "Lithuania",
+      "address": "Sudervės kelias 28, Vilnius (Jewish cemetery, Šeškinė)",
+      "lat": 54.712898,
+      "lon": 25.234477,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.jewish-heritage-lithuania.org/cemetery/the-mausoleum-of-vilna-gaon-and-his-family/",
+        "says": "\"The mausoleum of Vilna Gaon and his family (Jewish cemetery, Sudervė road, 28), 54.712898, 25.234477\"; point checked to fall inside the OSM polygon of Sudervės žydų kapinės (relation 7434525)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "19 Tishrei",
+      "yahrzeit_he": "י״ט תשרי",
+      "confidence": "confirmed",
+      "visiting": "Active Jewish cemetery of the Vilnius community; the Gaon's mausoleum is described as the most visited Jewish heritage site in the city.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.jewish-heritage-lithuania.org/cemetery/the-mausoleum-of-vilna-gaon-and-his-family/",
+          "kind": "org",
+          "says": "Mausoleum moved from Šnipiškės to Užupis, then to the newest Jewish cemetery on Sudervė road 28; 'one of the most visited objects related to Vilna Jewish heritage'"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Jewish_cemeteries_of_Vilnius",
+          "kind": "wikipedia",
+          "says": "Soviet authorities transferred historically important graves, including that of the Vilna Gaon, to the new cemetery in 1950; new cemetery in Šeškinė near Sudervė"
+        },
+        {
+          "url": "https://en.vilna.co.il/?p=619",
+          "kind": "org",
+          "says": "Lists those buried in the Gaon's tomb (Pesseles, R' Yissachar Ber, R' Noach Mindes Lipshutz, the Gaon, family, unmarked grave assumed to be Avraham ben Avraham); R' Chaim Ozer Grodzinski's grave located near the ohel; Gaon's yahrzeit 19 Tishrei"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/אליהו_בן_שלמה_זלמן",
+          "kind": "wikipedia",
+          "says": "Died 9 Oct 1797, י\"ט בתשרי ה'תקנ\"ח"
+        },
+        {
+          "url": "https://www.openstreetmap.org/relation/7434525",
+          "kind": "osm",
+          "says": "Sudervės žydų kapinės, Sudervės kel. 28, religion=jewish"
+        }
+      ],
+      "notes": "Reinterred here from the destroyed Šnipiškės cemetery (Soviet-era transfer, 1950s). R' Chaim Ozer Grodzinski (d. 1940) is buried close to the ohel (en.vilna.co.il, citing a 1962 visit) but his grave is not separately located; he.wikipedia says he is buried in 'the new cemetery of Vilna'. Whether the Chayei Adam (R' Avraham Danzig) was reinterred here is disputed (the same source says he is not in the ohel). Sources differ on the Ger Tzedek's identity (Avraham ben Avraham / Count Potocki)."
+    },
+    {
+      "name": "Kever of R' Yitzchak Elchanan Spektor",
+      "name_he": "קבר רבי יצחק אלחנן ספקטור",
+      "tzadik": "R' Yitzchak Elchanan Spektor, Rav of Kovno (1817-1896), with his son R' Tzvi Hirsch Rabinovich buried beside him",
+      "town": "Kaunas",
+      "country": "Lithuania",
+      "address": "Žaliakalnis old Jewish cemetery (Kauno Žaliakalnio žydų senosios kapinės); gate on Radvilėnų pl.",
+      "lat": 54.908142,
+      "lon": 23.944978,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/relation/3533874",
+        "says": "Kauno Žaliakalnio žydų senosios kapinės, religion=jewish; Overpass center 54.908142, 23.944978"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "21 Adar",
+      "yahrzeit_he": "כ״א אדר",
+      "confidence": "likely",
+      "visiting": "JewishGen CDP (reports from c. 2003-2005): enter through a large open gate on Radvilėnų St.; the ohel of R' Yitzchak Elchanan and his son is 'at the end of the cemetery'. Cemetery described as neglected.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jewish_cemeteries_of_Kaunas",
+          "kind": "wikipedia",
+          "says": "Yitzchak Elchanan Spektor was buried in the Žaliakalnis Jewish cemetery; the cemetery is in a neglected state"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יצחק_אלחנן_ספקטור",
+          "kind": "wikipedia",
+          "says": "Died in Kovno כ\"א באדר ה'תרנ\"ו, buried there; his son R' Tzvi Hirsch Rabinovich buried next to him"
+        },
+        {
+          "url": "https://cdp.jewishgen.org/k6ch",
+          "kind": "other",
+          "says": "One visitor wrote the ohel had been demolished by vandals; a 2005 update says both rabbis 'are in perfect condition in an ohel at the end of the cemetery'"
+        }
+      ],
+      "notes": "Condition reports conflict (vandalised vs intact) and are 20 years old. Exact spot of the ohel within the cemetery not found in a mappable source."
+    },
+    {
+      "name": "Kevarim of the Rogatchover Gaon and the Ohr Sameach",
+      "name_he": "קברי הגאון הרוגצ'ובי והאור שמח",
+      "tzadik": "R' Yosef Rosen, the Rogatchover Gaon, Tzafnas Paneach (1858-1936); R' Meir Simcha HaKohen of Dvinsk, Ohr Sameach / Meshech Chochmah (1843-1926)",
+      "town": "Daugavpils (Dvinsk)",
+      "country": "Latvia",
+      "address": "Jewish section of the communal cemetery (Komunālie kapi), 18. novembra iela, Daugavpils",
+      "lat": 55.883848,
+      "lon": 26.579029,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/790274458",
+        "says": "Komunālie kapi (communal cemetery) on 18. novembra iela, Daugavpils; centroid of the OSM way computed from its nodes. The Jewish section inside it is not mapped."
+      },
+      "kever_type": "grave",
+      "yahrzeit": "11 Adar (Rogatchover); 4 Elul (Ohr Sameach)",
+      "yahrzeit_he": "י״א אדר; ד׳ אלול",
+      "confidence": "likely",
+      "visiting": "The Daugavpils Jewish community visits once a year; visiting Chassidim go to the Rogatchover's grave after the synagogue and the museum 'Jews in Daugavpils and Latgale' (LSM.lv, 2021).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.lsm.lv/raksts/dzive--stils/vesture/no-vina-smadzenem-var-uztaisit-divus-einsteinus-stasts-par-dizo-daugavpils-rabinu.a396646/",
+          "kind": "news",
+          "says": "Rogatchover buried in Daugavpils between R' Meir Simcha and 25 burned Torah scrolls; grave survives; old Jewish cemetery destroyed in the 1970s and part of the burials moved to the Jewish section of the communal cemetery"
+        },
+        {
+          "url": "https://www.lsm.lv/raksts/dzive--stils/vesture/udenu-savalditajs-ieverojama-daugavpils-rabina-pieminai.a416326/",
+          "kind": "news",
+          "says": "Meir Simcha buried in the old Jewish cemetery; part of the burials moved to the Jewish section of the communal cemetery"
+        },
+        {
+          "url": "https://cdp.jewishgen.org/k88r",
+          "kind": "other",
+          "says": "New Jewish cemetery: Novembra St. Two famous rabbis, the Rogachover Gaon and Rabbi Meir Simcha HaKohen, moved here from the town's old Jewish cemetery, destroyed in the 1970s"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יוסף_רוזין",
+          "kind": "wikipedia",
+          "says": "Rogatchover died י\"א באדר תרצ\"ו (5 March 1936)"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/מאיר_שמחה_הכהן",
+          "kind": "wikipedia",
+          "says": "Ohr Sameach died ד' באלול ה'תרפ\"ו (14 Aug 1926)"
+        }
+      ],
+      "notes": "Do not confuse with OSM 'Vecā ebreju kapsēta' (way 297331498), which is the destroyed old cemetery, now a park with a 2013 memorial stone. Whether the two rabbis lie under an ohel was not confirmed."
+    },
+    {
+      "name": "R' Meir Eisenstadt, the Panim Meiros",
+      "name_he": "רבי מאיר אש - בעל פנים מאירות",
+      "tzadik": "R' Meir Eisenstadt (Meir Ash), author of Panim Meiros (c. 1670-1744), rav of Eisenstadt and the Sheva Kehillos, rebbi of R' Yonasan Eibeschitz",
+      "town": "Eisenstadt",
+      "country": "Austria",
+      "address": "Wertheimergasse (near no. 10), 7000 Eisenstadt",
+      "lat": 47.847184,
+      "lon": 16.514507,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/30344149",
+        "says": "Alter Jüdischer Friedhof, landuse=cemetery, religion=jewish, wikidata Q437987"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "27 Sivan",
+      "yahrzeit_he": "כ״ז סיון",
+      "confidence": "confirmed",
+      "visiting": "Cemetery is locked; key held by the Austrian Jewish Museum (Österreichisches Jüdisches Museum, Unterbergstraße 6, Eisenstadt).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/מאיר_איזנשטט",
+          "kind": "wikipedia",
+          "says": "died כ״ז בסיון ה'תק״ד and buried in the old cemetery in Eisenstadt; epitaph quoted"
+        },
+        {
+          "url": "https://www.friedhofsfonds.org/detail-view/3",
+          "kind": "org",
+          "says": "Wertheimergasse (near No. 10), 7000 Eisenstadt; locked, key held by the Eisenstadt Jewish Museum"
+        },
+        {
+          "url": "https://de.wikipedia.org/wiki/Jüdischer_Friedhof_Eisenstadt_(alt)",
+          "kind": "wikipedia",
+          "says": "older cemetery, oldest stone 1679, full by 1875, 1,104 stones remain"
+        }
+      ],
+      "notes": "A 2018 US/Austrian restoration of a 'famed rabbi's grave in Eisenstadt' was reported (Jerusalem Post) but the article body was not readable."
+    },
+    {
+      "name": "Seegasse (Roßau) cemetery, Vienna: R' Shimshon Wertheimer",
+      "name_he": "בית החיים רוסאו בווינה - רבי שמשון ורטהיימר",
+      "tzadik": "R' Shimshon Wertheimer (1658-1724), Chief Rabbi of Hungary and Moravia and Court Jew of Vienna",
+      "town": "Vienna",
+      "country": "Austria",
+      "address": "Seegasse 9, 1090 Wien (access through the retirement home)",
+      "lat": 48.22367,
+      "lon": 16.363021,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/38358797",
+        "says": "Jüdischer Friedhof Roßau, amenity=grave_yard, religion=jewish, description 'Zugang über Seegasse 9'"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": "Access via Seegasse 9. OSM opening hours Mon-Thu 08:00-16:00, Fri 08:00-15:00, closed Sat-Sun; OSM note says the cemetery is currently a construction site and cannot be entered - check before going.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/שמשון_ורטהיימר",
+          "kind": "wikipedia",
+          "says": "his grave is in the Roßau Jewish cemetery, today in the courtyard of a retirement home; restored with City of Vienna participation"
+        },
+        {
+          "url": "https://de.wikipedia.org/wiki/Jüdischer_Friedhof_Roßau",
+          "kind": "wikipedia",
+          "says": "1724 the scholar and financier Samson Wertheimer was buried here; stones re-erected from the 1980s on"
+        }
+      ],
+      "notes": "Samuel Oppenheimer is also buried here (financier, not rabbinic)."
+    },
+    {
+      "name": "Heiliger Sand, Worms: the Maharam of Rothenburg and other Rishonim",
+      "name_he": "בית החיים העתיק בוורמייזא - המהר״ם מרוטנבורג",
+      "tzadik": "R' Meir ben Baruch, Maharam of Rothenburg (d. 1293, buried 1307), beside R' Alexander Zisskind Wimpfen who ransomed his body; also the Maharil (R' Yaakov Molin, d. 1427) and the Chavos Yair (R' Yair Chaim Bacharach, d. 1702)",
+      "town": "Worms",
+      "country": "Germany",
+      "address": "Willy-Brandt-Ring 21, 67547 Worms",
+      "lat": 49.629231,
+      "lon": 8.355813,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/977544887",
+        "says": "Alter Jüdischer Friedhof „Heiliger Sand“, landuse=cemetery, religion=jewish, wikidata Q573209 (center of polygon)"
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": "19 Iyar",
+      "yahrzeit_he": "י״ט אייר",
+      "confidence": "confirmed",
+      "visiting": "Cemetery owned by the Jewish community of Mainz, maintained by the city of Worms. A tour site notes the gates close at dusk. Visitors leave kvitlach at the double grave of the Maharam and Wimpfen.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://de.wikipedia.org/wiki/Heiliger_Sand",
+          "kind": "wikipedia",
+          "says": "Graves of Meir von Rothenburg and Alexander ben Salomon Wimpfen near the entrance; Maharil (d. 1427) in the 'Rabbinental'; visitors leave Kwitlech at the Maharam/Wimpfen graves"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/מהר\"ם_מרוטנבורג",
+          "kind": "wikipedia",
+          "says": "died י״ט באייר ה'נ״ג (1293) in prison; Wimpfen earned burial beside him in the Worms Jewish cemetery"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/מהרי\"ל",
+          "kind": "wikipedia",
+          "says": "Maharil died כ״ב אלול ה'קפ״ז in Worms and was buried in the old cemetery there"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יאיר_חיים_בכרך",
+          "kind": "wikipedia",
+          "says": "Chavos Yair died א' טבת תס״ב and was buried in the old cemetery of Worms"
+        },
+        {
+          "url": "https://cms.jewish-places.de/en/node/6018",
+          "kind": "other",
+          "says": "Holy Sand, Willy-Brandt-Ring 21, 67547 Worms; Maharam and Wimpfen graves still visited by many worshippers"
+        }
+      ],
+      "notes": "Yahrzeit given is the Maharam's (19 Iyar). Maharil: 22 Elul (כ״ב אלול). Chavos Yair: 1 Teves (א׳ טבת). The graves are inside the cemetery; an OSM path named 'Rabbinental' (way 176803833) runs through the rabbis' section, but no source gives a point for the Maharam's grave, so the pin is the cemetery."
+    },
+    {
+      "name": "Judensand, Mainz: memorial stone of Rabbeinu Gershom",
+      "name_he": "בית החיים העתיק במגנצא - רבנו גרשום מאור הגולה",
+      "tzadik": "Rabbeinu Gershom Me'or HaGolah (d. c. 1040); also the gravestone of R' Yaakov ben Yakar, Rashi's teacher",
+      "town": "Mainz",
+      "country": "Germany",
+      "address": "Mombacher Straße, Mainz",
+      "lat": 50.005045,
+      "lon": 8.249609,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/1554294174",
+        "says": "'Denkmalfriedhof' (memorial cemetery section) inside the Judensand, the Old Jewish Cemetery of Mainz (way 23585376, UNESCO ShUM site)"
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "unclear",
+      "visiting": "Accessible without prior registration (per SWR article cited on de.wikipedia); visitor pavilion (Sali-Levi-Haus) opened 2026.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://de.wikipedia.org/wiki/Judensand",
+          "kind": "wikipedia",
+          "says": "'Auf dem Gelände befinden sich auch ein Memorstein für Gershom ben Jehuda'; gravestone of Jakob ben Jakar, teacher of Rashi"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/רבנו_גרשום",
+          "kind": "wikipedia",
+          "says": "his exact year of death is disputed (c. 4800/1040)"
+        }
+      ],
+      "notes": "Only a memorial stone (Memorstein) for Rabbeinu Gershom; his actual grave is not identified. Listed because visitors come to daven there; confidence 'unclear' because the kever itself is not located."
+    },
+    {
+      "name": "Battonnstraße cemetery, Frankfurt: R' Nosson Adler, the Hafla'ah, the Pnei Yehoshua",
+      "name_he": "בית החיים הישן בפרנקפורט (באטון) - רבי נתן אדלר, בעל ההפלאה, בעל פני יהושע",
+      "tzadik": "R' Nosson HaKohen Adler (1741-1800, rebbi of the Chasam Sofer); R' Pinchas HaLevi Horowitz, the Hafla'ah (d. 1805); R' Yaakov Yehoshua Falk, the Pnei Yehoshua (d. 1756)",
+      "town": "Frankfurt am Main",
+      "country": "Germany",
+      "address": "Battonnstraße, Frankfurt am Main (next to Museum Judengasse, Battonnstraße 47)",
+      "lat": 50.112201,
+      "lon": 8.690448,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/11019055",
+        "says": "Jüdischer Friedhof Battonnstraße, landuse=cemetery, religion=jewish, wikidata Q1716639"
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": "Cemetery is kept locked; visitable except Mondays and Saturdays. Key from the neighbouring Museum Judengasse against a deposited ID. Men must cover their heads (museum lends kippot). The rabbis' stones are in the 'Ehrenfeld' in the south-west part.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://de.wikipedia.org/wiki/Jüdischer_Friedhof_Battonnstraße",
+          "kind": "wikipedia",
+          "says": "Ehrenfeld in SW part holds stones of Nathan Adler, Jakob Jehoschua Falk, Pinchas Horowitz; key at Museum Judengasse; closed Mon and Sat"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/פנחס_הורוביץ",
+          "kind": "wikipedia",
+          "says": "died ד' תמוז תקס״ה, buried in the Frankfurt cemetery; epitaph quoted"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/נתן_אדלר",
+          "kind": "wikipedia",
+          "says": "died כ״ז אלול (5560)"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacob_Joshua_Falk",
+          "kind": "wikipedia",
+          "says": "died in Offenbach 14 Shevat 1756, laid to rest in Frankfurt"
+        }
+      ],
+      "notes": "Yahrzeits: R' Nosson Adler 27 Elul (כ״ז אלול); Hafla'ah 4 Tammuz (ד׳ תמוז); Pnei Yehoshua 14 Shevat (י״ד שבט)."
+    },
+    {
+      "name": "Rat-Beil-Straße cemetery, Frankfurt: the Stoliner Yanuka and R' Samson Raphael Hirsch",
+      "name_he": "בית החיים רט-בייל בפרנקפורט - הינוקא מסטולין, רש״ר הירש",
+      "tzadik": "R' Yisrael Perlow, the Yanuka of Stolin ('der Frankfurter', d. 1921); R' Samson Raphael Hirsch (1808-1888); R' Shlomo (Salomon) Breuer (1850-1926)",
+      "town": "Frankfurt am Main",
+      "country": "Germany",
+      "address": "Rat-Beil-Straße 10, 60318 Frankfurt am Main",
+      "lat": 50.133035,
+      "lon": 8.691644,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/27578664",
+        "says": "Jüdischer Friedhof Rat-Beil-Straße, landuse=cemetery, religion=jewish; the building inside is tagged addr Rat-Beil-Straße 10"
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": "Karlin-Stolin chassidim travel to the Yanuka's tziyun around Rosh Hashanah / Tzom Gedalya. Hirsch's Adass Yeshurun section (from 1876) is at the east side of the cemetery.",
+      "phone": null,
+      "website": "https://friedhof-frankfurt.de/friedhoefe/juedische-friedhoefe/juedischer-friedhof-rat-beil-strasse/",
+      "evidence": [
+        {
+          "url": "https://de.wikipedia.org/wiki/Alter_jüdischer_Friedhof_Rat-Beil-Straße",
+          "kind": "wikipedia",
+          "says": "Graves listed: Salomon Breuer, Samson Raphael Hirsch, Markus Horovitz, Israel von Stolin (1868-1921); separate orthodox section east of the cemetery from 1876"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/רש\"ר_הירש",
+          "kind": "wikipedia",
+          "says": "died כ״ז בטבת ה'תרמ״ט (31 Dec 1888)"
+        },
+        {
+          "url": "https://boropark24.com/news/living-legacy-rebbe-yisroel-of-stolin-zy-a-upon-his-hundredth-yohrtzeit",
+          "kind": "news",
+          "says": "the Yanuka died on the second day of Rosh Hashanah (5682) while recuperating in Germany and was buried in Frankfurt; Karlin-Stolin groups travel to the tziyun for the yahrzeit"
+        }
+      ],
+      "notes": "Yahrzeits: Stoliner Yanuka 2 Tishrei (ב׳ תשרי, second day of Rosh Hashanah); R' S.R. Hirsch 27 Teves (כ״ז טבת). No source gives a separate point for the Yanuka's ohel, so one cemetery pin."
+    },
+    {
+      "name": "Altona Jewish cemetery, Hamburg: R' Yaakov Emden, R' Yonasan Eibeschitz, the Aruch LaNer",
+      "name_he": "בית החיים באלטונה - היעב״ץ, רבי יהונתן אייבשיץ, הערוך לנר",
+      "tzadik": "R' Yaakov Emden, the Yaavetz (1697-1776); R' Yonasan Eibeschitz (1690-1764); R' Yaakov Ettlinger, Aruch LaNer (1798-1871)",
+      "town": "Hamburg-Altona",
+      "country": "Germany",
+      "address": "Königstraße 10a, 22767 Hamburg (Eduard-Duckesz-Haus visitor centre at the entrance)",
+      "lat": 53.550004,
+      "lon": 9.950099,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/24733157",
+        "says": "Jüdischer Friedhof Altona, landuse=cemetery, religion=jewish, wikidata Q1414486; opening_hours Tu,Th 15:00-17:00, Su 14:00-17:00"
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": "Opening hours per OSM: Tue and Thu 15:00-17:00, Sun 14:00-17:00; closed Mon, Wed, Fri, Sat. Visitor centre Eduard-Duckesz-Haus at the entrance.",
+      "phone": null,
+      "website": "https://www.jüdischer-friedhof-altona.de/",
+      "evidence": [
+        {
+          "url": "https://de.wikipedia.org/wiki/Jüdischer_Friedhof_Altona",
+          "kind": "wikipedia",
+          "says": "'Erhalten haben sich auf dem Friedhof auch die Grabmäler der Rabbiner Jonathan Eybeschütz, Jacob Emden und Jakob Ettlinger'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יהונתן_אייבשיץ",
+          "kind": "wikipedia",
+          "says": "died כ״א באלול ה'תקכ״ד and buried in the Jewish cemetery of Altona"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יעקב_עמדין",
+          "kind": "wikipedia",
+          "says": "died in Altona ל' בניסן ה'תקל״ו"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יעקב_אטלינגר",
+          "kind": "wikipedia",
+          "says": "died כ״ה בכסלו ה'תרל״ב and buried in Altona"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/34869133",
+          "kind": "osm",
+          "says": "Eduard-Duckesz-Haus, Königstraße 10a, 22767 Hamburg"
+        }
+      ],
+      "notes": "Yahrzeits: Yaavetz 30 Nisan (ל׳ ניסן); R' Yonasan Eibeschitz 21 Elul (כ״א אלול); Aruch LaNer 25 Kislev (כ״ה כסלו). Individual graves not located in a source with coordinates."
+    },
+    {
+      "name": "Adass Jisroel cemetery, Berlin: R' Azriel Hildesheimer",
+      "name_he": "בית החיים עדת ישראל בברלין - רבי עזריאל הילדסהיימר",
+      "tzadik": "R' Azriel Hildesheimer (1820-1899), founder of the Berlin Rabbinerseminar",
+      "town": "Berlin-Weißensee",
+      "country": "Germany",
+      "address": "Wittlicher Straße, Berlin-Weißensee",
+      "lat": 52.558005,
+      "lon": 13.477111,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/51316739",
+        "says": "Adass Jisroel Gemeindefriedhof, landuse=cemetery, religion=jewish"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "4 Tammuz",
+      "yahrzeit_he": "ד׳ תמוז",
+      "confidence": "confirmed",
+      "visiting": "Normally locked; spontaneous visits are not possible (arrange with Adass Jisroel).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Azriel_Hildesheimer",
+          "kind": "wikipedia",
+          "says": "His grave is preserved in the Cemetery of the Synagogal Congregation of Adass Jisroel on Wittlicher Straße, Berlin-Weißensee"
+        },
+        {
+          "url": "https://de.wikipedia.org/wiki/Adass-Jisroel-Friedhof",
+          "kind": "wikipedia",
+          "says": "lists Esriel Hildesheimer; cemetery normally locked, spontaneous visits not possible"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/עזריאל_הילדסהיימר",
+          "kind": "wikipedia",
+          "says": "died ד' בתמוז ה'תרנ״ט in Berlin"
+        }
+      ],
+      "notes": "Not the large Weißensee cemetery (Herbert-Baum-Straße); the separate Adass Jisroel cemetery."
+    },
+    {
+      "name": "The Baal Shem of Michelstadt",
+      "name_he": "הבעל שם ממיכלשטט",
+      "tzadik": "R' Yitzchak Aryeh (Seckel Löb) Wormser, the Baal Shem of Michelstadt (1768-1847)",
+      "town": "Michelstadt",
+      "country": "Germany",
+      "address": null,
+      "lat": 49.685959,
+      "lon": 9.018975,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/36865725",
+        "says": "Jüdischer Friedhof Michelstadt, landuse=cemetery, religion=jewish, wikidata Q17403498"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "3 Tishrei",
+      "yahrzeit_he": "ג׳ תשרי",
+      "confidence": "confirmed",
+      "visiting": "Per a tour operator page: cemetery at the town entrance in a small wood near the swimming pool; grave open 24 hours all year, candles and matches provided by the grave.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/יצחק_אריה_וורמסר",
+          "kind": "wikipedia",
+          "says": "died the day after Rosh Hashanah 5608 (Tzom Gedalya); Nazis destroyed the stone in 1940, re-erected 1947; many Jews from all over Europe come to his kever, especially on the hillula"
+        },
+        {
+          "url": "https://www.juedische-allgemeine.de/unsere-woche/der-wunderrabbi-aus-hessen",
+          "kind": "news",
+          "says": "visitors come every year on the yahrzeit (given as 4 Tishri) and year-round"
+        },
+        {
+          "url": "https://cdp.jewishgen.org/366q",
+          "kind": "other",
+          "says": "Michelstadt cemetery ~125 partly legible stones; Wormser's stone destroyed and replaced after the war"
+        },
+        {
+          "url": "https://sites.google.com/site/zadikimtoursineurope/home/a---tours-info",
+          "kind": "other",
+          "says": "grave open to public 24hrs a day all year long; candles and matches free next to the grave"
+        }
+      ],
+      "notes": "Yahrzeit conflict: Hebrew Wikipedia/Hamichlol give 3 Tishrei (Tzom Gedalya 5608); Jüdische Allgemeine says 4 Tishri. The Seckel-Löb-Wormser-Haus (his house) is at Erbacher Straße 12, Michelstadt (OSM way 136789700)."
+    },
+    {
+      "name": "The Shaagas Aryeh, Metz",
+      "name_he": "השאגת אריה",
+      "tzadik": "R' Aryeh Leib ben Asher Gunzberg, the Shaagas Aryeh (c. 1695-1785), rav of Metz",
+      "town": "Metz",
+      "country": "France",
+      "address": null,
+      "lat": 49.132347,
+      "lon": 6.192883,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/36713962",
+        "says": "Ancien cimetière israélite (Chambière island), landuse=cemetery, religion=jewish, wikidata Q27863626"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "15 Tammuz",
+      "yahrzeit_he": "ט״ו תמוז",
+      "confidence": "confirmed",
+      "visiting": "The Communauté israélite de Metz runs guided visits of the old Chambière cemetery (e.g. European Heritage Days); otherwise arrange with the community.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/אריה_לייב_גינצבורג",
+          "kind": "wikipedia",
+          "says": "died aged about 90 on ט״ו בתמוז ה'תקמ״ה in Metz and was buried in the Jewish cemetery of the city"
+        },
+        {
+          "url": "https://sites.google.com/site/zadikimtoursineurope/france-zadikim/france---metz",
+          "kind": "other",
+          "says": "'The old Jewish Cemetery in Metz, The Shaagas Aryeh - Rabbi Aryeh Leib ben Asher Gunzberg'"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Aryeh_Leib_ben_Asher_Gunzberg",
+          "kind": "wikipedia",
+          "says": "died in Metz on June 23, 1785"
+        }
+      ],
+      "notes": "Sources say 'the Jewish cemetery of Metz'; the old Chambière cemetery is the one in use in 1785 and is the one the tour page shows."
+    },
+    {
+      "name": "Reb Itzikel of Pshevorsk, Putte",
+      "name_he": "רבי איציקל מפשעווארסק",
+      "tzadik": "R' Moshe Yitzchak Gewirtzman, Reb Itzikel of Pshevorsk (1881-1976), Antwerp; also his son-in-law and successor R' Yaakov Leiser (Reb Yankele, d. 1998)",
+      "town": "Putte (Woensdrecht)",
+      "country": "Netherlands",
+      "address": "Noordweg / Putseweg, Putte (Jewish cemeteries of the Antwerp communities)",
+      "lat": 51.3754275,
+      "lon": 4.387586,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=W&osmid=297217965",
+        "says": "Noordweg, Putte, Woensdrecht (street on which the Machsike Hadass and Frechie Jewish cemeteries lie)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "10 Tishrei",
+      "yahrzeit_he": "י׳ תשרי",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/משה_יצחק_גווירצמן",
+          "kind": "wikipedia",
+          "says": "died י' בתשרי (Yom Kippur) תשל״ז; buried in the Jewish cemetery of Putte in Holland and an ohel was built over his grave"
+        },
+        {
+          "url": "https://www.jta.org/archive/rabbi-moishe-gewirtzman-dead-at-94",
+          "kind": "news",
+          "says": "burial took place at Putte, in Holland"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pshevorsk_(Hasidic_dynasty)",
+          "kind": "wikipedia",
+          "says": "Yaakov Leiser is buried in Putte, Netherlands"
+        },
+        {
+          "url": "https://nl.wikipedia.org/wiki/Joodse_begraafplaatsen_(Putte)",
+          "kind": "wikipedia",
+          "says": "three Jewish cemeteries in Putte: Frechie and Machsike Hadass on Noordweg, Shomre Hadas on Putseweg; all on Dutch territory"
+        }
+      ],
+      "notes": "Which of the three Putte cemeteries holds the ohel is not stated by any source found, so the pin is the Noordweg street (town precision). OSM cemeteries: Machsike Hadass way 75354740, Shomre Hadass way 75354763 (about 500 m apart)."
+    },
+    {
+      "name": "The Maharam of Padua",
+      "name_he": "מהר״ם פדואה",
+      "tzadik": "R' Meir Katzenellenbogen, Maharam Padua (c. 1482-1565), chief rabbi of Padua",
+      "town": "Padua",
+      "country": "Italy",
+      "address": "Via Wiel, Padova",
+      "lat": 45.412372,
+      "lon": 11.870136,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/357492170",
+        "says": "Antico Cimitero Ebraico (Via Wiel), landuse=cemetery, religion=jewish, wikidata Q131308484"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": "Visits by booking only through the Museo della Padova Ebraica (via delle Piazze 26): Sunday guided tours (10:00 summer / 11:00 winter, about 1.5 h, EUR 10, cash), private visits other days with 2 days notice; not on Shabbat or Yom Tov.",
+      "phone": null,
+      "website": "https://www.museopadovaebraica.com/cimitero-ebraico/",
+      "evidence": [
+        {
+          "url": "https://www.museopadovaebraica.com/cimitero-ebraico/",
+          "kind": "org",
+          "says": "via Wiel cemetery: burials named include the rabbi Meir Katzenellenbogen; booking mandatory"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Meir_Katzenellenbogen",
+          "kind": "wikipedia",
+          "says": "chief rabbi of Padua until his death on 12 January 1565"
+        }
+      ],
+      "notes": "Hebrew yahrzeit not found in a source (died 12 January 1565)."
+    }
+  ],
+  "left_out": [
+    {
+      "name": "Budapest (Gránátos utca Orthodox / Kozma utca cemeteries)",
+      "why": "A tour site lists about 40 rabbis in the Orthodox cemetery (47.48225, 19.17917), but none is a headline tzadik with a known pilgrimage; not added."
+    },
+    {
+      "name": "Nyírbátor",
+      "why": "Tour site has a 'kivrei tzadikim' page with cemetery coordinates (47.8388056, 22.1130556) but names nobody; no source found naming a tzadik buried there."
+    },
+    {
+      "name": "Tokaj, Szerencs, Tállya, Erdőbénye",
+      "why": "Cemeteries on the 'Wonder Rabbis' route with local rabbis' graves (e.g. Tokaj: Fanféder Simon Júda, Schück Dávid, Strasser Akiba; Szerencs: R' Pinchas Billitzer; Tállya: Rosenbaum Gerson and son Arje Leib). Little evidence of pilgrimage beyond tour groups; not added."
+    },
+    {
+      "name": "Csenger, Nagyecsed",
+      "why": "Tour site lists local rabbis (e.g. Csenger: R' Avraham HaLevi Jungreis, 19 Sivan 5644; shomer +36303187647); no evidence of wider pilgrimage."
+    },
+    {
+      "name": "Stropkov: R' Yitzchak Hersh Amsel",
+      "why": "KehilaLinks/Wikipedia say a small ohel was built over his grave in Stropkov cemetery, but Stropkov has two Jewish cemeteries (Stropkov and Tisinec) and none could be tied to the ohel."
+    },
+    {
+      "name": "Kurima: R' Michel Twersky",
+      "why": "Tour site names 'Rabbi Machale Michal Twersky of Kurima' but gives no dates or location; not verified."
+    },
+    {
+      "name": "Prešov, Košice, Michalovce",
+      "why": "Searched; no source found naming a visited tzadik's kever."
+    },
+    {
+      "name": "Kolín (R' Eleazar Kallir) and Prostějov (R' Tzvi Yehoshua Horowitz, son of R' Shmelke)",
+      "why": "Wikidata lists their burials, but no evidence of pilgrimage found; left out."
+    },
+    {
+      "name": "Unidentified Jewish graves at 48.536, 21.955 (OSM nodes 13013172306-346)",
+      "why": "Untagged Jewish graves in OSM near the HU-SK border; no names, so not usable."
+    },
+    {
+      "name": "Spinka: R' Yosef Meir Weiss, Imrei Yosef (Săpânța)",
+      "why": "Remains reinterred in Petah Tikva (Segula cemetery) in 1972 (en.wikipedia Joseph_Meir_Weiss). No kever left in Săpânța."
+    },
+    {
+      "name": "Shtefanesht: R' Avraham Matisyahu Friedman (Ștefănești)",
+      "why": "Reinterred in Nachalat Yitzchak, Givatayim in 1968 (en.wikipedia Shtefanesht_(Hasidic_dynasty)). The empty ohel in Ștefănești is still visited by local Christians, but there is no kever."
+    },
+    {
+      "name": "Shtefanesht: R' Menachem Nachum Friedman, first Shtefaneshter Rebbe (Iași)",
+      "why": "Buried in Iași, but the old cemetery became a public park and there is no memorial (en.wikipedia)."
+    },
+    {
+      "name": "Vizhnitz: R' Yisrael Hager, Ahavas Yisrael (Oradea / Grosswardein)",
+      "why": "Remains moved to Bnei Brak (Zichron Meir / Shomrei Shabbos) in 1949-50 (he/en.wikipedia)."
+    },
+    {
+      "name": "Vishever Rebbe R' Menachem Mendel Hager (Vișeu de Sus)",
+      "why": "Died in Kolozsvár 1941; remains later brought to Bnei Brak, Vizhnitz ohel (he.wikipedia)."
+    },
+    {
+      "name": "Satu Mare (Satmar) rabbonim: R' Yehuda Grünwald and R' Eliezer Dovid Grünwald (Keren LeDovid)",
+      "why": "Could not confirm an ohel or locate their graves in the Satu Mare Orthodox cemetery (Str. 9 Mai). The cemetery itself is in OSM (way 42052781). Needs a Satmar-community source."
+    },
+    {
+      "name": "Bohush: R' Yitzchak Friedman (Buhuși)",
+      "why": "One burial-index site says he is buried in the Buhuși Jewish cemetery, but a visitor could not find the tomb. No ohel and no pilgrimage confirmed, and the cemetery was not found in OSM."
+    },
+    {
+      "name": "Pașcani, Siret/Seret, Rădăuți, Piatra Neamț, Dej, Bucharest",
+      "why": "Searched; found no source naming a tzadik's kever with current visits in these towns. Not invented."
+    },
+    {
+      "name": "Iași Păcurari cemetery: three rabbis' tombs moved from the old cemetery",
+      "why": "FEDROM book shows a photo but names no tzadik and gives no evidence of pilgrimage."
+    },
+    {
+      "name": "Arad: Rabbi Aharon Chorin mausoleum",
+      "why": "Early Reform leader; not a kever that Torah-observant travelers visit to daven."
+    },
+    {
+      "name": "Kelm: R' Simcha Zissel Ziv, the Alter of Kelm (Kelmė)",
+      "why": "Died in Kelm, 8 Av 5658 (he.wikipedia), but no source identifies his grave in the Kelmė Jewish cemetery or any current visits."
+    },
+    {
+      "name": "Telz (Telšiai) and Ponevezh (Panevėžys)",
+      "why": "No known extant kever of the yeshiva heads there with pilgrimage. Telz and Ponevezh leaders were murdered in the Holocaust or are buried abroad."
+    },
+    {
+      "name": "Chayei Adam, R' Avraham Danzig (Vilnius)",
+      "why": "Older accounts say he was reinterred with the Gaon, but en.vilna.co.il's reading of the stones says he is not in the ohel. Location unresolved."
+    },
+    {
+      "name": "Riga",
+      "why": "No pilgrimage kever found. The Ohr Sameach died in Riga but is buried in Daugavpils."
+    },
+    {
+      "name": "Chasan Sofer (R' Shmuel Ehrenfeld), Mattersburg",
+      "why": "Died in Mattersdorf 1 Av 5643, but no source found confirming his grave or an ohel today; the Mattersburg cemetery (OSM way 139518566) was destroyed by the Nazis and surviving stones were set into memorial walls."
+    },
+    {
+      "name": "Deutschkreutz (Tzelem) cemetery",
+      "why": "Only about 40 stones survive; no source found for a rabbi's ohel or pilgrimage. Key at the municipal office."
+    },
+    {
+      "name": "Ruzhin rebbes in Vienna (R' Yisrael of Chortkov d. 1933, R' Yitzchak of Boyan d. 1917)",
+      "why": "Hebrew Wikipedia says both were buried in Vienna (Chortkov 'in the section of the Ruzhin rebbes'), but no source located the section and it could not be confirmed whether they were later reinterred in Israel."
+    },
+    {
+      "name": "Währing and Zentralfriedhof (Vienna) generally",
+      "why": "No specific pilgrimage kever found with a source."
+    },
+    {
+      "name": "Pnei Yehoshua in Offenbach",
+      "why": "He died in Offenbach, but was buried in Frankfurt (Battonnstraße) - listed there."
+    },
+    {
+      "name": "Fürth old Jewish cemetery",
+      "why": "Important old cemetery (about 6,000 stones) but no source named a specific tzadik's kever that visitors go to."
+    },
+    {
+      "name": "Halberstadt",
+      "why": "No source found for a visited rabbi's kever; not researched further."
+    },
+    {
+      "name": "Rashi, Troyes",
+      "why": "Grave location unknown; Troyes has only a memorial/monument, not a kever."
+    },
+    {
+      "name": "Rabbeinu Tam, Ramerupt",
+      "why": "Grave location unknown."
+    },
+    {
+      "name": "Pachad Yitzchak (R' Yitzchak Lampronti), Ferrara",
+      "why": "Hebrew Wikipedia: burial place unknown because the Inquisition forbade marking Jewish graves."
+    },
+    {
+      "name": "Rav Yehuda Zev Segal, Manchester",
+      "why": "Buried in Manchester, but the cemetery could not be confirmed from sources (one article tied a vandalised grave to Whitefield, details conflicted). Note: the OSM 'Rainsough Ohel' is a cemetery prayer hall, not a grave."
+    },
+    {
+      "name": "London (Adath Yisroel Enfield etc.)",
+      "why": "No sourced kever with established pilgrimage found."
+    },
+    {
+      "name": "Venice Lido old cemetery (R' Leon Modena etc.)",
+      "why": "Historic graves but no pilgrimage tradition found."
+    },
+    {
+      "name": "Spain (Toledo, Girona, etc.)",
+      "why": "Medieval rabbis' graves are not identifiable today (not researched in depth)."
+    },
+    {
+      "name": "Chida, Livorno",
+      "why": "Widely reported as reinterred in Jerusalem (Har HaMenuchot) in 1960; not re-verified in this pass."
+    }
+  ]
+}

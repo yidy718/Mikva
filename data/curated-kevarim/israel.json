@@ -1,0 +1,3642 @@
+{
+  "region": "Israel",
+  "checked": "2026-12-06",
+  "kevarim": [
+    {
+      "name": "Rabbi Shimon bar Yochai and Rabbi Elazar",
+      "name_he": "קבר רבי שמעון בר יוחאי ורבי אלעזר בנו",
+      "tzadik": "R' Shimon bar Yochai (Rashbi), Tanna, and his son R' Elazar",
+      "town": "Meron",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.980789,
+      "lon": 35.440562,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/493703983",
+        "says": "OSM w493703983: קבר רבי שמעון בר יוחאי (Rabbi Shimon Bar Yochay tomb), tags historic=tomb,amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "18 Iyar (Lag BaOmer)",
+      "yahrzeit_he": "י״ח באייר (ל״ג בעומר)",
+      "confidence": "confirmed",
+      "visiting": "Mass hilula every Lag BaOmer (the largest annual religious-civil event in Israel per Wikipedia).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%A8%D7%91%D7%99_%D7%A9%D7%9E%D7%A2%D7%95%D7%9F_%D7%91%D7%A8_%D7%99%D7%95%D7%97%D7%90%D7%99",
+          "kind": "wikipedia",
+          "says": "The tomb on Mount Meron is a Jewish consensus site, second most visited religious site in Israel after the Kotel; mass hilula on Lag BaOmer"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A8%D7%91%D7%99_%D7%A9%D7%9E%D7%A2%D7%95%D7%9F_%D7%91%D7%A8_%D7%99%D7%95%D7%97%D7%90%D7%99",
+          "kind": "wikipedia",
+          "says": "Mentions the parochet on the tomb of his son R' Elazar; Lag BaOmer accepted as his day of passing"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Hillel and Shammai cave (Meron)",
+      "name_he": "מערת הלל ושמאי",
+      "tzadik": "Hillel HaZaken, Shammai HaZaken, Beis Hillel and Beis Shammai (traditional)",
+      "town": "Meron",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.987083,
+      "lon": 35.440031,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%99%D7%A8%D7%95%D7%9F_%28%D7%9E%D7%95%D7%A9%D7%91%29",
+        "says": "Hebrew Wikipedia: Meron moshav coordinates (the cave is 'near the Rashbi compound' - exact spot not found in an open map source)"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": "Open to the public (stairs, rails, lighting). Old custom: visit on Pesach Sheni.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A2%D7%A8%D7%AA_%D7%94%D7%9C%D7%9C",
+          "kind": "wikipedia",
+          "says": "Burial cave in Meron near the Rashbi compound, attributed since the late 11th c. to Hillel, Beis Hillel, Shammai and Beis Shammai; today has lighting and is open to the public"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%94%D7%9C%D7%9C_%D7%94%D7%96%D7%A7%D7%9F",
+          "kind": "wikipedia",
+          "says": "A burial cave attributed to Hillel and his students is in Meron, near the Rashbi tomb"
+        }
+      ],
+      "notes": "Traditional attribution; some traditions place Shammai on the opposite hill (Chorvas Shema). Pin is the Meron moshav, not the cave."
+    },
+    {
+      "name": "Rabbi Yochanan HaSandlar",
+      "name_he": "ציון רבי יוחנן הסנדלר",
+      "tzadik": "R' Yochanan HaSandlar, Tanna",
+      "town": "Meron",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.987083,
+      "lon": 35.440031,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%99%D7%A8%D7%95%D7%9F_%28%D7%9E%D7%95%D7%A9%D7%91%29",
+        "says": "Hebrew Wikipedia: Meron moshav coordinates (tomb is on Mount Meron near the Rashbi compound - exact spot not found in an open map source)"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": "Hilula on 29 Tammuz (Rashi's yahrzeit); a bonfire is lit at his tziyun on Lag BaOmer night.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A8%D7%91%D7%99_%D7%99%D7%95%D7%97%D7%A0%D7%9F_%D7%94%D7%A1%D7%A0%D7%93%D7%9C%D7%A8",
+          "kind": "wikipedia",
+          "says": "Tradition of his grave on Mount Meron documented since c.1270-1291; many visit on 29 Tammuz (yahrzeit of his descendant Rashi), large hilula"
+        }
+      ],
+      "notes": "Pin is the Meron moshav, not the tziyun itself."
+    },
+    {
+      "name": "Rav Hamnuna Saba",
+      "name_he": "ציון רב המנונא סבא",
+      "tzadik": "Rav Hamnuna Saba (Zohar figure)",
+      "town": "Meron",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.979113,
+      "lon": 35.443486,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/11684709177",
+        "says": "OSM n11684709177: קבר רב המנונא סבא, tags amenity=place_of_worship"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/11684709177",
+          "kind": "osm",
+          "says": "OSM place_of_worship 'קבר רב המנונא סבא' on Mount Meron"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94%3A%D7%A7%D7%91%D7%A8%D7%99_%D7%A6%D7%93%D7%99%D7%A7%D7%99%D7%9D_%D7%91%D7%98%D7%91%D7%A8%D7%99%D7%94",
+          "kind": "wikipedia",
+          "says": "Listed in Hebrew Wikipedia category 'קברי צדיקים בטבריה'"
+        }
+      ],
+      "notes": "Hebrew Wikipedia lists Rav Hamnuna Saba among Tiberias kevarim too; the Meron tziyun is the one in OSM."
+    },
+    {
+      "name": "Rabbi Tarfon",
+      "name_he": "ציון רבי טרפון",
+      "tzadik": "R' Tarfon, Tanna",
+      "town": "Kadita (near Amuka)",
+      "country": "Israel",
+      "address": null,
+      "lat": 33.003408,
+      "lon": 35.471935,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/14056703648",
+        "says": "OSM n14056703648: קבר רבי טרפון, tags amenity=place_of_worship"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/14056703648",
+          "kind": "osm",
+          "says": "OSM place_of_worship 'קבר רבי טרפון' near Kadita"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/9883305917",
+          "kind": "osm",
+          "says": "A second OSM point 'ציון רבי טרפון' is inside the Meron/Rashbi area"
+        }
+      ],
+      "notes": "Two places carry his name in OSM (Kadita and Meron). Pin is the Kadita one."
+    },
+    {
+      "name": "Yonasan ben Uziel (Amuka)",
+      "name_he": "קבר יונתן בן עוזיאל - עמוקה",
+      "tzadik": "Yonasan ben Uziel, Tanna, student of Hillel",
+      "town": "Amuka",
+      "country": "Israel",
+      "address": null,
+      "lat": 33.005408,
+      "lon": 35.519041,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/614928920",
+        "says": "OSM w614928920: קבר יונתן בן עוזיאל (Jonathan ben Uzziel tomb), tags amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "26 Sivan",
+      "yahrzeit_he": "כ״ו בסיוון",
+      "confidence": "confirmed",
+      "visiting": "Known segula for shidduchim and children; visitors come especially on 26 Sivan, Rosh Chodesh and mid-month.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%99%D7%95%D7%A0%D7%AA%D7%9F_%D7%91%D7%9F_%D7%A2%D7%95%D7%96%D7%99%D7%90%D7%9C",
+          "kind": "wikipedia",
+          "says": "Today the tomb at Amuka is regarded as his; custom to visit on 26 Sivan (his day of passing by tradition), Rosh Chodesh and mid-month"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A0%D7%AA%D7%9F_%D7%91%D7%9F_%D7%A2%D7%95%D7%96%D7%99%D7%90%D7%9C",
+          "kind": "wikipedia",
+          "says": "Many go to the tomb attributed to him near Amuka as a segula for finding a shidduch and for children"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/614928920",
+          "kind": "osm",
+          "says": "OSM building 'קבר יונתן בן עוזיאל' linked to Wikidata Q125395543"
+        }
+      ],
+      "notes": "Hebrew Wikipedia coordinate (32.9981,35.5248) is at Amuka village; the OSM building used here is ~900 m north of it."
+    },
+    {
+      "name": "Rabbi Yehuda bar Ilai",
+      "name_he": "קבר רבי יהודה בר אלעאי",
+      "tzadik": "R' Yehuda bar Ilai, Tanna",
+      "town": "Ein Zeitim (near Tzfas)",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.984523,
+      "lon": 35.490395,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/647373211",
+        "says": "OSM w647373211: קבר רבי יהודה בר עילאי (Rabi Yehuda bar Elai Tomb), tags historic=tomb,amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/647373211",
+          "kind": "osm",
+          "says": "OSM 'קבר רבי יהודה בר עילאי' (Rabi Yehuda bar Elai Tomb), tomb, jewish"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A8%D7%91%D7%99_%D7%97%D7%A0%D7%99%D7%A0%D7%90_%D7%91%D7%9F_%D7%93%D7%95%D7%A1%D7%90",
+          "kind": "wikipedia",
+          "says": "13th-c. pilgrim Yaakov HaShaliach describes the tomb of R' Yehuda bar Ilai at Ein Zeitim"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Rabbi Yosi Saragossi",
+      "name_he": "ציון רבי יוסי סראגוסי",
+      "tzadik": "R' Yosef Saragossi, 16th-c. Tzfas sage",
+      "town": "Ein Zeitim (near Tzfas)",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.982436,
+      "lon": 35.490096,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/8626554294",
+        "says": "OSM n8626554294: רבי יוסי סראגוסי, tags historic=tomb,amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/8626554294",
+          "kind": "osm",
+          "says": "OSM object named 'רבי יוסי סראגוסי'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Benayahu ben Yehoyada",
+      "name_he": "קבר בניהו בן יהוידע",
+      "tzadik": "Benayahu ben Yehoyada, King Dovid's general",
+      "town": "near Tzfas (Kadita road)",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.979717,
+      "lon": 35.504284,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/504583439",
+        "says": "OSM w504583439: קבר בניהו בן יהוידע, tags historic=tomb,amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/504583439",
+          "kind": "osm",
+          "says": "OSM 'קבר בניהו בן יהוידע', tomb, jewish"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Abba Shaul",
+      "name_he": "ציון אבא שאול",
+      "tzadik": "Abba Shaul, Tanna",
+      "town": "near Tzfas",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.986551,
+      "lon": 35.504147,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/14056755751",
+        "says": "OSM n14056755751: רבי אבא שאול, tags historic=tomb,religion=jewish"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/14056755751",
+          "kind": "osm",
+          "says": "OSM object named 'רבי אבא שאול'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Rabbi Yosi HaGlili (Dalton)",
+      "name_he": "ציון רבי יוסי הגלילי",
+      "tzadik": "R' Yosi HaGlili, Tanna",
+      "town": "Dalton",
+      "country": "Israel",
+      "address": null,
+      "lat": 33.024446,
+      "lon": 35.497308,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/1339589509",
+        "says": "OSM n1339589509: הר דלתון (Rabi Yosei HaGlili), tags historic=tomb,amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/1339589509",
+          "kind": "osm",
+          "says": "OSM 'ציון רבי יוסי הגלילי', tomb, place_of_worship, jewish"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%9E%D7%90%D7%99_%D7%94%D7%96%D7%A7%D7%9F",
+          "kind": "wikipedia",
+          "says": "Rav Evyatar Gaon describes the grave on the top of the hill at Dalton 'next to R' Yosi HaGlili'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Rabbi Yishmael ben Rabbi Yosi (Dalton)",
+      "name_he": "קבר רבי ישמעאל ברבי יוסי",
+      "tzadik": "R' Yishmael son of R' Yosi, Tanna",
+      "town": "Dalton",
+      "country": "Israel",
+      "address": null,
+      "lat": 33.022864,
+      "lon": 35.499225,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/1339579465",
+        "says": "OSM n1339579465: קבר רבי ישמעאל ברבי יוסי (Rabbi Yishamel Ben Rabbi Yosei Tomb), tags historic=tomb,amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/1339579465",
+          "kind": "osm",
+          "says": "OSM object named 'קבר רבי ישמעאל ברבי יוסי'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Rabbi Elazar HaModai and Rabbi Yaakov Ish Kfar Nevoraya",
+      "name_he": "מערת רבי אלעזר המודעי ורבי יעקב איש כפר נבוריא",
+      "tzadik": "R' Elazar HaModai and R' Yaakov of Kfar Nevoraya",
+      "town": "Nevoraya (near Dalton)",
+      "country": "Israel",
+      "address": null,
+      "lat": 33.003567,
+      "lon": 35.506817,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/1339612890",
+        "says": "OSM n1339612890: מערת רבי אלעזר המודעי ורבי יעקב איש נוברייא (Rabi Elazar HaModai), tags amenity=place_of_worship"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/1339612890",
+          "kind": "osm",
+          "says": "OSM object named 'מערת רבי אלעזר המודעי ורבי יעקב איש נוברייא'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Rabbi Yehuda ben Teima",
+      "name_he": "קבר רבי יהודה בן תימא",
+      "tzadik": "R' Yehuda ben Teima, Tanna",
+      "town": "near Dalton / Alma",
+      "country": "Israel",
+      "address": null,
+      "lat": 33.025253,
+      "lon": 35.512161,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/3613191103",
+        "says": "OSM n3613191103: קבר רבי יהודה בן תימא (Rabbi Yehuda Ben Tima Tomb), tags amenity=place_of_worship"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/3613191103",
+          "kind": "osm",
+          "says": "OSM object named 'קבר רבי יהודה בן תימא'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Shmaya and Avtalyon (Gush Chalav)",
+      "name_he": "קבר שמעיה ואבטליון",
+      "tzadik": "Shmaya and Avtalyon, Zugos",
+      "town": "Gush Chalav (Jish)",
+      "country": "Israel",
+      "address": null,
+      "lat": 33.022226,
+      "lon": 35.445273,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/1339520311",
+        "says": "OSM n1339520311: קבר שמעיה ואבטליון (Shmaaya and Avtalyon), tags amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/1339520311",
+          "kind": "osm",
+          "says": "OSM 'קבר שמעיה ואבטליון', place_of_worship, jewish"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%92%D7%95%D7%A9_%D7%97%D7%9C%D7%91",
+          "kind": "wikipedia",
+          "says": "Listed in Hebrew Wikipedia category 'קברי צדיקים בארץ ישראל'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Esther HaMalka and Mordechai (Bar'am tradition)",
+      "name_he": "קבר אסתר ומרדכי - ברעם",
+      "tzadik": "Esther HaMalka and Mordechai (local Galil tradition)",
+      "town": "Kfar Bar'am",
+      "country": "Israel",
+      "address": null,
+      "lat": 33.037157,
+      "lon": 35.422469,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/10795751705",
+        "says": "OSM n10795751705: קבר אסתר ומרדכי (Ester & Mordecai tomb), tags historic=memorial"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "unclear",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/10795751705",
+          "kind": "osm",
+          "says": "OSM memorial 'קבר אסתר ומרדכי' (Ester & Mordecai tomb) at Bar'am"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%90%D7%A1%D7%AA%D7%A8_%D7%95%D7%9E%D7%A8%D7%93%D7%9B%D7%99",
+          "kind": "wikipedia",
+          "says": "The main tradition places Esther and Mordechai in Hamadan, Iran"
+        }
+      ],
+      "notes": "Disputed: the well-known tradition is Hamadan (Iran); this is a local Galil tradition."
+    },
+    {
+      "name": "Akavya ben Mehalalel",
+      "name_he": "קבר עקביא בן מהללאל",
+      "tzadik": "Akavya ben Mehalalel, Tanna",
+      "town": "Akbara (near Tzfas)",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.944624,
+      "lon": 35.512882,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/14056768986",
+        "says": "OSM n14056768986: קבר עקביא בן מהללאל, tags historic=tomb,amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/14056768986",
+          "kind": "osm",
+          "says": "OSM object named 'קבר עקביא בן מהללאל'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Rabbi Yannai",
+      "name_he": "קבר רבי ינאי",
+      "tzadik": "R' Yannai, Amora",
+      "town": "Akbara (near Tzfas)",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.941167,
+      "lon": 35.499575,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/14056755752",
+        "says": "OSM n14056755752: קבר רבי ינאי, tags historic=tomb,amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/14056755752",
+          "kind": "osm",
+          "says": "OSM object named 'קבר רבי ינאי'"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/9691932294",
+          "kind": "osm",
+          "says": "A second OSM point 'רבי ינאי' about 250 m away"
+        }
+      ],
+      "notes": "Two OSM points ~250 m apart; pin is the one tagged as Jewish tomb."
+    },
+    {
+      "name": "Abaye and Rava; Rabbi Yehuda Nesia and his court",
+      "name_he": "קבר אביי ורבא / קבר יהודה נשיאה ובית דינו",
+      "tzadik": "Abaye and Rava (traditional), R' Yehuda Nesia (Yehuda II) and his court",
+      "town": "near Amuka (Yavnit)",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.992952,
+      "lon": 35.51722,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/1339697941",
+        "says": "OSM n1339697941: קבר אביי ורבא (Abayae Verava), tags historic=tomb"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "unclear",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/1339697941",
+          "kind": "osm",
+          "says": "OSM 'קבר אביי ורבא', tomb"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/9577244680",
+          "kind": "osm",
+          "says": "OSM 'קבר יהודה נשיאה ובית דינו' (Tomb of Judah II and his court) at the same spot"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%91%D7%A0%D7%99%D7%AA",
+          "kind": "wikipedia",
+          "says": "Ruin near Tzfas/Biriya; listed in 'קברי צדיקים בגליל'"
+        }
+      ],
+      "notes": "Abaye and Rava were Babylonian Amoraim; the Galil attribution is folk tradition."
+    },
+    {
+      "name": "Rabbi Chananya ben Akashya (Chananya junction)",
+      "name_he": "ציון רבי חנניה בן עקשיא",
+      "tzadik": "R' Chananya ben Akashya; also Zechariah ben HaKatzav nearby",
+      "town": "Chananya junction (Kfar Chananya)",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.92239,
+      "lon": 35.419904,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/1339428247",
+        "says": "OSM n1339428247: ציון קבר רבי חנניה בן עקשיא (Rabi Hananya Ben Akashia), tags historic=tomb,amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/1339428247",
+          "kind": "osm",
+          "says": "OSM object named 'ציון קבר רבי חנניה בן עקשיא'"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/1339426969",
+          "kind": "osm",
+          "says": "OSM 'קברי התנאים בצומת חנניה' (Tannaim tombs at Chananya junction)"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/14059256928",
+          "kind": "osm",
+          "says": "OSM 'קבר זכריה בן הקצב' nearby"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Abba Chalafta and his sons",
+      "name_he": "קבר אבא חלפתא ובניו",
+      "tzadik": "Abba Chalafta (father of R' Yosi) and sons",
+      "town": "Chananya junction (Kfar Chananya)",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.92079,
+      "lon": 35.417268,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/1339440529",
+        "says": "OSM n1339440529: קבר אבא חלפתא ובניו (Aba Halafta), tags historic=tomb,amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/1339440529",
+          "kind": "osm",
+          "says": "OSM object named 'קבר אבא חלפתא ובניו'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Rabbi Oshaya of Tirya",
+      "name_he": "קבר רבי אושעיא איש טירייא",
+      "tzadik": "R' Oshaya Ish Tirya, Amora",
+      "town": "near Ein al-Asad / Mount Meron west",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.987269,
+      "lon": 35.328412,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/278477760",
+        "says": "OSM n278477760: קבר רבי אושעיא איש טירייא (Qever Osha`ya Ishtireya), tags historic=tomb"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/278477760",
+          "kind": "osm",
+          "says": "OSM object named 'קבר רבי אושעיא איש טירייא'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Choni HaMe'agel (Chatzor HaGlilit)",
+      "name_he": "קבר חוני המעגל",
+      "tzadik": "Choni HaMe'agel",
+      "town": "Chatzor HaGlilit",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.983128,
+      "lon": 35.534661,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/10696790908",
+        "says": "OSM n10696790908: קבר חוני המעגל, tags "
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/10696790908",
+          "kind": "osm",
+          "says": "OSM object named 'קבר חוני המעגל'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%97%D7%95%D7%A0%D7%99_%D7%94%D7%9E%D7%A2%D7%92%D7%9C",
+          "kind": "wikipedia",
+          "says": "Today the traditional site identified as Choni's grave is in Chatzor HaGlilit (former Par'am); other traditions: Mount of Olives, Alma"
+        }
+      ],
+      "notes": "Other medieval traditions place him in Jerusalem or Alma."
+    },
+    {
+      "name": "Abba Chilkiya and Chanan HaNechba",
+      "name_he": "מערת אבא חלקיה וחנן הנחבא",
+      "tzadik": "Abba Chilkiya and Chanan HaNechba (grandsons of Choni)",
+      "town": "Chatzor HaGlilit",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.982418,
+      "lon": 35.537806,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/816571299",
+        "says": "OSM w816571299: מערת אבא חלקיה וחנן הנחבא (Aba Khilkiya VeKhananHaNekhba Cave), tags amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/816571299",
+          "kind": "osm",
+          "says": "OSM object named 'מערת אבא חלקיה וחנן הנחבא'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Chavakuk HaNavi (Kadarim)",
+      "name_he": "קבר חבקוק הנביא",
+      "tzadik": "Chavakuk HaNavi",
+      "town": "Kadarim / Chukok area",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.889712,
+      "lon": 35.479345,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/1339404829",
+        "says": "OSM n1339404829: ציונו של חבקוק הנביא (Havakuk HaNavi), tags amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/1339404829",
+          "kind": "osm",
+          "says": "OSM 'ציונו של חבקוק הנביא', place_of_worship, jewish"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%97%D7%91%D7%A7%D7%95%D7%A7",
+          "kind": "wikipedia",
+          "says": "The site in the Lower Galil is the more popular identification of Chavakuk's grave; other traditions elsewhere"
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q18192136",
+          "kind": "other",
+          "says": "Wikidata Habakkuk Tomb (Kadarim) 32.8895,35.4792"
+        }
+      ],
+      "notes": "Disputed identification (other sites in Judea)."
+    },
+    {
+      "name": "Nachum Ish Gamzu",
+      "name_he": "קבר נחום איש גמזו",
+      "tzadik": "Nachum Ish Gamzu, Tanna",
+      "town": "Tzfas (Rosh Pina road)",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.960364,
+      "lon": 35.496881,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/501662566",
+        "says": "OSM w501662566: קבר נחום איש גמזו, tags amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/501662566",
+          "kind": "osm",
+          "says": "OSM object named 'קבר נחום איש גמזו'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Binyamin HaTzaddik",
+      "name_he": "קבר בנימין הצדיק",
+      "tzadik": "Binyamin HaTzaddik, Tanna",
+      "town": "Tzfas",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.958487,
+      "lon": 35.499694,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/506420098",
+        "says": "OSM w506420098: קבר בנימין הצדיק, tags amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/506420098",
+          "kind": "osm",
+          "says": "OSM object named 'קבר בנימין הצדיק'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Me'aras Shem va'Ever",
+      "name_he": "מערת שם ועבר",
+      "tzadik": "Shem and Ever (beis midrash cave, traditional)",
+      "town": "Tzfas",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.966481,
+      "lon": 35.495011,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A2%D7%A8%D7%AA_%D7%A9%D7%9D_%D7%95%D7%A2%D7%91%D7%A8",
+        "says": "Hebrew Wikipedia article 'מערת שם ועבר' coordinates 32.96648056,35.49501111"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A2%D7%A8%D7%AA_%D7%A9%D7%9D_%D7%95%D7%A2%D7%91%D7%A8",
+          "kind": "wikipedia",
+          "says": "Byzantine burial cave in old Tzfas, sacred to three religions for ~1,000 years"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/646361968",
+          "kind": "osm",
+          "says": "OSM object named 'שם ועבר'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Rabbi Nechemya, Dosa ben Harkinas, Shimon ben Azai (Tzfas)",
+      "name_he": "קברי רבי נחמיה, דוסא בן הרכינס ושמעון בן עזאי",
+      "tzadik": "R' Nechemya, Dosa ben Harkinas, Shimon ben Azai",
+      "town": "Tzfas (next to Shem va'Ever)",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.966465,
+      "lon": 35.495119,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/14056703649",
+        "says": "OSM n14056703649: קבר רבי נחמיה, tags historic=tomb,amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/14056703649",
+          "kind": "osm",
+          "says": "OSM object named 'קבר רבי נחמיה'"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/14056703650",
+          "kind": "osm",
+          "says": "OSM object named 'קבר דוסא בן הרכינס'"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/14059110476",
+          "kind": "osm",
+          "says": "OSM object named 'קבר שמעון בן עזאי'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Chutzpis HaMeturgeman",
+      "name_he": "קבר חוצפית המתורגמן",
+      "tzadik": "Chutzpis HaMeturgeman, one of the Ten Martyrs",
+      "town": "Tzfas",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.971223,
+      "lon": 35.482133,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/514139736",
+        "says": "OSM w514139736: קבר חוצפית המתורגמן (Chootzpit the translator tomb), tags historic=tomb,amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/514139736",
+          "kind": "osm",
+          "says": "OSM object named 'קבר חוצפית המתורגמן'"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/14056717197",
+          "kind": "osm",
+          "says": "A second OSM point with the same name ~230 m away"
+        }
+      ],
+      "notes": "Two OSM points ~230 m apart."
+    },
+    {
+      "name": "Arizal (Tzfas old cemetery)",
+      "name_he": "קבר האר״י הקדוש",
+      "tzadik": "R' Yitzchak Luria (the Arizal)",
+      "town": "Tzfas",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.967525,
+      "lon": 35.488816,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/646995457",
+        "says": "OSM w646995457: קבר האר\"י הקדוש (Ha'Ari Hakadosh Tomb), tags "
+      },
+      "kever_type": "grave",
+      "yahrzeit": "5 Av",
+      "yahrzeit_he": "ה׳ באב",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%94%D7%90%D7%A8%22%D7%99",
+          "kind": "wikipedia",
+          "says": "Buried in the old cemetery of Tzfas near his teachers and family"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/646995457",
+          "kind": "osm",
+          "says": "OSM 'קבר האר\"י הקדוש' (Ha'Ari Hakadosh Tomb)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Ramak - R' Moshe Cordovero (Tzfas old cemetery)",
+      "name_he": "קבר הרמ״ק",
+      "tzadik": "R' Moshe Cordovero (Ramak)",
+      "town": "Tzfas",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.968781,
+      "lon": 35.489421,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/14056739848",
+        "says": "OSM n14056739848: קבר הרמ\"ק, tags amenity=place_of_worship"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "23 Tammuz",
+      "yahrzeit_he": "כ״ג בתמוז",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/14056739848",
+          "kind": "osm",
+          "says": "OSM object named 'קבר הרמ\"ק'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94%3A%D7%99%D7%94%D7%95%D7%93%D7%99%D7%9D_%D7%94%D7%A7%D7%91%D7%95%D7%A8%D7%99%D7%9D_%D7%91%D7%91%D7%99%D7%AA_%D7%94%D7%A7%D7%91%D7%A8%D7%95%D7%AA_%D7%91%D7%A6%D7%A4%D7%AA",
+          "kind": "wikipedia",
+          "says": "Listed in Hebrew Wikipedia category 'יהודים הקבורים בבית הקברות בצפת'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A9%D7%94_%D7%A7%D7%95%D7%A8%D7%93%D7%95%D7%91%D7%99%D7%A8%D7%95",
+          "kind": "wikipedia",
+          "says": "Died 23 Tammuz 5330"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Hoshea HaNavi (Tzfas old cemetery)",
+      "name_he": "קבר הושע הנביא",
+      "tzadik": "Hoshea ben Be'eri HaNavi (traditional)",
+      "town": "Tzfas",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.968248,
+      "lon": 35.488338,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/14056739842",
+        "says": "OSM n14056739842: קבר הושע הנביא, tags amenity=place_of_worship"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/14056739842",
+          "kind": "osm",
+          "says": "OSM object named 'קבר הושע הנביא'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "HaYanuka (Tzfas old cemetery)",
+      "name_he": "קבר הינוקא",
+      "tzadik": "HaYanuka (Zohar child-sage)",
+      "town": "Tzfas",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.968491,
+      "lon": 35.489029,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/14056739844",
+        "says": "OSM n14056739844: קבר הינוקא, tags amenity=place_of_worship"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/14056739844",
+          "kind": "osm",
+          "says": "OSM object named 'קבר הינוקא'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Chana and her seven sons (Tzfas old cemetery)",
+      "name_he": "קבר חנה ושבעת בניה",
+      "tzadik": "Chana and her seven sons (traditional)",
+      "town": "Tzfas",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.967825,
+      "lon": 35.487936,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/14056739847",
+        "says": "OSM n14056739847: קבר חנה ושבעה בניה, tags amenity=place_of_worship"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/14056739847",
+          "kind": "osm",
+          "says": "OSM object named 'קבר חנה ושבעה בניה'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%97%D7%A0%D7%94_%D7%95%D7%A9%D7%91%D7%A2%D7%AA_%D7%91%D7%A0%D7%99%D7%94",
+          "kind": "wikipedia",
+          "says": "Hebrew Wikipedia article in 'קברי צדיקים בארץ ישראל'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Rabbi Leib Baal HaYesurim (Tzfas old cemetery)",
+      "name_he": "קבר רבי לייב בעל הייסורים",
+      "tzadik": "R' Leib 'Baal HaYesurim'",
+      "town": "Tzfas",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.968185,
+      "lon": 35.488403,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/14056739849",
+        "says": "OSM n14056739849: קבר רבי לייב בעל הייסורים, tags amenity=place_of_worship"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/14056739849",
+          "kind": "osm",
+          "says": "OSM object named 'קבר רבי לייב בעל הייסורים'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Beis Yosef - R' Yosef Karo (Tzfas old cemetery)",
+      "name_he": "קבר מרן הבית יוסף",
+      "tzadik": "R' Yosef Karo (Beis Yosef, Shulchan Aruch)",
+      "town": "Tzfas",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.9686,
+      "lon": 35.4867,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%AA_%D7%94%D7%A2%D7%9C%D7%9E%D7%99%D7%9F_%D7%94%D7%A2%D7%AA%D7%99%D7%A7_%D7%91%D7%A6%D7%A4%D7%AA",
+        "says": "Hebrew Wikipedia / Wikidata Q7061378 coordinates of the old Tzfas cemetery (grave inside the cemetery)"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "13 Nissan",
+      "yahrzeit_he": "י״ג בניסן",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94%3A%D7%99%D7%94%D7%95%D7%93%D7%99%D7%9D_%D7%94%D7%A7%D7%91%D7%95%D7%A8%D7%99%D7%9D_%D7%91%D7%91%D7%99%D7%AA_%D7%94%D7%A7%D7%91%D7%A8%D7%95%D7%AA_%D7%91%D7%A6%D7%A4%D7%AA",
+          "kind": "wikipedia",
+          "says": "Listed in Hebrew Wikipedia category 'יהודים הקבורים בבית הקברות בצפת'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A1%D7%A3_%D7%A7%D7%90%D7%A8%D7%95",
+          "kind": "wikipedia",
+          "says": "Died 13 Nissan 5335"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Alshich HaKadosh (Tzfas old cemetery)",
+      "name_he": "קבר האלשיך הקדוש",
+      "tzadik": "R' Moshe Alshich",
+      "town": "Tzfas",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.9686,
+      "lon": 35.4867,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%AA_%D7%94%D7%A2%D7%9C%D7%9E%D7%99%D7%9F_%D7%94%D7%A2%D7%AA%D7%99%D7%A7_%D7%91%D7%A6%D7%A4%D7%AA",
+        "says": "Hebrew Wikipedia / Wikidata Q7061378 coordinates of the old Tzfas cemetery (grave inside the cemetery)"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "13 Nissan",
+      "yahrzeit_he": "י״ג בניסן",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A9%D7%94_%D7%90%D7%9C%D7%A9%D7%99%D7%9A",
+          "kind": "wikipedia",
+          "says": "Died 13 Nissan 5360 and buried in Tzfas"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94%3A%D7%99%D7%94%D7%95%D7%93%D7%99%D7%9D_%D7%94%D7%A7%D7%91%D7%95%D7%A8%D7%99%D7%9D_%D7%91%D7%91%D7%99%D7%AA_%D7%94%D7%A7%D7%91%D7%A8%D7%95%D7%AA_%D7%91%D7%A6%D7%A4%D7%AA",
+          "kind": "wikipedia",
+          "says": "Listed in Hebrew Wikipedia category 'יהודים הקבורים בבית הקברות בצפת'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Shlomo Alkabetz (Tzfas old cemetery)",
+      "name_he": "קבר רבי שלמה אלקבץ",
+      "tzadik": "R' Shlomo Alkabetz (Lecha Dodi)",
+      "town": "Tzfas",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.9686,
+      "lon": 35.4867,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%AA_%D7%94%D7%A2%D7%9C%D7%9E%D7%99%D7%9F_%D7%94%D7%A2%D7%AA%D7%99%D7%A7_%D7%91%D7%A6%D7%A4%D7%AA",
+        "says": "Hebrew Wikipedia / Wikidata Q7061378 coordinates of the old Tzfas cemetery (grave inside the cemetery)"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94%3A%D7%99%D7%94%D7%95%D7%93%D7%99%D7%9D_%D7%94%D7%A7%D7%91%D7%95%D7%A8%D7%99%D7%9D_%D7%91%D7%91%D7%99%D7%AA_%D7%94%D7%A7%D7%91%D7%A8%D7%95%D7%AA_%D7%91%D7%A6%D7%A4%D7%AA",
+          "kind": "wikipedia",
+          "says": "Listed in Hebrew Wikipedia category 'יהודים הקבורים בבית הקברות בצפת'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Baal Sefer Chareidim - R' Elazar Azikri (Tzfas old cemetery)",
+      "name_he": "קבר בעל ספר חרדים",
+      "tzadik": "R' Elazar Azikri (Sefer Chareidim, Yedid Nefesh)",
+      "town": "Tzfas",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.9686,
+      "lon": 35.4867,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%AA_%D7%94%D7%A2%D7%9C%D7%9E%D7%99%D7%9F_%D7%94%D7%A2%D7%AA%D7%99%D7%A7_%D7%91%D7%A6%D7%A4%D7%AA",
+        "says": "Hebrew Wikipedia / Wikidata Q7061378 coordinates of the old Tzfas cemetery (grave near the Arizal)"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%90%D7%9C%D7%A2%D7%96%D7%A8_%D7%90%D7%96%D7%9B%D7%A8%D7%99",
+          "kind": "wikipedia",
+          "says": "In 2009 it was published that his grave was found near the Arizal's grave in the old cemetery"
+        }
+      ],
+      "notes": "Grave identified in 2009."
+    },
+    {
+      "name": "Rabbi Pinchas ben Yair (Tzfas old cemetery)",
+      "name_he": "קבר רבי פנחס בן יאיר",
+      "tzadik": "R' Pinchas ben Yair, Tanna",
+      "town": "Tzfas",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.9686,
+      "lon": 35.4867,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%AA_%D7%94%D7%A2%D7%9C%D7%9E%D7%99%D7%9F_%D7%94%D7%A2%D7%AA%D7%99%D7%A7_%D7%91%D7%A6%D7%A4%D7%AA",
+        "says": "Hebrew Wikipedia / Wikidata Q7061378 coordinates of the old Tzfas cemetery (grave inside the cemetery)"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": "Custom: circle the grave seven times while saying Ana B'Choach.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A8%D7%91%D7%99_%D7%A4%D7%99%D7%A0%D7%97%D7%A1_%D7%91%D7%9F_%D7%99%D7%90%D7%99%D7%A8",
+          "kind": "wikipedia",
+          "says": "Emek HaMelech (in the Arizal's name) says he is buried in the old Tzfas cemetery under a pile of stones; visitors circle it 7 times saying Ana B'Choach"
+        }
+      ],
+      "notes": "Late tradition (Emek HaMelech)."
+    },
+    {
+      "name": "Rav Ashi (Har Shnan)",
+      "name_he": "קבר רב אשי",
+      "tzadik": "Rav Ashi, Amora (traditional)",
+      "town": "Har Shnan (Ramim ridge, Lebanon border)",
+      "country": "Israel",
+      "address": null,
+      "lat": 33.208836,
+      "lon": 35.536963,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/12192863190",
+        "says": "OSM n12192863190: קבר הרב אשי (Tomb of Rav Ashi), tags historic=tomb"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": "Closed military zone on the Lebanon border; entry only with army coordination.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/12192863190",
+          "kind": "osm",
+          "says": "OSM object named 'קבר הרב אשי'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%94%D7%A8_%D7%A9%D7%A0%D7%90%D7%9F",
+          "kind": "wikipedia",
+          "says": "The tomb was a disputed point on the Israel-Lebanon border; area is a closed military zone"
+        }
+      ],
+      "notes": "Rav Ashi was a Babylonian Amora; the Galil attribution is folk tradition."
+    },
+    {
+      "name": "Nachum HaNavi (Kfar Nachum tradition)",
+      "name_he": "קבר נחום הנביא",
+      "tzadik": "Nachum HaElkoshi HaNavi (traditional)",
+      "town": "Kfar Nachum",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.883902,
+      "lon": 35.576129,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/12532903501",
+        "says": "OSM n12532903501: קבר נחום הנביא, tags historic=tomb"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "unclear",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/12532903501",
+          "kind": "osm",
+          "says": "OSM object named 'קבר נחום הנביא'"
+        }
+      ],
+      "notes": "Only one source (OSM); other traditions place Nachum elsewhere."
+    },
+    {
+      "name": "Rabbi Masya ben Charash",
+      "name_he": "קבר רבי מתיא בן חרש",
+      "tzadik": "R' Masya ben Charash, Tanna",
+      "town": "near Kfar Chananya / Lower Galil",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.842641,
+      "lon": 35.397065,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/13593780665",
+        "says": "OSM n13593780665: קבר מתיא בן חרש, tags amenity=place_of_worship"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/13593780665",
+          "kind": "osm",
+          "says": "OSM object named 'קבר מתיא בן חרש'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Rabbi Meir Baal HaNes",
+      "name_he": "קבר רבי מאיר בעל הנס",
+      "tzadik": "R' Meir Baal HaNes",
+      "town": "Tiberias",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.766211,
+      "lon": 35.549819,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%A8%D7%91%D7%99_%D7%9E%D7%90%D7%99%D7%A8_%D7%91%D7%A2%D7%9C_%D7%94%D7%A0%D7%A1",
+        "says": "Hebrew Wikipedia article 'קבר רבי מאיר בעל הנס' coordinates 32.76621111,35.54981944"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "14 Iyar (Pesach Sheni)",
+      "yahrzeit_he": "י״ד באייר (פסח שני)",
+      "confidence": "confirmed",
+      "visiting": "Large shul and kollel in the compound; hilula on the night of Pesach Sheni.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%A8%D7%91%D7%99_%D7%9E%D7%90%D7%99%D7%A8_%D7%91%D7%A2%D7%9C_%D7%94%D7%A0%D7%A1",
+          "kind": "wikipedia",
+          "says": "Tomb compound in Tiberias with a large shul and kollel; hilula on the night of Pesach Sheni (14 Iyar) with thousands"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/278477621",
+          "kind": "osm",
+          "says": "OSM 'קבר רבי מאיר' at the same spot"
+        }
+      ],
+      "notes": "The identity of the person buried here is debated."
+    },
+    {
+      "name": "Rambam, Shelah HaKadosh and Rabban Yochanan ben Zakai",
+      "name_he": "קבר הרמב״ם, השל״ה הקדוש ורבן יוחנן בן זכאי",
+      "tzadik": "Rambam (R' Moshe ben Maimon); Shelah HaKadosh (R' Yeshaya Horowitz); Rabban Yochanan ben Zakai",
+      "town": "Tiberias",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.79,
+      "lon": 35.5372,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%94%D7%A8%D7%9E%D7%91%22%D7%9D",
+        "says": "Hebrew Wikipedia article 'קבר הרמב\"ם' coordinates 32.79,35.5372"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "20 Teves (Rambam)",
+      "yahrzeit_he": "כ׳ בטבת (הרמב״ם)",
+      "confidence": "confirmed",
+      "visiting": "Next to the Maimonides Heritage Center (opened 2009). Many visit the Shelah on 29 Iyar (erev Rosh Chodesh Sivan) to say his tefilla for children.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%94%D7%A8%D7%9E%D7%91%22%D7%9D",
+          "kind": "wikipedia",
+          "says": "The Rambam's tomb is in Tiberias; died 20 Teves 4965"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A2%D7%99%D7%94_%D7%94%D7%9C%D7%95%D7%99_%D7%94%D7%95%D7%A8%D7%95%D7%91%D7%99%D7%A5",
+          "kind": "wikipedia",
+          "says": "The Shelah's grave is in Tiberias in the plot where the Rambam and (per one source) R' Yochanan ben Zakai are buried; many visit on 29 Iyar"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/2404045955",
+          "kind": "osm",
+          "says": "OSM 'קבר הרמב\"ם' (Tomb of Maimonides)"
+        }
+      ],
+      "notes": "Shelah's yahrzeit is usually given as 11 Nissan (Wikipedia notes this date is doubtful). Coordinates in sources are rounded (~100 m)."
+    },
+    {
+      "name": "Rabbi Akiva (Tiberias)",
+      "name_he": "קבר רבי עקיבא",
+      "tzadik": "R' Akiva, Tanna",
+      "town": "Tiberias",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.788569,
+      "lon": 35.528844,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/5944266787",
+        "says": "OSM n5944266787: קבר רבי עקיבא (Tomb of Rabbi Akiva), tags historic=tomb,amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/5944266787",
+          "kind": "osm",
+          "says": "OSM 'קבר רבי עקיבא' (Tomb of Rabbi Akiva), jewish"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A8%D7%91%D7%99_%D7%A2%D7%A7%D7%99%D7%91%D7%90",
+          "kind": "wikipedia",
+          "says": "Folk tradition places his grave in Tiberias; early sources point to Caesarea"
+        }
+      ],
+      "notes": "Burial place disputed (Tiberias vs Caesarea)."
+    },
+    {
+      "name": "Rachel wife of Rabbi Akiva",
+      "name_he": "קבר רחל אשת רבי עקיבא",
+      "tzadik": "Rachel bas Kalba Savua",
+      "town": "Tiberias",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.780539,
+      "lon": 35.541919,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/13960519502",
+        "says": "OSM n13960519502: קבר רחל, אשת רבי עקיבא (Tomb of Rachel, wife of Rabbi Akiva), tags historic=tomb"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/13960519502",
+          "kind": "osm",
+          "says": "OSM object named 'קבר רחל, אשת רבי עקיבא'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%A8%D7%97%D7%9C_%D7%90%D7%A9%D7%AA_%D7%A8%D7%91%D7%99_%D7%A2%D7%A7%D7%99%D7%91%D7%90",
+          "kind": "wikipedia",
+          "says": "Burial place not in Chazal and disputed; Jewish tradition places it in Tiberias"
+        }
+      ],
+      "notes": "Disputed site (also a former mosque, Sitt Sukayna)."
+    },
+    {
+      "name": "Ramchal (Tiberias tradition)",
+      "name_he": "ציון הרמח״ל - טבריה",
+      "tzadik": "R' Moshe Chaim Luzzatto (Ramchal) - traditional Tiberias site",
+      "town": "Tiberias",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.788648,
+      "lon": 35.528592,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/14056724868",
+        "says": "OSM n14056724868: קבר הרמח\"ל (Tomb of the Ramchal), tags historic=tomb,amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "unclear",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/14056724868",
+          "kind": "osm",
+          "says": "OSM 'קבר הרמח\"ל' (Tomb of the Ramchal) next to R' Akiva"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A8%D7%9E%D7%97%22%D7%9C",
+          "kind": "wikipedia",
+          "says": "Research shows he was buried in the old Jewish cemetery of Kfar Yasif next to R' Malchi; the claim that he is buried in Tiberias next to R' Akiva is called baseless"
+        }
+      ],
+      "notes": "Hebrew Wikipedia rejects the Tiberias tradition; see the Kfar Yasif entry. Kept because people visit it."
+    },
+    {
+      "name": "Ramchal (Kfar Yasif old Jewish cemetery)",
+      "name_he": "קבר הרמח״ל - כפר יאסיף",
+      "tzadik": "R' Moshe Chaim Luzzatto (Ramchal)",
+      "town": "Kfar Yasif",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.954117,
+      "lon": 35.163267,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%A4%D7%A8_%D7%99%D7%90%D7%A1%D7%99%D7%A3",
+        "says": "Hebrew Wikipedia: Kfar Yasif village coordinates (grave is in the old Jewish cemetery of the village)"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "26 Iyar",
+      "yahrzeit_he": "כ״ו באייר",
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A8%D7%9E%D7%97%22%D7%9C",
+          "kind": "wikipedia",
+          "says": "His grave is next to that of R' Malchi in the old Jewish cemetery of Kfar Yasif (Akko was avoided for being doubtfully in Eretz Yisrael)"
+        }
+      ],
+      "notes": "Pin is the village, not the cemetery."
+    },
+    {
+      "name": "Kever HaImahos (Tomb of the Matriarchs)",
+      "name_he": "קבר האמהות",
+      "tzadik": "Bilha, Zilpa, Yocheved, Tzipora, Elisheva, Avigail and others (tradition)",
+      "town": "Tiberias",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.802,
+      "lon": 35.522611,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%94%D7%90%D7%9E%D7%94%D7%95%D7%AA",
+        "says": "Hebrew Wikipedia article 'קבר האמהות' coordinates 32.802,35.52261111"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%94%D7%90%D7%9E%D7%94%D7%95%D7%AA",
+          "kind": "wikipedia",
+          "says": "Ancient tomb compound in Tiberias that per a tradition documented from the 12th c. holds biblical women, mostly of Moshe's family"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/3808058083",
+          "kind": "osm",
+          "says": "OSM object named 'קבר האימהות'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Rabbi Chiya and his sons",
+      "name_he": "קבר רבי חייא ובניו",
+      "tzadik": "R' Chiya and his sons Yehuda and Chizkiya",
+      "town": "Tiberias",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.785801,
+      "lon": 35.532461,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/14056724867",
+        "says": "OSM n14056724867: קבר רבי חייא ובניו, tags amenity=place_of_worship"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/14056724867",
+          "kind": "osm",
+          "says": "OSM object named 'קבר רבי חייא ובניו'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94%3A%D7%A7%D7%91%D7%A8%D7%99_%D7%A6%D7%93%D7%99%D7%A7%D7%99%D7%9D_%D7%91%D7%98%D7%91%D7%A8%D7%99%D7%94",
+          "kind": "wikipedia",
+          "says": "Listed in Hebrew Wikipedia category 'קברי צדיקים בטבריה'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Tiberias old Jewish cemetery (Chassidic and Sephardi gedolim)",
+      "name_he": "בית הקברות היהודי העתיק בטבריה",
+      "tzadik": "R' Chaim Abulafia; R' Menachem Mendel of Vitebsk; R' Avraham HaKohen of Kalisk; and others",
+      "town": "Tiberias",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.780961,
+      "lon": 35.543,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%AA_%D7%94%D7%A7%D7%91%D7%A8%D7%95%D7%AA_%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99_%D7%94%D7%A2%D7%AA%D7%99%D7%A7_%D7%91%D7%98%D7%91%D7%A8%D7%99%D7%94",
+        "says": "Hebrew Wikipedia article 'בית הקברות היהודי העתיק בטבריה' coordinates 32.78096111,35.543"
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%97%D7%99%D7%99%D7%9D_%D7%90%D7%91%D7%95%D7%9C%D7%A2%D7%A4%D7%99%D7%94_%28%D7%94%D7%A9%D7%A0%D7%99%29",
+          "kind": "wikipedia",
+          "says": "Died 6 Nissan 5504, buried in the old cemetery in southern Tiberias"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A0%D7%97%D7%9D_%D7%9E%D7%A0%D7%93%D7%9C_%D7%9E%D7%95%D7%95%D7%99%D7%98%D7%91%D7%A1%D7%A7",
+          "kind": "wikipedia",
+          "says": "Died 1 Iyar 5548, buried in the old cemetery of Tiberias in the plot of the Baal Shem Tov's students; grave renovated 5773"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%90%D7%91%D7%A8%D7%94%D7%9D_%D7%94%D7%9B%D7%94%D7%9F_%D7%9E%D7%A7%D7%9C%D7%99%D7%A1%D7%A7",
+          "kind": "wikipedia",
+          "says": "Died 4 Shvat 5570, buried in the Tiberias cemetery"
+        }
+      ],
+      "notes": "Yahrzeits: R' Chaim Abulafia 6 Nissan; R' Menachem Mendel of Vitebsk 1 Iyar; R' Avraham of Kalisk 4 Shvat."
+    },
+    {
+      "name": "Nitai HaArbeli",
+      "name_he": "קבר נתאי הארבלי",
+      "tzadik": "Nitai HaArbeli, of the Zugos",
+      "town": "Arbel",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.812697,
+      "lon": 35.484417,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%91%D7%9C_%28%D7%9E%D7%95%D7%A9%D7%91%29",
+        "says": "Hebrew Wikipedia: Arbel moshav coordinates"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A0%D7%AA%D7%90%D7%99_%D7%94%D7%90%D7%A8%D7%91%D7%9C%D7%99",
+          "kind": "wikipedia",
+          "says": "By medieval folk tradition buried in his town Arbel; a 2007 study placed the traditional grave in the Arbel settlement"
+        }
+      ],
+      "notes": "Pin is the Arbel moshav, not the grave."
+    },
+    {
+      "name": "Rabbi Chanina ben Dosa (Arraba)",
+      "name_he": "קבר רבי חנינא בן דוסא",
+      "tzadik": "R' Chanina ben Dosa, Tanna",
+      "town": "Arraba",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.851622,
+      "lon": 35.338082,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%A2%D7%A8%D7%90%D7%91%D7%94",
+        "says": "Hebrew Wikipedia: Arraba town coordinates"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A8%D7%91%D7%99_%D7%97%D7%A0%D7%99%D7%A0%D7%90_%D7%91%D7%9F_%D7%93%D7%95%D7%A1%D7%90",
+          "kind": "wikipedia",
+          "says": "Lived in Arav (today Arraba) where a grave attributed to him exists; a pilgrimage site already in the Geonic period"
+        }
+      ],
+      "notes": "Pin is the town, not the grave. Other traditions: Ein Zeitim, Tzfas."
+    },
+    {
+      "name": "Rabbi Yehuda HaNasi (Beit She'arim)",
+      "name_he": "קבר רבי יהודה הנשיא - בית שערים",
+      "tzadik": "R' Yehuda HaNasi (Rebbi)",
+      "town": "Beit She'arim National Park",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.70324,
+      "lon": 35.12873,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%A8%D7%91%D7%99_%D7%99%D7%94%D7%95%D7%93%D7%94_%D7%94%D7%A0%D7%A9%D7%99%D7%90",
+        "says": "Hebrew Wikipedia article 'קבר רבי יהודה הנשיא' coordinates 32.70324,35.12873"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": "Inside Beit She'arim National Park (entrance fee, park hours).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%A8%D7%91%D7%99_%D7%99%D7%94%D7%95%D7%93%D7%94_%D7%94%D7%A0%D7%A9%D7%99%D7%90",
+          "kind": "wikipedia",
+          "says": "Per Chazal his grave is in Beit She'arim, also accepted by researchers; a folk tradition from the 11th c. places it in Tzippori"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/745362514",
+          "kind": "osm",
+          "says": "OSM 'Cave of Rabbi Yehuda Hanasi'"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/4005341555",
+          "kind": "osm",
+          "says": "OSM 'קבר רבי יהודה הנשיא' monument in Tzippori (folk tradition)"
+        }
+      ],
+      "notes": "An alternative traditional tziyun exists in Tzippori."
+    },
+    {
+      "name": "Rabbi Yehuda ben Bava",
+      "name_he": "ציון התנא רבי יהודה בן בבא",
+      "tzadik": "R' Yehuda ben Bava, one of the Ten Martyrs",
+      "town": "between Usha and Shfar'am (near Kiryat Ata)",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.799982,
+      "lon": 35.158085,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/7417569686",
+        "says": "OSM n7417569686: ציון התנא רבי יהודה בן בבא, tags amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "unclear",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/7417569686",
+          "kind": "osm",
+          "says": "OSM object named 'ציון התנא רבי יהודה בן בבא'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A8%D7%91%D7%99_%D7%99%D7%94%D7%95%D7%93%D7%94_%D7%91%D7%9F_%D7%91%D7%91%D7%90",
+          "kind": "wikipedia",
+          "says": "R' Baruch Abuchatzeira announced the finding of the grave attributed to him in 1987 near Kiryat Ata"
+        }
+      ],
+      "notes": "Modern identification (1987)."
+    },
+    {
+      "name": "Rabbi Abahu (Caesarea)",
+      "name_he": "קבר רבי אבהו",
+      "tzadik": "R' Abahu, Amora of Caesarea",
+      "town": "Caesarea",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.504709,
+      "lon": 34.891161,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/14087969974",
+        "says": "OSM n14087969974: קבר רבי אבהו, tags amenity=place_of_worship"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/14087969974",
+          "kind": "osm",
+          "says": "OSM object named 'קבר רבי אבהו'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Me'aras HaMachpela (Cave of the Patriarchs)",
+      "name_he": "מערת המכפלה",
+      "tzadik": "Adam and Chava; Avraham, Sarah, Yitzchak, Rivka, Yaakov, Leah",
+      "town": "Hevron (Judea/Samaria)",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.52478,
+      "lon": 35.110794,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/1302827171",
+        "says": "OSM w1302827171: מערת המכפלה (Cave of the Patriarchs), tags historic=building,landuse=religious"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": "Divided site since 1994; Avner's tomb entry rules refer to 'days when the whole Machpela is open to Jews'.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A2%D7%A8%D7%AA_%D7%94%D7%9E%D7%9B%D7%A4%D7%9C%D7%94",
+          "kind": "wikipedia",
+          "says": "Per Jewish tradition and the Torah the burial place of Adam and Chava and the Avos and Imahos (Leah)"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/1302827171",
+          "kind": "osm",
+          "says": "OSM building 'מערת המכפלה' (Cave of the Patriarchs)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Avner ben Ner",
+      "name_he": "קבר אבנר בן נר",
+      "tzadik": "Avner ben Ner",
+      "town": "Hevron (Judea/Samaria)",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.524463,
+      "lon": 35.109973,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%90%D7%91%D7%A0%D7%A8_%D7%91%D7%9F_%D7%A0%D7%A8",
+        "says": "Hebrew Wikipedia article 'קבר אבנר בן נר' coordinates 31.52446262,35.10997309"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": "Open to Jews only Mon->Tue night and Thu->Fri night 22:00-03:00, and on days the whole Machpela is open to Jews.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%90%D7%91%D7%A0%D7%A8_%D7%91%D7%9F_%D7%A0%D7%A8",
+          "kind": "wikipedia",
+          "says": "Located by tradition next to Me'aras HaMachpela; open to Jews Monday-to-Tuesday night and Thursday-to-Friday night 22:00-03:00, and on days the whole Machpela is open to Jews"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Yishai and Rus (Tel Rumeida)",
+      "name_he": "קבר ישי ורות",
+      "tzadik": "Yishai (father of Dovid) and Rus",
+      "town": "Hevron (Judea/Samaria)",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.524435,
+      "lon": 35.101714,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/6557972137",
+        "says": "OSM n6557972137: קבר ישי ורות, tags amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": "Small shul open year-round; many visit on Shavuos. Army post on site.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%99%D7%A9%D7%99_%D7%95%D7%A8%D7%95%D7%AA",
+          "kind": "wikipedia",
+          "says": "Ancient structure on Tel Rumeida attributed to Rus and Yishai; small shul receives visitors year-round, especially on Shavuos"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/6557972137",
+          "kind": "osm",
+          "says": "OSM object named 'קבר ישי ורות'"
+        }
+      ],
+      "notes": "English Wikipedia coordinate differs by ~200 m; OSM and Hebrew Wikipedia agree."
+    },
+    {
+      "name": "Otniel ben Knaz",
+      "name_he": "קבר עתניאל בן קנז",
+      "tzadik": "Otniel ben Knaz, first Shofet",
+      "town": "Hevron (Judea/Samaria)",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.526375,
+      "lon": 35.099481,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%A2%D7%AA%D7%A0%D7%99%D7%90%D7%9C_%D7%91%D7%9F_%D7%A7%D7%A0%D7%96",
+        "says": "Hebrew Wikipedia article 'קבר עתניאל בן קנז' coordinates 31.526375,35.099481"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": "Open to Jews only a few times a year with IDF escort (Tisha B'Av, Chol HaMoed, Shabbos Chayei Sarah).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%A2%D7%AA%D7%A0%D7%99%D7%90%D7%9C_%D7%91%D7%9F_%D7%A7%D7%A0%D7%96",
+          "kind": "wikipedia",
+          "says": "Building near Kikar HaShoter in Hevron with a burial cave; Jews enter a few times a year with army security (Tisha B'Av, Chol HaMoed Sukkos and Pesach, Shabbos Chayei Sarah)"
+        }
+      ],
+      "notes": "Wikidata/English Wikipedia have a coarse coordinate ~800 m off; the Hebrew Wikipedia coordinate is used."
+    },
+    {
+      "name": "Kever Rachel",
+      "name_he": "קבר רחל אמנו",
+      "tzadik": "Rachel Imeinu",
+      "town": "Beit Lechem (Bethlehem) / Jerusalem border",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.719349,
+      "lon": 35.20209,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/1002265723",
+        "says": "OSM w1002265723: قبر راحيل (Rachel's Tomb), tags amenity=place_of_worship"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "11 Cheshvan",
+      "yahrzeit_he": "י״א בחשוון",
+      "confidence": "confirmed",
+      "visiting": "Reached through a walled corridor under Israeli control; Jerusalem bus line 163 runs to Kever Rachel (OSM route relation 13439761). Busiest on 11 Cheshvan.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%A8%D7%97%D7%9C",
+          "kind": "wikipedia",
+          "says": "Structure at the northern entrance of Beit Lechem under Israeli control via a narrow walled corridor; used for prayer all year, especially on 11 Cheshvan"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/1002265723",
+          "kind": "osm",
+          "says": "OSM place_of_worship 'קבר רחל' (Rachel's Tomb)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Kever Shmuel HaNavi (Nabi Samwil)",
+      "name_he": "קבר שמואל הנביא",
+      "tzadik": "Shmuel HaNavi",
+      "town": "Nabi Samwil, north of Ramot (Jerusalem)",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.832813,
+      "lon": 35.180209,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/1302819576",
+        "says": "OSM w1302819576: قبر النبي صموئيل (Tomb of Samuel), tags amenity=place_of_worship"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "28 Iyar",
+      "yahrzeit_he": "כ״ח באייר",
+      "confidence": "confirmed",
+      "visiting": "Shul with the tziyun is on the lower level (mosque above); separate men's and women's rooms; open to visitors.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A0%D7%91%D7%99_%D7%A1%D7%9E%D7%95%D7%90%D7%9C",
+          "kind": "wikipedia",
+          "says": "Site sacred to three religions as Shmuel HaNavi's grave; shul in the basement with separate rooms for men and women; mass pilgrimage on 28 and 29 Iyar"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Kever Yosef (Shechem)",
+      "name_he": "קבר יוסף",
+      "tzadik": "Yosef HaTzaddik",
+      "town": "Shechem / Balata (Judea/Samaria)",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.213207,
+      "lon": 35.285065,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/1193490603",
+        "says": "OSM w1193490603: قبر يوسف (Joseph's Tomb), tags historic=tomb,amenity=place_of_worship"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": "Visits only with IDF security (organized night visits); no independent access.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%99%D7%95%D7%A1%D7%A3",
+          "kind": "wikipedia",
+          "says": "Tomb attributed by Jewish tradition to Yosef son of Yaakov, at Balata on the edge of Shechem; visits are made only with army security"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/1193490603",
+          "kind": "osm",
+          "says": "OSM 'קבר יוסף' (Joseph's Tomb)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Yehoshua bin Nun (Kifl Hares)",
+      "name_he": "קבר יהושע בן נון",
+      "tzadik": "Yehoshua bin Nun (and Nun his father by tradition)",
+      "town": "Kifl Hares (near Ariel, Judea/Samaria)",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.118742,
+      "lon": 35.157296,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/906780278",
+        "says": "OSM w906780278: مقام يوشع بن نون (Tomb of Joshua Ben Nun), tags amenity=place_of_worship"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "26 Nissan",
+      "yahrzeit_he": "כ״ו בניסן",
+      "confidence": "likely",
+      "visiting": "Only on organized nights with IDF security (mainly around 26 Nissan).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%99%D7%94%D7%95%D7%A9%D7%A2_%D7%91%D7%9F_%D7%A0%D7%95%D7%9F",
+          "kind": "wikipedia",
+          "says": "Folk tradition identifies the grave in the village Kifl Hares, ~1 km NW of Ariel; Jews visit on his yahrzeit 26 Nissan and nearby days; the IDF takes control of the village for security"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/906780278",
+          "kind": "osm",
+          "says": "OSM 'קבר יהושע בן נון' (Tomb of Joshua Ben Nun)"
+        }
+      ],
+      "notes": "Other identifications exist (Timnat Serach, Jordan)."
+    },
+    {
+      "name": "Kalev ben Yefuneh (Kifl Hares)",
+      "name_he": "קבר כלב בן יפונה",
+      "tzadik": "Kalev ben Yefuneh",
+      "town": "Kifl Hares (near Ariel, Judea/Samaria)",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.119545,
+      "lon": 35.156899,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%9B%D7%9C%D7%91_%D7%91%D7%9F_%D7%99%D7%A4%D7%95%D7%A0%D7%94",
+        "says": "Hebrew Wikipedia article 'קבר כלב בן יפונה' coordinates 32.1195446,35.1568986"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": "With IDF security only (same nights as Yehoshua bin Nun), Asara B'Teves and Shabbos Shelach.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%9B%D7%9C%D7%91_%D7%91%D7%9F_%D7%99%D7%A4%D7%95%D7%A0%D7%94",
+          "kind": "wikipedia",
+          "says": "Structure in Kifl Hares identified with Kalev's grave; no known yahrzeit, so visitors come on 10 Teves and on the Friday night near Parshas Shelach"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Elazar ben Aharon HaKohen and Givat Pinchas (Awarta)",
+      "name_he": "קבר אלעזר בן אהרן הכהן וגבעת פינחס",
+      "tzadik": "Elazar HaKohen; nearby Pinchas and the Seventy Elders (Givat Pinchas)",
+      "town": "Awarta (Judea/Samaria)",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.16009,
+      "lon": 35.28107,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%90%D7%9C%D7%A2%D7%96%D7%A8_%D7%91%D7%9F_%D7%90%D7%94%D7%A8%D7%9F_%D7%94%D7%9B%D7%94%D7%9F",
+        "says": "Hebrew Wikipedia article 'קבר אלעזר בן אהרן הכהן' coordinates 32.16009,35.28107"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": "Visits only in organized nights with heavy IDF security (1 Av, 5 Shvat).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%90%D7%9C%D7%A2%D7%96%D7%A8_%D7%91%D7%9F_%D7%90%D7%94%D7%A8%D7%9F_%D7%94%D7%9B%D7%94%D7%9F",
+          "kind": "wikipedia",
+          "says": "Medieval Jewish tradition identifies the grave with a structure in Awarta; new custom to visit on Aharon HaKohen's yahrzeit 1 Av"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%92%D7%91%D7%A2%D7%AA_%D7%A4%D7%99%D7%A0%D7%97%D7%A1",
+          "kind": "wikipedia",
+          "says": "Several graves on the hill in Awarta attributed to biblical figures; visitors come to the Seventy Elders on 5 Shvat"
+        }
+      ],
+      "notes": "Pinchas's own tziyun on Givat Pinchas had no published coordinates."
+    },
+    {
+      "name": "Itamar ben Aharon HaKohen (Awarta)",
+      "name_he": "קבר איתמר בן אהרן הכהן",
+      "tzadik": "Itamar ben Aharon HaKohen",
+      "town": "Awarta (Judea/Samaria)",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.162226,
+      "lon": 35.286887,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%90%D7%99%D7%AA%D7%9E%D7%A8_%D7%91%D7%9F_%D7%90%D7%94%D7%A8%D7%9F_%D7%94%D7%9B%D7%94%D7%9F",
+        "says": "Hebrew Wikipedia article 'קבר איתמר בן אהרן הכהן' coordinates 32.162226,35.286887"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": "Visits only with IDF security (mainly 1 Av).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%90%D7%99%D7%AA%D7%9E%D7%A8_%D7%91%D7%9F_%D7%90%D7%94%D7%A8%D7%9F_%D7%94%D7%9B%D7%94%D7%9F",
+          "kind": "wikipedia",
+          "says": "Structure in Awarta that Jewish tradition identifies as Itamar's grave; many visit on 1 Av under army security"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Amos HaNavi (Tekoa)",
+      "name_he": "קבר עמוס הנביא",
+      "tzadik": "Amos HaNavi",
+      "town": "Tekoa / Tuqu' (Judea/Samaria)",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.636416,
+      "lon": 35.20981,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.wikidata.org/wiki/Q119719894",
+        "says": "Wikidata 'tomb of Amos' P625 31.636416,35.20981"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "unclear",
+      "visiting": "Rare visits, only with IDF escort.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%A2%D7%9E%D7%95%D7%A1",
+          "kind": "wikipedia",
+          "says": "Several traditions; the cave is near the village Tuqu'; Israeli visits since Oslo are very rare and only with IDF escort"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Binyamin ben Yaakov (Nabi Yamin)",
+      "name_he": "קבר בנימין בן יעקב",
+      "tzadik": "Binyamin son of Yaakov Avinu",
+      "town": "Neve Yamin (near Kfar Saba)",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.178909,
+      "lon": 34.945172,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/743382925",
+        "says": "OSM n743382925: קבר בנימין בן יעקב (Benjamin's Tomb), tags historic=tomb,amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A0%D7%91%D7%99_%D7%99%D7%9E%D7%99%D7%9F",
+          "kind": "wikipedia",
+          "says": "Site in Neve Yamin near Kfar Saba considered Binyamin's grave; described in 'Yichus HaAvos' (1537)"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/743382925",
+          "kind": "osm",
+          "says": "OSM tomb 'קבר בנימין בן יעקב', jewish"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Dan ben Yaakov (Eshtaol)",
+      "name_he": "קבר דן בן יעקב",
+      "tzadik": "Dan son of Yaakov Avinu (traditional)",
+      "town": "Eshtaol junction area",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.785567,
+      "lon": 34.998794,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/1156237259",
+        "says": "OSM n1156237259: קבר דן בן יעקב (Dan Ben Yakov Grave), tags historic=tomb,amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "unclear",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/1156237259",
+          "kind": "osm",
+          "says": "OSM tomb 'קבר דן בן יעקב', jewish"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/14090182952",
+          "kind": "osm",
+          "says": "Another OSM point with the same name ~650 m away"
+        }
+      ],
+      "notes": "Two OSM points ~650 m apart; pin is the older tomb node. Traditional attribution."
+    },
+    {
+      "name": "Shimshon and Manoach (Tzora)",
+      "name_he": "קבר שמשון ומנוח",
+      "tzadik": "Shimshon HaGibor and his father Manoach (traditional)",
+      "town": "Tzora / Eshtaol",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.774057,
+      "lon": 34.985172,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/1080917781",
+        "says": "OSM n1080917781: קבר שמשון (Samson's grave), tags historic=tomb,amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/1080917781",
+          "kind": "osm",
+          "says": "OSM tomb 'קבר שמשון' (Samson's grave), jewish"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Yehuda ben Yaakov (Yehud)",
+      "name_he": "קבר יהודה בן יעקב",
+      "tzadik": "Yehuda son of Yaakov Avinu (traditional)",
+      "town": "Yehud",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.030874,
+      "lon": 34.887528,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/8281773511",
+        "says": "OSM n8281773511: קבר יהודה (Tomb of Judah), tags amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "unclear",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/8281773511",
+          "kind": "osm",
+          "says": "OSM place_of_worship 'קבר יהודה' (Tomb of Judah), jewish"
+        }
+      ],
+      "notes": "Traditional attribution only; single source."
+    },
+    {
+      "name": "Matisyahu ben Yochanan HaKohen (Modiin)",
+      "name_he": "קבר מתתיהו",
+      "tzadik": "Matisyahu the Chashmonai (traditional)",
+      "town": "Modiin",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.934887,
+      "lon": 34.994134,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/9315565017",
+        "says": "OSM n9315565017: קבר מתתיהו, tags historic=tomb,amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "unclear",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/9315565017",
+          "kind": "osm",
+          "says": "OSM tomb 'קבר מתתיהו', jewish"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/1697800378",
+          "kind": "osm",
+          "says": "OSM memorial 'קברות המכבים' (Maccabi Tombs) nearby"
+        }
+      ],
+      "notes": "Traditional attribution; single source."
+    },
+    {
+      "name": "Rabban Gamliel of Yavne",
+      "name_he": "קבר רבן גמליאל",
+      "tzadik": "Rabban Gamliel of Yavne (traditional)",
+      "town": "Yavne",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.867779,
+      "lon": 34.74268,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/372841590",
+        "says": "OSM w372841590: קבר רבן גמליאל (Rabban Gamliel Grave), tags landuse=religious"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": "Separate men's and women's sides; annual hilula on 18 Sivan (started by Yavne council, not his yahrzeit).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%A8%D7%91%D7%9F_%D7%92%D7%9E%D7%9C%D7%99%D7%90%D7%9C",
+          "kind": "wikipedia",
+          "says": "Mamluk-era mausoleum in SE Yavne; medieval Jewish tradition identifies it as Rabban Gamliel's grave (Muslim tradition: Abu Hurayra); hall split for men and women; hilula held every year on 18 Sivan"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/372841590",
+          "kind": "osm",
+          "says": "OSM object named 'קבר רבן גמליאל'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Baba Sali (Netivot)",
+      "name_he": "קבר הבבא סאלי",
+      "tzadik": "R' Yisrael Abuchatzeira (Baba Sali)",
+      "town": "Netivot",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.430356,
+      "lon": 34.585493,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/387379428",
+        "says": "OSM w387379428: קבר הבאבא סאלי (Tomb of the Baba Sali), tags historic=tomb"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "4 Shvat",
+      "yahrzeit_he": "ד׳ בשבט",
+      "confidence": "confirmed",
+      "visiting": "Separate men's and women's sides, each with access to the grave; mass hilula on 4 Shvat and another pilgrimage on Lag BaOmer.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%94%D7%91%D7%90%D7%91%D7%90_%D7%A1%D7%90%D7%9C%D7%99",
+          "kind": "wikipedia",
+          "says": "The tomb compound in Netivot, the most prominent kever in southern Israel; men's and women's sides; mass hilula on 4 Shvat and another on Lag BaOmer; about a quarter million visitors a year"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/387379428",
+          "kind": "osm",
+          "says": "OSM object named 'קבר הבאבא סאלי'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Baba Shalom Ifergan (Netivot)",
+      "name_he": "קבר הבבא שלום איפרגן",
+      "tzadik": "R' Shalom Ifergan (Baba Shalom)",
+      "town": "Netivot",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.431229,
+      "lon": 34.585342,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/650291305",
+        "says": "OSM w650291305: קבר שלום איפרוגן, tags historic=tomb"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%94%D7%91%D7%90%D7%91%D7%90_%D7%A1%D7%90%D7%9C%D7%99",
+          "kind": "wikipedia",
+          "says": "Next to the Baba Sali's grave is the grave of R' Shalom Ifergan (Baba Shalom)"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/650291305",
+          "kind": "osm",
+          "says": "OSM object named 'קבר שלום איפרוגן'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Rabbi Yoram Abergel (Netivot)",
+      "name_he": "קבר הרב יורם אברג׳ל",
+      "tzadik": "R' Yoram Michael Abergel",
+      "town": "Netivot",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.429956,
+      "lon": 34.58357,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/1113626732",
+        "says": "OSM w1113626732: קבר הרב יורם אברג'יל, tags historic=tomb"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/way/1113626732",
+          "kind": "osm",
+          "says": "OSM tomb 'קבר הרב יורם אברג'יל' in Netivot"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Kever Dovid HaMelech (Har Tzion)",
+      "name_he": "קבר דוד המלך",
+      "tzadik": "Dovid HaMelech",
+      "town": "Jerusalem - Har Tzion",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.771751,
+      "lon": 35.229236,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/161058978",
+        "says": "OSM w161058978: קבר דוד המלך (David's Tomb), tags amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%93%D7%95%D7%93_%D7%94%D7%9E%D7%9C%D7%9A",
+          "kind": "wikipedia",
+          "says": "Building on Har Tzion where by Jewish, Christian and Muslim traditions Dovid HaMelech is buried"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/161058978",
+          "kind": "osm",
+          "says": "OSM object named 'קבר דוד המלך'"
+        }
+      ],
+      "notes": "Historians dispute the identification; widely visited."
+    },
+    {
+      "name": "Shimon HaTzaddik",
+      "name_he": "קבר שמעון הצדיק",
+      "tzadik": "Shimon HaTzaddik, Kohen Gadol",
+      "town": "Jerusalem - Shimon HaTzaddik neighborhood",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.791889,
+      "lon": 35.230949,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/350440903",
+        "says": "OSM w350440903: קבר שמעון הצדיק (Tomb of Simeon the Just), tags amenity=place_of_worship,religion=jewish"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": "Lag BaOmer hilula and upsherins (chalake) in the courtyard.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%A9%D7%9E%D7%A2%D7%95%D7%9F_%D7%94%D7%A6%D7%93%D7%99%D7%A7",
+          "kind": "wikipedia",
+          "says": "Burial cave in the Shimon HaTzaddik neighborhood; per folk tradition Shimon HaTzaddik is buried there; Lag BaOmer hilula and chalake held there"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/350440903",
+          "kind": "osm",
+          "says": "OSM object named 'קבר שמעון הצדיק'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Minor Sanhedrin cave",
+      "name_he": "מערת הסנהדרין הקטנה",
+      "tzadik": "26 members of the Sanhedrin (tradition)",
+      "town": "Jerusalem - Shimon HaTzaddik neighborhood",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.792043,
+      "lon": 35.230494,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A2%D7%A8%D7%AA_%D7%94%D7%A1%D7%A0%D7%94%D7%93%D7%A8%D7%99%D7%9F_%D7%94%D7%A7%D7%98%D7%A0%D7%94",
+        "says": "Hebrew Wikipedia article 'מערת הסנהדרין הקטנה' coordinates 31.7920426,35.2304935"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": "Usually locked; entry by coordination with site managers.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A2%D7%A8%D7%AA_%D7%94%D7%A1%D7%A0%D7%94%D7%93%D7%A8%D7%99%D7%9F_%D7%94%D7%A7%D7%98%D7%A0%D7%94",
+          "kind": "wikipedia",
+          "says": "Burial cave next to Shimon HaTzaddik's tomb with 26 kokhim, by tradition of 26 Sanhedrin members; today closed and locked, entry by coordination"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Kivrei HaSanhedrin (Sanhedria)",
+      "name_he": "קברי הסנהדרין",
+      "tzadik": "Members of the Sanhedrin (tradition)",
+      "town": "Jerusalem - Sanhedria",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.800008,
+      "lon": 35.218461,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/3512867683",
+        "says": "OSM n3512867683: קברי הסנהדרין (Tombs of the Sanhedrin), tags historic=archaeological_site"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "unclear",
+      "visiting": "In Gan HaSanhedrin; Wikipedia notes the caves were long neglected and hard to visit regularly.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8%D7%99_%D7%94%D7%A1%D7%A0%D7%94%D7%93%D7%A8%D7%99%D7%9F",
+          "kind": "wikipedia",
+          "says": "Burial cave in Gan HaSanhedrin; its Arabic name 'tombs of the judges' may have led to a mistaken identification"
+        }
+      ],
+      "notes": "Identification doubtful per Wikipedia."
+    },
+    {
+      "name": "Kalba Savua",
+      "name_he": "קבר כלבא שבוע",
+      "tzadik": "Kalba Savua (father-in-law of R' Akiva) - traditional",
+      "town": "Jerusalem - Sheikh Jarrah",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.788316,
+      "lon": 35.229217,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/14090213357",
+        "says": "OSM n14090213357: קבר כלבא שבוע, tags amenity=place_of_worship"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "unclear",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/14090213357",
+          "kind": "osm",
+          "says": "OSM place_of_worship 'קבר כלבא שבוע'"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/14090213358",
+          "kind": "osm",
+          "says": "OSM 'קברי המלכים' (Tombs of the Kings) next to it"
+        }
+      ],
+      "notes": "Single source; near the Tombs of the Kings."
+    },
+    {
+      "name": "Ohr HaChaim HaKadosh (Har HaZeisim)",
+      "name_he": "קבר האור החיים הקדוש",
+      "tzadik": "R' Chaim ben Attar (Ohr HaChaim)",
+      "town": "Jerusalem - Har HaZeisim",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.776877,
+      "lon": 35.2391,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/3466304208",
+        "says": "OSM n3466304208: קבר רבי חיים בן עטר (The grave of Rabbi Haim Ben Attar), tags historic=tomb,tomb=rock-cut"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "15 Tammuz",
+      "yahrzeit_he": "ט״ו בתמוז",
+      "confidence": "confirmed",
+      "visiting": "Large hilula on 15 Tammuz with police security.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%90%D7%95%D7%A8_%D7%94%D7%97%D7%99%D7%99%D7%9D",
+          "kind": "wikipedia",
+          "says": "On the lower Mount of Olives above Zechariah's tomb and Yad Avshalom; tens of thousands visit especially on 15 Tammuz"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/3466304208",
+          "kind": "osm",
+          "says": "OSM object named 'קבר רבי חיים בן עטר'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Ovadia of Bartenura (Har HaZeisim)",
+      "name_he": "קבר רבי עובדיה מברטנורא",
+      "tzadik": "R' Ovadia of Bartenura (commentator on Mishna)",
+      "town": "Jerusalem - Har HaZeisim / Ir David",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.776584,
+      "lon": 35.239135,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%A8%D7%91%D7%99_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%94_%D7%9E%D7%91%D7%A8%D7%98%D7%A0%D7%95%D7%A8%D7%90",
+        "says": "Hebrew Wikipedia article 'קבר רבי עובדיה מברטנורא' coordinates 31.776584,35.239135"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": "Hilula on 3 Sivan with police security (date has no early source).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%A8%D7%91%D7%99_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%94_%D7%9E%D7%91%D7%A8%D7%98%D7%A0%D7%95%D7%A8%D7%90",
+          "kind": "wikipedia",
+          "says": "Burial cave attributed to him in the Sephardi section at the foot of the Mount of Olives; identification questioned; hilula on 3 Sivan since 2006 (date questioned)"
+        }
+      ],
+      "notes": "Wikipedia coordinate is the shared Chatzar HaMatara point (same as Ohr HaChaim), so marked 'cemetery'."
+    },
+    {
+      "name": "Chaggai, Zechariah and Malachi (Me'aras HaNeviim)",
+      "name_he": "מערת הנביאים",
+      "tzadik": "Chaggai, Zechariah and Malachi HaNeviim (tradition)",
+      "town": "Jerusalem - Har HaZeisim",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.776654,
+      "lon": 35.243138,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/4902738128",
+        "says": "OSM n4902738128: מערת הנביאים (Tomb of the Prophets Haggai and Malachi), tags historic=tomb,tomb=rock-cut"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": "On Russian Orthodox church property; open to visitors of all religions per the church's commitment (opened to Jews in Nov 1967).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A2%D7%A8%D7%AA_%D7%94%D7%A0%D7%91%D7%99%D7%90%D7%99%D7%9D",
+          "kind": "wikipedia",
+          "says": "Byzantine burial cave on the Mount of Olives attributed by old traditions to Chaggai, Zechariah and Malachi; owned by the Russian church, open to Jewish visitors since 1967"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/4902738128",
+          "kind": "osm",
+          "says": "OSM object named 'מערת הנביאים'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Zechariah ben Yehoyada (Kidron)",
+      "name_he": "קבר זכריה",
+      "tzadik": "Zechariah ben Yehoyada HaKohen (tradition)",
+      "town": "Jerusalem - Nachal Kidron",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.776633,
+      "lon": 35.238991,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/288284733",
+        "says": "OSM w288284733: קבר זכריה (Tomb of Zacharias), tags historic=tomb,tomb=rock-cut"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%A8_%D7%96%D7%9B%D7%A8%D7%99%D7%94",
+          "kind": "wikipedia",
+          "says": "Monolithic Hellenistic-era monument in Nachal Kidron, known by Jewish tradition as Zechariah's tomb"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/288284733",
+          "kind": "osm",
+          "says": "OSM object named 'קבר זכריה'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Rav Kook and Rav Zvi Yehuda Kook (Har HaZeisim)",
+      "name_he": "קבר הרב קוק והרצי״ה",
+      "tzadik": "R' Avraham Yitzchak HaKohen Kook and his son R' Zvi Yehuda Kook",
+      "town": "Jerusalem - Har HaZeisim",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.776929,
+      "lon": 35.241191,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/3560888686",
+        "says": "OSM n3560888686: קבר הרב קוק (Grave of Rabbi Zvi Yehuda Kook), tags historic=tomb"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "3 Elul (Rav Kook); 14 Adar (R' Zvi Yehuda)",
+      "yahrzeit_he": "ג׳ באלול (הראי״ה); י״ד באדר (הרצי״ה)",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%90%D7%91%D7%A8%D7%94%D7%9D_%D7%99%D7%A6%D7%97%D7%A7_%D7%94%D7%9B%D7%94%D7%9F_%D7%A7%D7%95%D7%A7",
+          "kind": "wikipedia",
+          "says": "Buried in the Prophets' plot of the Mount of Olives cemetery; died 3 Elul 5695"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A6%D7%91%D7%99_%D7%99%D7%94%D7%95%D7%93%D7%94_%D7%94%D7%9B%D7%94%D7%9F_%D7%A7%D7%95%D7%A7",
+          "kind": "wikipedia",
+          "says": "Died 14 Adar 5742 and buried next to his father on the Mount of Olives"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/3560888686",
+          "kind": "osm",
+          "says": "OSM object named 'קבר הרב קוק'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Yosef Chaim Sonnenfeld (Har HaZeisim)",
+      "name_he": "קבר הרב יוסף חיים זוננפלד",
+      "tzadik": "R' Yosef Chaim Sonnenfeld",
+      "town": "Jerusalem - Har HaZeisim",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.77691,
+      "lon": 35.241043,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/3560891390",
+        "says": "OSM n3560891390: קבר הרב יוסף חיים זוננפלד (Grave of Yosef Chaim Sonnenfeld), tags historic=tomb"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "19 Adar",
+      "yahrzeit_he": "י״ט באדר",
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/node/3560891390",
+          "kind": "osm",
+          "says": "OSM tomb 'קבר הרב יוסף חיים זוננפלד'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A1%D7%A3_%D7%97%D7%99%D7%99%D7%9D_%D7%96%D7%95%D7%A0%D7%A0%D7%A4%D7%9C%D7%93",
+          "kind": "wikipedia",
+          "says": "Died 19 Adar II 5692"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Me'aras Gur - Gerrer Rebbes (Har HaZeisim)",
+      "name_he": "מערת אדמו״רי גור",
+      "tzadik": "Gerrer Rebbes R' Yisrael Alter (Beis Yisrael) and R' Simcha Bunim Alter (Lev Simcha)",
+      "town": "Jerusalem - Har HaZeisim",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.773265,
+      "lon": 35.24539,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/3610537065",
+        "says": "OSM n3610537065: מערת גור הר הזיתים, tags "
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "2 Adar (Beis Yisrael); 7 Tammuz (Lev Simcha)",
+      "yahrzeit_he": "ב׳ באדר (בית ישראל); ז׳ בתמוז (לב שמחה)",
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%90%D7%9C%D7%AA%D7%A8",
+          "kind": "wikipedia",
+          "says": "Buried in 'Me'aras Gur' on the Mount of Olives; died 2 Adar 5737"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%9E%D7%97%D7%94_%D7%91%D7%95%D7%A0%D7%9D_%D7%90%D7%9C%D7%AA%D7%A8",
+          "kind": "wikipedia",
+          "says": "Died 7 Tammuz 5752, buried in 'Me'aras Gur' on the Mount of Olives"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/3610537065",
+          "kind": "osm",
+          "says": "OSM object named 'מערת גור הר הזיתים'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Baba Meir and Baba Elazar Abuchatzeira (Har HaZeisim)",
+      "name_he": "קבר הבבא מאיר והבבא אלעזר אבוחצירא",
+      "tzadik": "R' Meir Abuchatzeira (Baba Meir) and his son R' Elazar Abuchatzeira (Baba Elazar)",
+      "town": "Jerusalem - Har HaZeisim",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.773839,
+      "lon": 35.243069,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.wikidata.org/wiki/Q12404547",
+        "says": "Wikidata/Hebrew Wikipedia coordinates of the Mount of Olives Jewish cemetery"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "17 Nissan (Baba Meir); 27 Tammuz (Baba Elazar)",
+      "yahrzeit_he": "י״ז בניסן (בבא מאיר); כ״ז בתמוז (בבא אלעזר)",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%90%D7%99%D7%A8_%D7%90%D7%91%D7%95%D7%97%D7%A6%D7%99%D7%A8%D7%90",
+          "kind": "wikipedia",
+          "says": "Died 17 Nissan 5743, buried on the Mount of Olives; his son R' Elazar buried next to him"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%90%D7%9C%D7%A2%D7%96%D7%A8_%D7%90%D7%91%D7%95%D7%97%D7%A6%D7%99%D7%A8%D7%90",
+          "kind": "wikipedia",
+          "says": "Died 27 Tammuz 5771, buried on the Mount of Olives next to his father"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Gerrer Rebbes - Imrei Emes and Pnei Menachem (Sfas Emes yeshiva)",
+      "name_he": "אוהל האמרי אמת והפני מנחם - ישיבת שפת אמת",
+      "tzadik": "R' Avraham Mordechai Alter (Imrei Emes) and R' Pinchas Menachem Alter (Pnei Menachem)",
+      "town": "Jerusalem - Machane Yehuda (Sfas Emes St.)",
+      "country": "Israel",
+      "address": "Sfas Emes St. corner Yehosef Schwarz St., Jerusalem",
+      "lat": 31.786706,
+      "lon": 35.213182,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/14090166742",
+        "says": "OSM n14090166742: קבר הפני מנחם, tags amenity=place_of_worship"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "6 Sivan (Imrei Emes); 16 Adar (Pnei Menachem)",
+      "yahrzeit_he": "ו׳ בסיוון (אמרי אמת); ט״ז באדר (פני מנחם)",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%90%D7%91%D7%A8%D7%94%D7%9D_%D7%9E%D7%A8%D7%93%D7%9B%D7%99_%D7%90%D7%9C%D7%AA%D7%A8",
+          "kind": "wikipedia",
+          "says": "Died Shavuos 5708; buried (temporarily, then permanently) in the courtyard of Yeshivas Sfas Emes near Machane Yehuda"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A4%D7%99%D7%A0%D7%97%D7%A1_%D7%9E%D7%A0%D7%97%D7%9D_%D7%90%D7%9C%D7%AA%D7%A8",
+          "kind": "wikipedia",
+          "says": "Buried in the Sfas Emes yeshiva courtyard next to his father; the ohel became a place of prayer"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/14090166742",
+          "kind": "osm",
+          "says": "OSM object named 'קבר הפני מנחם'"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Chida and R' Mordechai Eliyahu (Har HaMenuchos)",
+      "name_he": "אוהל החיד״א והרב מרדכי אליהו",
+      "tzadik": "R' Chaim Yosef Dovid Azulai (Chida) and R' Mordechai Eliyahu",
+      "town": "Jerusalem - Har HaMenuchos",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.798133,
+      "lon": 35.177728,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%94%D7%A8_%D7%94%D7%9E%D7%A0%D7%95%D7%97%D7%95%D7%AA",
+        "says": "Hebrew Wikipedia/Wikidata Q335336 coordinates of Har HaMenuchos cemetery"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "11 Adar (Chida); 25 Sivan (R' Mordechai Eliyahu)",
+      "yahrzeit_he": "י״א באדר (חיד״א); כ״ה בסיוון (הרב מרדכי אליהו)",
+      "confidence": "confirmed",
+      "visiting": "Ohel with a mechitza between men and women.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%97%D7%99%D7%99%D7%9D_%D7%99%D7%95%D7%A1%D7%A3_%D7%93%D7%95%D7%93_%D7%90%D7%96%D7%95%D7%9C%D7%90%D7%99",
+          "kind": "wikipedia",
+          "says": "Remains brought to Jerusalem in 1960 and buried on Har HaMenuchos; died 11 Adar"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A8%D7%93%D7%9B%D7%99_%D7%90%D7%9C%D7%99%D7%94%D7%95",
+          "kind": "wikipedia",
+          "says": "Buried on Har HaMenuchos in the ohel where the Chida is buried; separate men's/women's partition; a pilgrimage site"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Belzer Rav - R' Aharon Rokeach (Har HaMenuchos)",
+      "name_he": "אוהל המהר״א מבעלז",
+      "tzadik": "R' Aharon Rokeach of Belz",
+      "town": "Jerusalem - Har HaMenuchos",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.798133,
+      "lon": 35.177728,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%94%D7%A8_%D7%94%D7%9E%D7%A0%D7%95%D7%97%D7%95%D7%AA",
+        "says": "Hebrew Wikipedia/Wikidata Q335336 coordinates of Har HaMenuchos cemetery"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "21 Av",
+      "yahrzeit_he": "כ״א באב",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%90%D7%94%D7%A8%D7%9F_%D7%A8%D7%95%D7%A7%D7%97",
+          "kind": "wikipedia",
+          "says": "Buried on Har HaMenuchos; his grave draws Belz and other chassidim all year, especially on his yahrzeit 21 Av"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Shlomo Zalman Auerbach (Har HaMenuchos)",
+      "name_he": "קבר הגרש״ז אויערבך",
+      "tzadik": "R' Shlomo Zalman Auerbach",
+      "town": "Jerusalem - Har HaMenuchos",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.798133,
+      "lon": 35.177728,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%94%D7%A8_%D7%94%D7%9E%D7%A0%D7%95%D7%97%D7%95%D7%AA",
+        "says": "Hebrew Wikipedia/Wikidata Q335336 coordinates of Har HaMenuchos cemetery"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "20 Adar (Adar I in leap years)",
+      "yahrzeit_he": "כ׳ באדר (א׳)",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%9C%D7%9E%D7%94_%D7%96%D7%9C%D7%9E%D7%9F_%D7%90%D7%95%D7%99%D7%A8%D7%91%D7%9A",
+          "kind": "wikipedia",
+          "says": "Buried on Har HaMenuchos; died 20 Adar I 5755"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Yosef Shalom Elyashiv (Har HaMenuchos)",
+      "name_he": "קבר הגרי״ש אלישיב",
+      "tzadik": "R' Yosef Shalom Elyashiv",
+      "town": "Jerusalem - Har HaMenuchos",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.798133,
+      "lon": 35.177728,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%94%D7%A8_%D7%94%D7%9E%D7%A0%D7%95%D7%97%D7%95%D7%AA",
+        "says": "Hebrew Wikipedia/Wikidata Q335336 coordinates of Har HaMenuchos cemetery"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "28 Tammuz",
+      "yahrzeit_he": "כ״ח בתמוז",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94%3A%D7%99%D7%94%D7%95%D7%93%D7%99%D7%9D_%D7%94%D7%A7%D7%91%D7%95%D7%A8%D7%99%D7%9D_%D7%91%D7%94%D7%A8_%D7%94%D7%9E%D7%A0%D7%95%D7%97%D7%95%D7%AA",
+          "kind": "wikipedia",
+          "says": "Listed in Hebrew Wikipedia category 'יהודים הקבורים בהר המנוחות'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A1%D7%A3_%D7%A9%D7%9C%D7%95%D7%9D_%D7%90%D7%9C%D7%99%D7%A9%D7%99%D7%91",
+          "kind": "wikipedia",
+          "says": "Died 28 Tammuz 5772"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Moshe Feinstein (Har HaMenuchos)",
+      "name_he": "קבר הגר״מ פיינשטיין",
+      "tzadik": "R' Moshe Feinstein",
+      "town": "Jerusalem - Har HaMenuchos",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.798133,
+      "lon": 35.177728,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%94%D7%A8_%D7%94%D7%9E%D7%A0%D7%95%D7%97%D7%95%D7%AA",
+        "says": "Hebrew Wikipedia/Wikidata Q335336 coordinates of Har HaMenuchos cemetery"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "13 Adar (Adar II in leap years)",
+      "yahrzeit_he": "י״ג באדר (ב׳)",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A9%D7%94_%D7%A4%D7%99%D7%99%D7%A0%D7%A9%D7%98%D7%99%D7%99%D7%9F",
+          "kind": "wikipedia",
+          "says": "Buried on Har HaMenuchos in the Rabbanim section; died 13 Adar II 5746"
+        }
+      ],
+      "notes": "Buried in the 'chelkas HaRabbanim' section."
+    },
+    {
+      "name": "Brisker Rav - R' Yitzchak Zev Soloveitchik (Har HaMenuchos)",
+      "name_he": "קבר הגרי״ז מבריסק",
+      "tzadik": "R' Yitzchak Zev (Velvel) Soloveitchik",
+      "town": "Jerusalem - Har HaMenuchos",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.798133,
+      "lon": 35.177728,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%94%D7%A8_%D7%94%D7%9E%D7%A0%D7%95%D7%97%D7%95%D7%AA",
+        "says": "Hebrew Wikipedia/Wikidata Q335336 coordinates of Har HaMenuchos cemetery"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "9 Tishrei",
+      "yahrzeit_he": "ט׳ בתשרי",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A6%D7%97%D7%A7_%D7%96%D7%90%D7%91_%D7%94%D7%9C%D7%95%D7%99_%D7%A1%D7%95%D7%9C%D7%95%D7%91%D7%99%D7%99%D7%A6%27%D7%99%D7%A7",
+          "kind": "wikipedia",
+          "says": "Died erev Yom Kippur 9 Tishrei 5720 and buried on Har HaMenuchos"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Yitzchak Kaduri (Har HaMenuchos)",
+      "name_he": "קבר הרב יצחק כדורי",
+      "tzadik": "R' Yitzchak Kaduri, mekubal",
+      "town": "Jerusalem - Har HaMenuchos",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.798133,
+      "lon": 35.177728,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%94%D7%A8_%D7%94%D7%9E%D7%A0%D7%95%D7%97%D7%95%D7%AA",
+        "says": "Hebrew Wikipedia/Wikidata Q335336 coordinates of Har HaMenuchos cemetery"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "29 Teves",
+      "yahrzeit_he": "כ״ט בטבת",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94%3A%D7%99%D7%94%D7%95%D7%93%D7%99%D7%9D_%D7%94%D7%A7%D7%91%D7%95%D7%A8%D7%99%D7%9D_%D7%91%D7%94%D7%A8_%D7%94%D7%9E%D7%A0%D7%95%D7%97%D7%95%D7%AA",
+          "kind": "wikipedia",
+          "says": "Listed in Hebrew Wikipedia category 'יהודים הקבורים בהר המנוחות'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A6%D7%97%D7%A7_%D7%9B%D7%93%D7%95%D7%A8%D7%99",
+          "kind": "wikipedia",
+          "says": "Died 29 Teves 5766"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Ezra Attia (Har HaMenuchos)",
+      "name_he": "קבר הרב עזרא עטיה",
+      "tzadik": "R' Ezra Attia, Rosh Yeshivas Porat Yosef",
+      "town": "Jerusalem - Har HaMenuchos",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.798133,
+      "lon": 35.177728,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%94%D7%A8_%D7%94%D7%9E%D7%A0%D7%95%D7%97%D7%95%D7%AA",
+        "says": "Hebrew Wikipedia/Wikidata Q335336 coordinates of Har HaMenuchos cemetery"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "19 Iyar",
+      "yahrzeit_he": "י״ט באייר",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A2%D7%96%D7%A8%D7%90_%D7%A2%D7%98%D7%99%D7%99%D7%94",
+          "kind": "wikipedia",
+          "says": "Buried on Har HaMenuchos in Givat Shaul; died 19 Iyar 5730"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Zvi Pesach Frank (Har HaMenuchos)",
+      "name_he": "קבר הגרצ״פ פרנק",
+      "tzadik": "R' Zvi Pesach Frank, Rav of Jerusalem",
+      "town": "Jerusalem - Har HaMenuchos",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.798133,
+      "lon": 35.177728,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%94%D7%A8_%D7%94%D7%9E%D7%A0%D7%95%D7%97%D7%95%D7%AA",
+        "says": "Hebrew Wikipedia/Wikidata Q335336 coordinates of Har HaMenuchos cemetery"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "21 Kislev",
+      "yahrzeit_he": "כ״א בכסלו",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A6%D7%91%D7%99_%D7%A4%D7%A1%D7%97_%D7%A4%D7%A8%D7%A0%D7%A7",
+          "kind": "wikipedia",
+          "says": "Died 21 Kislev 5721 and buried on Har HaMenuchos"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Maran R' Ovadia Yosef (Sanhedria)",
+      "name_he": "קבר מרן הרב עובדיה יוסף",
+      "tzadik": "R' Ovadia Yosef",
+      "town": "Jerusalem - Sanhedria cemetery",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.797,
+      "lon": 35.221,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%AA_%D7%94%D7%A7%D7%91%D7%A8%D7%95%D7%AA_%D7%A1%D7%A0%D7%94%D7%93%D7%A8%D7%99%D7%94",
+        "says": "Hebrew Wikipedia/Wikidata Q7418236 coordinates of Sanhedria cemetery"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "3 Cheshvan",
+      "yahrzeit_he": "ג׳ בחשוון",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%94_%D7%99%D7%95%D7%A1%D7%A3",
+          "kind": "wikipedia",
+          "says": "Buried next to his wife in the Sanhedria cemetery in Jerusalem; died 3 Cheshvan 5774"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Aryeh Levin (Sanhedria)",
+      "name_he": "קבר הרב אריה לוין",
+      "tzadik": "R' Aryeh Levin",
+      "town": "Jerusalem - Sanhedria cemetery",
+      "country": "Israel",
+      "address": null,
+      "lat": 31.797,
+      "lon": 35.221,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%AA_%D7%94%D7%A7%D7%91%D7%A8%D7%95%D7%AA_%D7%A1%D7%A0%D7%94%D7%93%D7%A8%D7%99%D7%94",
+        "says": "Hebrew Wikipedia/Wikidata Q7418236 coordinates of Sanhedria cemetery"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "9 Nissan",
+      "yahrzeit_he": "ט׳ בניסן",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%99%D7%94_%D7%9C%D7%95%D7%99%D7%9F",
+          "kind": "wikipedia",
+          "says": "Died erev Shabbos HaGadol (9 Nissan) 5729 and buried in the Sanhedria cemetery"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Chazon Ish, Steipler and R' Chaim Kanievsky (Shomrei Shabbos cemetery)",
+      "name_he": "קברי החזון איש, הסטייפלר והגר״ח קניבסקי",
+      "tzadik": "R' Avraham Yeshaya Karelitz (Chazon Ish); R' Yaakov Yisrael Kanievsky (Steipler); R' Chaim Kanievsky",
+      "town": "Bnei Brak - Zichron Meir",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.072419,
+      "lon": 34.833881,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%AA_%D7%94%D7%A7%D7%91%D7%A8%D7%95%D7%AA_%D7%A9%D7%95%D7%9E%D7%A8%D7%99_%D7%A9%D7%91%D7%AA",
+        "says": "Hebrew Wikipedia/Wikidata Q6983913 coordinates of Shomrei Shabbos (Zichron Meir) cemetery"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "15 Cheshvan (Chazon Ish); 23 Av (Steipler); 15 Adar II (R' Chaim)",
+      "yahrzeit_he": "ט״ו בחשוון (חזון איש); כ״ג באב (סטייפלר); ט״ו באדר ב׳ (הגר״ח)",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%90%D7%91%D7%A8%D7%94%D7%9D_%D7%99%D7%A9%D7%A2%D7%99%D7%94%D7%95_%D7%A7%D7%A8%D7%9C%D7%99%D7%A5",
+          "kind": "wikipedia",
+          "says": "Buried in Shomrei Shabbos cemetery in Bnei Brak; his grave is a pilgrimage site all year, especially on his yahrzeit; died 15 Cheshvan 5714"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A2%D7%A7%D7%91_%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%A7%D7%A0%D7%99%D7%91%D7%A1%D7%A7%D7%99",
+          "kind": "wikipedia",
+          "says": "Buried next to his brother-in-law the Chazon Ish in Shomrei Shabbos; died 23 Av 5745"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%AA_%D7%94%D7%A7%D7%91%D7%A8%D7%95%D7%AA_%D7%A9%D7%95%D7%9E%D7%A8%D7%99_%D7%A9%D7%91%D7%AA",
+          "kind": "wikipedia",
+          "says": "R' Chaim Kanievsky buried 17 Adar II 5782 near the Chazon Ish and the Steipler"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Vizhnitz Rebbes' ohel (Shomrei Shabbos cemetery)",
+      "name_he": "אוהל אדמו״רי ויז׳ניץ",
+      "tzadik": "Vizhnitzer Rebbes: Ahavas Yisrael, Imrei Chaim, Yeshuos Moshe and others",
+      "town": "Bnei Brak - Zichron Meir",
+      "country": "Israel",
+      "address": "Yahrzeits: Ahavas Yisrael 2 Sivan; Imrei Chaim 9 Nissan; Yeshuos Moshe 20 Adar.",
+      "lat": 32.072419,
+      "lon": 34.833881,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%AA_%D7%94%D7%A7%D7%91%D7%A8%D7%95%D7%AA_%D7%A9%D7%95%D7%9E%D7%A8%D7%99_%D7%A9%D7%91%D7%AA",
+        "says": "Hebrew Wikipedia/Wikidata Q6983913 coordinates of Shomrei Shabbos (Zichron Meir) cemetery"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%94%D7%92%D7%A8_%28%D7%90%D7%94%D7%91%D7%AA_%D7%99%D7%A9%D7%A8%D7%90%D7%9C%29",
+          "kind": "wikipedia",
+          "says": "Reburied in Shomrei Shabbos in Bnei Brak; an ohel was built over his grave where most of his descendant Rebbes were later buried"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%97%D7%99%D7%99%D7%9D_%D7%9E%D7%90%D7%99%D7%A8_%D7%94%D7%92%D7%A8",
+          "kind": "wikipedia",
+          "says": "Buried in the Vizhnitz plot of Shomrei Shabbos; died 9 Nissan 5732"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A9%D7%94_%D7%99%D7%94%D7%95%D7%A9%D7%A2_%D7%94%D7%92%D7%A8",
+          "kind": "wikipedia",
+          "says": "Buried in the Vizhnitz Rebbes' ohel in Shomrei Shabbos; died 20 Adar 5772"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Shach and the Ponevezher Rav (Ponevezh cemetery)",
+      "name_he": "אוהל הרב שך והרב מפוניבז׳",
+      "tzadik": "R' Elazar Menachem Man Shach; R' Yosef Shlomo Kahaneman (Ponevezher Rav)",
+      "town": "Bnei Brak",
+      "country": "Israel",
+      "address": null,
+      "lat": 32.072419,
+      "lon": 34.833881,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%AA_%D7%94%D7%A7%D7%91%D7%A8%D7%95%D7%AA_%D7%A9%D7%9C_%D7%A0%D7%A6%D7%99%D7%91%D7%99_%D7%99%D7%A9%D7%99%D7%91%D7%AA_%D7%A4%D7%95%D7%A0%D7%99%D7%91%D7%96%27",
+        "says": "Wikidata Q6608024 (Ponevezh cemetery) gives the same point as the adjacent Shomrei Shabbos cemetery"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "16 Cheshvan (R' Shach); 20 Elul (Ponevezher Rav)",
+      "yahrzeit_he": "ט״ז בחשוון (הרב שך); כ׳ באלול (הרב מפוניבז׳)",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%90%D7%9C%D7%A2%D7%96%D7%A8_%D7%9E%D7%A0%D7%97%D7%9D_%D7%9E%D7%9F_%D7%A9%D7%9A",
+          "kind": "wikipedia",
+          "says": "Buried in the cemetery of the Ponevezh yeshiva in Bnei Brak; an ohel over his grave is a pilgrimage site; died 16 Cheshvan 5762"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A1%D7%A3_%D7%A9%D7%9C%D7%9E%D7%94_%D7%9B%D7%94%D7%A0%D7%9E%D7%9F",
+          "kind": "wikipedia",
+          "says": "Buried in the Ponevezh cemetery opposite the Chazon Ish's grave in the adjacent Shomrei Shabbos cemetery; died 20 Elul 5729"
+        }
+      ],
+      "notes": "Adjacent to Shomrei Shabbos cemetery; shared coordinate."
+    }
+  ],
+  "left_out": [
+    {
+      "name": "Kever Chulda HaNeviah (Mount of Olives)",
+      "why": "Inside a mosque usually closed to visitors; Wikipedia records strong rabbinic objection to the identification. Few Jewish visits."
+    },
+    {
+      "name": "Me'aras Eliyahu / Kever Elisha (Carmel, Haifa)",
+      "why": "Me'aras Eliyahu is not a grave; the 'Elisha' tradition sits inside a Carmelite monastery (non-Jewish site)."
+    },
+    {
+      "name": "Nabi Shu'ayb (Yisro, near Kfar Hittim)",
+      "why": "Druze holy site."
+    },
+    {
+      "name": "Nabi Rubin (Reuven) and other tribe tombs (Shimon, Levi etc.)",
+      "why": "Muslim maqams / disputed traditions with little Jewish visiting; Wikipedia lists many conflicting locations."
+    },
+    {
+      "name": "Me'aras Rashbi (Peki'in cave)",
+      "why": "Cave where Rashbi hid, not a grave."
+    },
+    {
+      "name": "Ovadia HaNavi, R' Elazar ben Arach (Alma), R' Eliezer ben Hurkenos",
+      "why": "No coordinates found in OSM/Wikipedia/Wikidata; Wikipedia gives conflicting traditions."
+    },
+    {
+      "name": "Tombs of the Kings (Jerusalem)",
+      "why": "French government site (Queen Helena's tomb); Kalba Savua tradition entered separately."
+    },
+    {
+      "name": "Kever Yirmiyahu (Jerusalem, near Damascus Gate)",
+      "why": "Single OSM point; Christian/Muslim site, not an established Jewish kever."
+    },
+    {
+      "name": "Nadvorna Rebbe (Mount of Olives, OSM n3550815093)",
+      "why": "OSM does not say which Nadvorna Rebbe; not identified."
+    },
+    {
+      "name": "Herzl, Ben-Gurion, Begin, Rabin, Golda Meir and other Mount Herzl graves",
+      "why": "Political/secular figures - out of scope."
+    },
+    {
+      "name": "Har HaMenuchos/Har HaZeisim lesser gedolim",
+      "why": "Kept to the best-known names; many more are buried there."
+    }
+  ]
+}

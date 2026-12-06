@@ -1,0 +1,1921 @@
+{
+  "region": "Ukraine, Belarus, Russia, Moldova",
+  "checked": "2026-12-06",
+  "kevarim": [
+    {
+      "name": "Rebbe Nachman of Breslov",
+      "name_he": "רבי נחמן מברסלב",
+      "tzadik": "R' Nachman of Breslov (1772-1810)",
+      "town": "Uman",
+      "country": "Ukraine",
+      "address": "Old Jewish cemetery, corner of Pushkina St and Hryhoriya Kosynky St, Uman",
+      "lat": 48.747053,
+      "lon": 30.2341588,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/2362821060",
+        "says": "historic=grave 'Могила цадика Нахмана' / name:he 'קברו של ר' נחמן מברסלב', wikidata Q5371176"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "18 Tishrei",
+      "yahrzeit_he": "י״ח תשרי",
+      "confidence": "confirmed",
+      "visiting": "Main Breslov pilgrimage site; the Rosh Hashanah kibbutz at the grave has been held since R' Noson started it in 1811 (Wikipedia).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/uman-old-jewish-cemetery/",
+          "kind": "org",
+          "says": "Uman old Jewish cemetery, GPS 48.74703, 30.2341: 'There is an ohel of Rabbi Nakhman of Bratslav died 1810.'"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/227627533",
+          "kind": "osm",
+          "says": "Building 'קבר רבי נחמן מברסלב' (place_of_worship) around the grave"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/נחמן_מברסלב",
+          "kind": "wikipedia",
+          "says": "Died 18 Tishrei 5571 (16 Oct 1810)"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Nathan_of_Breslov",
+          "kind": "wikipedia",
+          "says": "'In 1811, he organized the first annual Rosh Hashana kibbutz (prayer gathering) at the gravesite'"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Reb Noson of Breslov (Bratslav old cemetery)",
+      "name_he": "רבי נתן מברסלב (מוהרנ״ת)",
+      "tzadik": "R' Nosson Sternhartz of Breslov (1780-1844), main disciple of Rebbe Nachman",
+      "town": "Bratslav",
+      "country": "Ukraine",
+      "address": "Old Jewish cemetery at Zelena St / Vil'nyi Val St / Naberezhna St, Bratslav (above the Southern Bug)",
+      "lat": 48.8266,
+      "lon": 28.95095,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/bratslav-jewish-cemetery/",
+        "says": "GPS 48.8266, 28.95095; 'There are 2 Ohels on the site'; 'Around 7,000 Breslover Hasidic Jews visit Bratslav each year'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "10 Teves",
+      "yahrzeit_he": "י׳ טבת",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nathan_of_Breslov",
+          "kind": "wikipedia",
+          "says": "'Reb Noson is buried in Breslov in the old Jewish cemetery overlooking the Bug River.'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/נתן_מברסלב",
+          "kind": "wikipedia",
+          "says": "Died 10 Teves 5605 (20 Dec 1844)"
+        }
+      ],
+      "notes": "ESJF lists 2 ohels in the cemetery; the exact ohel position is not mapped in OSM. Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Baal Shem Tov ohel (with the Degel Machaneh Ephraim, R' Boruch of Mezhibuzh, the Apter Rav)",
+      "name_he": "אהל הבעל שם טוב במז׳יבוז׳",
+      "tzadik": "R' Yisrael Baal Shem Tov (d. 1760); same ohel: R' Moshe Chaim Ephraim of Sudilkov (Degel Machaneh Ephraim, d. 17 Iyar 1800), R' Boruch of Mezhibuzh (d. 18 Kislev 1811), R' Avraham Yehoshua Heschel of Apt (Ohev Yisrael, d. 5 Nissan 1825)",
+      "town": "Medzhybizh (Mezhibuzh)",
+      "country": "Ukraine",
+      "address": "Old Jewish cemetery, Baal Shem Tova St (corner Nesterovskoho St / Kolhospna St), Medzhybizh",
+      "lat": 49.4409157,
+      "lon": 27.4044508,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/208702248",
+        "says": "Building historic=tomb 'Могила Баал Шем Това' / 'Grave of The Baal Shem Tov', denomination=hasidic"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "6 Sivan (Baal Shem Tov)",
+      "yahrzeit_he": "ו׳ סיון",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/medzhybizh-old-jewish-cemetery/",
+          "kind": "org",
+          "says": "Old cemetery GPS 49.4414216, 27.4046395; 'ohels for Rabbi Moshe Khayim Efraim from Sedelkov; Rabbi Israel Baal Shem Tov; Rabbi Zeev Volf Kitses...'; 'His grave is a popular place of the pilgrimage'"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Yisroel_Meir_Gabbai",
+          "kind": "wikipedia",
+          "says": "Baal Shem Tov's ohel 'also covers the graves of the Degel Machaneh Ephraim, the Apter Rav, and Rabbi Boruch of Medzhybizh'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/הבעל_שם_טוב",
+          "kind": "wikipedia",
+          "says": "Died 6 Sivan 5520 (21 May 1760)"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/אברהם_יהושע_השיל_מאפטא",
+          "kind": "wikipedia",
+          "says": "Apter Rav died 5 Nissan 5585"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/ברוך_ממז'יבוז'",
+          "kind": "wikipedia",
+          "says": "R' Boruch died 18 Kislev 5572"
+        }
+      ],
+      "notes": "Other yahrzeits in this ohel: Degel Machaneh Ephraim 17 Iyar; R' Boruch 18 Kislev; Apter Rav 5 Nissan. Also in the old cemetery: R' Ze'ev Wolf Kitzes and others. Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "R' Levi Yitzchak of Berditchev",
+      "name_he": "רבי לוי יצחק מברדיטשוב",
+      "tzadik": "R' Levi Yitzchak of Berditchev, Kedushas Levi (1740-1809)",
+      "town": "Berdychiv (Berditchev)",
+      "country": "Ukraine",
+      "address": "Tsadyka St, Berdychiv (old Jewish cemetery)",
+      "lat": 49.9085055,
+      "lon": 28.5903626,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/186510994",
+        "says": "Building 'Огель' (Ohel), religion=jewish; Nominatim places it on Tsadyka Street, Berdychiv"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "25 Tishrei",
+      "yahrzeit_he": "כ״ה תשרי",
+      "confidence": "confirmed",
+      "visiting": "Visitors come at all hours (Chabad.org); prayer books on the shelves inside the ohel.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/לוי_יצחק_מברדיצ'ב",
+          "kind": "wikipedia",
+          "says": "Died 25 Tishrei 5570 (5 Oct 1809)"
+        },
+        {
+          "url": "https://www.chabad.org/article.asp?aid=3642501",
+          "kind": "org",
+          "says": "Brick ohel 'in the middle of the cemetery'; 'A long curving road leads from the cemetery entrance to the famed rabbi's ohel'; '100,000 people visit the gravesite each year'"
+        }
+      ],
+      "notes": "The OSM ohel object is unnamed ('Огель'); identification is by its position on Tsadyka ('Tzaddik') Street in the old cemetery. Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Shpoler Zeide",
+      "name_he": "הסבא משפולי",
+      "tzadik": "R' Aryeh Leib of Shpola, the Shpoler Zeide (1725-1811)",
+      "town": "Shpola",
+      "country": "Ukraine",
+      "address": "Jewish cemetery between Lesi Ukrainky St, Tarantsia St and Ostrovskoho St, Shpola",
+      "lat": 49.01807,
+      "lon": 31.39567,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/shpola-jewish-cemetery/",
+        "says": "GPS 49.01807, 31.39567; 'There is an ohel dedicated to Rabbi Yehuda Leib of Shpola, son of Barukh, who died in 1812.'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "6 Tishrei",
+      "yahrzeit_he": "ו׳ תשרי",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/יהודה_לייב_משפולי",
+          "kind": "wikipedia",
+          "says": "Died 6 Tishrei 5572 (24 Sep 1811)"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "R' Dovid of Talne",
+      "name_he": "רבי דוד מטולנא",
+      "tzadik": "R' Dovid Twersky of Talne (1808-1882)",
+      "town": "Talne",
+      "country": "Ukraine",
+      "address": "Old Jewish cemetery, in front of 22 Vil'nykh Kozakiv St; a side street leads to the ohel",
+      "lat": 48.8863,
+      "lon": 30.70576,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/talne-old-jewish-cemetery/",
+        "says": "GPS 48.8863, 30.70576; 'The ohel and tsiyun of Admor David from Tal'ne, also known as David Tvers'kyy (died 1882).'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "10 Iyar",
+      "yahrzeit_he": "י׳ אייר",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/דוד_טברסקי_(טולנה)",
+          "kind": "wikipedia",
+          "says": "Died 10 Iyar 5642 (1882)"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "R' Yitzchak of Skver",
+      "name_he": "רבי יצחק מסקווירא",
+      "tzadik": "R' Yitzchak Twersky of Skver (1812-1885) and two of his sons",
+      "town": "Skvyra (Skver)",
+      "country": "Ukraine",
+      "address": "Old Jewish cemetery, 32 Dzerzhynskoho St, Skvyra (ohel in the lower section)",
+      "lat": 49.7392,
+      "lon": 29.65927,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/skvyra-old-jewish-cemetery/",
+        "says": "GPS 49.73920, 29.65927; 'an ohel dedicated to one Yitzhak of Skvyra, son of Mordecai, as well as his two sons, which was rebuilt in the 2000s'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "17 Nissan",
+      "yahrzeit_he": "י״ז ניסן",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/יצחק_טברסקי_(סקווירא)",
+          "kind": "wikipedia",
+          "says": "Died 17 Nissan 5645 (1885)"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "R' Mordechai of Chernobyl (Hnativka / Anatevka)",
+      "name_he": "רבי מרדכי מצ׳רנוביל",
+      "tzadik": "R' Mordechai (Motele) Twersky, the Maggid of Chernobyl (1770-1837)",
+      "town": "Hnativka (Anatevka), near Kyiv",
+      "country": "Ukraine",
+      "address": "Hnativka Jewish cemetery: from 43 Staro-Zhytomyrska St go west, first left, 250 m",
+      "lat": 50.385721,
+      "lon": 30.207169,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/9548958505",
+        "says": "historic=memorial 'Могила Цадика Мордехая Чорнобиля' / name:he 'קבר רבי מרדכי מצ'רנוביל' in Hnativka"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "20 Iyar",
+      "yahrzeit_he": "כ׳ אייר",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/hnativka-jewish-cemetery/",
+          "kind": "org",
+          "says": "GPS 50.38568, 30.20722; 'There is an ohel belonging to Mordechai Twersky of Chernobyl, who died in 1837.'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/מרדכי_טברסקי",
+          "kind": "wikipedia",
+          "says": "Died 20 Iyar 5597 (1837)"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "R' Menachem Nachum of Makarov",
+      "name_he": "רבי מנחם נחום ממקרוב",
+      "tzadik": "R' Menachem Nachum Twersky of Makarov (Chernobyl dynasty)",
+      "town": "Makariv (Makarov)",
+      "country": "Ukraine",
+      "address": "Field behind 31 Medychna St (formerly Kominterna St), Makariv",
+      "lat": 50.46266,
+      "lon": 29.80567,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/makariv-jewish-cemetery/",
+        "says": "GPS 50.46266, 29.80567; 'the ohel of Menachem Twersky of Makarov was reconstructed by the organisation Ohalei Tzaddikim'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/makariv-jewish-cemetery/",
+          "kind": "org",
+          "says": "'There is an ohel of Menachem Nachum Twersky of Makariv'; dynasty founded 1837"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "R' Yaakov Yisrael of Cherkassy",
+      "name_he": "רבי יעקב ישראל מצ׳רקאס",
+      "tzadik": "R' Yaakov Yisrael Twersky of Cherkassy, son of R' Mordechai of Chernobyl",
+      "town": "Cherkasy",
+      "country": "Ukraine",
+      "address": "Old Jewish cemetery, entrance opposite 26 Sudoremontnyi Lane (Shevchenka Blvd / Heroiv Chornobylia St)",
+      "lat": 49.45819,
+      "lon": 32.03635,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/cherkasy-old-jewish-cemetery/",
+        "says": "GPS 49.45819, 32.03635; 'an ohel with a tsiyun dedicated to the old cemetery and Rabbi Yaakov Israel, son of Rabbi Mordekhai of Chernobyl, installed by Ohalei Tzadikim'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/cherkasy-old-jewish-cemetery/",
+          "kind": "org",
+          "says": "Memorial ohel/tsiyun 'dedicated to the old cemetery and Rabbi Yaakov Israel'"
+        }
+      ],
+      "notes": "The ohel commemorates the old (destroyed) cemetery and R' Yaakov Yisrael; the exact original grave spot may not be known. ESJF noted refuse in the ohel. Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "R' Yochanan of Rachmastrivka",
+      "name_he": "רבי יוחנן מרחמסטריווקא",
+      "tzadik": "R' Yochanan Twersky of Rachmastrivka, son of R' Mordechai of Chernobyl",
+      "town": "Rotmistrivka (Rachmastrivka)",
+      "country": "Ukraine",
+      "address": "In front of 3 Pervomaiska St, Rotmistrivka",
+      "lat": 49.1383,
+      "lon": 31.71218,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/rotmistrivka-jewish-cemetery/",
+        "says": "GPS 49.1383, 31.71218; 'There is an ohel dedicated to Yohanan Tvers'kyy.'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/rotmistrivka-jewish-cemetery/",
+          "kind": "org",
+          "says": "Ohel of Yochanan Twersky; preserved fragments stored next to the ohel"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Savraner Rebbe (R' Shimon Shlomo of Savran)",
+      "name_he": "אדמו״ר מסאווראן",
+      "tzadik": "R' Shimon Shlomo, Admor of Savran (Savran dynasty founded by R' Moshe Tzvi of Savran, d. 25 Teves 1838)",
+      "town": "Savran",
+      "country": "Ukraine",
+      "address": "Next to 35 Malyarova St, Savran (old part of the cemetery)",
+      "lat": 48.13624,
+      "lon": 30.07427,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/savran-jewish-cemetery/",
+        "says": "GPS 48.13624, 30.07427; 'an ohel of Shimon Shlomo, the admor of Savran, on the old part of the cemetery, constructed by Israel Meir Gabbai (Ohaley Tzaddikim)'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/savran-jewish-cemetery/",
+          "kind": "org",
+          "says": "Ohel of Shimon Shlomo of Savran; maintained from time to time by a local"
+        }
+      ],
+      "notes": "ESJF names only R' Shimon Shlomo; whether the founder R' Moshe Tzvi of Savran lies here too was not confirmed. Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Probisht ohel (R' Sholom Shachna of Probisht?)",
+      "name_he": "אהל בפרוהוביטש",
+      "tzadik": "Presumably R' Sholom Shachna of Probisht (d. 1802), father of the Ruzhiner",
+      "town": "Pohrebyshche (Probisht)",
+      "country": "Ukraine",
+      "address": "North of 10 and 14 Nahirna St, Pohrebyshche",
+      "lat": 49.48227,
+      "lon": 29.27912,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/pohrebyshche-jewish-cemetery/",
+        "says": "GPS 49.48227, 29.27912; 'There is an Ohel on the site.' (occupant not named)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "unclear",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sholom_Shachne_of_Prohobisht",
+          "kind": "wikipedia",
+          "says": "Died 10 Oct 1802 in Pohrebyshche (burial place not stated)"
+        },
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/pohrebyshche-jewish-cemetery/",
+          "kind": "org",
+          "says": "Cemetery has an ohel; name not given"
+        }
+      ],
+      "notes": "No source found that names who lies in the Pohrebyshche ohel; verify before relying on it. Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "R' Shabtai of Rashkov",
+      "name_he": "רבי שבתי מרשקוב",
+      "tzadik": "R' Shabtai of Rashkov, kabbalist and sofer, of the Baal Shem Tov's circle (d. 1745)",
+      "town": "Rașcov (Rashkov)",
+      "country": "Moldova",
+      "address": "Rașcov Jewish cemetery (Podol), Camenca district, left bank of the Dniester (Transnistria)",
+      "lat": 47.9424915,
+      "lon": 28.8468435,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/10063120395",
+        "says": "historic=tomb 'Могила праведника Раввина Шабтая' / name:he 'קברו של הצדיק הרב שבתאי'; inscription: grave identified in 2022 at the initiative of Moldova's chief rabbi Pinchas Salzman, Agudas Ohalei Tzadikim sign"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "21 Sivan",
+      "yahrzeit_he": "כ״א סיון",
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": "https://synagogue.md/rashkov/",
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/שבתי_מרשקוב",
+          "kind": "wikipedia",
+          "says": "R' Shabtai of Rashkov died 21 Sivan 5525"
+        },
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/rashkov-old-jewish-cemetery/",
+          "kind": "org",
+          "says": "Rashkov old Jewish cemetery 100 m behind the Rașcov Orthodox church, GPS 47.9414885, 28.8430827"
+        }
+      ],
+      "notes": "Grave was only identified in 2022. Rașcov is in Transnistria (outside Moldovan government control) - check entry rules."
+    },
+    {
+      "name": "The Maggid of Mezritch and R' Zusha of Anipoli",
+      "name_he": "המגיד ממזריטש ורבי זושא מאניפולי",
+      "tzadik": "R' Dov Ber, the Maggid of Mezritch (d. 1772); R' Meshulam Zusha of Anipoli (d. 1800); R' Yehuda Leib, author of Or HaGanuz",
+      "town": "Hannopil (Anipoli)",
+      "country": "Ukraine",
+      "address": "Jewish cemetery at the end of Radyanska St, along the Zharykha river, Hannopil",
+      "lat": 50.45401,
+      "lon": 26.904784,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/771337559",
+        "says": "Building 'Гробниця Маггіда з Мазаріха і рабина Зуща Маніполі' (tomb of the Maggid of Mezritch and R' Zusha), religion=jewish"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "19 Kislev (Maggid); 2 Shvat (R' Zusha)",
+      "yahrzeit_he": "י״ט כסלו; ב׳ שבט",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/hannopil-jewish-cemetery/",
+          "kind": "org",
+          "says": "GPS 50.45429, 26.90519; 'The cemetery is a pilgrimage site', protected by Ohalei Tzadikim; 'an ohel with tsiyunim of rabbi Meshulam Zusil..., Rabbi Yehuda Leib..., an author of the Sefer Or ha[Ganuz]'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/המגיד_ממזריטש",
+          "kind": "wikipedia",
+          "says": "Maggid died 19 Kislev 5533"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/משולם_זושא_מאניפולי",
+          "kind": "wikipedia",
+          "says": "R' Zusha died 2 Shvat 5560"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "R' Pinchas of Koritz",
+      "name_he": "רבי פנחס מקוריץ",
+      "tzadik": "R' Pinchas Shapiro of Koritz (1726-1790) and his son R' Avraham Shapiro",
+      "town": "Shepetivka",
+      "country": "Ukraine",
+      "address": "Next to 2a Nekrasova St, Shepetivka (old Jewish cemetery, private plot)",
+      "lat": 50.17347,
+      "lon": 27.06079,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/shepetivka-old-jewish-cemetery/",
+        "says": "GPS 50.17347, 27.06079; 'There is an ohel of Rabbi Pinhas of Korets' (died in 1791) and his son Abraham Shapiro'; constructed by Ohaley Tsadikim"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "10 Elul",
+      "yahrzeit_he": "י׳ אלול",
+      "confidence": "confirmed",
+      "visiting": "Ohel and the one surviving gravestone are on private land behind a concrete fence with metal gates (ESJF).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/פנחס_שפירא_מקוריץ",
+          "kind": "wikipedia",
+          "says": "Died 10 Elul 5550"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "The Toldos (R' Yaakov Yosef of Polonne)",
+      "name_he": "רבי יעקב יוסף מפולנאה (בעל התולדות)",
+      "tzadik": "R' Yaakov Yosef Katz of Polonne, Toldos Yaakov Yosef (1695-1781), disciple of the Baal Shem Tov",
+      "town": "Polonne (Polonoye)",
+      "country": "Ukraine",
+      "address": "Old Jewish cemetery opposite 72 Akademika Herasymchuka St, Polonne",
+      "lat": 50.1269,
+      "lon": 27.51373,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/polonne-old-jewish-cemetery/",
+        "says": "GPS 50.1269, 27.51373; 'There is a newly built ohel, dedicated to Rabbi Yaakov Yosef, Rabbi Yehuda Leib (died in 1770)'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "24 Tishrei",
+      "yahrzeit_he": "כ״ד תשרי",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/יעקב_יוסף_כ\"ץ",
+          "kind": "wikipedia",
+          "says": "Died 24 Tishrei 5542 (1781)"
+        }
+      ],
+      "notes": "Also in Polonne (new cemetery, behind 87 Zarichna St): ohel of R' David Pirkis, a student of the Besht (ESJF). Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "The Maharsha",
+      "name_he": "המהרש״א",
+      "tzadik": "R' Shmuel Eliezer HaLevi Eidels, the Maharsha (1555-1631)",
+      "town": "Ostroh (Ostra)",
+      "country": "Ukraine",
+      "address": "Jewish cemetery at the end of Chornovola St, Ostroh",
+      "lat": 50.333009,
+      "lon": 26.522958,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/ostroh-jewish-cemetery/",
+        "says": "GPS 50.333009, 26.522958; renovated cemetery; 'The site is home to an ohel and a mass grave of Holocaust victims.'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "5 Kislev",
+      "yahrzeit_he": "ה׳ כסלו",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.theyeshivaworld.com/news/general/1512936/tziyon-of-kever-of-the-maharsha-in-ukraine-found-desecrated-photos.html",
+          "kind": "news",
+          "says": "Visitors came to pray at the Kever of the Maharsha in Ostroh; ohel rebuilt by R' Yisrael Meir Gabbai after the old stone was found"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/שמואל_אליעזר_הלוי_איידלס",
+          "kind": "wikipedia",
+          "says": "Died 5 Kislev 5392 in Ostroh"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Zlotchover Maggid and R' Yosef of Yampol",
+      "name_he": "המגיד מזלוטשוב ורבי יוסף מיאמפולי",
+      "tzadik": "R' Yechiel Michel, the Maggid of Zlotchov (d. 1781/1786), and his son R' Yosef (Yosele) of Yampol",
+      "town": "Yampil (Yampol, Khmelnytskyi oblast)",
+      "country": "Ukraine",
+      "address": "Old Jewish cemetery: from the intersection at 30 Tsentralna St follow the dirt road south 100 m",
+      "lat": 49.958206,
+      "lon": 26.2420779,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/818171802",
+        "says": "'Огель' (Ohel), religion=jewish, in Yampil on Tsentralna St, inside the ESJF Yampil old cemetery location"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "25 Elul (Zlotchover Maggid); 24 Teves (R' Yosef of Yampol)",
+      "yahrzeit_he": "כ״ה אלול; כ״ד טבת",
+      "confidence": "confirmed",
+      "visiting": "Ohel is normally locked; ESJF: 'The key can be found in \"Yampil\" hotel with Rabbi Yaakov Vaysman'.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/yampil-old-jewish-cemetery/",
+          "kind": "org",
+          "says": "GPS 49.95819, 26.24191; 'There is an ohel (closed) dedicated to Rabbi Yehiel Mikhl from Zlochev and his son Yosele.'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יחיאל_מיכל_מזלוטשוב",
+          "kind": "wikipedia",
+          "says": "Died 25 Elul (5541 or 5544)"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יוסף_יונגרלייב",
+          "kind": "wikipedia",
+          "says": "R' Yosef of Yampol died 24 Teves 5572"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Zvhil Rebbes ohel",
+      "name_he": "אהל צדיקי זוויהל",
+      "tzadik": "Rebbes of the Zvhil dynasty",
+      "town": "Zviahel (Novohrad-Volynskyi, Zvhil)",
+      "country": "Ukraine",
+      "address": "Right of No. 20/3 Kotsyubynskoho St, Zviahel (site of the demolished old cemetery)",
+      "lat": 50.5937554,
+      "lon": 27.5849733,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/1002423609",
+        "says": "Building 'Огель' (Ohel), religion=jewish; next to node 8047380114 historic=tomb 'Звягельські цадики' (Zvyahel tzadikim)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": "ESJF: the ohel is closed (locked).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/novohrad-volynskyy-old-jewish-cemetery/",
+          "kind": "org",
+          "says": "Demolished cemetery overbuilt with houses; 'To the right of No.20/3 Kotsyubyns'koho, there is an ohel, it is closed'; 'The Zvhil dynasty of Hasidic rebbes originated here'"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/8047380114",
+          "kind": "osm",
+          "says": "historic=tomb 'Звягельські цадики'"
+        }
+      ],
+      "notes": "Sources do not list which Zvhiler Rebbes are under this ohel. Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Beis Aharon of Karlin (Malinov)",
+      "name_he": "רבי אהרן השני מקרלין (בית אהרן)",
+      "tzadik": "R' Aharon II Perlow of Karlin, Beis Aharon (1802-1872)",
+      "town": "Mlyniv (Malinov)",
+      "country": "Ukraine",
+      "address": "Backyard of 34 Stepana Bandery St (formerly Vatutina St), Mlyniv",
+      "lat": 50.5089729,
+      "lon": 25.6142725,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/556300903",
+        "says": "Building 'Огель Аарона Перлова' / 'Aharon Perlov Ohel', religion=jewish"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "17 Sivan",
+      "yahrzeit_he": "י״ז סיון",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/mlyniv-old-jewish-cemetery/",
+          "kind": "org",
+          "says": "GPS 50.508977, 25.614177; 'There is an ohel dedicated to Aharon Perlov.'"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Aharon_of_Karlin_(II)",
+          "kind": "wikipedia",
+          "says": "Died in Malinov (Mlynov) near Dubno; an ohel there became a pilgrimage site for Karliners"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/אהרן_מקרלין_(השני)",
+          "kind": "wikipedia",
+          "says": "Died 17 Sivan 5632 (1872)"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "R' Shlomo of Karlin (Ludmir)",
+      "name_he": "רבי שלמה מקרלין",
+      "tzadik": "R' Shlomo HaLevi of Karlin (1738-1792)",
+      "town": "Volodymyr (Ludmir)",
+      "country": "Ukraine",
+      "address": "2 Kotliarevskoho St, Volodymyr (site of the old cemetery between Kotliarevskoho, Drahomanova and Sahaidachnoho Sts)",
+      "lat": 50.85084,
+      "lon": 24.31742,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/volodymyr-volynsky-jewish-cemetery/",
+        "says": "GPS 50.85084, 24.31742; 'Ohel of Shlomo Karliner'; 'In 1999, the ohel of Shlomo Karliner was rebuilt'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "22 Tammuz",
+      "yahrzeit_he": "כ״ב תמוז",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/שלמה_מקרלין",
+          "kind": "wikipedia",
+          "says": "Died 22 Tammuz 5552 (1792); descendants were the Ludmir rebbes"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "The Trisker Maggid",
+      "name_he": "המגיד מטריסק",
+      "tzadik": "R' Avraham Twersky, the Maggid of Trisk, Magen Avraham (1806-1889)",
+      "town": "Turiisk (Trisk)",
+      "country": "Ukraine",
+      "address": "Old Jewish cemetery, 19 Torhova St (end of the street, left side), Turiisk",
+      "lat": 51.10295,
+      "lon": 24.52696,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/turyysk-old-jewish-cemetery/",
+        "says": "GPS 51.10295, 24.52696; 'In 2013, Israel Meir Gabbai constructed a fence surrounding the cemetery and the ohel of Avraham of Trisk (known as the Trisker Maggid)'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "2 Tammuz",
+      "yahrzeit_he": "ב׳ תמוז",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/אברהם_טברסקי_(טוריסק)",
+          "kind": "wikipedia",
+          "says": "Died 2 Tammuz 5649"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "R' Yitzchak of Radvil",
+      "name_he": "רבי יצחק מראדוויל",
+      "tzadik": "R' Yitzchak of Radvil, Or Yitzchak (d. 1835), son of the Zlotchover Maggid",
+      "town": "Radyvyliv (Radvil)",
+      "country": "Ukraine",
+      "address": "Stetsenka St, Radyvyliv (new Jewish cemetery, 6 Stetsenka St)",
+      "lat": 50.135237,
+      "lon": 25.264387,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/617628841",
+        "says": "historic=memorial 'Ребе Ісхак' (Rebbe Yitzchak) in Radyvyliv"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "11 Iyar",
+      "yahrzeit_he": "י״א אייר",
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/radyvyliv-new-jewish-cemetery/",
+          "kind": "org",
+          "says": "GPS 50.135113, 25.264279; 'There is also a monument marking the burial spot of Rabbi Itzhak from Radyvyliv.'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יצחק_יונגרלייב",
+          "kind": "wikipedia",
+          "says": "R' Yitzchak of Radvil died 11 Iyar 5595"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Koritz tzadikim (R' Asher Tzvi of Ostroh and others)",
+      "name_he": "צדיקי קוריץ",
+      "tzadik": "R' Asher Tzvi (d. 1817), R' Yitzchak Isaac HaKohen (d. 1788), R' Mordechai",
+      "town": "Korets (Koritz)",
+      "country": "Ukraine",
+      "address": "Jewish cemetery bordered by Sichovykh Striltsiv St (east) and the Korchyk river, Korets",
+      "lat": 50.614706,
+      "lon": 27.164357,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/korets-jewish-cemetery/",
+        "says": "GPS 50.614706, 27.164357; 'three ohelim... One is dedicated to Rabbi Asher Tsvi, who died in 1817; the second to Rabbi Yitzkah Isaak haKohen, who died in 1788; and the third to Rabbi Mordekhai'"
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/korets-jewish-cemetery/",
+          "kind": "org",
+          "says": "Ohelim installed by Ohalei Tzadikim - Gader Avot; oldest stone 1639"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "R' Aharon of Klevan",
+      "name_he": "רבי אהרן מקלעווען",
+      "tzadik": "R' Aharon of Klevan, student of the Baal Shem Tov",
+      "town": "Klevan",
+      "country": "Ukraine",
+      "address": "Klevan Jewish cemetery, east of Klubna St (western section)",
+      "lat": 50.7391389,
+      "lon": 25.9804612,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/8150196623",
+        "says": "cemetery=grave 'Огель' / name:en 'Rabbi Aharon Ohel', religion=jewish"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/klevan-jewish-cemetery/",
+          "kind": "org",
+          "says": "GPS 50.739130, 25.978860; 'In the western section of the cemetery, there is an Ohel dedicated to Rabbi Aharon, student of Besht'"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Alter Rebbe (Baal HaTanya)",
+      "name_he": "אדמו״ר הזקן בעל התניא",
+      "tzadik": "R' Shneur Zalman of Liadi, the Alter Rebbe (1745-1812)",
+      "town": "Hadiach (Haditch)",
+      "country": "Ukraine",
+      "address": "Alter Rebbe Square, Hadiach, Poltava oblast",
+      "lat": 50.3545471,
+      "lon": 34.0104241,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/982329787",
+        "says": "historic=tomb, tomb=mausoleum 'Могила Шнеур-Залмана (Алтер Ребе)', name:he 'אהל כק אדמו\"ר הזקן בעל התניא'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "24 Teves",
+      "yahrzeit_he": "כ״ד טבת",
+      "confidence": "confirmed",
+      "visiting": "Chabad house next to the ohel (OSM way 815472096 'Будинок Хабаду', phone +380 50 317 8770).",
+      "phone": "+380 50 317 8770",
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/שניאור_זלמן_מלאדי",
+          "kind": "wikipedia",
+          "says": "Died 24 Teves 5573 in Pena; buried in Hadiach"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/815472096",
+          "kind": "osm",
+          "says": "Chabad house beside the ohel, phone +380 50 317 8770"
+        }
+      ],
+      "notes": "Phone is the Chabad house's, from OpenStreetMap. Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Mitteler Rebbe",
+      "name_he": "אדמו״ר האמצעי",
+      "tzadik": "R' Dovber Schneuri, the Mitteler Rebbe (1773-1827)",
+      "town": "Nizhyn (Niezhin)",
+      "country": "Ukraine",
+      "address": "Nizhyn Jewish cemetery: end of Berezanska St, cross the railway, 750 m on the right",
+      "lat": 51.07398,
+      "lon": 31.91745,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/nizhyn-jewish-cemetery/",
+        "says": "GPS 51.07398, 31.91745; 'There is an ohel dedicated to Dov Ber, son of Shneur Zalman of Liady, also known as Admor haEmtsai or Mittler Rebe (died 1827).'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "9 Kislev",
+      "yahrzeit_he": "ט׳ כסלו",
+      "confidence": "confirmed",
+      "visiting": "ESJF: the cemetery has a watchman; there is also a synagogue on site.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/דובער_שניאורי",
+          "kind": "wikipedia",
+          "says": "Born and died 9 Kislev (died 5588 / 1827)"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Reb Hillel Paritcher",
+      "name_he": "רבי הלל מפאריטש",
+      "tzadik": "R' Hillel HaLevi Malisov of Paritch (1795-1864), Chabad chassid and mashpia",
+      "town": "Kherson",
+      "country": "Ukraine",
+      "address": null,
+      "lat": 46.647875,
+      "lon": 32.6112847,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/1167097849",
+        "says": "Building historic=tomb 'Могила Раббі Гілеля з Парича' / 'The grave of Rabbi Hillel from Parich'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "11 Av",
+      "yahrzeit_he": "י״א אב",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/הלל_מפאריץ'",
+          "kind": "wikipedia",
+          "says": "R' Hillel of Paritch died 11 Av 5624"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Hillel_Paritcher",
+          "kind": "wikipedia",
+          "says": "'He died in Kherson on Shabbos, 11 Av, 5624 (1864 CE).'"
+        }
+      ],
+      "notes": "Kherson is a front-line city under frequent shelling - visiting is dangerous. Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Ruzhiner ohel (Sadigura)",
+      "name_he": "אהל הרה״ק מרוז׳ין בסדיגורה",
+      "tzadik": "R' Yisrael Friedman of Ruzhin (1796-1850); his sons R' Avraham Yaakov of Sadigura and R' Dov Ber of Leova",
+      "town": "Sadhora (Sadigura), Chernivtsi",
+      "country": "Ukraine",
+      "address": "Sadhora Jewish cemetery, crossroads of Yana Nalepky St and Horishnia St, Chernivtsi",
+      "lat": 48.352854,
+      "lon": 25.958603,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/159474035",
+        "says": "Building historic=tomb, description='Ohel Ruzhin', inside Jewish cemetery way 108314986"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "3 Cheshvan (Ruzhiner)",
+      "yahrzeit_he": "ג׳ חשון",
+      "confidence": "confirmed",
+      "visiting": "ESJF: 'The key is in the keykeeper's house opposite the main entrance.'",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/chernivtsi-sadhora-jewish-cemetery/",
+          "kind": "org",
+          "says": "GPS 48.35320, 25.95966; 'There is an ohel of Israel Friedman of Ruzhyn'; renovated in the 2010s by Ohaley Tzaddikim; 'Sadhora was a famous site of pilgrimage'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/ישראל_פרידמן_(רוז'ין)",
+          "kind": "wikipedia",
+          "says": "Died 3 Cheshvan 5611"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Tzemach Tzaddik of Vizhnitz",
+      "name_he": "הצמח צדיק מויז׳ניץ",
+      "tzadik": "R' Menachem Mendel Hager of Vizhnitz, Tzemach Tzaddik (1830-1884)",
+      "town": "Vyzhnytsia (Vizhnitz)",
+      "country": "Ukraine",
+      "address": "New Jewish cemetery opposite 36 L. Kobylytsi St, Vyzhnytsia",
+      "lat": 48.25114,
+      "lon": 25.20645,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/vyzhnytsia-new-jewish-cemetery/",
+        "says": "GPS 48.25114, 25.20645; 'There is an ohel on the cemetery site.'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "29 Tishrei",
+      "yahrzeit_he": "כ״ט תשרי",
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/מנחם_מנדל_הגר_(צמח_צדיק)",
+          "kind": "wikipedia",
+          "says": "Founder of Vizhnitz, died 29 Tishrei 5645 (1884)"
+        },
+        {
+          "url": "https://cdp.jewishgen.org/8wk",
+          "kind": "other",
+          "says": "JewishGen CDP Vyzhnytsia: caption 'Ohel of founder of the dynasty and his followers in the cemetery'"
+        }
+      ],
+      "notes": "ESJF does not name who lies in the ohel; attribution to the Tzemach Tzaddik is from JewishGen. Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Kosov Rebbes (Ahavas Shalom; Toras Chaim)",
+      "name_he": "אדמו״רי קוסוב",
+      "tzadik": "R' Menachem Mendel Hager of Kosov, Ahavas Shalom (1768-1825); R' Chaim of Kosov, Toras Chaim, and family; R' Baruch ben Avraham, Yesod HaEmunah",
+      "town": "Kosiv (Kosov)",
+      "country": "Ukraine",
+      "address": "Behind 42 Nezalezhnosti St, Kosiv",
+      "lat": 48.32186,
+      "lon": 25.09168,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/kosiv-jewish-cemetery/",
+        "says": "GPS 48.32186, 25.09168; 'three ohels... One is dedicated to the family of Admor Khaim, author of Torat Haim... The second ohel is dedicated to Menahem Mendil, son of Yaakov Kopil. The third is dedicated to Rabbi Baruh ben Abraham'"
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": "17 Cheshvan (Ahavas Shalom)",
+      "yahrzeit_he": "י״ז חשון",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/מנחם_מנדל_הגר_(קוסוב)",
+          "kind": "wikipedia",
+          "says": "Ahavas Shalom died 17 Cheshvan 5586"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Komarno Rebbes",
+      "name_he": "אדמו״רי קומרנא",
+      "tzadik": "R' Alexander Sender Safrin (Eichenstein) of Komarno (1770-1818) and R' Eliezer Tzvi Safrin",
+      "town": "Komarno",
+      "country": "Ukraine",
+      "address": "Jewish cemetery opposite the Christian cemetery on Lypya St, Komarno",
+      "lat": 49.63236,
+      "lon": 23.69854,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/komarno-jewish-cemetery/",
+        "says": "GPS 49.63236, 23.69854; 'An ohel of Komarno admorim on the cemetery is an important pilgrimage site'; 'ohel of Rabbi Alexander-Sender Safrin (died in 1818) and his son Rabbi Eliezer Tzvi Safrin'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "21 Av (R' Alexander Sender)",
+      "yahrzeit_he": "כ״א אב",
+      "confidence": "confirmed",
+      "visiting": "ESJF: 'There is a caretaker opening the ohel and taking care of site around the ohel.'",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/אלכסנדר_סנדר_אייכנשטיין",
+          "kind": "wikipedia",
+          "says": "Founder of Komarno Chassidus, died 21 Av 5578"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Zidichover ohalim",
+      "name_he": "אהלי זידיטשוב",
+      "tzadik": "Zidichov dynasty: R' Tzvi Hirsh of Zidichov (1763-1831), R' Yitzchak Eizik of Zidichov (1805-1873)",
+      "town": "Zhydachiv (Zidichov)",
+      "country": "Ukraine",
+      "address": "Next to 2 Zahirna St (enter by the path between garages), Zhydachiv",
+      "lat": 49.39429,
+      "lon": 24.13417,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/zhydachiv-jewish-cemetery/",
+        "says": "GPS 49.39429, 24.13417; 'There are two ohels on the cemetery site'; maintained by Meylekh Sheykhet; 'In the early 19th century, a Hasidic dynasty was founded in Zhydachiv.'"
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": "11 Tammuz (R' Tzvi Hirsh)",
+      "yahrzeit_he": "י״א תמוז",
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/צבי_הירש_מזידיטשוב",
+          "kind": "wikipedia",
+          "says": "R' Tzvi Hirsh of Zidichov died 11 Tammuz 5591"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יצחק_אייזיק_אייכנשטיין",
+          "kind": "wikipedia",
+          "says": "R' Yitzchak Eizik of Zidichov died 9 Sivan 5633"
+        }
+      ],
+      "notes": "ESJF does not name the occupants of the two ohels. Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Sar Shalom of Belz",
+      "name_he": "השר שלום מבעלזא",
+      "tzadik": "R' Shalom Rokeach, the Sar Shalom of Belz (1783-1855); his son R' Eliezer; Rebbetzin Malka",
+      "town": "Belz",
+      "country": "Ukraine",
+      "address": "Opposite 47 Mitskevycha St, Belz (ohel stands outside the cemetery fence)",
+      "lat": 50.383361,
+      "lon": 23.991926,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/12089214804",
+        "says": "historic=memorial 'Могила рабина Шалома Белз' on Mitskevycha St, Belz"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "27 Elul",
+      "yahrzeit_he": "כ״ז אלול",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/belz-jewish-cemetery/",
+          "kind": "org",
+          "says": "GPS 50.38310, 23.99170; 'There is an ohel outside of the cemetery fence. There are tziyunim of Rabbi Shalom (died in 1855), his son Rabbi Eliezer (died in 1882), Rabbanit Malka (died in 1853)'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/שלום_רוקח",
+          "kind": "wikipedia",
+          "says": "Died 27 Elul 5615"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "R' Moshe Leib of Sassov",
+      "name_he": "רבי משה לייב מסאסוב",
+      "tzadik": "R' Moshe Yehuda Leib of Sassov (1745-1807)",
+      "town": "Sasiv (Sassov)",
+      "country": "Ukraine",
+      "address": "Sasiv new Jewish cemetery: 1.1 km from the southern edge of town, then 120 m along the field road (right)",
+      "lat": 49.863414,
+      "lon": 24.938156,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/622713876",
+        "says": "Building 'Каплиця Рабина Мойше Лейба' (Rabbi Moshe Leib chapel/ohel), religion=jewish"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "4 Shvat",
+      "yahrzeit_he": "ד׳ שבט",
+      "confidence": "confirmed",
+      "visiting": "ESJF: 'It is not known who holds the keys of the ohels.'",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/sasiv-new-jewish-cemetery/",
+          "kind": "org",
+          "says": "GPS 49.86158, 24.93725; 'There are two ohels of Moshe Leib (died in 1807), Shlomo Leib and one more tzadik.'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/משה_לייב_מסאסוב",
+          "kind": "wikipedia",
+          "says": "Died 4 Shvat 5567"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "R' Yosef Moshe of Zalozhtz and R' Binyamin",
+      "name_he": "רבי יוסף משה מזאלוזיץ",
+      "tzadik": "R' Yosef Moshe of Zalozhtz, Bris Avraham (d. 1815), and R' Binyamin, Ahavas Dodim",
+      "town": "Zaliztsi (Zalozhtz)",
+      "country": "Ukraine",
+      "address": "Next to 10 Naberezhna St, Zaliztsi",
+      "lat": 49.7919918,
+      "lon": 25.3799416,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/1559063878",
+        "says": "Building 'Охель рабина Йосефа Моше та рабина Беньяміна'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/zaliztsi-jewish-cemetery/",
+          "kind": "org",
+          "says": "GPS 49.79221, 25.38054; 'There is an ohel of Rabbi Yoseph Moshe (died in 1815) and Rabbi Benyamin.'"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "R' Dovid Moshe of Chortkov",
+      "name_he": "רבי דוד משה מטשורטקוב",
+      "tzadik": "R' Dovid Moshe Friedman of Chortkov (1827-1903)",
+      "town": "Chortkiv (Chortkov)",
+      "country": "Ukraine",
+      "address": "Next to 31B Pihuty St, Chortkiv (old Jewish cemetery)",
+      "lat": 49.01677,
+      "lon": 25.79165,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/chortkiv-old-jewish-cemetery/",
+        "says": "GPS 49.01677, 25.79165; 'There is a tsiyun of Rabbi David Moshe of Chortkiv (died in 1904) on the cemetery site, constructed by the Ohalei Tzadikim'"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "21 Tishrei",
+      "yahrzeit_he": "כ״א תשרי",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/דוד_משה_פרידמן",
+          "kind": "wikipedia",
+          "says": "Died 21 Tishrei 5664 (1903)"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Nadvorna tzadikim",
+      "name_he": "צדיקי נדבורנה",
+      "tzadik": "R' Tzvi Hirsh of Nadvorna, Tzemach Hashem LiTzvi (d. 1802); R' Yissachar Ber of Nadvorna (d. 1848), founder of the Nadvorna dynasty",
+      "town": "Nadvirna (Nadvorna)",
+      "country": "Ukraine",
+      "address": "Opposite 23 Vyzvolennya St, Nadvirna",
+      "lat": 48.63652,
+      "lon": 24.57667,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/nadvirna-jewish-cemetery/",
+        "says": "GPS 48.63652, 24.57667; two ohels built by Ohaley Tsadikim: one for Rabbi Isakhar Ber of Nadvirna (d. 1848), the other for 'Admor and Magid Tsvi Hirsh of Nadvirna (died in 1802), an author of Sefer Tsemakh hey LeTsvi'"
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": "20 Sivan (R' Tzvi Hirsh)",
+      "yahrzeit_he": "כ׳ סיון",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/צבי_הירש_מנדבורנה",
+          "kind": "wikipedia",
+          "says": "Died 20 Sivan 5562"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Stratyner Rebbe",
+      "name_he": "רבי יהודה צבי מסטרטין",
+      "tzadik": "R' Yehuda Tzvi Brandwein of Stratyn (1780-1844) and his sons R' Avraham and R' Eliezer",
+      "town": "Stratyn",
+      "country": "Ukraine",
+      "address": "From 48 Shevchenka St take the dirt road ~300 m; cemetery on the right",
+      "lat": 49.46453,
+      "lon": 24.70143,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/stratyn-jewish-cemetery/",
+        "says": "GPS 49.46453, 24.70143; 'There is an ohel of Yehuda Tsvi of Stratyn (died in 1844) and two his sons Abraham and Eliezer'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/יהודה_צבי_ברנדויין_(הראשון)",
+          "kind": "wikipedia",
+          "says": "Founder of Stratyn Chassidus (1780-1844)"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "R' Moshe of Kitov",
+      "name_he": "רבי משה מקיטוב",
+      "tzadik": "R' Moshe of Kitov (d. 1738) and his wife Sarah",
+      "town": "Kuty (Kitov)",
+      "country": "Ukraine",
+      "address": "1 Hlyboka St, Kuty",
+      "lat": 48.2591,
+      "lon": 25.17301,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/kuty-jewish-cemetery/",
+        "says": "GPS 48.25910, 25.17301; 'There is an ohel of Moshe Makitov (died in 1738) and his wife Sarah Sisi (died in 1734), erected by the Ohaley Tzadikim union.'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/kuty-jewish-cemetery/",
+          "kind": "org",
+          "says": "About 3000 stones, oldest 1738; ohel of Moshe of Kitov"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Sarah, mother of the Baal Shem Tov (Tovste)",
+      "name_he": "שרה אם הבעש״ט",
+      "tzadik": "Sarah, mother of the Baal Shem Tov (per the Ohalei Tzadikim tziyun)",
+      "town": "Tovste",
+      "country": "Ukraine",
+      "address": "~450 m east of the central intersection, left of the road beside the Christian cemetery, Tovste",
+      "lat": 48.84931,
+      "lon": 25.73254,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/tovste-jewish-cemetery/",
+        "says": "GPS 48.84931, 25.73254; 'an ohel with a tsiyun of Sarah, mother of Baal Shem Tov (died in 1751), installed by the Ohalei Tzadikim'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/tovste-jewish-cemetery/",
+          "kind": "org",
+          "says": "'The leader and a founder of Hasidism, Baal Sham Tov, resided here in 1730-1740.'"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "R' Meir HaGadol of Premishlan",
+      "name_he": "רבי מאיר הגדול מפרמישלאן",
+      "tzadik": "R' Meir (HaGadol) of Premishlan (1703-1773), companion of the Baal Shem Tov",
+      "town": "Peremyshliany (Premishlan)",
+      "country": "Ukraine",
+      "address": "Old Jewish cemetery, 15 Shevchenko St, Peremyshliany",
+      "lat": 49.66672,
+      "lon": 24.55668,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/peremyshlyany-old-jewish-cemetery/",
+        "says": "GPS 49.66672, 24.55668; 'a memorial sign to the old Jewish cemetery, as well as marking the burial place of the rabbi Meir the Great from Peremyshlyan'"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "22 Av",
+      "yahrzeit_he": "כ״ב אב",
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/מאיר_(הגדול)_מפרמישלאן",
+          "kind": "wikipedia",
+          "says": "Died 22 Av 5533"
+        }
+      ],
+      "notes": "Not to be confused with his grandson R' Meir'l of Premishlan (d. 29 Iyar 1850); the sources checked do not say where R' Meir'l's grave is marked. Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Tevuos Shor (Zholkva)",
+      "name_he": "בעל תבואות שור",
+      "tzadik": "R' Alexander Sender Shor, Tevuos Shor (c.1673-1737)",
+      "town": "Zhovkva (Zholkva)",
+      "country": "Ukraine",
+      "address": "Site of the old cemetery between Shevchenka, Kruta and Ivana Bohuna Sts, Zhovkva",
+      "lat": 50.05914,
+      "lon": 23.96788,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/zhovkva-jewish-cemetery/",
+        "says": "GPS 50.05914, 23.96788; 'There is an ohel of Alexander Sander Shor (died in 1735) and a memorial plaque dedicated to the former cemetery'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "27 Shvat",
+      "yahrzeit_he": "כ״ז שבט",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/אלכסנדר_סנדר_שור",
+          "kind": "wikipedia",
+          "says": "Died 27 Shvat 5497 (1737)"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "The Taz and the old Lemberg cemetery",
+      "name_he": "הט״ז ובית העלמין העתיק בלבוב",
+      "tzadik": "R' Dovid HaLevi Segal, the Taz (1586-1667), and other great rabbis of Lemberg",
+      "town": "Lviv (Lemberg)",
+      "country": "Ukraine",
+      "address": "Old Jewish cemetery site (Krakivskyi market area) between Bazarna, Brovarna, Kleparivska and Rappaporta Sts",
+      "lat": 49.84525,
+      "lon": 24.0174,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/lviv-old-jewish-cemetery-on-shpytalna-street/",
+        "says": "GPS 49.84525, 24.01740; no gravestones preserved; 'a memorial installed by the Ohalei tzadikim union dedicated to the former cemetery and great and known rabbis buried there'"
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": "26 Shvat (Taz)",
+      "yahrzeit_he": "כ״ו שבט",
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/דוד_הלוי_סגל",
+          "kind": "wikipedia",
+          "says": "The Taz died 26 Shvat 5427 (1667), rabbi in Lemberg"
+        }
+      ],
+      "notes": "Cemetery was destroyed and built over (market); the memorial marks the site, not individual graves. Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Kitzur Shulchan Aruch (R' Shlomo Ganzfried)",
+      "name_he": "בעל קיצור שולחן ערוך",
+      "tzadik": "R' Shlomo Ganzfried, Kitzur Shulchan Aruch (1804-1886)",
+      "town": "Uzhhorod (Ungvar)",
+      "country": "Ukraine",
+      "address": "Old Jewish cemetery, 11 Kotlyarevskoho St, Uzhhorod",
+      "lat": 48.636088,
+      "lon": 22.313048,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/uzhhorod-old-kotlyarevs-koho-street-jewish-cemetery/",
+        "says": "GPS 48.636088, 22.313048; 'There is an ohel dedicated to Shloma Ganzfrid, constructed in 2002.'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "28 Tammuz",
+      "yahrzeit_he": "כ״ח תמוז",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/שלמה_גאנצפריד",
+          "kind": "wikipedia",
+          "says": "Died 28 Tammuz 5646; av beis din of Ungvar"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Munkatcher Rebbes (Minchas Elazar, Darkei Teshuva)",
+      "name_he": "אדמו״רי מונקאטש",
+      "tzadik": "R' Chaim Elazar Shapira, Minchas Elazar (1871-1937); R' Tzvi Hirsh Shapira, Darkei Teshuva (1850-1913)",
+      "town": "Mukachevo (Munkatch)",
+      "country": "Ukraine",
+      "address": "New Jewish cemetery near 19 Masaryka St (formerly Matrosova St), behind the Christian cemetery, Khust road exit",
+      "lat": 48.43593,
+      "lon": 22.759606,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/mukachevo-new-jewish-cemetery/",
+        "says": "GPS 48.435930, 22.759606; 'an ohel dedicated to Rabbi Haim Elezer (died 1936), Ester (died 1929), and Rabbi Tsvi (died 1914), author of the Darkhei tshuva'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "2 Sivan (Minchas Elazar); 16 Tishrei (Darkei Teshuva)",
+      "yahrzeit_he": "ב׳ סיון; ט״ז תשרי",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/חיים_אלעזר_שפירא",
+          "kind": "wikipedia",
+          "says": "Minchas Elazar died 2 Sivan 5697"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/צבי_הירש_שפירא",
+          "kind": "wikipedia",
+          "says": "Darkei Teshuva died 16 Tishrei 5674"
+        }
+      ],
+      "notes": "Also in Mukachevo (old cemetery behind 102 Myru St): ohel of R' Yissachar Berish, R' Menashe and relatives (ESJF). Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Maharam Schick",
+      "name_he": "מהר״ם שיק",
+      "tzadik": "R' Moshe Schick, Maharam Schick (1807-1879), and R' Yoel Tzvi",
+      "town": "Khust",
+      "country": "Ukraine",
+      "address": "Old Jewish cemetery opposite 116 Ostrovskoho St, Khust",
+      "lat": 48.18302,
+      "lon": 23.30823,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/khust-old-jewish-cemetery/",
+        "says": "GPS 48.18302, 23.30823; 'There is an ohel of Moshe Shik (d. 1879) and Yoel Zvi (d. 1892) on the cemetery site'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "1 Shvat",
+      "yahrzeit_he": "א׳ שבט",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/משה_שיק",
+          "kind": "wikipedia",
+          "says": "Died 1 Shvat 5639; av beis din and rosh yeshiva of Khust"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Avraham HaMalach and R' Yisrael of Polotsk",
+      "name_he": "רבי אברהם המלאך ורבי ישראל מפולוצק",
+      "tzadik": "R' Avraham HaMalach, son of the Maggid (1741-1776); R' Yisrael of Polotsk, disciple of the Maggid",
+      "town": "Fastiv",
+      "country": "Ukraine",
+      "address": "Jewish cemetery, 38 Tsyopycha St (formerly Komsomolska St), Fastiv",
+      "lat": 50.08836,
+      "lon": 29.92844,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/fastiv-jewish-cemetery/",
+        "says": "GPS 50.08836, 29.92844; 'the ohel of rabbi Avraam Malakh, a son of the Maggid from Mezhirich, and Israel Polotzker'; built after the burials were transferred from Fastiv's old, demolished cemetery"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "12 Tishrei (Avraham HaMalach)",
+      "yahrzeit_he": "י״ב תשרי",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/אברהם_המלאך",
+          "kind": "wikipedia",
+          "says": "Died 12 Tishrei 5537"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/ישראל_מפולוצק",
+          "kind": "wikipedia",
+          "says": "R' Yisrael of Polotsk died 1 Iyar"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "R' Yitzchak Meir of Zinkov",
+      "name_he": "רבי יצחק מאיר מזינקוב",
+      "tzadik": "R' Yitzchak Meir Heschel of Zinkov (1776-1855), son of the Apter Rav, and later Zinkov-Apt Rebbes",
+      "town": "Zinkiv (Zinkov)",
+      "country": "Ukraine",
+      "address": "North-western end of Lenina St, behind the Zinkiv/Adamivka road sign",
+      "lat": 49.09579,
+      "lon": 27.0697,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/zinkiv-jewish-cemetery/",
+        "says": "GPS 49.09579, 27.0697; 'two ohels... One is dedicated to Rabbi Itzhak Meir Heshel of Zinkiv (died in 1855), a son of Avraham Yehoshua Heshel aka Ohev Israel of Apta, and other Admorim of Zin'kiv-Apta dynasty'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "1 Adar",
+      "yahrzeit_he": "א׳ אדר",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/יצחק_מאיר_השיל_(ז'ינקוב)",
+          "kind": "wikipedia",
+          "says": "Died 1 Adar 5615 (Feb 1855)"
+        }
+      ],
+      "notes": "Ukraine is under martial law (since 2022): curfews, air-raid alerts, no civilian flights (enter overland via Poland/Moldova/Romania). Check current travel advisories before going."
+    },
+    {
+      "name": "Chofetz Chaim",
+      "name_he": "החפץ חיים",
+      "tzadik": "R' Yisrael Meir HaKohen Kagan, the Chofetz Chaim (1839-1933)",
+      "town": "Radun (Radin)",
+      "country": "Belarus",
+      "address": "Radun Jewish cemetery, by road R145, Radun selsoviet, Voranava district, Hrodna region",
+      "lat": 54.045584,
+      "lon": 24.9796118,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/377632795",
+        "says": "landuse=cemetery 'Jewish cemetery', religion=jewish, Radun selsoviet (also node 2788680922 tourism=attraction 'Jewish cemetery')"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "24 Elul",
+      "yahrzeit_he": "כ״ד אלול",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.jpost.com/diaspora/gallery-rabbinical-visit-to-grave-of-renowned-rabbi-the-hafetz-haim-in-belarus-416543",
+          "kind": "news",
+          "says": "Dirshu delegation visited the Chofetz Chaim's grave in Radun on his yahrzeit"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/ישראל_מאיר_הכהן",
+          "kind": "wikipedia",
+          "says": "Died 24 Elul 5693 (15 Sep 1933)"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/183612941",
+          "kind": "osm",
+          "says": "Yeshiva Chofetz Chaim of Radin building, Savetskaya St, Radun (in town)"
+        }
+      ],
+      "notes": "Only the cemetery location is mapped, not the ohel itself. Belarus: check current travel advisories and visa/visa-free rules."
+    },
+    {
+      "name": "R' Chaim of Volozhin",
+      "name_he": "רבי חיים מוולוז׳ין",
+      "tzadik": "R' Chaim of Volozhin, Nefesh HaChaim (1749-1821), founder of the Volozhin yeshiva",
+      "town": "Valozhyn (Volozhin)",
+      "country": "Belarus",
+      "address": null,
+      "lat": 54.0936106,
+      "lon": 26.5302731,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/89782283",
+        "says": "landuse=cemetery 'Могілкі габрэйскія' (Jewish cemetery), Valozhyn; description: 'На кладбище находится могила основателя воложинской иешивы - раввина Хаима Воложинера'"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "14 Sivan",
+      "yahrzeit_he": "י״ד סיון",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chaim_of_Volozhin",
+          "kind": "wikipedia",
+          "says": "Born in Volozhin and died there (1821)"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/חיים_מוולוז'ין",
+          "kind": "wikipedia",
+          "says": "Died 14 Sivan 5581"
+        }
+      ],
+      "notes": "Belarus: check current travel advisories and visa/visa-free rules."
+    },
+    {
+      "name": "R' Aharon HaGadol of Karlin",
+      "name_he": "רבי אהרן הגדול מקרלין",
+      "tzadik": "R' Aharon Perlow of Karlin, 'Aharon HaGadol' (1736-1772), founder of Karlin Chassidus",
+      "town": "Pinsk (Karlin)",
+      "country": "Belarus",
+      "address": null,
+      "lat": 52.1113862,
+      "lon": 26.1025274,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://nominatim.openstreetmap.org/ui/search.html?q=Pinsk",
+        "says": "Pinsk town centre (Nominatim); the grave's position in Karlin was not found on a map"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "19 Nissan",
+      "yahrzeit_he": "י״ט ניסן",
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.jta.org/archive/karliner-hasidim-go-to-pinsk-to-visit-grave-of-their-rebbe",
+          "kind": "news",
+          "says": "Some 150 Jews converged on Pinsk to visit the gravesite of the first Karliner-Stoliner rebbe"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Aharon_of_Karlin_(I)",
+          "kind": "wikipedia",
+          "says": "'His gravestone in the Karlin cemetery reads...'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/אהרן_הגדול_מקרלין",
+          "kind": "wikipedia",
+          "says": "Died 19 Nissan 5532"
+        }
+      ],
+      "notes": "Town-level only: exact grave/cemetery position not confirmed. Belarus: check current travel advisories."
+    },
+    {
+      "name": "Tzemach Tzedek and Rebbe Maharash (Lubavitch)",
+      "name_he": "אהל הצמח צדק והמהר״ש בליובאוויטש",
+      "tzadik": "R' Menachem Mendel Schneersohn, the Tzemach Tzedek (1789-1866); R' Shmuel Schneersohn, the Rebbe Maharash (1834-1882)",
+      "town": "Lyubavichi (Lubavitch)",
+      "country": "Russia",
+      "address": "Jewish cemetery, Lyubavichi, Rudnyansky district, Smolensk oblast",
+      "lat": 54.832229,
+      "lon": 30.947466,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/666061660",
+        "says": "landuse=cemetery, religion=jewish, tourism=attraction 'Cmentarz żydowski' in Lyubavichi (also node 1286858675 'Еврейское кладбище')"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "13 Nissan (Tzemach Tzedek); 13 Tishrei (Maharash)",
+      "yahrzeit_he": "י״ג ניסן; י״ג תשרי",
+      "confidence": "confirmed",
+      "visiting": "The rebuilt Akeda Shul beside the Ohel is used for minyanim; restoration of the cemetery is led by the local shliach R' Gavriel Gordon with Geder Avos.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://crownheights.info/chabad-news/862488/ohel-of-the-tzemach-tzedek-and-rebbe-maharash-completes-renovations-in-time-for-yartzeit",
+          "kind": "news",
+          "says": "Ohel of the Tzemach Tzedek and Rebbe Maharash renovated in time for the yahrzeit"
+        },
+        {
+          "url": "https://collive.com/akeda-shul-is-resurrected-in-historic-cemetery-of-lubavitch-town/",
+          "kind": "news",
+          "says": "Akeda shul restored in the historic cemetery of Lubavitch"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/מנחם_מנדל_שניאורסון_(צמח_צדק)",
+          "kind": "wikipedia",
+          "says": "Tzemach Tzedek died 13 Nissan 5626"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/שמואל_שניאורסון",
+          "kind": "wikipedia",
+          "says": "Maharash died 13 Tishrei 5643"
+        }
+      ],
+      "notes": "Russia: check current travel advisories (flights, sanctions, payment cards)."
+    },
+    {
+      "name": "Rebbe Rashab",
+      "name_he": "אדמו״ר הרש״ב",
+      "tzadik": "R' Sholom Dovber Schneersohn, the Rebbe Rashab (1860-1920)",
+      "town": "Rostov-on-Don",
+      "country": "Russia",
+      "address": "Jewish-Tatar cemetery, north side of Tekucheva St, Rostov-on-Don",
+      "lat": 47.23889,
+      "lon": 39.72139,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://ru.wikipedia.org/wiki/Еврейско-татарское_кладбище",
+        "says": "Coordinates 47.23889, 39.72139; 'здесь расположен склеп Любавического ребе Шолом-Дов-Бер Шнеерсона'; cemetery on the north side of Tekucheva St"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "2 Nissan",
+      "yahrzeit_he": "ב׳ ניסן",
+      "confidence": "confirmed",
+      "visiting": "Local Chabad (Jewish Rostov, 18 Gazetniy Lane) arranges visits; pidyon nefesh letters can be sent to rostovrabbi@gmail.com for the Ohel.",
+      "phone": null,
+      "website": "https://www.jewishrostov.com/ohel",
+      "evidence": [
+        {
+          "url": "https://www.jewishrostov.com/visit-us",
+          "kind": "org",
+          "says": "'located in the historic Jewish cemetery of Rostov'; hundreds of visitors a year"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/שלום_דובער_שניאורסון",
+          "kind": "wikipedia",
+          "says": "Died 2 Nissan 5680 (21 Mar 1920)"
+        }
+      ],
+      "notes": "Remains were moved from the old cemetery around 1940 per Chabad sources. Russia: check current travel advisories."
+    }
+  ],
+  "left_out": [
+    {
+      "name": "R' Menachem Nachum of Chernobyl (Meor Einayim) and the Chernobyl Rebbes, Chornobyl",
+      "why": "Inside the Chernobyl Exclusion Zone (permit needed); tkfshtetl.org says the ohel's original location is not certain. No mapped ohel position found."
+    },
+    {
+      "name": "R' Mordechai Dov of Hornostaipil",
+      "why": "The 1990s ohel was put up at a 'supposed' site; Meylekh Sheykhet says it was identified incorrectly and the real grave is unknown (tkfshtetl.org)."
+    },
+    {
+      "name": "R' Sholom Shachna of Probisht",
+      "why": "Included only as an 'unclear' entry: no source names who lies in the Pohrebyshche ohel."
+    },
+    {
+      "name": "R' Mordechai of Lechovitch (OSM node 11802653274 in Stolin, Belarus)",
+      "why": "OSM marks 'Могила раввина Мордехая Леховичера (1810г.)' in Stolin, but no other source confirms his grave there (he led the court in Lechovitch). Needs checking."
+    },
+    {
+      "name": "R' Avraham Weinberg of Slonim (Yesod HaAvodah); R' Moshe of Kobrin",
+      "why": "Jewish cemeteries in Slonim (OSM way 99289686) and Kobryn (OSM node 2788680718) are mapped, but no source found that the graves are identified or visited today."
+    },
+    {
+      "name": "R' Yehuda Leib of Kopust (Maharil), Kopys, Belarus",
+      "why": "No source found for a surviving or identified grave."
+    },
+    {
+      "name": "R' Ze'ev Wolf of Zhitomir (Or HaMeir)",
+      "why": "Zhytomyr's old cemeteries are demolished (ESJF); no source for a marked grave."
+    },
+    {
+      "name": "Minchas Chinuch (R' Yosef Babad), Ternopil",
+      "why": "Ternopil old cemetery destroyed and built over (ESJF); no marked grave found."
+    },
+    {
+      "name": "Arugas HaBosem (R' Moshe Greenwald), Khust",
+      "why": "ESJF names only the ohel of Maharam Schick and R' Yoel Tzvi in Khust; no source found for the Arugas HaBosem's grave location."
+    },
+    {
+      "name": "R' Meir'l of Premishlan (d. 1850)",
+      "why": "Sources checked only mention the marked grave of his grandfather R' Meir HaGadol in Peremyshliany."
+    },
+    {
+      "name": "R' Shimshon of Ostropol, Staryi Ostropil",
+      "why": "ESJF reports an Ohalei Tzadikim ohel (2017) for him in Staryi Ostropil, but Hebrew Wikipedia says he was killed in Polonne in 1648 - conflicting."
+    },
+    {
+      "name": "Brody new cemetery 'Ohel of tzaddik Chaim' (OSM way 506836367)",
+      "why": "Ohel mapped at the entrance of Brody new cemetery, but no source identifies which R' Chaim it is."
+    },
+    {
+      "name": "Rohatyn ohel (OSM way 813513512)",
+      "why": "OSM says R' Uri Langner and sons; ESJF says ohel of R' David Yosef (d. 1890) - conflicting, and minor pilgrimage."
+    },
+    {
+      "name": "Unnamed 'Огель' buildings in OSM: Kopiivka, Mazurivka (Chernivtsi, Vinnytsia obl.), Chechelnyk, Verkhivka (Obodivka), Haisyn, Sharhorod, Yaruha, Ivnytsia ('R. Zeev Wolf'), Myropil, Pavoloch (3), Radomyshl, Novi Velidnyky, Velyki Mezhyrichi, Yampil (second ohel), Teplyk, Nemyriv",
+      "why": "Ohalim exist on the map or in ESJF surveys but no source named who is buried there (Radomyshl: Twersky rebbes killed in 1919 - minor pilgrimage)."
+    },
+    {
+      "name": "Smaller Ohalei Tzadikim ohalim (Bolekhiv, Berezhany, Pechenizhyn, Stepan, Olevsk (Ludmir family), Buchach, Medzhybizh new cemetery, Mukachevo old cemetery, Skole tziyun, Drohobych memorial)",
+      "why": "Exist per ESJF but little evidence of regular pilgrimage; left out to keep the list to well-visited sites."
+    },
+    {
+      "name": "Taz and other Lemberg rabbis - individual graves",
+      "why": "Lviv old cemetery is built over; only the memorial site is listed."
+    },
+    {
+      "name": "R' Mordechai of Kremenets, R' Zev Wolf of Zbarazh, R' Dovid of Stepan",
+      "why": "No identified grave/ohel found in the sources checked (Kremenets, Zbarazh) or only a minor tziyun (Stepan)."
+    }
+  ]
+}

@@ -1,0 +1,1793 @@
+{
+  "region": "Poland",
+  "checked": "2026-12-06",
+  "kevarim": [
+    {
+      "name": "Rebbe Elimelech of Lizhensk",
+      "name_he": "הרבי ר׳ אלימלך מליז׳נסק",
+      "tzadik": "R' Elimelech Weisblum of Lizhensk, Noam Elimelech (1717-1787)",
+      "town": "Leżajsk",
+      "country": "Poland",
+      "address": "Jewish cemetery, corner of ul. Studzienna and ul. Górna, Leżajsk",
+      "lat": 50.25105,
+      "lon": 22.422263,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/1303959621",
+        "says": "OSM node 'Ohel Elimelecha' (historic=memorial) at the ohel building (way 829644220) inside the Leżajsk Jewish cemetery"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "21 Adar",
+      "yahrzeit_he": "כ״א אדר",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/lezajsk-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF survey: brick ohel dedicated to Tzaddik Elimelech of Leżajsk, built in the 1960s, renewed 1988; cemetery GPS 50.25097, 22.42289"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/אלימלך_מליז'נסק",
+          "kind": "wikipedia",
+          "says": "Died כ\"א באדר ה'תקמ\"ז (1787)"
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q11796898",
+          "kind": "other",
+          "says": "Wikidata item 'Ohel of Elimelech of Lizhensk' at 50.251306, 22.421971"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "The Chozeh of Lublin",
+      "name_he": "החוזה מלובלין",
+      "tzadik": "R' Yaakov Yitzchak Horowitz, the Chozeh (Seer) of Lublin (1745-1815)",
+      "town": "Lublin",
+      "country": "Poland",
+      "address": "Old Jewish cemetery, ul. Kalinowszczyzna 5, Lublin",
+      "lat": 51.252948,
+      "lon": 22.579508,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/5602929196",
+        "says": "OSM node historic=tomb 'Jakub Icchak Horowic \"Widzący z Lublina\", zm. 1815' in the old Jewish cemetery"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "9 Av",
+      "yahrzeit_he": "ט׳ אב",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/lublin-old-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: there is an ohel of tzadik Yaakov Yitzhak Horowic 'Seer of Lublin'; address 5 Kalinowszczyzna St; GPS 51.25228, 22.57943"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יעקב_יצחק_הורוביץ",
+          "kind": "wikipedia",
+          "says": "Died ט' באב תקע\"ה (15 Aug 1815)"
+        }
+      ],
+      "notes": "Same cemetery as the Maharshal and Maharam of Lublin (separate entry for the Maharshal)."
+    },
+    {
+      "name": "Maharshal (old Jewish cemetery, Lublin)",
+      "name_he": "המהרש״ל - בית החיים העתיק בלובלין",
+      "tzadik": "R' Shlomo Luria, Maharshal (1510-1573)",
+      "town": "Lublin",
+      "country": "Poland",
+      "address": "Old Jewish cemetery, ul. Kalinowszczyzna 5, Lublin",
+      "lat": 51.252365,
+      "lon": 22.579568,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/5602929198",
+        "says": "OSM node historic=tomb 'Salomon Luria \"Maharszal\", zm. 1573'"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "12 Kislev",
+      "yahrzeit_he": "י״ב כסלו",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q83960",
+          "kind": "other",
+          "says": "Wikidata: Solomon Luria, place of burial Old Jewish Cemetery, Lublin"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/שלמה_לוריא",
+          "kind": "wikipedia",
+          "says": "Died י\"ב בכסלו ה'של\"ד (7 Nov 1573)"
+        }
+      ],
+      "notes": "R' Shalom Shachna (OSM node 5602929197, ~30 m north) is in the same cemetery. The Maharam of Lublin (d. 16 Iyar 1616 in Lublin per Hebrew Wikipedia) is traditionally also here, but his grave was not located in any source checked."
+    },
+    {
+      "name": "Ohel of the Eiger Rebbes, Lublin",
+      "name_he": "אוהל האדמו״רים לבית איגר, לובלין",
+      "tzadik": "R' Yehuda Leib (Leibele) Eiger of Lublin (1816-1888), grandson of R' Akiva Eiger, and his descendants",
+      "town": "Lublin",
+      "country": "Poland",
+      "address": "New Jewish cemetery, ul. Walecznych 4 (corner al. Andersa), Lublin",
+      "lat": 51.258638,
+      "lon": 22.581105,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/230993479",
+        "says": "OSM building 'Ohel Ejgerów' in the new Jewish cemetery"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "22 Shvat",
+      "yahrzeit_he": "כ״ב שבט",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/lublin-new-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: two brick ohels, one commemorating the Eiger dynasty of Lublin Hasidim (burials 1888-1930, rebuilt 1998)"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יהודה_לייב_איגר",
+          "kind": "wikipedia",
+          "says": "R' Yehuda Leib Eiger died כ\"ב בשבט תרמ\"ח (1888)"
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q920101",
+          "kind": "other",
+          "says": "Wikidata: Judah Leib Eger, place of burial New Jewish cemetery in Lublin"
+        }
+      ],
+      "notes": "The second ohel in this cemetery is for R' Meir Shapiro (Daf Yomi founder), but his remains were moved to Jerusalem in 1958, so it is a memorial only."
+    },
+    {
+      "name": "Remuh cemetery - the Rema and the Kraków gedolim",
+      "name_he": "בית החיים הרמ״א בקרקוב",
+      "tzadik": "R' Moshe Isserles, the Rema (1530-1572); also the Bach (R' Yoel Sirkis), Tosfos Yom Tov (R' Yom Tov Lipman Heller), Megaleh Amukos (R' Nosson Nota Shapira), R' Mordechai Margulies",
+      "town": "Kraków",
+      "country": "Poland",
+      "address": "ul. Szeroka 40, Kraków (Kazimierz), behind the Remuh synagogue",
+      "lat": 50.052544,
+      "lon": 19.946957,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/33291032",
+        "says": "OSM landuse=cemetery 'Cmentarz Remuh' (religion=jewish, wikidata Q115001), polygon centre"
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": "18 Iyar (Lag BaOmer)",
+      "yahrzeit_he": "י״ח אייר (ל״ג בעומר)",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/krakow-old-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: 40 Szeroka St; rabbis buried include Mosze Isserles (Remu, d. 1572), Mordechaj Margulies, Natan Nate Spira, Gerszon Saul Jomtow Heller, Joel Sirkes; GPS 50.05261, 19.9468"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/משה_איסרליש",
+          "kind": "wikipedia",
+          "says": "Rema died י\"ח באייר ה'של\"ב; buried in the old cemetery in Kraków behind the Rema synagogue, about two metres from the women's-section window; thousands came every Lag BaOmer"
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q1949189",
+          "kind": "other",
+          "says": "Wikidata: Moses Isserles, place of burial Remuh Cemetery (also Joel Sirkis, Yom-Tov Lipmann Heller)"
+        }
+      ],
+      "notes": "Rema's grave itself is not mapped; it is directly behind the Remuh synagogue (OSM way 33291032 is the cemetery). Bach d. 20 Adar, Megaleh Amukos d. 13 Av, Tosfos Yom Tov d. 6 Elul (Hebrew Wikipedia)."
+    },
+    {
+      "name": "R' Dovid of Lelov",
+      "name_he": "ר׳ דוד מלעלוב",
+      "tzadik": "R' Dovid Biderman of Lelov (1746-1814)",
+      "town": "Lelów",
+      "country": "Poland",
+      "address": "ul. Ogrodowa 7, Lelów (old Jewish cemetery)",
+      "lat": 50.682478,
+      "lon": 19.623865,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/841684629",
+        "says": "OSM building 'Ohel cadyka Dawida z Lelowa' (wikidata Q11796899)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "7 Shvat",
+      "yahrzeit_he": "ז׳ שבט",
+      "confidence": "confirmed",
+      "visiting": "ESJF surveyors found no information on who keeps the key to the ohel and could not enter it.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/lelow-old-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: an ohel/tziyun of Rabbi David Biderman, 7 Ogrodowa St; GPS 50.682631, 19.623766"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/דוד_בידרמן",
+          "kind": "wikipedia",
+          "says": "Died ז' בשבט ה'תקע\"ד (28 Jan 1814)"
+        },
+        {
+          "url": "https://pl.wikipedia.org/wiki/Ohel_Dawida_Bidermana_w_Lelowie",
+          "kind": "wikipedia",
+          "says": "Polish Wikipedia article on the ohel"
+        }
+      ],
+      "notes": "A yearly hilula is held in Lelów around the yahrzeit."
+    },
+    {
+      "name": "The Ropshitzer Rebbe (in Łańcut)",
+      "name_he": "הרבי מרופשיץ (בלאנצוט)",
+      "tzadik": "R' Naftali Tzvi Horowitz of Ropshitz (1760-1827), Zera Kodesh",
+      "town": "Łańcut",
+      "country": "Poland",
+      "address": "ul. Stanisława Moniuszki 15, Łańcut (old Jewish cemetery)",
+      "lat": 50.072672,
+      "lon": 22.2331,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/221795543",
+        "says": "OSM building historic=tomb 'Ohel Naftalego Cwi Horowica z Ropczyc syna Menachema Mendla Rubina'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "11 Iyar",
+      "yahrzeit_he": "י״א אייר",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/lancut-old-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: two ohels: one to Naftali Tzvi Horovitz from Ropczyce (died in Łańcut), the second to local rabbi Elazar Shapiro; 15 Moniuszki St"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/נפתלי_צבי_הורוביץ",
+          "kind": "wikipedia",
+          "says": "Died י\"א באייר ה'תקפ\"ז (1827)"
+        }
+      ],
+      "notes": "The Ropshitzer is buried in Łańcut, not Ropczyce. The ohel of R' Elazar of Dinov is a few metres away (separate entry)."
+    },
+    {
+      "name": "R' Elazar of Dinov (in Łańcut)",
+      "name_he": "ר׳ אלעזר מדינוב (בלאנצוט)",
+      "tzadik": "R' Elazar Shapira of Lantzut/Dinov (1808-1865), son of the Bnei Yissaschar",
+      "town": "Łańcut",
+      "country": "Poland",
+      "address": "ul. Stanisława Moniuszki 15, Łańcut (old Jewish cemetery)",
+      "lat": 50.072508,
+      "lon": 22.233171,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/279336207",
+        "says": "OSM building historic=tomb 'Ohel Eleazara syna Cwi Elimelecha Szapiro z Dynowa'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "12 Elul",
+      "yahrzeit_he": "י״ב אלול",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/lancut-old-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: second ohel dedicated to local rabbi Elazar Shapiro"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/אלעזר_שפירא",
+          "kind": "wikipedia",
+          "says": "Died י\"ב באלול ה'תרכ\"ה (3 Sep 1865); Admor in Lantzut"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "The Bnei Yissaschar of Dinov",
+      "name_he": "הבני יששכר מדינוב",
+      "tzadik": "R' Tzvi Elimelech Shapira of Dinov, Bnei Yissaschar (c.1783-1841), with his son R' Dovid and grandson R' Yeshaya Naftali Hertz; second ohel of R' Yehoshua of Dinov",
+      "town": "Dynów",
+      "country": "Poland",
+      "address": "ul. Marszałka Piłsudskiego 45, Dynów (old Jewish cemetery)",
+      "lat": 49.80888,
+      "lon": 22.23452,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/dynow-old-jewish-cemetery/",
+        "says": "ESJF cemetery GPS 49.80888, 22.23452 (OSM cemetery way 319097325 is 36 m away)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "18 Teves",
+      "yahrzeit_he": "י״ח טבת",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/dynow-old-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: two well-preserved ohels; one for the Dinov dynasty (Bnei Yisaschar, his son David, grandson Yeshaya Naftali Hertz), the other for Yehoshua of Dinov"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/צבי_אלימלך_שפירא",
+          "kind": "wikipedia",
+          "says": "Died י\"ח בטבת תר\"א (11 Jan 1841)"
+        }
+      ],
+      "notes": "OSM shows one unlabelled building at 49.808698, 22.235057 inside the cemetery; probably one of the ohalim but not tagged."
+    },
+    {
+      "name": "The Divrei Chaim of Sanz",
+      "name_he": "הדברי חיים מצאנז",
+      "tzadik": "R' Chaim Halberstam of Sanz, Divrei Chaim (1797-1876), and descendants",
+      "town": "Nowy Sącz",
+      "country": "Poland",
+      "address": "ul. Rybacka 4, Nowy Sącz (new Jewish cemetery)",
+      "lat": 49.633728,
+      "lon": 20.689881,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/330144262",
+        "says": "OSM building historic=tomb 'Grób cadyka Chaima ben Arie Lejb Halberstama'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "25 Nissan",
+      "yahrzeit_he": "כ״ה ניסן",
+      "confidence": "confirmed",
+      "visiting": "ESJF: the key to the ohel is made available only to hasidim.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/nowy-sacz-new-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: in 1876 the cemetery became the burial site of R' Chaim Halberstam; main path has two ohelim, R' Asher Zelka's and Chaim Halberstam's and his descendants; 4 Rybacka St"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/חיים_הלברשטאם",
+          "kind": "wikipedia",
+          "says": "Died כ\"ה בניסן ה'תרל\"ו (19 Apr 1876)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Rimanover Rebbes",
+      "name_he": "אדמו״רי רימנוב",
+      "tzadik": "R' Menachem Mendel of Rimanov (1745-1815); second ohel: R' Tzvi Hirsh 'Meshares' of Rimanov (1778-1847) and his son R' Yosef Friedman",
+      "town": "Rymanów",
+      "country": "Poland",
+      "address": "ul. Kalwaria 11, Rymanów",
+      "lat": 49.57069,
+      "lon": 21.86475,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/rymanow-jewish-cemetery/",
+        "says": "ESJF cemetery GPS 49.57069, 21.86475 (OSM cemetery way 327078874, wikidata Q9194610)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "19 Iyar",
+      "yahrzeit_he": "י״ט אייר",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/rymanow-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: two ohels, one for Menachem Mendel (d. 1815), the other for Cwi Hirsz Kohen and his son; 'a destination for pilgrimage each year by many Jews'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/מנחם_מנדל_מרימנוב",
+          "kind": "wikipedia",
+          "says": "Died י\"ט באייר תקע\"ה (1815)"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/צבי_הירש_מרימנוב",
+          "kind": "wikipedia",
+          "says": "R' Tzvi Hirsh died ל' בחשוון תר\"ז (1847)"
+        }
+      ],
+      "notes": "R' Tzvi Hirsh's yahrzeit: 30 Cheshvan (ל׳ חשון). OSM shows two unlabelled buildings in the cemetery at 49.570968, 21.864246 and 49.570829, 21.864235, very likely the two ohalim."
+    },
+    {
+      "name": "Gerrer Rebbes - Chiddushei HaRim and Sfas Emes",
+      "name_he": "אוהל אדמו״רי גור - החידושי הרי״ם והשפת אמת",
+      "tzadik": "R' Yitzchak Meir Alter, Chiddushei HaRim (1799-1866), and his grandson R' Yehuda Aryeh Leib Alter, Sfas Emes (1847-1905)",
+      "town": "Góra Kalwaria",
+      "country": "Poland",
+      "address": null,
+      "lat": 51.982009,
+      "lon": 21.191797,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/675531163",
+        "says": "OSM building 'Ohel' in the Góra Kalwaria Jewish cemetery; OSM node 9729622906 'Ohel cadyków z Ger' describes it"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "23 Adar",
+      "yahrzeit_he": "כ״ג אדר",
+      "confidence": "confirmed",
+      "visiting": "OSM note at the cemetery: keys to the cemetery are available from the administrator ('Klucze do cmentarza dostępne u administratora').",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/gora-kalwaria-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: rebuilt brick ohel of Yitzhak Meir (d. 1866) and his grandson Yehuda Aryeh Leib (Sfas Emes, buried in the ohel 1905); GPS 51.982, 21.19178"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יצחק_מאיר_אלתר",
+          "kind": "wikipedia",
+          "says": "Chiddushei HaRim died כ\"ג באדר תרכ\"ו; ohel destroyed by the Nazis, rebuilt in 5750"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יהודה_אריה_ליב_אלתר",
+          "kind": "wikipedia",
+          "says": "Sfas Emes died ה' בשבט תרס\"ה (11 Jan 1905)"
+        }
+      ],
+      "notes": "Sfas Emes yahrzeit: 5 Shvat (ה׳ שבט). The rebbe's court building (Dwór Cadyka) is in town at 51.98266, 21.21710."
+    },
+    {
+      "name": "The Kotzker Rebbe",
+      "name_he": "הרבי מקוצק",
+      "tzadik": "R' Menachem Mendel Morgenstern of Kotzk (1787-1859), with R' Binyamin and R' Dovid Morgenstern and other Kotzk rebbes",
+      "town": "Kock",
+      "country": "Poland",
+      "address": "ul. Jana Chrzciciela, between no. 50 and 58, Kock",
+      "lat": 51.64375,
+      "lon": 22.45759,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/kock-jewish-cemetery/",
+        "says": "ESJF cemetery GPS 51.64375, 22.45759 (OSM cemetery relation 11192150 is 14 m away)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "22 Shvat",
+      "yahrzeit_he": "כ״ב שבט",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/kock-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: an ohel dedicated to the Kotzker tzadiks Menachem Mendel Morgenstern, Beniamin Morgenstern, Dawid Morgenstern, Jakub Jozue, Dow Zeew Kohen Rappaport"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/מנחם_מנדל_מקוצק",
+          "kind": "wikipedia",
+          "says": "Died כ\"ב בשבט ה'תרי\"ט and buried in an ohel in the Kotzk cemetery"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "The Yehudi HaKadosh and Rebbe Bunim of Peshischa",
+      "name_he": "היהודי הקדוש ור׳ בונים מפשיסחא",
+      "tzadik": "R' Yaakov Yitzchak Rabinowicz, the Yehudi HaKadosh (1766-1813), and R' Simcha Bunim of Peshischa (c.1765-1827); separate ohel of R' Avraham of Peshischa (d. 1806)",
+      "town": "Przysucha",
+      "country": "Poland",
+      "address": "ul. Cmentarna, Przysucha",
+      "lat": 51.3633,
+      "lon": 20.626716,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/przysucha-jewish-cemetery/",
+        "says": "ESJF cemetery GPS 51.363300, 20.626716 (OSM cemetery way 1312307036, wikidata Q8511188)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "19 Tishrei",
+      "yahrzeit_he": "י״ט תשרי",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/przysucha-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: two modern ohalim: a single ohel over the gravestone of Abraham from Przysucha (d. 1806) and a double ohel of the local tzadikim; Jakow Icchak buried there 1813"
+        },
+        {
+          "url": "https://pl.wikipedia.org/wiki/Cmentarz_żydowski_w_Przysusze",
+          "kind": "wikipedia",
+          "says": "In 1987 the Nissenbaum Foundation built two ohels covering Abraham of Przysucha and the Przysucha tzadik dynasty; the Holy Jew is buried in the ohel"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/שמחה_בונם_מפשיסחה",
+          "kind": "wikipedia",
+          "says": "R' Simcha Bunim died י\"ב באלול ה'תקפ\"ז and was buried in Peshischa"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יעקב_יצחק_מפשיסחה",
+          "kind": "wikipedia",
+          "says": "Yehudi HaKadosh died י\"ט בתשרי ה'תקע\"ד, buried in an ohel in Peshischa"
+        }
+      ],
+      "notes": "Rebbe Bunim's yahrzeit: 12 Elul (י״ב אלול). Sources say 'double ohel of the local tzadikim' without naming both occupants separately."
+    },
+    {
+      "name": "The Tiferes Shlomo of Radomsk",
+      "name_he": "התפארת שלמה מראדומסק",
+      "tzadik": "R' Shlomo HaKohen Rabinowicz of Radomsk, Tiferes Shlomo (d. 1866), and later Radomsker rebbes",
+      "town": "Radomsko",
+      "country": "Poland",
+      "address": "ul. Przedborska 171, Radomsko",
+      "lat": 51.0795462,
+      "lon": 19.4735026,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/radomsko-jewish-cemetery/",
+        "says": "ESJF cemetery GPS 51.0795462, 19.4735026 (OSM cemetery way 176383665)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "29 Adar",
+      "yahrzeit_he": "כ״ט אדר",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/radomsko-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: in 1866 Szlomo ha-Kohen Rabinowicz was buried here; an ohel was erected and Rabinowicz family members were buried in it; a new building for pilgrims"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/שלמה_רבינוביץ",
+          "kind": "wikipedia",
+          "says": "Died כ\"ט באדר ה'תרכ\"ו (1866)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "The Kozhnitzer Maggid",
+      "name_he": "המגיד מקוז׳ניץ",
+      "tzadik": "R' Yisroel Hopstein, the Maggid of Kozhnitz, Avodas Yisroel (1736-1814), and descendants",
+      "town": "Kozienice",
+      "country": "Poland",
+      "address": "ul. Wójcików 2, Kozienice",
+      "lat": 51.578156,
+      "lon": 21.547474,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/138701807",
+        "says": "OSM building 'Ohel' (religion=jewish) in the Kozienice Jewish cemetery"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "14 Tishrei",
+      "yahrzeit_he": "י״ד תשרי",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/kozienice-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: rebuilt ohel of the Maggid of Kozhnitz and his descendants; buried 1814; ohel rebuilt 1984; GPS 51.5775763, 21.5470648"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/ישראל_הופשטיין_מקוז'ניץ",
+          "kind": "wikipedia",
+          "says": "Died י\"ד בתשרי תקע\"ה (1814)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Yitzchak of Vurka",
+      "name_he": "ר׳ יצחק מווארקא",
+      "tzadik": "R' Yisroel Yitzchak Kalish of Vurka (1779-1848)",
+      "town": "Warka",
+      "country": "Poland",
+      "address": null,
+      "lat": 51.778074,
+      "lon": 21.17742,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/535709732",
+        "says": "OSM building 'Ohel cadyka Izraela Icchaka Kalisza'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "22 Nissan",
+      "yahrzeit_he": "כ״ב ניסן",
+      "confidence": "confirmed",
+      "visiting": "ESJF: an information board about the ohel stands near the ramp on ul. Baczyńskiego.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/warka-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: ohel erected in the 1990s where tzaddik Izrael Icchak Kalisz is believed to be buried; info board near the ramp on Baczyńskiego St"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/ישראל_יצחק_קאליש",
+          "kind": "wikipedia",
+          "says": "Died on the last day of Pesach (כ\"ב בניסן) ה'תר\"ח and buried in the Vurka cemetery"
+        }
+      ],
+      "notes": "The cemetery has no stones left; the ohel stands over the believed burial place."
+    },
+    {
+      "name": "Amshinover Rebbe (Mszczonów)",
+      "name_he": "הרבי מאמשינוב",
+      "tzadik": "R' Yaakov Dovid Kalish of Amshinov (1814-1877), son of R' Yitzchak of Vurka; also R' Aharon HaKohen, dayan of Nadarzyn",
+      "town": "Mszczonów",
+      "country": "Poland",
+      "address": "ul. Księcia Poniatowskiego 26, Mszczonów",
+      "lat": 51.980105,
+      "lon": 20.510627,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/451960585",
+        "says": "OSM structure 'ohel rabina Arona Kohena' (roof) - the only ohel in the cemetery"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "4 Kislev",
+      "yahrzeit_he": "ד׳ כסלו",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/mszczonow-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: the ohel over the graves of Rebbe Jakow Dawid son of Izrael Icchak from Warka (d. 10 Nov 1877) and Aharon ha-Kohen son of Mosze was rebuilt"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יעקב_דוד_קאליש",
+          "kind": "wikipedia",
+          "says": "First Amshinover Rebbe, died ד' בכסלו תרל\"ח (10 Nov 1877)"
+        },
+        {
+          "url": "https://pl.wikipedia.org/wiki/Cmentarz_żydowski_w_Mszczonowie",
+          "kind": "wikipedia",
+          "says": "the ohel of Rabbi Aron Kohen was rebuilt"
+        }
+      ],
+      "notes": "Later Amshinover rebbes (R' Menachem and R' Yosef Kalish) are in Warsaw's Okopowa cemetery."
+    },
+    {
+      "name": "Alexander Rebbes",
+      "name_he": "אוהל אדמו״רי אלכסנדר",
+      "tzadik": "R' Yechiel Danziger (d. 1894), R' Yerachmiel Yisrael Yitzchak Danziger, Yismach Yisrael (d. 1910), R' Shmuel Tzvi Danziger, R' Betzalel Yair; and R' Chanoch Henich HaKohen of Alexander (d. 1870)",
+      "town": "Aleksandrów Łódzki",
+      "country": "Poland",
+      "address": "ul. Górna 20, Aleksandrów Łódzki",
+      "lat": 51.82685,
+      "lon": 19.30209,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/aleksandrow-lodzki-jewish-cemetery/",
+        "says": "ESJF cemetery GPS 51.82685, 19.30209 (OSM cemetery way 101590850)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "14 Shvat",
+      "yahrzeit_he": "י״ד שבט",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/aleksandrow-lodzki-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: an ohel dedicated to Enoch Henich ha-Kohen, Jechiel Danziger and his sons, Jair Becalel"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יחיאל_דנציגר",
+          "kind": "wikipedia",
+          "says": "R' Yechiel died י\"ד בשבט תרנ\"ד (1894)"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/ירחמיאל_ישראל_יצחק_דנציגר",
+          "kind": "wikipedia",
+          "says": "Yismach Yisrael died כ\"ט בטבת תר\"ע (1910)"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/חנוך_הניך_הכהן_לוין",
+          "kind": "wikipedia",
+          "says": "R' Chanoch Henich died י\"ח באדר ב' תר\"ל; renewed ohel over his grave dedicated Adar 5784"
+        }
+      ],
+      "notes": "Yahrzeit given is R' Yechiel's. Yismach Yisrael: 29 Teves (כ״ט טבת); R' Chanoch Henich: 18 Adar II (י״ח אדר ב׳)."
+    },
+    {
+      "name": "Sochatchover Rebbes - Avnei Nezer and Shem MiShmuel",
+      "name_he": "אדמו״רי סוכטשוב - האבני נזר והשם משמואל",
+      "tzadik": "R' Avraham Bornsztain, Avnei Nezer (1838-1910); his son R' Shmuel, Shem MiShmuel (1856-1926); grandson R' Dovid (d. 1942)",
+      "town": "Sochaczew",
+      "country": "Poland",
+      "address": "ul. Sierpniowa 1, Sochaczew",
+      "lat": 52.222796,
+      "lon": 20.234469,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/922263133",
+        "says": "OSM historic=tomb, tomb=vault, religion=jewish structure inside the Sochaczew Jewish cemetery (the only ohel there per ESJF)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "11 Adar I",
+      "yahrzeit_he": "י״א אדר א׳",
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/sochaczew-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: modern brick ohel (1989-90) dedicated to the Bornstein dynasty, with epitaph tablets for Abraham, Samuel and David Bornstein; GPS 52.2235408, 20.2344561"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/אברהם_בורנשטיין",
+          "kind": "wikipedia",
+          "says": "Avnei Nezer died י\"א באדר א' ה'תר\"ע (1910)"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/שמואל_בורנשטיין",
+          "kind": "wikipedia",
+          "says": "Shem MiShmuel died כ\"ד בטבת ה'תרפ\"ו (1926)"
+        }
+      ],
+      "notes": "Shem MiShmuel yahrzeit: 24 Teves (כ״ד טבת). ESJF describes the ohel as carrying commemorative tablets; it does not say the graves are exactly under it, hence 'likely'. OSM point is tagged but unnamed."
+    },
+    {
+      "name": "First Bobover Rebbe",
+      "name_he": "האדמו״ר הראשון מבאבוב",
+      "tzadik": "R' Shlomo Halberstam, first Bobover Rebbe (1847-1905), and his son-in-law R' Chaim Yaakov Teitelbaum",
+      "town": "Bobowa",
+      "country": "Poland",
+      "address": "end of ul. Wichrowa, Bobowa",
+      "lat": 49.69987,
+      "lon": 20.93908,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/bobowa-jewish-cemetery/",
+        "says": "ESJF cemetery GPS 49.69987, 20.93908 (OSM cemetery way 237669471)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/bobowa-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: a modern ohel for Szlomo Halberstam and his son-in-law Chaim Jakow Teitelbaum"
+        },
+        {
+          "url": "https://pl.wikipedia.org/wiki/Cmentarz_żydowski_w_Bobowej",
+          "kind": "wikipedia",
+          "says": "the cemetery holds an ohel containing the remains of the Bobowa tzadiks"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/חסידות_באבוב",
+          "kind": "wikipedia",
+          "says": "R' Shlomo died in 5665 (1905)"
+        }
+      ],
+      "notes": "No source checked here gives the Hebrew date of death."
+    },
+    {
+      "name": "Dzikover Rebbes",
+      "name_he": "אדמו״רי דז׳יקוב",
+      "tzadik": "R' Eliezer Horowitz of Dzikov (c.1790-1860), son of the Ropshitzer, and his successors",
+      "town": "Tarnobrzeg",
+      "country": "Poland",
+      "address": "by ul. Henryka Sienkiewicza 96, between ul. Marii Dąbrowskiej and ul. Garażowa, Tarnobrzeg",
+      "lat": 50.57207,
+      "lon": 21.68719,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/tarnobrzeg-new-jewish-cemetery/",
+        "says": "ESJF cemetery GPS 50.57207, 21.68719 (OSM cemetery way 228124177)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "3 Cheshvan",
+      "yahrzeit_he": "ג׳ חשון",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/tarnobrzeg-new-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: ohel for Eliezer Horowic from Dzików; descendants erected a new ohel in 1966 with plaques for the four rabbis"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/אליעזר_הורוביץ",
+          "kind": "wikipedia",
+          "says": "Died ג' בחשוון ה'תרכ\"א (Oct 1860)"
+        }
+      ],
+      "notes": "OSM shows one unlabelled building at 50.572091, 21.686722 inside the cemetery, likely the ohel."
+    },
+    {
+      "name": "The Divrei Yechezkel of Shinev",
+      "name_he": "הדברי יחזקאל משינאווא",
+      "tzadik": "R' Yechezkel Shraga Halberstam of Shinev (1815-1898), eldest son of the Divrei Chaim; also R' Nachum Weidenfeld",
+      "town": "Sieniawa",
+      "country": "Poland",
+      "address": "ul. Zielona 37 (end of the street), Sieniawa",
+      "lat": 50.18365,
+      "lon": 22.60504,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/sieniawa-jewish-cemetery/",
+        "says": "ESJF cemetery GPS 50.18365, 22.60504 (OSM cemetery way 238945605)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "6 Teves",
+      "yahrzeit_he": "ו׳ טבת",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/sieniawa-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: in 1978 a new ohel with the original matzeva was built over the grave of Tzadik Halberstam"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יחזקאל_שרגא_הלברשטאם",
+          "kind": "wikipedia",
+          "says": "Died ו' בטבת ה'תרנ\"ט (19 Dec 1898)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Baruch of Gorlice",
+      "name_he": "ר׳ ברוך מגורליץ",
+      "tzadik": "R' Baruch Halberstam of Gorlitz (1829-1906), son of the Divrei Chaim; his son R' Tzvi Hirsh; Dayan R' Pinchas",
+      "town": "Gorlice",
+      "country": "Poland",
+      "address": "ul. Stróżowska 68 (main gate); gate to the ohel next to ul. Stróżowska 82, Gorlice",
+      "lat": 49.66255,
+      "lon": 21.14807,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/gorlice-jewish-cemetery/",
+        "says": "ESJF cemetery GPS 49.66255, 21.14807 (OSM cemetery way 539641746)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "1 Adar",
+      "yahrzeit_he": "א׳ אדר",
+      "confidence": "confirmed",
+      "visiting": "ESJF: a second gate next to 82 Stróżowska St leads straight to the ohel and is open all the time.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/gorlice-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: ohel restored 2014-2015 with the tombs of R' Baruch Halberstam, his son R' Cwi Hirsz and Dayan Pinchas; Baruch died 1 Adar 5666"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/ברוך_הלברשטאם",
+          "kind": "wikipedia",
+          "says": "Died א' באדר ה'תרס\"ו (Feb 1906)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Menachem Mendel of Linsk",
+      "name_he": "ר׳ מנחם מנדל מלינסק",
+      "tzadik": "R' Menachem Mendel Rubin of Linsk (c.1740-1803), father of the Ropshitzer",
+      "town": "Lesko",
+      "country": "Poland",
+      "address": "between ul. Moniuszki, ul. Żeromskiego and ul. Łazienna; entrance at ul. Łazienna 14, Lesko",
+      "lat": 49.47035,
+      "lon": 22.33388,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/lesko-jewish-cemetery/",
+        "says": "ESJF cemetery GPS 49.47035, 22.33388 (OSM cemetery way 141046762)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/lesko-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: remains of an ohel (only a roof) dedicated to Rabbi Menachem Mendel Rubin"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Linsk_(Hasidic_dynasty)",
+          "kind": "wikipedia",
+          "says": "Rebbe Menachem Mendel Rubin of Linsk (c. 1740 - 1803), the rabbi of Linsk (Lesko)"
+        }
+      ],
+      "notes": "Only one source ties the ohel remains to him; the Lesko cemetery is a well-known old Jewish cemetery."
+    },
+    {
+      "name": "R' Asher Yeshaya of Ropshitz",
+      "name_he": "ר׳ אשר ישעיה מרופשיץ",
+      "tzadik": "R' Asher Yeshaya Rubin of Ropshitz (c.1775-1845), son-in-law and successor of the Ropshitzer",
+      "town": "Ropczyce",
+      "country": "Poland",
+      "address": "ul. Polna, Ropczyce",
+      "lat": 50.049422,
+      "lon": 21.610395,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/305968395",
+        "says": "OSM building 'Ohel cadyka' in the Ropczyce Jewish cemetery"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "14 Nissan",
+      "yahrzeit_he": "י״ד ניסן",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/ropczyce-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: an ohel with a modern matzeva dedicated to Asher Jeszaja Rubin, rebuilt in the 1990s by Rabbi Mendel Reichberg; 14-19 Polna St"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/אשר_ישעיה_רובין",
+          "kind": "wikipedia",
+          "says": "Died י\"ד בניסן תר\"ה (Erev Pesach 1845)"
+        }
+      ],
+      "notes": "The Ropshitzer himself (R' Naftali) is buried in Łańcut."
+    },
+    {
+      "name": "R' Alter Zev Horowitz of Strzyżów",
+      "name_he": "ר׳ אלתר זאב הורוביץ מסטריזוב",
+      "tzadik": "R' Alter Zev Horowitz, rabbi of Strzyżów",
+      "town": "Strzyżów",
+      "country": "Poland",
+      "address": "ul. Bohaterów Getta 2, Strzyżów (new Jewish cemetery)",
+      "lat": 49.87493,
+      "lon": 21.80176,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/strzyzow-new-jewish-cemetery/",
+        "says": "ESJF cemetery GPS 49.87493, 21.80176 (OSM cemetery way 260946038)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/strzyzow-new-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: an ohel dedicated to Rabbi Alter Zeew Horowitz; matzeva decorated with lions supporting a crown"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Rzeszów ohalim - the Blazhover Rebbe and others",
+      "name_he": "אוהלי צדיקים בריישא - הרבי מבלאז׳וב",
+      "tzadik": "R' Tzvi Elimelech Shapira of Blazhov (c.1841-1924) and his son R' Yehoshua of Rybotycz; R' Avraham Horowitz of Połaniec/Radomyśl (1850-1919); Lewin family",
+      "town": "Rzeszów",
+      "country": "Poland",
+      "address": "ul. Tadeusza Rejtana 7, Rzeszów (new Jewish cemetery, Czekaj)",
+      "lat": 50.03151,
+      "lon": 22.01985,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/rzeszow-new-jewish-cemetery/",
+        "says": "ESJF cemetery GPS 50.03151, 22.01985 (OSM cemetery way 1056873734)"
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": "5 Nissan",
+      "yahrzeit_he": "ה׳ ניסן",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/rzeszow-new-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: three renovated ohels: Lewin family; Cwi Elimelech Szapiro from Błażejwa and his son Jozue; Abraham Horowic (1850-1919) of Połaniec and Radomyśl Wielki"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/צבי_אלימלך_שפירא_(בלאז'וב)",
+          "kind": "wikipedia",
+          "says": "Settled in Rzeszów (Raisha) in 5683 and died there ה' בניסן ה'תרפ\"ד (9 Apr 1924)"
+        }
+      ],
+      "notes": "Yahrzeit is the Blazhover Rebbe's. OSM shows three unlabelled buildings in the cemetery (around 50.0316, 22.0199), matching the three ohalim."
+    },
+    {
+      "name": "R' Shimon of Yaroslav",
+      "name_he": "ר׳ שמעון מירוסלב",
+      "tzadik": "R' Shimon Maryles of Yaroslav (1758-1849), disciple of the Chozeh",
+      "town": "Jarosław",
+      "country": "Poland",
+      "address": "path starts to the right of ul. Kruhel Pawłosowski 49, Jarosław",
+      "lat": 50.04419,
+      "lon": 22.64146,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/jaroslaw-jewish-cemetery/",
+        "says": "ESJF cemetery GPS 50.04419, 22.64146 (OSM cemetery way 279336208)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "15 Tishrei",
+      "yahrzeit_he": "ט״ו תשרי",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/jaroslaw-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: ohel of Tzadik Szymon Maryles (d. 1849), his successors also buried in it; rebuilt 2005"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/שמעון_מרילס",
+          "kind": "wikipedia",
+          "says": "Died ט\"ו בתשרי ה'תר\"י"
+        }
+      ],
+      "notes": "OSM shows one unlabelled building at 50.044275, 22.642254 in the cemetery."
+    },
+    {
+      "name": "Dombrover Rebbes",
+      "name_he": "אדמו״רי דומברובה",
+      "tzadik": "R' Mordechai David Unger of Dombrova (d. 1843), disciple of the Chozeh; his son R' Yosef (d. 1876); R' Moshe Elyakim (d. 1917)",
+      "town": "Dąbrowa Tarnowska",
+      "country": "Poland",
+      "address": "corner of ul. Berka Joselewicza and ul. Warszawska, opposite the synagogue, Dąbrowa Tarnowska",
+      "lat": 50.177302,
+      "lon": 20.987896,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/dabrowa-tarnowska-jewish-cemetery/",
+        "says": "ESJF cemetery GPS 50.177302, 20.987896 (OSM cemetery way 354900188)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/dabrowa-tarnowska-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: ohel of Mordechaj of Dąbrowa (d. 8 Jan 1843), Józef (d. 20 Jan 1876), Mojżesz Eljakim (d. 15 Jan 1917); rebuilt 1991 by Rabbi Mendl Reichberg"
+        }
+      ],
+      "notes": "Source gives only civil death dates (8 Jan 1843 for the founder)."
+    },
+    {
+      "name": "R' Aryeh Leib of Brigel (Aryeh D'Bei Ilai)",
+      "name_he": "ר׳ אריה לייב מבריגל (אריה דבי עילאי)",
+      "tzadik": "R' Aryeh Leib Lipschitz (1767-1846), Aryeh D'Bei Ilai, father of the Vishnitza dynasty; his son R' Meshulam Zalman Yonasan; R' Tuvia Lipschitz",
+      "town": "Brzesko",
+      "country": "Poland",
+      "address": "corner of ul. Czarnowiejska and ul. Okulickiego, Brzesko (new Jewish cemetery)",
+      "lat": 49.97416,
+      "lon": 20.60668,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/brzesko-new-jewish-cemetery/",
+        "says": "ESJF cemetery GPS 49.97416, 20.60668 (OSM cemetery way 169999228)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "17 Teves",
+      "yahrzeit_he": "י״ז טבת",
+      "confidence": "confirmed",
+      "visiting": "ESJF surveyors could not enter the ohalim because the key keeper was out of town.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/brzesko-new-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF (citing sztetl.org.pl): first ohel protects Arie Lejbusz son of Chaim (d. 1846), Meszulam Zalman Jonathan (d. 1855), Tobiasz Lipszyc (d. 1912); second ohel of the Templer family"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/אריה_לייב_ליפשיץ",
+          "kind": "wikipedia",
+          "says": "Died י\"ז בטבת תר\"ו (1846); at the end of his life moved to Brigel (Brzesko) and was buried there"
+        }
+      ],
+      "notes": "OSM shows two unlabelled buildings at about 49.9746, 20.6061 in the cemetery, matching the two ohalim."
+    },
+    {
+      "name": "R' David of Kshanov (Halberstam ohel, Chrzanów)",
+      "name_he": "ר׳ דוד מקשאנוב",
+      "tzadik": "R' David Halberstam of Kshanov (d. 1894), son of the Divrei Chaim, and Halberstam descendants",
+      "town": "Chrzanów",
+      "country": "Poland",
+      "address": "ul. Borowcowa / near ul. Podwale 35, Chrzanów (new Jewish cemetery, south end)",
+      "lat": 50.133944,
+      "lon": 19.401501,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/362973971",
+        "says": "OSM building 'Ohel południowy' (south ohel); ESJF says the Halberstam leaders are in the ohel at the southern end"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "25 Elul",
+      "yahrzeit_he": "כ״ה אלול",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/chrzanow-new-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: two ohels; Shlomo Bochner in the ohel to the north; leaders of the Halberstam dynasty incl. Dawid son of Chaim in the ohel at the southern end"
+        },
+        {
+          "url": "https://pl.wikipedia.org/wiki/Cmentarz_żydowski_w_Chrzanowie",
+          "kind": "wikipedia",
+          "says": "two ohels: one with the Halberstam tzadiks, the other of local tzadik Salomon Buchner"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/חסידות_קשאנוב",
+          "kind": "wikipedia",
+          "says": "R' David Halberstam died כ\"ה באלול תרנ\"ד"
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q122263892",
+          "kind": "other",
+          "says": "Wikidata 'ohel II, Podwale w Chrzanowie' at 50.13393, 19.40148"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Shlomo Bochner of Chrzanów",
+      "name_he": "ר׳ שלמה בוכנר מקשאנוב",
+      "tzadik": "R' Shlomo Bochner (Buchner) of Chrzanów (d. 1828), disciple of Rebbe Elimelech",
+      "town": "Chrzanów",
+      "country": "Poland",
+      "address": "ul. Borowcowa / near ul. Podwale 35, Chrzanów (new Jewish cemetery, north end)",
+      "lat": 50.135128,
+      "lon": 19.402435,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/362973972",
+        "says": "OSM building 'Ohel północny' (north ohel); ESJF says Shlomo Bochner is in the ohel to the north"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/chrzanow-new-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: Shlomo Bochner, a student of Elimelech from Leżajsk (d. 1828), is buried in the ohel to the north of the cemetery"
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q122263890",
+          "kind": "other",
+          "says": "Wikidata 'ohel I, Podwale w Chrzanowie' at 50.13512, 19.40242"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Trzebinia ohel of local tzadikim",
+      "name_he": "אוהל הצדיקים בטשעבין",
+      "tzadik": "R' Moshe Yonah Levi (d. 1843), R' Yisrael Kluger and R' Chaim Kluger (d. 1869), R' Avraham Levi (d. 1895)",
+      "town": "Trzebinia",
+      "country": "Poland",
+      "address": "next to ul. Słowackiego 32, Trzebinia",
+      "lat": 50.155617,
+      "lon": 19.471415,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/405554708",
+        "says": "OSM building 'Ohel' in the Trzebinia Jewish cemetery"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/trzebinia-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: local rabbis and tzadiks Mosze Jona Lewi, Izrael Kluger, Chaim Kluger and Awraham Lewi buried here; an ohel was built over their graves, rebuilt 1990"
+        }
+      ],
+      "notes": "Smaller, local site."
+    },
+    {
+      "name": "The Kuzmirer Rebbe of Kielce",
+      "name_he": "הרבי מקוזמיר (קיעלץ)",
+      "tzadik": "R' Mordechai (Motele) Twersky of Kuzmir / Chęciny (d. 1917), and his nephew R' Moshe Yehuda Leib",
+      "town": "Kielce",
+      "country": "Poland",
+      "address": "Jewish cemetery, ul. Pakosz; entrance to the ohel by a path next to ul. Pakosz 41, Kielce",
+      "lat": 50.85727,
+      "lon": 20.609309,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/332881672",
+        "says": "OSM building historic=tomb 'Ohel cadyka Mordechaja Kuzmirera' (wikipedia pl:Mordechaj Kuzmirer)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "8 Tammuz",
+      "yahrzeit_he": "ח׳ תמוז",
+      "confidence": "confirmed",
+      "visiting": "ESJF: the ohel is inside the cemetery but its entrance is next to the properties at 39 and 41 Pakosz St.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/kielce-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: ohel of Tzadik Mordechaj Kuzmirer and his nephew Mosze Yehuda Lejb; another ohel (likely for Chaim Szmul Horowitz of Chęciny) under construction"
+        },
+        {
+          "url": "https://pl.wikipedia.org/wiki/Cmentarz_żydowski_w_Kielcach",
+          "kind": "wikipedia",
+          "says": "In 2007 the prewar ohel over the grave of Mordechaj Kuzmirer, the tzadik of Kielce, was restored"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/מרדכי_טברסקי_(קוזמיר)",
+          "kind": "wikipedia",
+          "says": "Died ח' בתמוז ה'תרע\"ז"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Shlomo Leib of Lentshno",
+      "name_he": "ר׳ שלמה לייב מלענטשנא",
+      "tzadik": "R' Shlomo Yehuda Leib of Lentshno (1778-1843)",
+      "town": "Łęczna",
+      "country": "Poland",
+      "address": "ul. Pasternik 11 (opposite the stadium), Łęczna",
+      "lat": 51.30189,
+      "lon": 22.874895,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/868638650",
+        "says": "OSM building 'Ohel cadyka Szlomo Jehudy Leiba Łęcznera'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "19 Nissan",
+      "yahrzeit_he": "י״ט ניסן",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/leczna-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: only a reconstructed ohel dedicated to tzadik Szlomo Jehuda Leib Łęczner"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/שלמה_לייב_מלענטשנא",
+          "kind": "wikipedia",
+          "says": "Died י\"ט בניסן ה'תר\"ג and buried in Lentshno; ohel rebuilt in 5766 by the Biala Rebbe of Beit Shemesh with Ohalei Tzadikim"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "The Mei HaShiloach of Izbica",
+      "name_he": "המי השילוח מאיזביצא",
+      "tzadik": "R' Mordechai Yosef Leiner of Izbica, Mei HaShiloach (1800-1854), and family",
+      "town": "Izbica",
+      "country": "Poland",
+      "address": "ul. Fabryczna 1 (entrance next to the house), Izbica",
+      "lat": 50.8948,
+      "lon": 23.15975,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/izbica-jewish-cemetery/",
+        "says": "ESJF cemetery GPS 50.8948, 23.15975 (OSM cemetery way 375284552)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "7 Teves",
+      "yahrzeit_he": "ז׳ טבת",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/izbica-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: an ohel dedicated to Tzadik Mordechaj Josef Leiner; about 500 matzeva fragments set in its walls"
+        },
+        {
+          "url": "https://pl.wikipedia.org/wiki/Cmentarz_żydowski_w_Izbicy",
+          "kind": "wikipedia",
+          "says": "on the initiative of Rabbi Edgar Gluck the ohel of Mordechaj Josef Leiner and his family was rebuilt"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/מרדכי_יוסף_ליינר",
+          "kind": "wikipedia",
+          "says": "Died ז' בטבת ה'תרי\"ד (1854)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "The Ostrovtzer Rebbe",
+      "name_he": "הרבי מאוסטרובצה",
+      "tzadik": "R' Meir Yechiel HaLevi Halstock of Ostrovtza (1851-1928)",
+      "town": "Ostrowiec Świętokrzyski",
+      "country": "Poland",
+      "address": "next to ul. Henryka Sienkiewicza 22, Ostrowiec Świętokrzyski",
+      "lat": 50.942465,
+      "lon": 21.384083,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/ostrowiec-swietokrzyski-jewish-cemetery/",
+        "says": "ESJF cemetery GPS 50.942465, 21.384083"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "19 Adar",
+      "yahrzeit_he": "י״ט אדר",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/ostrowiec-swietokrzyski-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: about 50 m from the lapidarium there is an ohel of Tzadik Meir Jechiel ha-Lewi Halsztok, rebuilt 2018"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/מאיר_יחיאל_הולשטוק",
+          "kind": "wikipedia",
+          "says": "Died י\"ט באדר ה'תרפ\"ח (11 Mar 1928)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "The Seraph of Mogielnica",
+      "name_he": "השרף ממוגלניצא",
+      "tzadik": "R' Chaim Meir Yechiel Shapira, the Seraph of Mogielnica (1789-1849), grandson of the Kozhnitzer Maggid; second ohel for R' Yaakov of Mogielnica, son of Rebbe Elimelech",
+      "town": "Mogielnica",
+      "country": "Poland",
+      "address": null,
+      "lat": 51.7000126,
+      "lon": 20.7280254,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/mogielnica-jewish-cemetery/",
+        "says": "ESJF cemetery GPS 51.7000126, 20.7280254 (no street address)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "15 Iyar",
+      "yahrzeit_he": "ט״ו אייר",
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/mogielnica-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: around 2002 two ohels were built; the larger over the supposed graves of Rebbe Chaim Meir Jechiel Szapira and family; the smaller commemorates Rebbe Jakow, son of Elimelech; 2012 excavation found the burial places"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/חיים_מאיר_יחיאל_שפירא_(מוגלניצא)",
+          "kind": "wikipedia",
+          "says": "Died ט\"ו באייר תר\"ט; links to 'the ohel built over the grave of the Seraph of Mogielnica'"
+        }
+      ],
+      "notes": "Hebrew Wikipedia says he died in Warsaw; ESJF says the ohel stands over his supposed grave in Mogielnica."
+    },
+    {
+      "name": "Radzyminer Rebbe (Radzymin)",
+      "name_he": "הרבי מראדזימין",
+      "tzadik": "R' Shlomo Yehoshua David Guterman of Radzymin (d. 1903), son of R' Yaakov Aryeh of Radzymin",
+      "town": "Radzymin",
+      "country": "Poland",
+      "address": "ul. Adama Mickiewicza 7, Radzymin",
+      "lat": 52.4113333,
+      "lon": 21.1871123,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/radzymin-jewish-cemetery/",
+        "says": "ESJF cemetery GPS 52.4113333, 21.1871123; ohel in the south-western corner"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "15 Shvat",
+      "yahrzeit_he": "ט״ו שבט",
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/radzymin-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: modern brick ohel over the presumed burial place of Shlomo Jehoshua David Guterman (d. 1903), in the south-western corner"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יעקב_אריה_גוטרמן",
+          "kind": "wikipedia",
+          "says": "His son R' Shlomo Yehoshua David Guterman died ט\"ו בשבט תרס\"ג (1903)"
+        }
+      ],
+      "notes": "The founder, R' Yaakov Aryeh of Radzymin, is buried in Warsaw (Okopowa)."
+    },
+    {
+      "name": "Strikover Rebbes",
+      "name_he": "אדמו״רי סטריקוב",
+      "tzadik": "R' Efraim Fishel Shapiro of Strikov (d. 1822) and R' Zev Wolf Landau of Strikov (d. 1891)",
+      "town": "Stryków",
+      "country": "Poland",
+      "address": "next to ul. Batorego 27A, Stryków",
+      "lat": 51.9077035,
+      "lon": 19.5977211,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/strykow-jewish-cemetery/",
+        "says": "ESJF cemetery GPS 51.9077035, 19.5977211"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "17 Teves",
+      "yahrzeit_he": "י״ז טבת",
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/strykow-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: in 2020 two ohels were erected on the alleged burial places of Efraim Fiszl Szapiro (d. 17 Tevet 5582) and Zev Wolf son of Awraham Landau (d. 11 Elul 5651); path between building materials"
+        }
+      ],
+      "notes": "R' Zev Wolf's yahrzeit: 11 Elul (י״א אלול). Burial places are 'alleged' per ESJF."
+    },
+    {
+      "name": "R' Yehoshua Asher of Parysów",
+      "name_he": "ר׳ יהושע אשר מפרשיסוב",
+      "tzadik": "R' Yehoshua Asher Rabinowicz of Parysów (c.1798-1862), son of the Yehudi HaKadosh",
+      "town": "Parysów (Słup)",
+      "country": "Poland",
+      "address": "in the forest at the forest road Starowola - Słup Drugi and the railway",
+      "lat": 51.9631228,
+      "lon": 21.7126322,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/parysow-jewish-cemetery/",
+        "says": "ESJF cemetery GPS 51.9631228, 21.7126322"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "25 Iyar",
+      "yahrzeit_he": "כ״ה אייר",
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/parysow-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: a modern ohel dedicated to Yehoshua Asher Rabinovitch of Parysów (d. 1862): a roof on 4 posts with 3 modern gravestones"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יהושע_אשר_רבינוביץ'",
+          "kind": "wikipedia",
+          "says": "Died כ\"ה באייר תרכ\"ב (1862); son of the Yehudi HaKadosh"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Piotrków ohalim of local tzadikim",
+      "name_he": "אוהלי הצדיקים בפיעטרקוב",
+      "tzadik": "R' Yissachar Dov Ber HaKohen of Wolbórz, Avodas Yissachar (d. 1877); R' Chaim Dovid Bernard (d. 1858); R' Meir Menachem Finkler of Radoszyce; R' Menachem Moshe Waltfried of Rozprza",
+      "town": "Piotrków Trybunalski",
+      "country": "Poland",
+      "address": "ul. Spacerowa 95, Piotrków Trybunalski (new Jewish cemetery, western part near the gravedigger's house)",
+      "lat": 51.4194561,
+      "lon": 19.6990442,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.esjf-cemeteries.org/survey/piotrkow-trybunalski-new-jewish-cemetery/",
+        "says": "ESJF cemetery GPS 51.4194561, 19.6990442 (OSM cemetery way 539899272)"
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/piotrkow-trybunalski-new-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: in the western part near the gravedigger's building four local tzadiks are buried; at the start of the 21st century Jewish organisations rebuilt four ohels"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Okopowa cemetery ohalim, Warsaw",
+      "name_he": "אוהלי הצדיקים בבית העלמין אוקופובה, ורשה",
+      "tzadik": "About 40 ohalim, incl. R' Chaim Soloveitchik (Reb Chaim Brisker) and the Netziv (one ohel); R' Shlomo Zalman Lipschitz (Chemdas Shlomo); R' Dov Berish Meisels; R' Yaakov Aryeh Guterman of Radzymin; Amshinover rebbes R' Menachem and R' Yosef Kalish; Vurka rebbes (R' Mendel the 'silent' tzadik); Biala, Zwoleń, Dęblin and other rebbes",
+      "town": "Warsaw",
+      "country": "Poland",
+      "address": "ul. Okopowa 49/51, Warszawa",
+      "lat": 52.247799,
+      "lon": 20.972891,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/35487661",
+        "says": "OSM cemetery 'Cmentarz żydowski', addr Okopowa 49/51 (wikidata Q1716786), polygon centre"
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://pl.wikipedia.org/wiki/Ohele_na_cmentarzu_żydowskim_w_Warszawie_na_Woli",
+          "kind": "wikipedia",
+          "says": "About 40 ohels of rabbis and tzadikim, the largest concentration in Poland; table by cemetery section"
+        },
+        {
+          "url": "https://pl.wikipedia.org/wiki/Cmentarz_żydowski_w_Warszawie_(Wola)",
+          "kind": "wikipedia",
+          "says": "Lists burials incl. Chaim Sołowiejczyk, tzadikim of Radzymin, Mszczonów, Warka, Zwoleń, Dęblin, Biała etc."
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q2637350",
+          "kind": "other",
+          "says": "Wikidata: Chaim Soloveitchik, place of burial Okopowa Street Jewish Cemetery (also Naftali Zvi Yehuda Berlin, Dow Ber Meisels, Szlomo Zalman Lipszyc)"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יעקב_אריה_גוטרמן",
+          "kind": "wikipedia",
+          "says": "R' Yaakov Aryeh of Radzymin was buried in the Warsaw Jewish cemetery in an ohel, rebuilt 5745 and restored 5782"
+        }
+      ],
+      "notes": "One entry for the whole cemetery; individual ohalim are by section number (see the Polish Wikipedia table) but not mapped in OSM. Reb Chaim Brisker: 21 Av (כ״א אב)."
+    },
+    {
+      "name": "R' Eliyahu Chaim Meisel of Łódź",
+      "name_he": "ר׳ אליהו חיים מייזל מלודז׳",
+      "tzadik": "R' Eliyahu Chaim Meisel, rabbi of Łódź (1821-1912)",
+      "town": "Łódź",
+      "country": "Poland",
+      "address": "ul. Bracka 40 (entrance from ul. Zmienna), Łódź (new Jewish cemetery)",
+      "lat": 51.797591,
+      "lon": 19.485092,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/7590569814",
+        "says": "OSM node historic=tomb 'Grób rabina Eliasza Chaima Majzela'"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "14 Iyar",
+      "yahrzeit_he": "י״ד אייר",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/אליהו_חיים_מייזל",
+          "kind": "wikipedia",
+          "says": "Rabbi of Łódź for 35 years; died י\"ד באייר ה'תרע\"ב (1 May 1912)"
+        },
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/lodz-new-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: 40 Bracka St, entrance from Zmienna St"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "The Pri Megadim (Słubice / Frankfurt an der Oder)",
+      "name_he": "הפרי מגדים",
+      "tzadik": "R' Yosef Teomim, Pri Megadim (1727-1792), rabbi of Frankfurt an der Oder; nearby R' Yehuda Leib Margolios and R' Mendel of Podheitz",
+      "town": "Słubice",
+      "country": "Poland",
+      "address": "ul. Transportowa (opposite no. 6), Słubice",
+      "lat": 52.33957,
+      "lon": 14.585885,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/4770401550",
+        "says": "OSM node historic=tomb 'Josef ben Meir Theomim' in the old Frankfurt (Oder) Jewish cemetery in Słubice"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "10 Iyar",
+      "yahrzeit_he": "י׳ אייר",
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q2909229",
+          "kind": "other",
+          "says": "Wikidata: Joseph ben Meir Teomim, place of burial Jewish cemetery in Słubice"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יוסף_תאומים",
+          "kind": "wikipedia",
+          "says": "Rabbi of Frankfurt an der Oder; died י' באייר ה'תקנ\"ב (2 May 1792)"
+        },
+        {
+          "url": "https://www.esjf-cemeteries.org/survey/slubice-frankfurt-community-jewish-cemetery/",
+          "kind": "other",
+          "says": "ESJF: the cemetery is now a memorial site, between Transportowa and Słubicka streets"
+        }
+      ],
+      "notes": "The cemetery was destroyed and is now a memorial; the rabbis' stones were restored, so exact original positions may be approximate. OSM nodes 4770401551/4770401552 mark R' Mendel of Podheitz and R' Yehuda Leib Margolios a few metres away."
+    },
+    {
+      "name": "R' Akiva Eiger (Poznań)",
+      "name_he": "רבי עקיבא איגר",
+      "tzadik": "R' Akiva Eiger (1761-1837), rabbi of Posen",
+      "town": "Poznań",
+      "country": "Poland",
+      "address": "ul. Głogowska 26A (courtyard), Poznań",
+      "lat": 52.399941,
+      "lon": 16.904771,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/1110955179",
+        "says": "OSM node historic=tomb, religion=jewish 'Macewa Rabbiego Akiwy Egera'"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "13 Tishrei",
+      "yahrzeit_he": "י״ג תשרי",
+      "confidence": "likely",
+      "visiting": "The memorial is in a private, locked courtyard; entry by previous arrangement only (In Your Pocket Poznań).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.inyourpocket.com/poznan/akiva-eger-memorial-former-jewish-cemetery_148817v",
+          "kind": "other",
+          "says": "Restored grave of Rabbi Akiva Eger at the centre of a small plot of the former Jewish cemetery at ul. Głogowska 26A; entry by previous arrangement"
+        },
+        {
+          "url": "https://jewishpress.com/indepth/columns/restoration-of-poznan-cemetery/2008/06/18",
+          "kind": "news",
+          "says": "2008 restoration of part of the Poznań cemetery around R' Akiva Eiger's grave"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/עקיבא_איגר",
+          "kind": "wikipedia",
+          "says": "Died י\"ג בתשרי ה'תקצ\"ח (12 Oct 1837)"
+        }
+      ],
+      "notes": "The cemetery was destroyed in WWII; the restored matzeva marks the site. Sources differ on how precisely it matches the original grave."
+    }
+  ],
+  "left_out": [
+    {
+      "name": "R' Meir Shapiro (Lublin new cemetery ohel)",
+      "why": "Remains moved to Har HaMenuchot, Jerusalem in 1958; the Lublin ohel is a memorial only"
+    },
+    {
+      "name": "Belz rebbes",
+      "why": "Buried in Belz (Ukraine) or Jerusalem; no Belz-dynasty kever found in today's Poland"
+    },
+    {
+      "name": "R' Avraham Landau of Ciechanów",
+      "why": "ESJF: remains moved in 1940 to the new cemetery on Pułtuska St, which now has only a Holocaust memorial; no locatable kever"
+    },
+    {
+      "name": "R' Yehoshua Trunk of Kutno (Yeshuos Malko)",
+      "why": "ESJF says there was an ohel; nothing preserved now"
+    },
+    {
+      "name": "R' Elimelech of Grodzisk (Grodzisk Mazowiecki)",
+      "why": "ESJF lists no ohel or marked grave; could not confirm a visitable kever"
+    },
+    {
+      "name": "Radziner Rebbe R' Gershon Chanoch Leiner (Radzyń Podlaski)",
+      "why": "No source found for a surviving or rebuilt ohel; cemeteries listed without structures"
+    },
+    {
+      "name": "Gostynin (R' Yechiel Meir, 'Yid with the Tehillim')",
+      "why": "ESJF gives no ohel information; could not confirm"
+    },
+    {
+      "name": "Biała Podlaska (Biala rebbes)",
+      "why": "ESJF: ohels existed historically, none preserved; Biala rebbes' ohel is in Warsaw Okopowa"
+    },
+    {
+      "name": "R' Yechezkel Taub of Kuzmir (Kazimierz Dolny)",
+      "why": "Buried in the old cemetery, no ohel or marked grave preserved"
+    },
+    {
+      "name": "Opatów (Apt) tzadikim",
+      "why": "ESJF: graves near the entrance not preserved; the Ohev Yisrael is buried in Medzhybizh (Ukraine)"
+    },
+    {
+      "name": "Nowy Wiśnicz ohel",
+      "why": "ESJF names Yechezkel Shraga Halberstam of Sieniawa here, which conflicts with Sieniawa; occupants unclear"
+    },
+    {
+      "name": "Radom ohel",
+      "why": "ESJF: a restored ohel used as a memorial; no tzadik named"
+    },
+    {
+      "name": "Korczyna, Tyczyn, Frysztak, Dukla, Oświęcim, Żelechów, Szydłowiec, Bochnia",
+      "why": "Small local ohalim or ruins with little pilgrimage; Bochnia's ESJF text copies Brzesko's and is unreliable"
+    },
+    {
+      "name": "Siennica: R' Yosef Yonah Gavriel (OSM node 13518979978)",
+      "why": "Only one OSM node; no second source"
+    },
+    {
+      "name": "Kamionka / Zhidachov / Sambor and other Galician sites",
+      "why": "Now in Ukraine (outside this region)"
+    }
+  ]
+}

@@ -1,0 +1,1815 @@
+{
+  "region": "Rest of the world",
+  "checked": "2026-12-06",
+  "kevarim": [
+    {
+      "name": "The Ohel (Lubavitcher Rebbe and Previous Rebbe)",
+      "name_he": "האוהל - אוהל אדמו\"רי חב\"ד",
+      "tzadik": "R' Menachem Mendel Schneerson (1902-1994) and R' Yosef Yitzchak Schneersohn (1880-1950)",
+      "town": "Cambria Heights, Queens, NY",
+      "country": "United States",
+      "address": "226-20 Francis Lewis Blvd, Cambria Heights, NY 11411",
+      "lat": 40.6865291,
+      "lon": -73.7376271,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/283008341",
+        "says": "OSM building 'Ohel Chabad-Lubavitch', 226-20 Francis Lewis Blvd, tagged wikidata=Q4199484 (the Ohel)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "3 Tammuz (the Rebbe); 10 Shevat (the Previous Rebbe)",
+      "yahrzeit_he": "ג׳ תמוז; י׳ שבט",
+      "confidence": "confirmed",
+      "visiting": "Open-air ohel with no roof, so kohanim can come in (Wikipedia, 'Ohel (grave)'). Visitor center at 226-20 Francis Lewis Blvd; tel 718-723-4545 (ohelchabad.org).",
+      "phone": "+1 718-723-4545",
+      "website": "https://www.ohelchabad.org/",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ohel_(Chabad-Lubavitch)",
+          "kind": "wikipedia",
+          "says": "Ohel of the 6th and 7th Lubavitcher Rebbes at Montefiore Cemetery, Queens"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Menachem_Mendel_Schneerson",
+          "kind": "wikipedia",
+          "says": "yahrtzeit = 3 Tammuz 5754; Previous Rebbe's yahrzeit 10 Shevat"
+        },
+        {
+          "url": "https://www.ohelchabad.org/",
+          "kind": "org",
+          "says": "226-20 Francis Lewis Boulevard, Cambria Heights, NY 11411; 718.723.4545"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/283008341",
+          "kind": "osm",
+          "says": "building 'Ohel Chabad-Lubavitch' linked to Wikidata Q4199484"
+        }
+      ],
+      "notes": "Inside Old Montefiore Cemetery (Springfield Gardens / Cambria Heights)."
+    },
+    {
+      "name": "Satmar Rebbes, Kiryas Joel Cemetery",
+      "name_he": "ציון רבי יואל טייטלבוים ורבי משה טייטלבוים, בית החיים קרית יואל",
+      "tzadik": "R' Yoel Teitelbaum, the Satmar Rebbe 'Divrei Yoel' (1887-1979), and his nephew and successor R' Moshe Teitelbaum 'Berach Moshe' (1914-2006)",
+      "town": "Kiryas Joel (Monroe), NY",
+      "country": "United States",
+      "address": "Schunnemunk Road (between Berdichev Drive and Seven Springs Road), Kiryas Joel, NY 10950",
+      "lat": 41.3439839,
+      "lon": -74.175862,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/41654988",
+        "says": "OSM grave_yard 'Satmar Cemetery', Berdichev Road, Kiryas Joel, religion=jewish"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "26 Av (R' Yoel); 26 Nisan (R' Moshe)",
+      "yahrzeit_he": "כ״ו אב; כ״ו ניסן",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Joel_Teitelbaum",
+          "kind": "wikipedia",
+          "says": "burial_place = Kiryas Joel Cemetery"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יואל_טייטלבוים",
+          "kind": "wikipedia",
+          "says": "died כ\"ו באב תשל\"ט; buried in the Kiryas Yoel cemetery, Monroe NY"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/משה_טייטלבוים_(ברך_משה)",
+          "kind": "wikipedia",
+          "says": "died כ\"ו בניסן תשס\"ו, buried in Monroe next to his uncle R' Yoel"
+        },
+        {
+          "url": "https://kevarim.com/rebbe-yosef-yehoshua-gross/",
+          "kind": "org",
+          "says": "Directions: Kiryas Yoel Cemetery, Schunnemunk Road (Between Berdichev Drive and Seven Springs Road)"
+        }
+      ],
+      "notes": "Exact position of the two graves (ohel) inside the cemetery was not found in OSM; pin is the cemetery."
+    },
+    {
+      "name": "Bobover Rebbes' Ohel, Floral Park Cemetery",
+      "name_he": "אוהל אדמו\"רי באבוב",
+      "tzadik": "R' Shlomo Halberstam, 3rd Bobover Rebbe (1908-2000), and his son R' Naftali Halberstam, 4th Bobover Rebbe (1931-2005)",
+      "town": "Deans (South Brunswick), NJ",
+      "country": "United States",
+      "address": "Floral Park Cemetery, Deans-Rhode Hall Road, Deans, NJ",
+      "lat": 40.3953843,
+      "lon": -74.4976533,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/357736842",
+        "says": "OSM grave_yard 'Floral Park Cemetery', Deans-Rhode Hall Road, Deans, South Brunswick NJ (wikidata Q5460476)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "1 Av (R' Shlomo); 12 Adar (R' Naftali)",
+      "yahrzeit_he": "א׳ אב; י״ב אדר",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shlomo_Halberstam_(third_Bobover_rebbe)",
+          "kind": "wikipedia",
+          "says": "burial_place = Floral Park Cemetery, Deans, New Jersey"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Naftali_Halberstam",
+          "kind": "wikipedia",
+          "says": "died 12 Adar 5765; buried Floral Park Cemetery, Deans NJ, next to his father"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ohel_(grave)",
+          "kind": "wikipedia",
+          "says": "list of ohelim: Shlomo and Naftali Halberstam, 3rd and 4th Bobover Rebbes"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/שלמה_הלברשטאם_(השני)",
+          "kind": "wikipedia",
+          "says": "died א' באב תש\"ס"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Skverer Rebbe, New Square Cemetery",
+      "name_he": "ציון רבי יעקב יוסף טברסקי מסקווירא",
+      "tzadik": "R' Yaakov Yosef Twersky, the Skverer Rebbe, founder of New Square (1899-1968)",
+      "town": "New Square, NY",
+      "country": "United States",
+      "address": null,
+      "lat": 41.14119,
+      "lon": -74.0232,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.wikidata.org/wiki/Q117644547",
+        "says": "Wikidata 'New Square Cemetery' coordinates 41.14119,-74.0232, referenced to Find a Grave cemetery 2706486"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "2 Nisan",
+      "yahrzeit_he": "ב׳ ניסן",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/יעקב_יוסף_טברסקי",
+          "kind": "wikipedia",
+          "says": "died ב' בניסן תשכ\"ח; buried in the New Square village cemetery; by Skver custom his matzeiva has no inscription"
+        },
+        {
+          "url": "https://kevarim.com/rebbe-yaakov-yosef-twersky/",
+          "kind": "org",
+          "says": "kevarim.com entry: Skverer Rebbe, New Square, NY"
+        }
+      ],
+      "notes": "Per Hebrew Wikipedia, the stone has no inscription (Skver custom)."
+    },
+    {
+      "name": "Viznitz Beis Hachaim, Monsey (Vizhnitz, Skulen and Ribnitz Rebbes)",
+      "name_he": "בית החיים ויז'ניץ מאנסי",
+      "tzadik": "Vizhnitzer Rebbe R' Mordechai Hager (1922-2018); Skulener Rebbes R' Eliezer Zusia Portugal (d. 1982) and R' Yisroel Avrohom Portugal (1923-2019); Ribnitzer Rebbe R' Chaim Zanvil Abramowitz (d. 1995); also the Kosover Rebbe",
+      "town": "Monsey, NY",
+      "country": "United States",
+      "address": "Brick Church Road (entrance from Route 306), Monsey, NY",
+      "lat": 41.1406542,
+      "lon": -74.0608351,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/24170257",
+        "says": "OSM 'Brick Church Road', New Hempstead/Monsey - the road the Viznitz cemetery is on (vinnews). The cemetery parcel itself was not identified in OSM, so this is only the street."
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": "29 Adar (Vizhnitz); 29 Av (Skulen, R' Eliezer Zusia); 25 Adar II (Skulen, R' Yisroel Avrohom)",
+      "yahrzeit_he": "כ״ט אדר; כ״ט אב; כ״ה אדר ב׳",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://vinnews.com/?p=205324",
+          "kind": "news",
+          "says": "mourners carried Rabbi Hager's aron north from the beis medrash to the Viznitz cemetery on Brick Church Road"
+        },
+        {
+          "url": "https://www.rocklanddaily.com/news/viznitz-beis-hachaim-adds-new-signage-to-assist-thousands-of-daily-mispallelim",
+          "kind": "news",
+          "says": "resting place of the Rivnitz Rebbe, Viznitz Rebbe and Rebbetzin, Kosov and Skulene Rebbes; sign on Route 306 marks the entrance"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Eliezer_Zusia_Portugal",
+          "kind": "wikipedia",
+          "says": "buried in the Vizhnitzer Cemetery in Monsey, New York"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mordechai_Hager",
+          "kind": "wikipedia",
+          "says": "died 29 Adar 5778; burial place Monsey"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/ישראל_אברהם_פורטוגל",
+          "kind": "wikipedia",
+          "says": "died כ\"ה באדר ב' תשע\"ט; buried next to his father in the Monsey cemetery"
+        }
+      ],
+      "notes": "Pin is approximate (street level). Draws large numbers of daily visitors per Rockland Daily."
+    },
+    {
+      "name": "Pupa Rebbe, Kiryas Pupa Cemetery",
+      "name_he": "ציון רבי יוסף גרינוולד מפאפא",
+      "tzadik": "R' Yosef Greenwald, the Pupa Rebbe 'Vayechi Yosef' (1903-1984)",
+      "town": "Ossining, NY",
+      "country": "United States",
+      "address": "340 Illington Road, Ossining, NY 10562",
+      "lat": 41.2205253,
+      "lon": -73.8139096,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/8805886204",
+        "says": "OSM address point '340 Illington Road' (Town of Ossining), the cemetery's listed address on Find a Grave; the cemetery outline is not mapped"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "13 Av",
+      "yahrzeit_he": "י״ג אב",
+      "confidence": "confirmed",
+      "visiting": "Find a Grave listing: no cars on Shabbos; the gate is locked.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/יוסף_גרינוולד",
+          "kind": "wikipedia",
+          "says": "died י\"ג באב תשמ\"ד; buried in Kiryas Pupa, Westchester"
+        },
+        {
+          "url": "https://kevarim.com/rebbe-yosef-greenwald/",
+          "kind": "org",
+          "says": "Pupa Rebbe - Kiryas Pupa Cemetery, Ossining, Westchester County"
+        },
+        {
+          "url": "https://findagrave.com/cemetery/2352311/",
+          "kind": "other",
+          "says": "Kiryas Pupa Cemetery, 340 Illington Rd, Ossining NY 10562 (from search result; page blocks automated fetch)"
+        }
+      ],
+      "notes": "Coordinates are the street-address point, not the grave."
+    },
+    {
+      "name": "Tosher Rebbe, Kiryas Tosh Cemetery",
+      "name_he": "ציון האדמו\"ר מטאהש, בית החיים קרית טאהש",
+      "tzadik": "R' Meshulem Feish Segal-Lowy, the Tosher Rebbe (1921-2015)",
+      "town": "Kiryas Tosh, Boisbriand, Quebec",
+      "country": "Canada",
+      "address": null,
+      "lat": 45.6181962,
+      "lon": -73.8762285,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/1137699676",
+        "says": "OSM cemetery 'טאהש בית החיים', Kiryas Tosh, Boisbriand"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "27 Av",
+      "yahrzeit_he": "כ״ז אב",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Meshulim_Feish_Lowy",
+          "kind": "wikipedia",
+          "says": "resting_place = Kiryas Tosh Cemetery"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/משולם_פייש_לאווי_(השני)",
+          "kind": "wikipedia",
+          "says": "died כ\"ז באב תשע\"ה; buried in the Kiryas Tosh cemetery"
+        },
+        {
+          "url": "https://kevarim.com/rebbe-meshilem-feish-segal-lowy/",
+          "kind": "org",
+          "says": "Kiryas Tosh Cemetery - Boisbriand, Quebec, Canada"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Jacob Joseph, Union Field Cemetery",
+      "name_he": "ציון הרב יעקב יוסף, הרב הראשי של ניו יורק",
+      "tzadik": "R' Jacob Joseph, Chief Rabbi of New York (1848-1902)",
+      "town": "Cypress Hills, Queens, NY",
+      "country": "United States",
+      "address": null,
+      "lat": 40.6931383,
+      "lon": -73.8888894,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/relation/950813",
+        "says": "OSM cemetery 'Union Field Cemetery', Queens (operator Congregation Rodeph Sholom)"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "24 Tammuz",
+      "yahrzeit_he": "כ״ד תמוז",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": "https://unionfieldcemetery.org/",
+      "evidence": [
+        {
+          "url": "https://kevarim.com/wp-content/uploads/2010/08/GRAVESOF.pdf",
+          "kind": "news",
+          "says": "Jewish Action (OU), 'Graves of the Righteous': Rabbi Jacob Joseph's grave in Union Field Cemetery; Chassidim visit because the Satmar Rebbe encouraged it"
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q107289125",
+          "kind": "other",
+          "says": "Union Field Cemetery; Wikidata lists Jacob Joseph as buried there"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יעקב_יוסף_(חריף)",
+          "kind": "wikipedia",
+          "says": "died כ\"ד בתמוז תרס\"ב (28 July 1902)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Mount Judah Cemetery (R' Yaakov Kamenetsky, R' Avraham Pam, R' Henoch Leibowitz)",
+      "name_he": "בית החיים הר יהודה",
+      "tzadik": "R' Yaakov Kamenetsky (1891-1986), R' Avraham Yaakov Pam (1913-2001), R' Henoch Leibowitz (1918-2008); also R' Shlomo Heiman, R' Moshe Soloveitchik and R' Chaim Heller",
+      "town": "Cypress Hills, Queens, NY",
+      "country": "United States",
+      "address": null,
+      "lat": 40.6928767,
+      "lon": -73.891843,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/relation/950814",
+        "says": "OSM cemetery 'Mount Judah Cemetery', Queens, religion=jewish"
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yaakov_Kamenetsky",
+          "kind": "wikipedia",
+          "says": "burial_place = Mount Judah Cemetery, Queens, New York"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Henoch_Leibowitz",
+          "kind": "wikipedia",
+          "says": "burial_place = Mount Judah Cemetery"
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q4829427",
+          "kind": "other",
+          "says": "Wikidata: Avraham Yaakov Pam, place of burial Mount Judah Cemetery"
+        },
+        {
+          "url": "https://kevarim.com/wp-content/uploads/2010/08/GRAVESOF.pdf",
+          "kind": "news",
+          "says": "Jewish Action: OU kivrei tzaddikim tour centered on Union Field and Mount Judah cemeteries (R' Shlomo Heiman, R' Moshe Soloveitchik, R' Chaim Heller)"
+        }
+      ],
+      "notes": "Several roshei yeshiva in one cemetery; graves are in different sections."
+    },
+    {
+      "name": "R' Levi Yitzchak Schneerson (father of the Lubavitcher Rebbe)",
+      "name_he": "ציון רבי לוי יצחק שניאורסון",
+      "tzadik": "R' Levi Yitzchak Schneerson (1878-1944)",
+      "town": "Almaty",
+      "country": "Kazakhstan",
+      "address": null,
+      "lat": 43.271309,
+      "lon": 76.905809,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.wikidata.org/wiki/Q111272394",
+        "says": "Wikidata 'Central Cemetery (Almaty)' coordinates; Wikidata gives it as his place of burial"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "20 Av",
+      "yahrzeit_he": "כ׳ אב",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q1968142",
+          "kind": "other",
+          "says": "place of burial: Central Cemetery (Almaty)"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/לוי_יצחק_שניאורסון",
+          "kind": "wikipedia",
+          "says": "died כ' באב תש\"ד; buried in Almaty, Kazakhstan"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Chaim Palachi, Gürçeşme Jewish Cemetery",
+      "name_he": "ציון רבי חיים פלאג'י",
+      "tzadik": "R' Chaim Palachi (Palagi), Chief Rabbi of Izmir (1788-1868)",
+      "town": "Izmir",
+      "country": "Turkey",
+      "address": "Gürçeşme Caddesi, Konak, Izmir",
+      "lat": 38.415329,
+      "lon": 27.1607208,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/385839306",
+        "says": "OSM cemetery 'Gürçeşme Musevi Mezarlığı', Izmir, religion=jewish"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "17 Shevat",
+      "yahrzeit_he": "י״ז שבט",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Haim_Palachi",
+          "kind": "wikipedia",
+          "says": "buried Bahri Baba cemetery, relocated to Gürçeşme cemetery, 86-116 Gürçeşme Caddesi; pilgrims come to pray at his grave; died 17 Shevat 5628"
+        },
+        {
+          "url": "https://blogs.timesofisrael.com/lets-do-a-ziyara/",
+          "kind": "news",
+          "says": "Izmir rabbi: graves of the great rabbis moved in the 1920s; hundreds come from Israel, America and Europe to pray"
+        }
+      ],
+      "notes": "Sources differ on the yahrzeit (17 Shevat per Wikipedia; others say 16 or 19 Shevat). Other Palachi rabbis are also buried in Izmir."
+    },
+    {
+      "name": "Rabbi Shalom Emanuel Muyal, Manaus",
+      "name_he": "ציון רבי שלום עמנואל מויאל",
+      "tzadik": "R' Shalom Emanuel Muyal (d. 1910), emissary of the Moroccan rabbinate to the Amazon",
+      "town": "Manaus, Amazonas",
+      "country": "Brazil",
+      "address": null,
+      "lat": -3.1146467,
+      "lon": -60.0187405,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/43138000",
+        "says": "OSM cemetery 'Cemitério São João Batista', Manaus"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "1 Adar",
+      "yahrzeit_he": "א׳ אדר",
+      "confidence": "confirmed",
+      "visiting": "In the general (non-Jewish) section of the municipal São João Batista cemetery; venerated mostly by local Catholics, also visited by Jews.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/שלום_מויאל",
+          "kind": "wikipedia",
+          "says": "died א' באדר תר\"ע; buried in Manaus in a Catholic cemetery, with a partition around the grave"
+        },
+        {
+          "url": "https://www.timesofisrael.com/in-heart-of-brazilian-jungle-faithful-pray-to-jewish-saint/",
+          "kind": "news",
+          "says": "faithful pray at the grave of the 'Jewish saint' in Manaus"
+        },
+        {
+          "url": "https://portalamazonia.com/amazonas/voce-sabia-que-existiu-um-rabino-que-hoje-e-considerado-santo-por-catolicos/",
+          "kind": "news",
+          "says": "buried in the Cemitério São João Batista"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Kever Yechezkel HaNavi (al-Kifl)",
+      "name_he": "קבר יחזקאל הנביא",
+      "tzadik": "Yechezkel HaNavi (the prophet Ezekiel)",
+      "town": "Al-Kifl, Babil",
+      "country": "Iraq",
+      "address": null,
+      "lat": 32.2267706,
+      "lon": 44.3673293,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/850132695",
+        "says": "OSM building 'ضريح النبي حزقيل' (shrine of the prophet Ezekiel), religion=jewish, wikidata Q2903334"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": "Restricted: Iraq bars Israeli passport holders and has no Jewish community left; the site is inside a Muslim shrine complex. Check current travel advisories before any visit.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ezekiel%27s_Tomb",
+          "kind": "wikipedia",
+          "says": "revered by Jews as Ezekiel's resting place; historically the most important Jewish site in Mesopotamia"
+        },
+        {
+          "url": "http://archive.diarna.org/site/detail/public/88/",
+          "kind": "other",
+          "says": "Diarna: tomb next to the covered bazaar in al-Kifl; visited by Benjamin of Tudela c.1170"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/קבר_יחזקאל_הנביא",
+          "kind": "wikipedia",
+          "says": "pilgrimage on Shavuot and in Elul by Babylonian Jews"
+        }
+      ],
+      "notes": "Now part of a Shiite shrine complex; Hebrew inscriptions survive."
+    },
+    {
+      "name": "Kever Ezra HaSofer (al-Uzayr)",
+      "name_he": "קבר עזרא הסופר",
+      "tzadik": "Ezra HaSofer",
+      "town": "Al-Uzayr, Maysan",
+      "country": "Iraq",
+      "address": null,
+      "lat": 31.3244213,
+      "lon": 47.4159524,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/1256586632",
+        "says": "OSM place of worship 'مرقد نبي الله العزير' (shrine of Ezra), al-Uzayr; matches Wikipedia coordinates 31.32496,47.41522"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": "Restricted: Iraq bars Israeli passport holders and has no Jewish community left; the site is inside a Muslim shrine complex. Check current travel advisories before any visit.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ezra%27s_Tomb",
+          "kind": "wikipedia",
+          "says": "a Shi'ite Muslim and Jewish shrine in al-Uzair, Qal'at Saleh District"
+        },
+        {
+          "url": "http://archive.diarna.org/site/detail/public/910/",
+          "kind": "other",
+          "says": "Diarna: significant pilgrimage site on the Tigris near Basra"
+        }
+      ],
+      "notes": "Diarna's pin (31.333483,47.420989) is about 1 km from the OSM/Wikipedia location; OSM used. Josephus says Ezra was buried in Jerusalem, but Iraqi tradition places him here."
+    },
+    {
+      "name": "Kever Nachum HaElkoshi (Alqosh)",
+      "name_he": "קבר נחום האלקושי",
+      "tzadik": "Nachum HaNavi (the prophet Nahum)",
+      "town": "Alqosh, Nineveh",
+      "country": "Iraq",
+      "address": null,
+      "lat": 36.738575,
+      "lon": 43.0958333,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.wikidata.org/wiki/Q110294532",
+        "says": "Wikidata 'tomb of Nahum' coordinates; Diarna pin 36.738108,43.09628 agrees within ~60 m"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": "Restricted: Iraq (Nineveh plain) bars Israeli passport holders. The structure was stabilized and restored with US funding after 2018 (Hebrew Wikipedia).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/43/",
+          "kind": "other",
+          "says": "Diarna: thousands of Kurdish Jews made pilgrimage on Shavuot; shrine in Christian village of Alqosh"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/קבר_נחום_האלקושי",
+          "kind": "wikipedia",
+          "says": "the matzeiva attributed to Nahum and his wife is in one of the last synagogues in Alqosh; stabilized 2018, US restoration aid announced 2019"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Kever Yehoshua Kohen Gadol (Baghdad)",
+      "name_he": "קבר יהושע כהן גדול",
+      "tzadik": "Yehoshua Kohen Gadol (Joshua the High Priest)",
+      "town": "Baghdad (Sheikh Maruf, Karkh)",
+      "country": "Iraq",
+      "address": null,
+      "lat": 33.3361607,
+      "lon": 44.3642937,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/870281674",
+        "says": "OSM building 'مرقد يوشع كوهين كادول', historic=tomb, religion=jewish, Sheikh Maruf, Baghdad; Diarna pin 33.335845,44.364163 agrees"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": "Restricted: Iraq bars Israeli passport holders and has no Jewish community left; the site is inside a Muslim shrine complex. Check current travel advisories before any visit.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/275/",
+          "kind": "other",
+          "says": "Diarna: shrine traditionally of the high priest Joshua; Jews made pilgrimages monthly; Chief Rabbi Abdallah Somekh buried in its courtyard 1889"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/קבר_יהושע_כהן_גדול",
+          "kind": "wikipedia",
+          "says": "authorities allowed Jews to make pilgrimage to the tomb but banned Jewish burial there"
+        }
+      ],
+      "notes": "Diarna notes the identity of the 'Joshua' buried here is disputed (high priest vs. a later Babylonian leader)."
+    },
+    {
+      "name": "Kever Mordechai and Esther (Hamadan)",
+      "name_he": "קבר מרדכי ואסתר",
+      "tzadik": "Mordechai HaTzaddik and Esther HaMalka",
+      "town": "Hamadan",
+      "country": "Iran",
+      "address": "Esther Alley, off Shariati Street, Hamadan",
+      "lat": 34.7979932,
+      "lon": 48.5128211,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/8566335445",
+        "says": "OSM place of worship 'آرامگاه استر و مردخای', religion=jewish, wikidata Q5369466"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": "Restricted/dangerous: Iran bars Israelis and many Western governments advise against all travel. Iranian Jews still visit. Traditional pilgrimage on Purim.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tomb_of_Esther_and_Mordechai",
+          "kind": "wikipedia",
+          "says": "most important pilgrimage site for Jews and Christians in Iran"
+        },
+        {
+          "url": "http://archive.diarna.org/site/detail/public/106/",
+          "kind": "other",
+          "says": "Diarna: Iranian Jews mark Purim with pilgrimage to the shrine"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Kever Daniel HaNavi (Shush)",
+      "name_he": "קבר דניאל הנביא",
+      "tzadik": "Daniel HaNavi",
+      "town": "Shush (Susa), Khuzestan",
+      "country": "Iran",
+      "address": null,
+      "lat": 32.1904462,
+      "lon": 48.2439417,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/378357183",
+        "says": "OSM building 'آرامگاه دانیال نبی' (tomb of the prophet Daniel), Shush; Wikipedia gives 32.19028,48.24361"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": "Restricted/dangerous: Iran bars Israelis and many Western governments advise against all travel. Iranian Jews still visit.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tomb_of_Daniel",
+          "kind": "wikipedia",
+          "says": "mausoleum in Shush, traditional burial place of Daniel"
+        },
+        {
+          "url": "http://archive.diarna.org/site/detail/public/905/",
+          "kind": "other",
+          "says": "Diarna: for centuries a sacred site for Jewish and Muslim pilgrims"
+        }
+      ],
+      "notes": "Other traditions place Daniel in Kirkuk or Samarkand; Susa is the main one."
+    },
+    {
+      "name": "Kever Chavakuk HaNavi (Tuyserkan)",
+      "name_he": "קבר חבקוק הנביא (טויסרקאן)",
+      "tzadik": "Chavakuk HaNavi (the prophet Habakkuk)",
+      "town": "Tuyserkan, Hamadan Province",
+      "country": "Iran",
+      "address": null,
+      "lat": 34.5517053,
+      "lon": 48.4300088,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/482626027",
+        "says": "OSM shrine 'آرامگاه حبقوق نبی', Tuyserkan; Diarna pin 34.5519,48.4300 agrees"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": "Restricted/dangerous: Iran bars Israelis and many Western governments advise against all travel. Iranian Jews still visit.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/3053/",
+          "kind": "other",
+          "says": "Diarna: one of the three Jewish shrines of Iran with Esther-Mordechai and Daniel; local pilgrimage destination"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/קבר_הנביא_חבקוק_(איראן)",
+          "kind": "wikipedia",
+          "says": "some believe the remains of the prophet Habakkuk are buried there"
+        }
+      ],
+      "notes": "Competing tradition: Kever Chavakuk at Kadarim/Chukok in the Galilee (Israel)."
+    },
+    {
+      "name": "Serach bat Asher (Pir Bakran)",
+      "name_he": "מערת שרח בת אשר",
+      "tzadik": "Serach bat Asher",
+      "town": "Pir Bakran (Linjan), near Isfahan",
+      "country": "Iran",
+      "address": null,
+      "lat": 32.4632475,
+      "lon": 51.5563667,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/546/",
+        "says": "Diarna map pin for 'Serah bat Asher Shrine at Pir-i Bakran' (second Diarna entry 773 is ~100 m away)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": "Restricted/dangerous: Iran bars Israelis and many Western governments advise against all travel. Iranian Jews still visit.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/546/",
+          "kind": "other",
+          "says": "Diarna: shrine and synagogue of Serah bat Asher, 18 miles SW of Isfahan; pilgrims from all over Iran"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/מערת_שרח_בת_אשר",
+          "kind": "wikipedia",
+          "says": "the cave became a holy place and Jewish pilgrimage site"
+        }
+      ],
+      "notes": "A shrine/cave by tradition, inside a Jewish cemetery and synagogue complex. Not the Muslim Pir Bakran mausoleum nearby."
+    },
+    {
+      "name": "Kever Zevulun (Sidon)",
+      "name_he": "קבר זבולון בן יעקב (צידון)",
+      "tzadik": "Zevulun ben Yaakov Avinu",
+      "town": "Sidon",
+      "country": "Lebanon",
+      "address": null,
+      "lat": 33.558029,
+      "lon": 35.372552,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/107/",
+        "says": "Diarna map pin for 'Tomb of Zevulun at Sidon, Lebanon'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": "Dangerous/inaccessible: Lebanon bars Israelis and there is no Jewish community; current state of the site unknown.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/107/",
+          "kind": "other",
+          "says": "According to Lebanese Jewish tradition Zevulun is buried here; Jews made pilgrimage at the end of Iyar"
+        }
+      ],
+      "notes": "Historic pilgrimage only."
+    },
+    {
+      "name": "R' Yehuda ben Beteira (Qamishli / Nisibis)",
+      "name_he": "ציון רבי יהודה בן בתירא",
+      "tzadik": "R' Yehuda ben Beteira (Tanna)",
+      "town": "Near Qamishli",
+      "country": "Syria",
+      "address": null,
+      "lat": 37.075794,
+      "lon": 41.186241,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/1309/",
+        "says": "Diarna map pin for 'Tomb of Yehudah ben Betera and Second Cemetery, Qamishlo'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "unclear",
+      "visiting": "Dangerous/inaccessible: Syria. Diarna (2015 visit) reports the structure damaged and looted.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/1309/",
+          "kind": "other",
+          "says": "tomb of Yehudah ben Betera near Qamishli; holes in roof and wall from pillaging"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/רבי_יהודה_בן_בתירא",
+          "kind": "wikipedia",
+          "says": "his tomb in Nisibis is listed among holy places around Babylonia in a Geniza fragment"
+        }
+      ],
+      "notes": "Ancient Nisibis is today's Nusaybin (Turkey), across the border from Qamishli; the exact traditional site is uncertain."
+    },
+    {
+      "name": "R' Shalom Shabazi (Taiz)",
+      "name_he": "ציון רבי שלום שבזי",
+      "tzadik": "R' Shalom Shabazi (c.1619-c.1720), poet and kabbalist of Yemen",
+      "town": "Taiz",
+      "country": "Yemen",
+      "address": null,
+      "lat": 13.56966,
+      "lon": 44.014629,
+      "location_precision": "town",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/144/",
+        "says": "Diarna pin 'Shrine of Shalom Shabazi, Ta'izz'; a second Diarna entry ('Shabazi Grave?', 13.564167,44.017222) differs by ~700 m, so only the town is certain"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": "Dangerous/inaccessible: Yemen is at war and has no Jewish community.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/שלום_שבזי",
+          "kind": "wikipedia",
+          "says": "place of burial: Taiz, Yemen"
+        },
+        {
+          "url": "http://archive.diarna.org/site/detail/public/144/",
+          "kind": "other",
+          "says": "shrine was a destination of thousands of Muslim and Jewish pilgrims seeking cures"
+        },
+        {
+          "url": "http://archive.diarna.org/site/detail/public/1634/",
+          "kind": "other",
+          "says": "second Diarna entry, title marked with a question mark"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Yaakov Abuhatzeira, the Abir Yaakov (Damanhour)",
+      "name_he": "ציון רבי יעקב אבוחצירא - האביר יעקב",
+      "tzadik": "R' Yaakov Abuhatzeira (c.1806-1880)",
+      "town": "Damanhour (Dimitouh), Beheira",
+      "country": "Egypt",
+      "address": null,
+      "lat": 31.032257,
+      "lon": 30.485891,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/44/",
+        "says": "Diarna map pin for 'Tomb of Ya'akov Abuhatzera at Damanhur, Egypt'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "20 Tevet",
+      "yahrzeit_he": "כ׳ טבת",
+      "confidence": "confirmed",
+      "visiting": "Restricted: Egypt has blocked the annual hillula for years (Egyptian foreign ministry 2012; Islamist protests). A delegation quietly renovated the tomb in 2022 (Ynet via Hebrew Wikipedia). Visits only by special arrangement.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yaakov_Abuhatzeira",
+          "kind": "wikipedia",
+          "says": "buried in Damanhour, where his tomb has become a site of pilgrimage; 2012 Egypt said Israeli pilgrimage not 'appropriate'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יעקב_אבוחצירא",
+          "kind": "wikipedia",
+          "says": "died כ' בטבת תר\"ם, buried in Damanhour"
+        },
+        {
+          "url": "http://archive.diarna.org/site/detail/public/44/",
+          "kind": "other",
+          "says": "tomb in the local cemetery attracts thousands of pilgrims; campaign to ban Jewish visitors"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Ephraim Enkaoua, 'the Rab' (Tlemcen)",
+      "name_he": "ציון רבי אפרים אנקווה",
+      "tzadik": "R' Ephraim Enkaoua (Alnaqua) (d. 1442)",
+      "town": "Tlemcen",
+      "country": "Algeria",
+      "address": null,
+      "lat": 34.8900885,
+      "lon": -1.3218442,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/125/",
+        "says": "Diarna map pin for 'Tomb of Rabbi Ephraim Ainqaoua, Tlemcen'; inside OSM cemetery way 101438126 named 'Mekom HaAliyah LaRegel shel HaRav Ephraim Enkaoua'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": "Restricted: Algeria rarely admits Jewish pilgrim groups and bars Israelis. Historic hillula on Rosh Chodesh Kislev and also on Lag BaOmer (Hebrew Wikipedia).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/125/",
+          "kind": "other",
+          "says": "over 10,000 pilgrims converged on Tlemcen each spring for the tomb of Rabbi Ephraim Ain Kaoua"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/101438126",
+          "kind": "osm",
+          "says": "Jewish cemetery, name:en 'Mekom HaAliyah LaRegel shel HaRav Ephraim Enkaoua'"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/אפרים_אנקווה",
+          "kind": "wikipedia",
+          "says": "his grave is a pilgrimage center to this day; hillula on Rosh Chodesh Kislev"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Chai Taieb Lo Met (Borgel cemetery, Tunis)",
+      "name_he": "ציון רבי חי טייב לא מת",
+      "tzadik": "R' Yitzchak Chai Taieb 'Lo Met' (c.1743-1837)",
+      "town": "Tunis",
+      "country": "Tunisia",
+      "address": null,
+      "lat": 36.8240681,
+      "lon": 10.1913521,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/110471898",
+        "says": "OSM cemetery 'مقبرة بورجل' (Borgel cemetery), Tunis, wikidata Q2972598"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": "Annual hillula at the grave around 19 Kislev, under police security (JTA, webdo.tn).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q3128910",
+          "kind": "other",
+          "says": "place of burial: Borgel cemetery"
+        },
+        {
+          "url": "https://www.jta.org/2008/12/17/culture/marking-a-rabbis-death-in-tunis",
+          "kind": "news",
+          "says": "hundreds gather at his grave in the Borgel cemetery for the hillula"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יצחק_חי_טייב",
+          "kind": "wikipedia",
+          "says": "hillula held on 19 Kislev; date of passing given as ט\"ז באייר, with a dispute over the hillula date"
+        }
+      ],
+      "notes": "Yahrzeit is disputed (16 or 17 Iyar); the hillula is on 19 Kislev, so yahrzeit left empty."
+    },
+    {
+      "name": "R' Yosef Maarabi (El Hamma)",
+      "name_he": "ציון רבי יוסף מערבי",
+      "tzadik": "R' Yosef el-Maarabi",
+      "town": "El Hamma, Gabès",
+      "country": "Tunisia",
+      "address": null,
+      "lat": 33.881853,
+      "lon": 9.800838,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/1660/",
+        "says": "Diarna map pin for 'Tomb and Synagogue, Al-Hammah, Tunisia'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": "Annual pilgrimage in the month of Tevet (Diarna).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/1660/",
+          "kind": "other",
+          "says": "no Jewish community left, but pilgrimages to Rabbi Yosef Ma'arabi's tomb occur annually in Tevet"
+        },
+        {
+          "url": "https://www.webdo.tn/fr/actualite/chroniques/a-lombre-de-ghriba-de-djerba-quatre-autres-pelerinages-juifs-se-deroulent-a-tunis-testour-el-hamma-nabeul/187080/",
+          "kind": "news",
+          "says": "four other Jewish pilgrimages in Tunisia: Tunis, Testour, El Hamma, Nabeul"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Fraji Chaouat (Testour)",
+      "name_he": "ציון רבי פריג'י שוואט",
+      "tzadik": "R' Fraji Chaouat (17th century)",
+      "town": "Testour, Béja",
+      "country": "Tunisia",
+      "address": null,
+      "lat": 36.550145,
+      "lon": 9.446527,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/454/",
+        "says": "Diarna map pin for 'Tomb of Rabbi Fraji Chawat at Testour'"
+      },
+      "kever_type": "grave",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/454/",
+          "kind": "other",
+          "says": "tomb of Rabbi Fraji Chaouat at the top of the village; pilgrims come by bus from everywhere"
+        },
+        {
+          "url": "https://www.webdo.tn/fr/actualite/chroniques/a-lombre-de-ghriba-de-djerba-quatre-autres-pelerinages-juifs-se-deroulent-a-tunis-testour-el-hamma-nabeul/187080/",
+          "kind": "news",
+          "says": "Testour among Tunisia's Jewish pilgrimages"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Yaakov Slama (Nabeul)",
+      "name_he": "ציון רבי יעקב סלאמה",
+      "tzadik": "R' Yaakov Slama",
+      "town": "Nabeul",
+      "country": "Tunisia",
+      "address": null,
+      "lat": 36.465236,
+      "lon": 10.736353,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/431/",
+        "says": "Diarna map pin for 'Slama Shrine and Jewish Cemetery at Nabeul'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": "Annual pilgrimage held since 1936 (Diarna).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/431/",
+          "kind": "other",
+          "says": "tomb of Rabbi Ya'acov Slama; annual pilgrimage established 1936 and continuing"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Amram ben Diwan (Asjen, near Ouezzane)",
+      "name_he": "ציון רבי עמרם בן דיוואן",
+      "tzadik": "R' Amram ben Diwan (d. 1782)",
+      "town": "Asjen, near Ouezzane",
+      "country": "Morocco",
+      "address": null,
+      "lat": 34.848933,
+      "lon": -5.617559,
+      "location_precision": "town",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/1237/",
+        "says": "Diarna pin 'Shrine of Rabbi Amram Ben Diwan at Asjen'; it sits within ~30 m of the OSM centre of Asjen commune (relation 2563396), so treat it as the village only"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "9 Av",
+      "yahrzeit_he": "ט׳ אב",
+      "confidence": "confirmed",
+      "visiting": "Main pilgrimage on Lag BaOmer, drawing Jews from Morocco and abroad (JewishGen).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/1237/",
+          "kind": "other",
+          "says": "in a small cemetery on the outskirts of Asjen, an olive tree shades the tomb; one of Morocco's most popular saints"
+        },
+        {
+          "url": "https://cdp.jewishgen.org/wwd",
+          "kind": "other",
+          "says": "Azjen, east of Ouezzane: tomb of Amram Ben Diwane; Lag B'Omer pilgrimages attract hundreds"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/עמרם_בן_דיוואן",
+          "kind": "wikipedia",
+          "says": "died ט' באב תקמ\"ב, buried in the cemetery of the village Asjen near Ouezzane; annual hillula"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Chaim ben Diwan (Ouirgane)",
+      "name_he": "ציון רבי חיים בן דיוואן",
+      "tzadik": "R' Chaim ben Diwan, son of R' Amram ben Diwan",
+      "town": "Ouirgane, Al Haouz",
+      "country": "Morocco",
+      "address": null,
+      "lat": 31.168576,
+      "lon": -8.063848,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/25/",
+        "says": "Diarna map pin for 'Shrine of Haim Ben Diwan at Ouirgane'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/25/",
+          "kind": "other",
+          "says": "gated shrine compound in Ouirgane with three tombs; which one is R' Chaim's is in doubt"
+        }
+      ],
+      "notes": "Exact grave inside the shrine is uncertain per Diarna."
+    },
+    {
+      "name": "R' Chaim Pinto HaGadol (Essaouira)",
+      "name_he": "ציון רבי חיים פינטו הגדול",
+      "tzadik": "R' Chaim Pinto (1748-1845)",
+      "town": "Essaouira (Mogador)",
+      "country": "Morocco",
+      "address": null,
+      "lat": 31.518177,
+      "lon": -9.763872,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/2306/",
+        "says": "Diarna map pin for 'Tomb of Rabbi Haim Pinto, Essaouira', inside the old Jewish cemetery (Wikidata cemetery point 31.517418,-9.764338)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "26 Elul",
+      "yahrzeit_he": "כ״ו אלול",
+      "confidence": "confirmed",
+      "visiting": "Annual hillula on 26 Elul draws Jews from around the world.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/2306/",
+          "kind": "other",
+          "says": "tomb in the Old Jewish Cemetery of Essaouira; annual pilgrimage on 26 Elul"
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q5067822",
+          "kind": "other",
+          "says": "Wikidata: Chaim Pinto, place of burial 'Jewish cemeteries of Essaouira'"
+        }
+      ],
+      "notes": "Diarna gives his dates as 1794-1845 on one page; dates vary by source."
+    },
+    {
+      "name": "R' David u'Moshe (Agouim)",
+      "name_he": "ציון רבי דוד ומשה",
+      "tzadik": "R' David u'Moshe",
+      "town": "Agouim (Timzerit), Ouarzazate Province",
+      "country": "Morocco",
+      "address": null,
+      "lat": 31.1563929,
+      "lon": -7.4617715,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/node/1165448862",
+        "says": "OSM place node 'Agouim'; Yabiladi says he is buried in Agouim. Diarna's pin (31.94594,-7.32288) is ~90 km away and was not used"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "1 Cheshvan",
+      "yahrzeit_he": "א׳ חשון",
+      "confidence": "confirmed",
+      "visiting": "Hillula on Rosh Chodesh Cheshvan, attended by thousands; shrine complex enlarged for pilgrims (Diarna, Hebrew Wikipedia).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://en.yabiladi.com/articles/details/80491/jewish-pilgrimage-morocco-david-moshe.html",
+          "kind": "news",
+          "says": "Rabbi David Ou Moshe is buried in Agouim, a small village near Ouarzazate"
+        },
+        {
+          "url": "http://archive.diarna.org/site/detail/public/29/",
+          "kind": "other",
+          "says": "shrine in Timzerit in the Atlas; hillula on 1 Heshvan, the anniversary of his death"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/דוד_ומשה",
+          "kind": "wikipedia",
+          "says": "hillula every year on Rosh Chodesh Cheshvan with thousands"
+        }
+      ],
+      "notes": "Pin is the village only. Diarna's map point conflicts with the written location, so it was not used."
+    },
+    {
+      "name": "R' Shlomo ben Lhans (Ourika Valley)",
+      "name_he": "ציון רבי שלמה בן לחנס",
+      "tzadik": "R' Shlomo 'ben Lhans' (Mul Asguine)",
+      "town": "Ourika Valley, Al Haouz",
+      "country": "Morocco",
+      "address": null,
+      "lat": 31.318466,
+      "lon": -7.75381,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/19/",
+        "says": "Diarna map pin for 'Tomb of Rabbi Shlomo ben Lhensh at Ourika Valley'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": "On a mountainside above the river; Diarna describes a resident Jewish caretaker who welcomes pilgrims (may be out of date).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/19/",
+          "kind": "other",
+          "says": "500-year-old tomb of an emissary from Eretz Yisrael; one of the most revered Jewish saints in Morocco"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' David ben Baruch HaKohen (Azrou n'Bahamou, near Taroudant)",
+      "name_he": "ציון רבי דוד בן ברוך הכהן",
+      "tzadik": "R' David ben Baruch HaKohen Azoug",
+      "town": "Bizou / Azrou n'Bahamou, near Oulad Berhil, Taroudant Province",
+      "country": "Morocco",
+      "address": null,
+      "lat": 30.604951,
+      "lon": -8.413231,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/42/",
+        "says": "Diarna map pin for 'Shrine of David Ben Barukh at Bizou'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "3 Tevet",
+      "yahrzeit_he": "ג׳ טבת",
+      "confidence": "confirmed",
+      "visiting": "Hillula organized by the Azoug family on the 8th day of Chanukah (Diarna).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/42/",
+          "kind": "other",
+          "says": "tomb near Azrou n'Bahamou and Oulad Berhil; the Azugh family runs the hillula on the 8th day of Chanukah"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/דוד_בן_ברוך",
+          "kind": "wikipedia",
+          "says": "died ג' בטבת תקמ\"ה; buried in the village 'Tlata d'Mnabha'; a central pilgrimage site"
+        }
+      ],
+      "notes": "Sources differ on year of death (1760 Diarna; 1784 Hebrew Wikipedia)."
+    },
+    {
+      "name": "R' Raphael HaKohen (Achbarou)",
+      "name_he": "ציון רבי רפאל הכהן",
+      "tzadik": "R' Raphael HaKohen",
+      "town": "Achbarou, south of Marrakech",
+      "country": "Morocco",
+      "address": null,
+      "lat": 31.427189,
+      "lon": -8.039058,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/26/",
+        "says": "Diarna map pin for 'Shrine of Raphael HaCohen at Achbarou'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": "A Muslim caretaker looks after the tomb complex (Diarna).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/26/",
+          "kind": "other",
+          "says": "legendary rabbi buried by tradition in Achbarou, south of Marrakesh; video tour of the shrine"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Moulay Ighi (Zekarten)",
+      "name_he": "ציון מולאי איגי",
+      "tzadik": "the tzaddik known as Moulay Ighi ('Master of Ighi')",
+      "town": "Zekarten, High Atlas (Marrakech-Ouarzazate road)",
+      "country": "Morocco",
+      "address": null,
+      "lat": 31.464049,
+      "lon": -7.32095,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/24/",
+        "says": "Diarna map pin for 'Shrine of Moulay Ighi at Zekarten'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": "Hillula on Lag BaOmer; guesthouses and a synagogue on site (Diarna).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/24/",
+          "kind": "other",
+          "says": "one of the most popular shrines in Morocco; thousands came for the Lag BaOmer hillula; new guesthouses and synagogue"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Avraham Moul Niss (Azemmour)",
+      "name_he": "ציון רבי אברהם מול ניס",
+      "tzadik": "R' Avraham Moul Niss (Moul-Ness)",
+      "town": "Azemmour",
+      "country": "Morocco",
+      "address": null,
+      "lat": 33.29219,
+      "lon": -8.340828,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/2778/",
+        "says": "Diarna map pin for 'Shrine of Rabbi Abraham Moul-Ness (Mulness), Azemmour'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/2778/",
+          "kind": "other",
+          "says": "Shrine of Rabbi Abraham Moul-Ness (Mulness, Mulniss) in Azemmour"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Ouled Ben Zmirro - the Seven Tzaddikim (Safi)",
+      "name_he": "שבעת הצדיקים בני זמירו",
+      "tzadik": "the seven Ben Zmirro brothers",
+      "town": "Safi",
+      "country": "Morocco",
+      "address": null,
+      "lat": 32.297665,
+      "lon": -9.238415,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/2775/",
+        "says": "Diarna map pin for 'Seven Brothers Shrine / Lieux Saints Sebaa Ouled Ben Zmirou, Safi'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/2775/",
+          "kind": "other",
+          "says": "Seven Brothers Shrine / Lieux Saints Sebaa Ouled Ben Zmirou in Safi"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Fez Jewish Cemetery (Lalla Solika, R' Yehuda ben Attar)",
+      "name_he": "בית החיים בפאס - סול חגואל ורבי יהודה בן עטר",
+      "tzadik": "Sol Hachuel 'Lalla Solika' (martyred 1834), R' Yehuda ben Attar (d. 1733), the Sarfati rabbis and others",
+      "town": "Fez (Mellah)",
+      "country": "Morocco",
+      "address": null,
+      "lat": 34.051702,
+      "lon": -4.991714,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/530898213",
+        "says": "OSM 'Cimetiere Juif' next to the Fez mellah; Diarna pins for Solika (34.051386,-4.992567) and Ibn Attar (34.0513,-4.991889) lie inside it"
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/2387/",
+          "kind": "other",
+          "says": "Soulika's blue mausoleum at the center of the Fez Jewish cemetery; a site of pilgrimage and healing"
+        },
+        {
+          "url": "http://archive.diarna.org/site/detail/public/2388/",
+          "kind": "other",
+          "says": "Yehudah Ibn Attar shrine, Fez"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/יהודה_בן_עטר",
+          "kind": "wikipedia",
+          "says": "died י\"ט סיוון תצ\"ג; buried in Fez"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/סול_חגואל",
+          "kind": "wikipedia",
+          "says": "buried in the Jewish cemetery of Fez; her grave became a pilgrimage site for Jews and Muslims"
+        }
+      ],
+      "notes": "Next to the Ibn Danan synagogue. R' Yehuda ben Attar's yahrzeit is 19 Sivan."
+    },
+    {
+      "name": "Miara Jewish Cemetery, Marrakech (R' Chananya HaKohen and others)",
+      "name_he": "בית החיים מיעארה במרקש",
+      "tzadik": "R' Chananya HaKohen, R' Avraham Azoulay and R' David Chazan, R' Shlomo ben Tamzut, and other tzaddikim",
+      "town": "Marrakech (Mellah)",
+      "country": "Morocco",
+      "address": null,
+      "lat": 31.6203156,
+      "lon": -7.9791918,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/46584518",
+        "says": "OSM cemetery 'Cimetière Juif Miaara', Marrakech, religion=jewish; Wikidata Q19942087 gives 31.619883,-7.978884"
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/2579/",
+          "kind": "other",
+          "says": "Diarna: Rabbi Hananya Cohen, Marrakesh"
+        },
+        {
+          "url": "http://archive.diarna.org/site/detail/public/2581/",
+          "kind": "other",
+          "says": "Diarna: Rabbis Avraham Azoulay + David Hazan shrine, Marrakesh"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Jewish_cemetery,_Marrakesh",
+          "kind": "wikipedia",
+          "says": "Miâara Jewish cemetery in the Marrakech mellah"
+        }
+      ],
+      "notes": "Several tzaddikim's tombs inside; individual Diarna pins are all within the cemetery."
+    },
+    {
+      "name": "R' Raphael Ankawa (Salé)",
+      "name_he": "ציון רבי רפאל אנקווה",
+      "tzadik": "R' Raphael Ankawa, Chief Rabbi of Morocco (1848-1935)",
+      "town": "Salé",
+      "country": "Morocco",
+      "address": null,
+      "lat": 34.0365909,
+      "lon": -6.8076721,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/2719/",
+        "says": "Diarna map pin for 'Tomb of Rabbi Raphael Ainqaoua, Sale', inside the Jewish cemetery of Salé (Wikidata Q16507484, 34.037007,-6.807892)"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": "4 Av",
+      "yahrzeit_he": "ד׳ אב",
+      "confidence": "confirmed",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/2719/",
+          "kind": "other",
+          "says": "shrine of Rabbi Raphael Ben Mordechai Ankawa, Chief Rabbi of Morocco, Salé"
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q3419373",
+          "kind": "other",
+          "says": "place of burial: Salé; Jewish cemetery of Salé"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/רפאל_אנקווה",
+          "kind": "wikipedia",
+          "says": "died ד' באב תרצ\"ה; buried in Salé"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Shmuel Abuhatzeira (Erfoud)",
+      "name_he": "ציון רבי שמואל אבוחצירא",
+      "tzadik": "R' Shmuel Abuhatzeira, grandson of the Abir Yaakov",
+      "town": "Erfoud",
+      "country": "Morocco",
+      "address": null,
+      "lat": 31.422573,
+      "lon": -4.239616,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/39/",
+        "says": "Diarna map pin for 'Shrine of Shmuel Abu Hatziera at Erfoud'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": "Complex with a function hall for the annual hillula; a Muslim guardian lives on site (Diarna).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/39/",
+          "kind": "other",
+          "says": "tomb in the Erfoud cemetery; formal complex and hall built for his annual hiloula"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "Rissani (Tafilalet): R' Masoud Abuhatzeira and R' David Abuhatzeira",
+      "name_he": "ריסאני - רבי מסעוד ורבי דוד אבוחצירא",
+      "tzadik": "R' Masoud Abuhatzeira (father of the Baba Sali, d. 1908) and R' David Abuhatzeira (the Baba Sali's martyred brother)",
+      "town": "Rissani (Moulay Ali Cherif), Tafilalet",
+      "country": "Morocco",
+      "address": null,
+      "lat": 31.281818,
+      "lon": -4.27,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/2506/",
+        "says": "Diarna map pin for 'Tomb of Baba Sali's Martyred Brother, Rissani' in the Rissani Jewish cemetery"
+      },
+      "kever_type": "cemetery",
+      "yahrzeit": "12 Iyar (R' Masoud)",
+      "yahrzeit_he": "י״ב אייר",
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/מסעוד_אבוחצירא",
+          "kind": "wikipedia",
+          "says": "died י\"ב באייר תרס\"ח (1908), buried in Rissani"
+        },
+        {
+          "url": "http://archive.diarna.org/site/detail/public/2506/",
+          "kind": "other",
+          "says": "Tomb of Baba Sali's martyred brother, Rissani"
+        },
+        {
+          "url": "http://archive.diarna.org/site/detail/public/12/",
+          "kind": "other",
+          "says": "Baba Sali's brother was murdered in Rissani in 1912; Baba Sali's former home in the mellah is visited"
+        }
+      ],
+      "notes": "Wikidata gives three slightly different points for R' Masoud's burial (Moulay Ali Cherif); exact graves not confirmed. The Baba Sali's former home in the Rissani mellah (Diarna 31.286033,-4.268918) is also visited."
+    },
+    {
+      "name": "R' Yahya Lakhdar (Ben Ahmed)",
+      "name_he": "ציון רבי יחיא לחדר",
+      "tzadik": "R' Yahya Lakhdar",
+      "town": "Sidi Eddahbi, near Ben Ahmed, Settat Province",
+      "country": "Morocco",
+      "address": null,
+      "lat": 33.0577055,
+      "lon": -7.1824858,
+      "location_precision": "town",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/relation/2822793",
+        "says": "OSM centre of the rural commune 'Sidi Eddahbi' (Cercle de Ben Ahmed); Yabiladi places the grave in this village. The shrine itself is not mapped"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": "Hillula around Lag BaOmer (Bladi) / in May (Yabiladi), several days long.",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://en.yabiladi.com/articles/details/81696/jewish-pilgrimage-morocco-yahya-lakhdar.html",
+          "kind": "news",
+          "says": "the grave of Rabbi Yahya Lakhdar lies in Sidi Eddahbi, a small village near Ben Ahmed, visited every year"
+        },
+        {
+          "url": "https://www.bladi.net/milier-juifs-fete-hiloula-settat.html",
+          "kind": "news",
+          "says": "a thousand Jews celebrate the hiloula at Bni Hmed, about 40 km from Settat"
+        }
+      ],
+      "notes": "Pin is only the commune centre; could be several km from the shrine."
+    },
+    {
+      "name": "R' Avraham Awriwer - Mwalin Dad (near Settat)",
+      "name_he": "ציון רבי אברהם אוריוור (מולין דאד)",
+      "tzadik": "R' Avraham Awriwer ('Mwalin Dad')",
+      "town": "Mountain 17 km from Settat",
+      "country": "Morocco",
+      "address": null,
+      "lat": 32.68072,
+      "lon": -7.675477,
+      "location_precision": "exact",
+      "location_source": {
+        "url": "http://archive.diarna.org/site/detail/public/2776/",
+        "says": "Diarna map pin for 'Mwalin Dad Shrine, Settat'"
+      },
+      "kever_type": "ohel",
+      "yahrzeit": null,
+      "yahrzeit_he": null,
+      "confidence": "confirmed",
+      "visiting": "Hillula on Lag BaOmer; access road from Settat, rooms and a synagogue attached (Diarna).",
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "http://archive.diarna.org/site/detail/public/2776/",
+          "kind": "other",
+          "says": "shrine of Rabbi Abraham Awriwer on a mountain 17 km from Settat; hillulah on Lag b'Omer"
+        },
+        {
+          "url": "https://www.ccme.org.ma/settat-la-communaute-juive-celebre-la-hiloula-au-mausolee-du-rabbi-aouriour",
+          "kind": "news",
+          "says": "Settat: the Jewish community celebrates the hiloula at the mausoleum of Rabbi Aouriour"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "name": "R' Yitzchak ben Walid (Tetouan)",
+      "name_he": "ציון רבי יצחק בן וואליד",
+      "tzadik": "R' Yitzchak ben Walid, rabbi of Tetouan (1777-1870)",
+      "town": "Tetouan",
+      "country": "Morocco",
+      "address": null,
+      "lat": 35.5779911,
+      "lon": -5.3679398,
+      "location_precision": "cemetery",
+      "location_source": {
+        "url": "https://www.openstreetmap.org/way/400043716",
+        "says": "OSM 'Cemetiere Juif', Médina, Tétouan, religion=jewish"
+      },
+      "kever_type": "grave",
+      "yahrzeit": "9 Adar",
+      "yahrzeit_he": "ט׳ אדר",
+      "confidence": "likely",
+      "visiting": null,
+      "phone": null,
+      "website": null,
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/יצחק_בן_וואליד",
+          "kind": "wikipedia",
+          "says": "buried in Tetouan; died on 9 Adar as Shabbat began"
+        },
+        {
+          "url": "https://fr.wikipedia.org/wiki/Hiloula_de_Rabbi_Isaac_Ben_Walid",
+          "kind": "wikipedia",
+          "says": "annual hiloula of Rabbi Isaac Ben Walid in Tetouan"
+        }
+      ],
+      "notes": "Tetouan has more than one Jewish cemetery; that this is the one with his grave was not confirmed."
+    }
+  ],
+  "left_out": [
+    {
+      "name": "Kapishnitzer Rebbe R' Avraham Yehoshua Heschel",
+      "why": "Buried in Tiberias, Israel (kevarim.com), not New York."
+    },
+    {
+      "name": "Bostoner Rebbe R' Levi Yitzchak Horowitz; Bluzhever Rebbe R' Yisroel Spira; R' Avigdor Miller",
+      "why": "Wikidata gives Har HaMenuchot (Israel) as place of burial."
+    },
+    {
+      "name": "R' Moshe Feinstein, Klausenburg, Belz, Munkacs",
+      "why": "Buried in Israel; for the Israel list."
+    },
+    {
+      "name": "Spinka Rebbe R' Shmuel Tzvi Horowitz (Williamsburg)",
+      "why": "Wikipedia says only 'buried in New Jersey'; cemetery not identified."
+    },
+    {
+      "name": "Novominsker Rebbe R' Yaakov Perlow",
+      "why": "Buried in Mount Lebanon Cemetery, Queens (Wikipedia), but no evidence found that people make visits there."
+    },
+    {
+      "name": "Rebbe Rashab, Rostov-on-Don",
+      "why": "European Russia; for the Europe list."
+    },
+    {
+      "name": "Kever Yonah HaNavi, Nebi Yunus, Mosul (Iraq)",
+      "why": "The shrine was blown up by ISIS in 2014 (Diarna, Hebrew Wikipedia); no current Jewish visiting."
+    },
+    {
+      "name": "Tomb of Daniel in Kirkuk / Mosul (Iraq); Tomb of Daniel in Samarkand (Uzbekistan)",
+      "why": "Secondary traditions. The Kirkuk building is a mosque, the Mosul tomb was destroyed. No Jewish pilgrimage sources found for Samarkand. Susa is listed instead."
+    },
+    {
+      "name": "Ben Ish Chai, R' Yosef Chaim (Baghdad)",
+      "why": "Buried in the Jewish cemetery in Baghdad (Hebrew Wikipedia); the grave's current location and state could not be found."
+    },
+    {
+      "name": "El Ghriba, Djerba (Tunisia)",
+      "why": "A synagogue and pilgrimage, not a kever."
+    },
+    {
+      "name": "Rambam, Cairo",
+      "why": "The Rambam is buried in Tiberias; the Cairo site is his synagogue and yeshiva."
+    },
+    {
+      "name": "R' Shimon Lavi, Tripoli (Libya)",
+      "why": "The Tripoli Jewish cemetery was destroyed; no grave to visit."
+    },
+    {
+      "name": "Pinto family graves in Casablanca",
+      "why": "No source located a Pinto tzaddik's grave in Casablanca with coordinates."
+    },
+    {
+      "name": "R' Daniel Ashkenazi (Settat?)",
+      "why": "Not found. The Settat-area kever found is R' Avraham Awriwer (Mwalin Dad), which is listed."
+    },
+    {
+      "name": "Ribash and Rashbatz, Algiers",
+      "why": "Not located with a reliable source in the time available."
+    },
+    {
+      "name": "Asenath Barzani (Amadiya, Iraqi Kurdistan) and other Kurdistan shrines",
+      "why": "Diarna has map points, but no sign of current pilgrimage."
+    },
+    {
+      "name": "Uzbekistan (Bukhara/Samarkand), Georgia, Azerbaijan",
+      "why": "No well-documented kever pilgrimage site found."
+    },
+    {
+      "name": "Saadia Gaon (Cairo, Bassatine per Wikidata)",
+      "why": "No grave or pilgrimage evidence found."
+    }
+  ]
+}
