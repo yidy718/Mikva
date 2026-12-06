@@ -18,6 +18,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AccountBalance
+import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.FavoriteBorder
@@ -105,6 +106,7 @@ fun MapTabScreen(
     onRequestLocationPermission: () -> Unit,
     onOpenPlace: (Place) -> Unit,
     onToggleFavorite: (Place) -> Unit,
+    onAddPlace: () -> Unit,
 ) {
     val context = LocalContext.current
     val app = context.applicationContext as MikvaApplication
@@ -467,26 +469,39 @@ fun MapTabScreen(
             }
         }
 
-        // My location button (positioned above preview card if open)
-        SmallFloatingActionButton(
-            onClick = {
-                val coords = state.coordinates
-                if (coords != null) {
-                    val target = LatLng(coords.latitude, coords.longitude)
-                    mapLibreMap?.animateCamera(CameraUpdateFactory.newLatLngZoom(target, 13.0))
-                    scope.launch { loadPlacesAround(target) }
-                } else {
-                    onRequestLocationPermission()
-                }
-            },
+        // Right-edge floating action buttons (My Location + Add a Place), shifted up above preview card if open
+        Column(
             modifier = Modifier
                 .align(Alignment.BottomEnd)
                 .padding(end = 14.dp, bottom = if (selectedPlace != null) 168.dp else 20.dp),
+            horizontalAlignment = Alignment.End,
+            verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
-            Icon(
-                imageVector = Icons.Filled.MyLocation,
-                contentDescription = if (he) "המיקום שלי" else "My location",
-            )
+            SmallFloatingActionButton(
+                onClick = {
+                    val coords = state.coordinates
+                    if (coords != null) {
+                        val target = LatLng(coords.latitude, coords.longitude)
+                        mapLibreMap?.animateCamera(CameraUpdateFactory.newLatLngZoom(target, 13.0))
+                        scope.launch { loadPlacesAround(target) }
+                    } else {
+                        onRequestLocationPermission()
+                    }
+                },
+            ) {
+                Icon(
+                    imageVector = Icons.Filled.MyLocation,
+                    contentDescription = if (he) "המיקום שלי" else "My location",
+                )
+            }
+            FloatingActionButton(
+                onClick = onAddPlace,
+            ) {
+                Icon(
+                    imageVector = Icons.Filled.Add,
+                    contentDescription = if (he) "הוספת מקום" else "Add a place",
+                )
+            }
         }
 
         // Bottom card for tapped pin -> tap to open Place Detail

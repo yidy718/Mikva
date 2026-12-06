@@ -22,6 +22,8 @@ class KosherFlavorPolicyTest {
         assertFalse("ExternalActions.supportsShare must be false in kosher flavor", ExternalActions.supportsShare)
         assertFalse("FlavorUi.hasMapTab must be false in kosher flavor", FlavorUi.hasMapTab)
         assertFalse("FlavorUi.hasShabbatTab must be false in kosher flavor", FlavorUi.hasShabbatTab)
+        assertFalse("FlavorUi.allowsWebsiteField must be false in kosher flavor", FlavorUi.allowsWebsiteField)
+        assertFalse("FlavorUi.allowsPhotoUpload must be false in kosher flavor", FlavorUi.allowsPhotoUpload)
     }
 
     @Test

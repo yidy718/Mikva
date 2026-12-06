@@ -22,6 +22,8 @@ class FullFlavorPolicyTest {
         assertTrue("ExternalActions.supportsShare must be true in full flavor", ExternalActions.supportsShare)
         assertTrue("FlavorUi.hasMapTab must be true in full flavor", FlavorUi.hasMapTab)
         assertTrue("FlavorUi.hasShabbatTab must be true in full flavor", FlavorUi.hasShabbatTab)
+        assertTrue("FlavorUi.allowsWebsiteField must be true in full flavor", FlavorUi.allowsWebsiteField)
+        assertTrue("FlavorUi.allowsPhotoUpload must be true in full flavor", FlavorUi.allowsPhotoUpload)
     }
 
     @Test

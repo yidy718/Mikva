@@ -1,64 +1,72 @@
 # Mikva Android App — Status
 
-Last updated: 2026-12-06 (Round 2 — `0.2.0`, `versionCode 3`)
+Last updated: 2026-12-06 (Round 3 — `0.4.0`, `versionCode 6`)
 
 ## What Works
 
 ### 1. Project & Build Setup
 - **Package IDs & Version**:
-  - `full` flavor (regular Play app): `dev.yidy.mikva`, label **Mikva** / **מקווה**, `versionCode 3`, `versionName 0.2.0`.
-  - `kosher` flavor (filtered-phone Play app): `dev.yidy.mikva.kosher`, label **Mikva Kosher** / **מקווה כשר**, `versionCode 3`, `versionName 0.2.0-kosher`.
+  - `full` flavor (regular Play app): `dev.yidy.mikva`, label **Mikva** / **מקווה**, `versionCode 6`, `versionName 0.4.0`.
+  - `kosher` flavor (filtered-phone Play app): `dev.yidy.mikva.kosher`, label **Mikva Kosher** / **מקווה כשר**, `versionCode 6`, `versionName 0.4.0-kosher`.
 - **Toolchain**: Gradle `9.9.3`, AGP `9.5.3`, Kotlin `2.4.21`, Compose BOM `2026.11.01`, `compileSdk 37.2`, `targetSdk 36`, `minSdk 26`, Java 17 target, built with `JAVA_HOME=~/Android/jdk-21`.
-- **Signing**: Dedicated Play upload keystore at `keys/upload.jks` (git-ignored) with password `MIKVA_UPLOAD_STORE_PASS` in `.env` (git-ignored). Plain builds use the debug key; pass `-Pplay` for upload-signed Play bundles (`bundleFullRelease` / `bundleKosherRelease`).
+- **Signing**: Dedicated Play upload keystore at `keys/upload.jks` (git-ignored) with password `MIKVA_UPLOAD_STORE_PASS` in `.env` (git-ignored). Plain builds use the debug key; pass `-Pplay` for upload-signed Play releases (`assembleFullRelease` / `assembleKosherRelease` / `bundleFullRelease` / `bundleKosherRelease`).
 - **Credentials**: Reads `supabase.url` and `supabase.anonKey` (both flavors) plus `mapbox.token` (`full` flavor BuildConfig only) from git-ignored `local.properties` (never committed).
-- **Verified build outputs (`0.2.0` / `versionCode 3`)**:
-  - `app-full-debug.apk` (70 MB), `app-kosher-debug.apk` (22 MB)
-  - `app-full-release.apk` (50 MB), `app-kosher-release.apk` (1.6 MB) — R8 shrunk & verified clean
-  - `app-full-release.aab` (22 MB), `app-kosher-release.aab` (4.1 MB) — signed with `keys/upload.jks`
+- **Verified build outputs (`0.4.0` / `versionCode 6`)**:
+  - `app-kosher-debug.apk` (22 MB)
+  - `app-full-release.apk` (50 MB), `app-kosher-release.apk` (1.7 MB) — Play-signed, R8 shrunk, verified clean, and smoke-tested on Android emulator (API 34) with zero crashes in `logcat -b crash`.
 
-### 2. Full-Flavor Phone Features (New in Round 2 — strictly in `src/full/` + `fullImplementation`)
-All new features are compiled only into `full`; `kosher` uses no-op stubs and has zero Coil, MapLibre, Mapbox, Hebcal, photo, or share code/dependencies.
+### 2. Accounts, Add a Place & My Places (New in Round 3 — Both Flavors, Phone UI Only)
+1. **Accounts (`SupabaseAuthApi`, `FileSessionStorage`, `AuthSessionManager`, `AccountScreen`)**:
+   - Email + password accounts shared with `mikva.yidy.dev`, calling Supabase Auth REST directly on the Supabase host (`apikey` header):
+     - Sign in: `POST /auth/v1/token?grant_type=password`
+     - Create account: `POST /auth/v1/signup?redirect_to=https%3A%2F%2Fmikva.yidy.dev%2Fauth%2Fconfirmed` (email confirmation ON; shows confirmation prompt when no session is returned)
+     - Forgot password: `POST /auth/v1/recover?redirect_to=https%3A%2F%2Fmikva.yidy.dev%2Fauth%2Freset`
+     - Session refresh: `POST /auth/v1/token?grant_type=refresh_token` (proactively refreshed before expiry and retried once on HTTP 401)
+     - Sign out: `POST /auth/v1/logout` with bearer token, then clears local session
+   - Session (`access_token`, `refresh_token`, `expires_at_ms`, `user_id`, `email`) stored in app-private `noBackupFilesDir/mikva_auth_session.json` (`0600`), never logged (`toString()` redacted).
+   - Plain-word English & Hebrew error messages (`AuthErrorMapper`) for wrong credentials, unconfirmed email, existing account, weak password, rate limiting, expired session, and network failures.
+   - Account icon in the top bar opens `AccountScreen`: signed out -> Sign in / Create account / Forgot password; signed in -> email, **Add a place**, **My places**, and Sign out.
+2. **Add a Place (`PlaceSubmission`, `PlaceInsertBuilder`, `AddPlaceScreen`)**:
+   - Entry points: `+` FAB on **Nearby** (both flavors) and **Map** (`full` flavor), plus **Add a place** on **Account**. If signed out, prompts to sign in first and then continues straight into the form.
+   - Ports website validation and per-kind insert rules (`submit/page.tsx` and `lib/validations/mikvah.ts`) for all 5 kinds (`mikvah`, `shul`, `food`, `kever`, `hachnasat_orchim`), sending ONLY the fields belonging to the selected kind plus `category`, `submitted_by`, and `status = "pending"`.
+   - Location picker: **Use my location** (GPS + `GET https://mikva.yidy.dev/api/geocode?lat=..&lng=..&lang=en|he`) or address autocomplete (`GET https://mikva.yidy.dev/api/geocode?q=...&lang=en|he`). In `full`, also supports fine-tuning the pin on an expandable MapLibre map.
+   - Duplicate warning before submit: calls `nearby_places` within 100 m for the same kind and prompts *"Is it one of these?"* with a **Continue anyway** option.
+   - **Full flavor only** (`src/full/`): optional Website field and up to 5 photos via Android Photo Picker (zero storage permission), re-encoded as JPEG (max side 1600 px, quality 85) and uploaded to `POST /storage/v1/object/mikvah-photos/<uid>/<epoch>-<6 random>.jpg`, storing public URLs in `photos`.
+   - **Kosher flavor**: no Website field, no photos UI or upload code, and neither `website` nor `photos` in the insert payload.
+   - Success screen: *"Thanks! An admin will check it before it shows on the map."* (noting opening hours and minyan times can be added on `mikva.yidy.dev`).
+3. **My Places (on `AccountScreen`)**:
+   - `GET /rest/v1/places?submitted_by=eq.<uid>&select=id,category,name_en,name_he,address,status,created_at&order=created_at.desc` with bearer auth and 401 refresh retry.
+   - Shows status badges (*Waiting for review* / *On the map* / *Not approved*); tapping an approved place opens its `PlaceDetailScreen`.
+
+### 3. Full-Flavor Phone Features (strictly in `src/full/` + `fullImplementation`)
+All full-only features are compiled only into `full`; `kosher` uses no-op stubs and has zero Coil, MapLibre, Mapbox, Hebcal, photo-picker/upload, website-input, or share code/dependencies.
 
 1. **Photos** (`coil-compose 2.7.0`, `fullImplementation` only):
-   - Place Detail shows a swipeable `HorizontalPager` photo strip (with page counter and dots) combining uploaded `places.photos` and `places.external_photo`.
-   - `external_photo` always displays the `Photo: <credit>` (`צילום: <credit>`) caption bar with a clickable underlined link to `external_photo.link`.
-   - Nearby, Search, and Favorites lists display crisp `56 dp` rounded thumbnails when photos exist; Nearby lists prefetch photo URLs asynchronously via a single batched query filtered to rows that actually have photos (`or=(external_photo.not.is.null,photos.neq.{})`) so list rendering stays instant.
-   - Coil uses the full-flavor allowlisted `OkHttpClient` with a descriptive `User-Agent` (`MikvaAndroid/0.2.0 (https://mikva.yidy.dev)`) so Wikimedia Commons images load cleanly without 403s.
-2. **Links + Community Groups** (`CommunityLinksSection`):
-   - Place Detail (and Shabbat Planner) calls `POST /rest/v1/rpc/links_near` with `{p_lat, p_lng}` (mirroring `CommunityLinks.tsx`, cached 30 min per 3-decimal coordinate).
-   - Displays local groups with a distinct icon & color per `kind` (`whatsapp`, `telegram`, `facebook`, `website`, `other`); tapping opens the link in the appropriate installed app or browser.
+   - Place Detail swipeable `HorizontalPager` photo strip with `external_photo` attribution links, list thumbnails with batched prefetch, and upload support on Add a Place.
+2. **Links + Community Groups** (`CommunityLinksSection`): `POST /rest/v1/rpc/links_near`.
 3. **Interactive Map Tab** (`MapLibre Native Android 11.13.5`, `fullImplementation` only):
-   - Dedicated **Map** (`מפה`) tab in the phone bottom bar with colored pin markers for all 5 place kinds (including Mikvah subtype colors and food shop/restaurant/kosher-section colors matching the website).
-   - Shares the exact same kind, Mikvah (All/Women/Men — including shuls with men's mikvahs), and Food (All/Meat/Dairy/Pareve) filters with the Nearby tab, plus an **All** chip to display every kind at once.
-   - Tapping any pin highlights it and opens a bottom preview card (thumbnail, subtitle, distance, address, favorite, Navigate, and View Details → Place Detail).
-   - Supports panning to a new area with a floating **Search this area** button and a **My Location** button.
-   - **Map tile choice**: Uses a local MapLibre Style JSON backed by Mapbox's Raster Styles API (`https://api.mapbox.com/styles/v1/mapbox/streets-v12/tiles/512/{z}/{x}/{y}@2x?access_token=...`) with `© Mapbox © OpenStreetMap` attribution, bound via `HttpRequestUtil.setOkHttpClient(...)` to the allowlisted HTTP client. Chosen because Mapbox's `streets-v12` vector style JSON relies on Mapbox GL JS v2/v3 spec features (`mapbox://` URIs, projections/imports) that can fail or render blank in MapLibre Native, whereas Mapbox's 512px `@2x` raster tiles render the exact same `streets-v12` map cleanly over standard HTTPS on `api.mapbox.com` alone (and never touch OpenStreetMap's own tile servers).
-4. **Shabbat Planner Tab** (`ShabbatTabScreen`, `ShabbatPlannerLogic`, `HebcalApi`, `MapboxSearchApi`):
-   - Dedicated **Shabbat** (`שבת`) tab + a **Shabbat here** (`שבת כאן`) shortcut button on Place Detail.
-   - **Walk-from point picker**: Use my location, search any hotel/address/Mikva place (Mapbox Geocoding + Mikva search), or pick a nearby hotel (Mapbox Search Box hotel category, sorted by walking minutes to the nearest shul, filtering generic names like "Hotel").
-   - **Times**: Fetches candle lighting, havdalah, parsha (EN/HE), and Shabbat-window holidays from `https://www.hebcal.com/shabbat` (auto-resolving the place's IANA `tzid` from coordinates and noting when local time differs from the phone's time zone), with clickable Hebcal CC BY 4.0 credit.
-   - **Shuls**: Up to 8 walkable shuls (<= 40 min walk using `round(distance * 1.3 / 80)`), falling back to 3 nearest; batch-loads minyanim and displays Friday-night (`mincha`, `mincha_maariv`, `kabbalas_shabbos`, `maariv`) and Shabbat-morning (`vasikin`, `shacharis`) times.
-   - **Shabbat Meals**: Places with `shabbat_meals` plus Chabad detection (`nusach == "chabad"` or `/chabad|lubavitch|חב"ד|חבד/i`, up to 3, without duplicating places that already list `shabbat_meals`) with direct Call action.
-   - **Friday Shopping**: Bakeries, groceries, butchers, delis, takeout, and caterers within 3 km (up to 8) with parsed Friday hours (both structured JSON `{friday: {open, close, closed}}` and OSM `opening_hours` strings including ranges, wrap-around, `24/7`, and rule overrides).
-   - **Mikvahs & Local Groups**: Up to 3 nearest mikvahs within 15 km + `CommunityLinksSection`.
-5. **Share Action**:
-   - Share icon in Place Detail `TopAppBar` and **Share** (`שתף`) action button opening the Android share sheet with the place name and `https://mikva.yidy.dev/map?place=<id>`.
+   - `MapLibre.getInstance` runs before `HttpRequestUtil.setOkHttpClient` (`FlavorInit.kt`, fixing the 0.2.0 launch crash).
+   - Mapbox `streets-v12` 512px `@2x` raster tiles, colored pins per kind, synced filters + **All**, **Search this area**, **My Location**, and `+` **Add a place** FAB.
+4. **Shabbat Planner Tab** (`ShabbatTabScreen`, `ShabbatPlannerLogic`, `HebcalApi`, `MapboxSearchApi`).
+5. **Share Action**: Android share sheet for `https://mikva.yidy.dev/map?place=<id>`.
 
-### 3. Shared Data Layer, Domain Allowlists & Offline Cache
-- **`SupabaseApi`**: `nearby_places`, `getPlace`, `getShulMensMikvahInfo`, `getMinyanim`, `getHechshers` (24h cache), and `searchPlaces` (selects `photos,external_photo` only when `!BuildConfig.IS_KOSHER_FLAVOR`).
+### 4. Shared Data Layer, City Search, Domain Allowlists & Offline Cache
+- **`SupabaseApi`**: `nearby_places`, `getPlace`, `getShulMensMikvahInfo`, `getMinyanim`, `getHechshers` (24h cache), `searchPlaces`, `searchTowns` (`mikva.yidy.dev/api/towns`), `geocodeSearch` & `reverseGeocode` (`mikva.yidy.dev/api/geocode`), `submitPlace`, and `getMyPlaces`.
+- **Search by city (`0.3.0`)**: Single search box combining places (`SearchRanking`) and towns (`mikva.yidy.dev/api/towns`), plus `CarTownScreen` on Android Auto.
 - **Domain allowlists**:
-  - `kosher` flavor (`FlavorInit.allowedHosts`): **Supabase host only** (`eoohyqgejbakmuhhlxwm.supabase.co`), cleartext HTTP blocked.
-  - `full` flavor (`FlavorInit.allowedHosts`): Supabase host + `commons.wikimedia.org`, `upload.wikimedia.org` (photos) + `api.mapbox.com` / `*.tiles.mapbox.com` (map tiles, geocoding, hotels) + `www.hebcal.com` / `hebcal.com` (Shabbat times) + `mikva.yidy.dev`.
-- **Unit & Live API Tests** (`testFullDebugUnitTest` & `testKosherDebugUnitTest` — all passing):
-  - Existing: `LiveSupabaseApiTest`, `DomainAllowlistInterceptorTest`, `MinyanScheduleCalculatorTest`, `PlaceFormatterTest`, `CarDetailRowsTest`, `KosherFlavorPolicyTest`.
-  - New in Round 2: `ShabbatPlannerLogicTest` (walk minutes, 40-min walkable limit & fallback, Chabad detection, Friday hours JSON + OSM parser, Friday-night/Shabbat-morning minyan filters, Hebcal parsing, hotel sorting), `CommunityLinksQueryTest` (`links_near` RPC URL/headers/payload + all 5 kinds decoding), expanded `FullFlavorPolicyTest` (share URL/text, photo/credit extraction, full allowlist, Mapbox raster style & pin icons), expanded `KosherFlavorPolicyTest`.
+  - `kosher` flavor (`FlavorInit.allowedHosts`): **exactly two hosts** — Supabase host (`*.supabase.co`) and `mikva.yidy.dev` (JSON APIs `/api/towns` and `/api/geocode` only; cleartext HTTP blocked).
+  - `full` flavor (`FlavorInit.allowedHosts`): Supabase host + `mikva.yidy.dev` + `commons.wikimedia.org`, `upload.wikimedia.org`, `api.mapbox.com` / `*.tiles.mapbox.com`, `www.hebcal.com` / `hebcal.com`.
+- **Unit Tests** (`testFullDebugUnitTest` & `testKosherDebugUnitTest` — all passing):
+  - Existing: `LiveSupabaseApiTest`, `DomainAllowlistInterceptorTest`, `MinyanScheduleCalculatorTest`, `PlaceFormatterTest`, `CarDetailRowsTest`, `SearchRankingTest`, `ShabbatPlannerLogicTest`, `CommunityLinksQueryTest`, `FullFlavorPolicyTest`, `KosherFlavorPolicyTest`.
+  - New in Round 3: `SupabaseAuthTest` (sign in / sign up redirect_to / recover redirect_to / logout / proactive refresh / 401 single-retry / error mapping EN & HE / `FileSessionStorage`), `PlaceSubmissionTest` (validation, exact per-kind JSON payload for all 5 kinds, no `website`/`photos` in kosher, bearer auth & 401 on `submitPlace` / `getMyPlaces`, geocode requests), `PhotoUploadHelperTest` (`testFull` — object path, upload/public URLs, 1600px scaling, JPEG upload headers & 401).
 
-### 4. Android Auto (`androidx.car.app.category.POI`)
-- Unchanged from Round 1: `CarHomeScreen`, `CarNearbyScreen`, `CarPlaceDetailScreen`, `CarSearchScreen`. Strictly no photos, no custom map SDK, and no browser links in the car.
+### 5. Android Auto (`androidx.car.app.category.POI`)
+- `CarHomeScreen`, `CarNearbyScreen`, `CarPlaceDetailScreen`, `CarSearchScreen`, `CarTownScreen`. Strictly no accounts, no add-place form, no photos, no custom map SDK, and no browser links in the car.
 
-### 5. Kosher Flavor Verification
-- `./tools/verify-kosher.sh` passed on **both** `app-kosher-debug.apk` and `app-kosher-release.apk`.
-- Verified `app-kosher-release.apk` (1.6 MB) contains zero Coil or MapLibre files/classes and keeps the exact same permissions and Supabase-only domain allowlist.
+### 6. Kosher Flavor Verification & Emulator Smoke Test
+- `./tools/verify-kosher.sh` passed on **both** `app-kosher-debug.apk` and `app-kosher-release.apk` (zero storage/media permissions, zero WebView/Coil/browser references).
+- Emulator smoke test (`Pixel_3a_API_34_extension_level_7_x86_64`) passed on **both** signed release APKs (`dev.yidy.mikva` and `dev.yidy.mikva.kosher`):
+  - Verified Account icon, `+` FABs (Nearby & Map), signed-out gate to Sign in, live wrong-password error message (*"Wrong email or password."*), Create account form, Forgot password form, Add a place form across all 5 kinds, Website & Photos present in `full` and absent in `kosher`, invalid-token 401 refresh -> clean sign-out, and empty `adb logcat -d -b crash`.
 
 ---
 
@@ -77,7 +85,8 @@ JAVA_HOME=~/Android/jdk-21 ANDROID_HOME=~/Android/Sdk ./gradlew testFullDebugUni
 ./tools/verify-kosher.sh app/build/outputs/apk/kosher/debug/app-kosher-debug.apk
 ./tools/verify-kosher.sh app/build/outputs/apk/kosher/release/app-kosher-release.apk
 
-# Build Play-signed release bundles (reads MIKVA_UPLOAD_STORE_PASS from .env)
+# Build Play-signed release APKs / bundles (reads MIKVA_UPLOAD_STORE_PASS from .env)
+JAVA_HOME=~/Android/jdk-21 ANDROID_HOME=~/Android/Sdk ./gradlew -Pplay assembleFullRelease assembleKosherRelease
 JAVA_HOME=~/Android/jdk-21 ANDROID_HOME=~/Android/Sdk ./gradlew -Pplay bundleFullRelease bundleKosherRelease
 ```
 
@@ -85,14 +94,10 @@ JAVA_HOME=~/Android/jdk-21 ANDROID_HOME=~/Android/Sdk ./gradlew -Pplay bundleFul
 
 ## What Is Left to Test by Hand
 
-1. **Full flavor (`app-full-debug.apk` / `app-full-release.aab`) on a phone**:
-   - **Photos**: Open a place with Wikimedia `external_photo` (e.g., *Congregation Beth Israel* or *Synagoge Agudas Achim*) and verify the image loads, `Photo: Wikimedia Commons` caption is visible, and tapping the credit link opens the Wikimedia file page. Also check list thumbnails render smoothly while scrolling.
-   - **Community groups**: Open a place in an area that has active `community_links` rows (or add a test row in Supabase) and verify icons per kind (`whatsapp`, `telegram`, `facebook`, `website`, `other`) and that tapping launches WhatsApp/Telegram/browser.
-   - **Map tab**: Verify Mapbox `streets-v12` tiles load smoothly in MapLibre, pins show distinct colors per kind, toggling **All / Mikvah (All/Women/Men) / Shul / Food (All/Meat/Dairy/Pareve) / Kevarim / Orchim** stays synced with Nearby, panning shows **Search this area**, and tapping a pin opens the bottom preview card → Place Detail.
-   - **Shabbat planner**: Test from current GPS location AND by searching a distant city/hotel (e.g., Antwerp or Jerusalem — verify local time zone notice, Hebcal candle lighting & havdalah, nearby hotels with shul walk minutes, Friday-night/Shabbat-morning minyanim, meals + Chabad houses, Friday shopping hours, and mikvahs). Test jumping from Place Detail via **Shabbat here**.
-   - **Share**: Tap Share on Place Detail and confirm the Android share sheet shares `<Place Name>\nhttps://mikva.yidy.dev/map?place=<id>`.
-   - **Hebrew RTL**: Toggle `עב` / `EN` across Map, Shabbat, and Place Detail.
-2. **Kosher flavor (`app-kosher-debug.apk` / `app-kosher-release.aab`)**:
-   - Confirm only 3 tabs (Nearby, Search, Favorites) appear, no photos/thumbnails/community links/Share button/Website button appear, and proxy/logcat confirms zero network calls outside `eoohyqgejbakmuhhlxwm.supabase.co`.
+1. **Real account round-trip (both flavors)**:
+   - Create a real account, confirm via the email link on `mikva.yidy.dev/auth/confirmed`, sign in on the app, verify session survives app restart, and test Forgot Password (`mikva.yidy.dev/auth/reset`).
+2. **Submit a real pending place & My Places**:
+   - Test GPS "Use my location" + address autocomplete + duplicate warning within 100 m + full-flavor photo upload (up to 5 photos) + Hebrew RTL toggle (`עב`) across Account and Add a place.
+   - Verify the submitted place appears in **My places** as *Waiting for review*, and after approving in admin, turns to *On the map* and opens its `PlaceDetailScreen` on tap.
 3. **Android Auto Desktop Head Unit (DHU)**:
-   - Install DHU (`sdkmanager "extras;google;auto"`) and run through Home → Nearby → Place Detail → Navigate/Call and Search while parked; confirm car screens remain photo-free and map-SDK-free.
+   - Run through Home -> Nearby / Search / Town -> Place Detail while parked; confirm car screens remain photo-free and map-SDK-free.

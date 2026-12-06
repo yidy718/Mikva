@@ -33,20 +33,30 @@ class MainActivity : ComponentActivity() {
                     viewModel.onLocationPermissionResult(granted)
                 }
 
+                val requestLocationPermission: () -> Unit = {
+                    permissionLauncher.launch(
+                        arrayOf(
+                            Manifest.permission.ACCESS_FINE_LOCATION,
+                            Manifest.permission.ACCESS_COARSE_LOCATION,
+                        )
+                    )
+                }
+
                 // Request location smoothly on first launch if not yet granted
                 LaunchedEffect(Unit) {
                     if (!state.hasLocationPermission) {
-                        permissionLauncher.launch(
-                            arrayOf(
-                                Manifest.permission.ACCESS_FINE_LOCATION,
-                                Manifest.permission.ACCESS_COARSE_LOCATION,
-                            )
-                        )
+                        requestLocationPermission()
                     }
                 }
 
-                BackHandler(enabled = state.selectedPlace != null) {
-                    viewModel.closePlace()
+                BackHandler(
+                    enabled = state.selectedPlace != null || state.showAddPlaceScreen || state.showAccountScreen
+                ) {
+                    when {
+                        state.selectedPlace != null -> viewModel.closePlace()
+                        state.showAddPlaceScreen -> viewModel.closeAddPlace()
+                        state.showAccountScreen -> viewModel.closeAccount()
+                    }
                 }
 
                 MikvaAppRoot(
@@ -56,14 +66,7 @@ class MainActivity : ComponentActivity() {
                     onSelectCategory = viewModel::selectCategory,
                     onSelectMikvahFilter = viewModel::selectMikvahFilter,
                     onSelectMeatDairyFilter = viewModel::selectMeatDairyFilter,
-                    onRequestLocationPermission = {
-                        permissionLauncher.launch(
-                            arrayOf(
-                                Manifest.permission.ACCESS_FINE_LOCATION,
-                                Manifest.permission.ACCESS_COARSE_LOCATION,
-                            )
-                        )
-                    },
+                    onRequestLocationPermission = requestLocationPermission,
                     onRefreshNearby = viewModel::refreshNearby,
                     onSearchQueryChange = viewModel::updateSearchQuery,
                     onSelectSearchTown = viewModel::selectSearchTown,
@@ -74,6 +77,27 @@ class MainActivity : ComponentActivity() {
                     onToggleFavorite = viewModel::toggleFavorite,
                     onPlanShabbatAt = viewModel::openShabbatForPlace,
                     onClearShabbatTarget = viewModel::clearShabbatTargetPlace,
+                    onOpenAccount = viewModel::openAccount,
+                    onCloseAccount = viewModel::closeAccount,
+                    onChangeAuthMode = viewModel::changeAuthMode,
+                    onSignIn = viewModel::signIn,
+                    onSignUp = viewModel::signUp,
+                    onResetPassword = viewModel::resetPassword,
+                    onSignOut = viewModel::signOut,
+                    onRefreshMyPlaces = viewModel::refreshMyPlaces,
+                    onOpenApprovedPlace = viewModel::openApprovedSubmittedPlace,
+                    onOpenAddPlace = { viewModel.openAddPlace() },
+                    onOpenAddPlaceFromAccount = { viewModel.openAddPlace(null) },
+                    onCloseAddPlace = viewModel::closeAddPlace,
+                    onAddPlaceDraftChange = viewModel::updateAddPlaceDraft,
+                    onAddPlaceAddressChange = viewModel::updateAddPlaceAddress,
+                    onAddPlaceSelectGeocode = viewModel::selectAddPlaceGeocodeResult,
+                    onAddPlaceUseMyLocation = { viewModel.useMyLocationForAddPlace(requestLocationPermission) },
+                    onAddPlacePickMapPin = viewModel::pickAddPlaceMapPin,
+                    onAddPlacePhotoUrisChange = viewModel::updateAddPlacePhotoUris,
+                    onAddPlaceSubmit = { viewModel.submitAddPlace(ignoreDuplicates = false) },
+                    onAddPlaceDismissDuplicates = viewModel::dismissAddPlaceDuplicates,
+                    onAddPlaceConfirmDuplicates = { viewModel.submitAddPlace(ignoreDuplicates = true) },
                 )
             }
         }

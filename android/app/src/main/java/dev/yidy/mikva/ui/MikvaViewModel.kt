@@ -5,15 +5,23 @@ import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import dev.yidy.mikva.MikvaApplication
 import dev.yidy.mikva.data.PlaceDetails
+import dev.yidy.mikva.data.auth.AuthApiException
+import dev.yidy.mikva.data.auth.AuthErrorMapper
+import dev.yidy.mikva.data.auth.AuthSession
+import dev.yidy.mikva.data.auth.SignUpResult
 import dev.yidy.mikva.data.model.Hechsher
 import dev.yidy.mikva.data.model.MikvahForFilter
 import dev.yidy.mikva.data.model.Place
 import dev.yidy.mikva.data.model.PlaceCategory
+import dev.yidy.mikva.data.model.Town
+import dev.yidy.mikva.data.submit.GeocodeResult
+import dev.yidy.mikva.data.submit.PlaceInsertBuilder
+import dev.yidy.mikva.data.submit.PlaceSubmissionDraft
+import dev.yidy.mikva.data.submit.SubmittedPlace
 import dev.yidy.mikva.location.AndroidLocationProvider
 import dev.yidy.mikva.location.Coordinates
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.async
-import dev.yidy.mikva.data.model.Town
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -64,6 +72,20 @@ data class MikvaUiState(
     val placeDetails: PlaceDetails? = null,
     // Shabbat planner target (full flavor)
     val shabbatTargetPlace: Place? = null,
+    // Account & auth
+    val authSession: AuthSession? = null,
+    val showAccountScreen: Boolean = false,
+    val authMode: AuthMode = AuthMode.SIGN_IN,
+    val authBusy: Boolean = false,
+    val authError: String? = null,
+    val authNotice: String? = null,
+    val continueToAddPlaceAfterSignIn: Boolean = false,
+    val myPlaces: List<SubmittedPlace> = emptyList(),
+    val myPlacesLoading: Boolean = false,
+    val myPlacesError: String? = null,
+    // Add a place
+    val showAddPlaceScreen: Boolean = false,
+    val addPlace: AddPlaceUiState = AddPlaceUiState(),
 ) {
     val favoriteIds: Set<String>
         get() = favorites.map { it.id }.toSet()
@@ -80,6 +102,8 @@ data class MikvaUiState(
 class MikvaViewModel(application: Application) : AndroidViewModel(application) {
 
     private val app = application as MikvaApplication
+    private val api = app.api
+    private val authManager = app.authManager
     private val repository = app.repository
     private val favoritesStore = app.favoritesStore
     private val locationProvider = AndroidLocationProvider(application)
@@ -88,6 +112,7 @@ class MikvaViewModel(application: Application) : AndroidViewModel(application) {
         MikvaUiState(
             hasLocationPermission = locationProvider.hasLocationPermission(),
             favorites = favoritesStore.loadAll(),
+            authSession = authManager.currentSession,
         )
     )
     val uiState: StateFlow<MikvaUiState> = _uiState.asStateFlow()
@@ -96,8 +121,23 @@ class MikvaViewModel(application: Application) : AndroidViewModel(application) {
     private var searchJob: Job? = null
     private var townJob: Job? = null
     private var detailJob: Job? = null
+    private var myPlacesJob: Job? = null
+    private var geocodeJob: Job? = null
+    private var addPlaceGpsJob: Job? = null
+    private var pendingAddPlaceCategory: PlaceCategory = PlaceCategory.MIKVAH
+    private var pendingGpsForAddPlace: Boolean = false
 
     init {
+        viewModelScope.launch {
+            authManager.session.collect { session ->
+                _uiState.update { state ->
+                    state.copy(
+                        authSession = session,
+                        myPlaces = if (session == null) emptyList() else state.myPlaces,
+                    )
+                }
+            }
+        }
         viewModelScope.launch {
             val map = repository.getHechshers()
             _uiState.update { it.copy(hechshers = map) }
@@ -119,6 +159,12 @@ class MikvaViewModel(application: Application) : AndroidViewModel(application) {
         _uiState.update { it.copy(hasLocationPermission = granted || locationProvider.hasLocationPermission()) }
         if (_uiState.value.hasLocationPermission) {
             refreshNearby()
+            if (pendingGpsForAddPlace) {
+                pendingGpsForAddPlace = false
+                fetchGpsForAddPlace()
+            }
+        } else {
+            pendingGpsForAddPlace = false
         }
     }
 
@@ -320,5 +366,542 @@ class MikvaViewModel(application: Application) : AndroidViewModel(application) {
 
     fun clearShabbatTargetPlace() {
         _uiState.update { it.copy(shabbatTargetPlace = null) }
+    }
+
+    // --- Account & Auth ---
+
+    fun openAccount() {
+        _uiState.update {
+            it.copy(
+                showAccountScreen = true,
+                showAddPlaceScreen = false,
+                authMode = AuthMode.SIGN_IN,
+                authError = null,
+                authNotice = null,
+                continueToAddPlaceAfterSignIn = false,
+            )
+        }
+        if (authManager.currentSession != null) {
+            refreshMyPlaces()
+        }
+    }
+
+    fun closeAccount() {
+        _uiState.update {
+            it.copy(
+                showAccountScreen = false,
+                authError = null,
+                authNotice = null,
+                continueToAddPlaceAfterSignIn = false,
+            )
+        }
+    }
+
+    fun changeAuthMode(mode: AuthMode) {
+        _uiState.update {
+            it.copy(
+                authMode = mode,
+                authError = null,
+                authNotice = null,
+            )
+        }
+    }
+
+    fun signIn(email: String, password: String) {
+        val he = _uiState.value.isHebrew
+        viewModelScope.launch {
+            _uiState.update { it.copy(authBusy = true, authError = null, authNotice = null) }
+            try {
+                authManager.signIn(email, password)
+                val shouldContinue = _uiState.value.continueToAddPlaceAfterSignIn
+                if (shouldContinue) {
+                    _uiState.update {
+                        it.copy(
+                            authBusy = false,
+                            showAccountScreen = false,
+                            showAddPlaceScreen = true,
+                            continueToAddPlaceAfterSignIn = false,
+                            addPlace = AddPlaceUiState(
+                                draft = PlaceSubmissionDraft(category = pendingAddPlaceCategory)
+                            ),
+                        )
+                    }
+                    ensureHechshersLoaded()
+                } else {
+                    _uiState.update { it.copy(authBusy = false) }
+                    refreshMyPlaces()
+                }
+            } catch (e: Exception) {
+                _uiState.update {
+                    it.copy(
+                        authBusy = false,
+                        authError = AuthErrorMapper.userMessage(e, he),
+                    )
+                }
+            }
+        }
+    }
+
+    fun signUp(email: String, password: String) {
+        val he = _uiState.value.isHebrew
+        viewModelScope.launch {
+            _uiState.update { it.copy(authBusy = true, authError = null, authNotice = null) }
+            try {
+                when (authManager.signUp(email, password)) {
+                    is SignUpResult.NeedsEmailConfirmation -> {
+                        val notice = if (he) {
+                            "שלחנו לך מייל. יש ללחוץ על הקישור במייל ואז להתחבר כאן."
+                        } else {
+                            "We sent you an email. Tap the link in it, then sign in here."
+                        }
+                        _uiState.update {
+                            it.copy(
+                                authBusy = false,
+                                authMode = AuthMode.SIGN_IN,
+                                authNotice = notice,
+                            )
+                        }
+                    }
+
+                    is SignUpResult.SignedIn -> {
+                        val shouldContinue = _uiState.value.continueToAddPlaceAfterSignIn
+                        if (shouldContinue) {
+                            _uiState.update {
+                                it.copy(
+                                    authBusy = false,
+                                    showAccountScreen = false,
+                                    showAddPlaceScreen = true,
+                                    continueToAddPlaceAfterSignIn = false,
+                                    addPlace = AddPlaceUiState(
+                                        draft = PlaceSubmissionDraft(category = pendingAddPlaceCategory)
+                                    ),
+                                )
+                            }
+                            ensureHechshersLoaded()
+                        } else {
+                            _uiState.update { it.copy(authBusy = false) }
+                            refreshMyPlaces()
+                        }
+                    }
+                }
+            } catch (e: Exception) {
+                _uiState.update {
+                    it.copy(
+                        authBusy = false,
+                        authError = AuthErrorMapper.userMessage(e, he),
+                    )
+                }
+            }
+        }
+    }
+
+    fun resetPassword(email: String) {
+        val he = _uiState.value.isHebrew
+        viewModelScope.launch {
+            _uiState.update { it.copy(authBusy = true, authError = null, authNotice = null) }
+            try {
+                authManager.resetPassword(email)
+                val notice = if (he) {
+                    "בדקו את המייל לקישור להגדרת סיסמה חדשה."
+                } else {
+                    "Check your email for a link to set a new password."
+                }
+                _uiState.update {
+                    it.copy(
+                        authBusy = false,
+                        authMode = AuthMode.SIGN_IN,
+                        authNotice = notice,
+                    )
+                }
+            } catch (e: Exception) {
+                _uiState.update {
+                    it.copy(
+                        authBusy = false,
+                        authError = AuthErrorMapper.userMessage(e, he),
+                    )
+                }
+            }
+        }
+    }
+
+    fun signOut() {
+        myPlacesJob?.cancel()
+        viewModelScope.launch {
+            _uiState.update { it.copy(authBusy = true, authError = null, authNotice = null) }
+            authManager.signOut()
+            _uiState.update {
+                it.copy(
+                    authBusy = false,
+                    myPlaces = emptyList(),
+                    myPlacesLoading = false,
+                    myPlacesError = null,
+                    showAddPlaceScreen = false,
+                )
+            }
+        }
+    }
+
+    fun refreshMyPlaces() {
+        if (authManager.currentSession == null) return
+        val he = _uiState.value.isHebrew
+        myPlacesJob?.cancel()
+        myPlacesJob = viewModelScope.launch {
+            _uiState.update { it.copy(myPlacesLoading = true, myPlacesError = null) }
+            try {
+                val list = authManager.withValidSession { session ->
+                    api.getMyPlaces(session.userId, session.accessToken)
+                }
+                _uiState.update {
+                    it.copy(
+                        myPlacesLoading = false,
+                        myPlaces = list,
+                        myPlacesError = null,
+                    )
+                }
+            } catch (e: Exception) {
+                _uiState.update {
+                    it.copy(
+                        myPlacesLoading = false,
+                        myPlacesError = AuthErrorMapper.userMessage(e, he),
+                    )
+                }
+            }
+        }
+    }
+
+    fun openApprovedSubmittedPlace(place: SubmittedPlace) {
+        if (!place.isApproved) return
+        openPlace(place.toStubPlace())
+    }
+
+    // --- Add a Place ---
+
+    fun openAddPlace(initialCategory: PlaceCategory? = null) {
+        val chosen = initialCategory ?: _uiState.value.selectedCategory
+        pendingAddPlaceCategory = chosen
+        if (authManager.currentSession == null) {
+            _uiState.update {
+                it.copy(
+                    showAccountScreen = true,
+                    showAddPlaceScreen = false,
+                    authMode = AuthMode.SIGN_IN,
+                    authError = null,
+                    authNotice = null,
+                    continueToAddPlaceAfterSignIn = true,
+                )
+            }
+            return
+        }
+        geocodeJob?.cancel()
+        addPlaceGpsJob?.cancel()
+        _uiState.update {
+            it.copy(
+                showAddPlaceScreen = true,
+                showAccountScreen = false,
+                continueToAddPlaceAfterSignIn = false,
+                addPlace = AddPlaceUiState(
+                    draft = PlaceSubmissionDraft(category = chosen)
+                ),
+            )
+        }
+        ensureHechshersLoaded()
+    }
+
+    fun closeAddPlace() {
+        geocodeJob?.cancel()
+        addPlaceGpsJob?.cancel()
+        val wasSuccess = _uiState.value.addPlace.submittedSuccessfully
+        _uiState.update {
+            it.copy(
+                showAddPlaceScreen = false,
+                addPlace = AddPlaceUiState(),
+            )
+        }
+        if (wasSuccess && authManager.currentSession != null) {
+            refreshMyPlaces()
+        }
+    }
+
+    fun updateAddPlaceDraft(draft: PlaceSubmissionDraft) {
+        _uiState.update { state ->
+            state.copy(
+                addPlace = state.addPlace.copy(
+                    draft = draft,
+                    errorMessage = null,
+                )
+            )
+        }
+    }
+
+    fun updateAddPlaceAddress(text: String) {
+        geocodeJob?.cancel()
+        val trimmed = text.trim()
+        _uiState.update { state ->
+            val updatedDraft = if (trimmed.isEmpty()) {
+                state.addPlace.draft.copy(address = text, latitude = null, longitude = null)
+            } else {
+                state.addPlace.draft.copy(address = text)
+            }
+            state.copy(
+                addPlace = state.addPlace.copy(
+                    draft = updatedDraft,
+                    geocodeLoading = trimmed.length >= 3,
+                    geocodeResults = if (trimmed.length < 3) emptyList() else state.addPlace.geocodeResults,
+                    errorMessage = null,
+                )
+            )
+        }
+        if (trimmed.length < 3) return
+
+        val he = _uiState.value.isHebrew
+        geocodeJob = viewModelScope.launch {
+            delay(350)
+            val results = runCatching { api.geocodeSearch(trimmed, he) }.getOrDefault(emptyList())
+            _uiState.update { state ->
+                if (state.addPlace.draft.address.trim() != trimmed) state
+                else state.copy(
+                    addPlace = state.addPlace.copy(
+                        geocodeLoading = false,
+                        geocodeResults = results,
+                    )
+                )
+            }
+        }
+    }
+
+    fun selectAddPlaceGeocodeResult(result: GeocodeResult) {
+        geocodeJob?.cancel()
+        _uiState.update { state ->
+            state.copy(
+                addPlace = state.addPlace.copy(
+                    draft = state.addPlace.draft.copy(
+                        address = result.label,
+                        latitude = result.lat,
+                        longitude = result.lng,
+                    ),
+                    geocodeLoading = false,
+                    geocodeResults = emptyList(),
+                    errorMessage = null,
+                )
+            )
+        }
+    }
+
+    fun useMyLocationForAddPlace(onRequestPermission: () -> Unit) {
+        if (!locationProvider.hasLocationPermission()) {
+            pendingGpsForAddPlace = true
+            onRequestPermission()
+            return
+        }
+        fetchGpsForAddPlace()
+    }
+
+    private fun fetchGpsForAddPlace() {
+        val he = _uiState.value.isHebrew
+        addPlaceGpsJob?.cancel()
+        addPlaceGpsJob = viewModelScope.launch {
+            _uiState.update {
+                it.copy(addPlace = it.addPlace.copy(gpsLoading = true, errorMessage = null, geocodeResults = emptyList()))
+            }
+            val coords = locationProvider.getCurrentLocation() ?: _uiState.value.coordinates
+            if (coords == null) {
+                _uiState.update {
+                    it.copy(
+                        addPlace = it.addPlace.copy(
+                            gpsLoading = false,
+                            errorMessage = if (he) "לא הצלחנו לקבל מיקום GPS. נסו להקליד כתובת." else "Couldn't get GPS location. Try typing an address.",
+                        )
+                    )
+                }
+                return@launch
+            }
+            val reverse = runCatching { api.reverseGeocode(coords.latitude, coords.longitude, he) }.getOrNull()
+            _uiState.update { state ->
+                val resolvedAddress = reverse?.label?.takeIf { it.isNotBlank() }
+                    ?: state.addPlace.draft.address
+                state.copy(
+                    coordinates = coords,
+                    addPlace = state.addPlace.copy(
+                        gpsLoading = false,
+                        draft = state.addPlace.draft.copy(
+                            latitude = coords.latitude,
+                            longitude = coords.longitude,
+                            address = resolvedAddress,
+                        ),
+                    )
+                )
+            }
+        }
+    }
+
+    fun pickAddPlaceMapPin(lat: Double, lng: Double) {
+        _uiState.update { state ->
+            state.copy(
+                addPlace = state.addPlace.copy(
+                    draft = state.addPlace.draft.copy(latitude = lat, longitude = lng),
+                    errorMessage = null,
+                )
+            )
+        }
+    }
+
+    fun updateAddPlacePhotoUris(uris: List<String>) {
+        _uiState.update { state ->
+            state.copy(addPlace = state.addPlace.copy(photoUris = uris.take(5)))
+        }
+    }
+
+    fun dismissAddPlaceDuplicates() {
+        _uiState.update { state ->
+            state.copy(addPlace = state.addPlace.copy(duplicateCandidates = emptyList()))
+        }
+    }
+
+    fun submitAddPlace(ignoreDuplicates: Boolean = false) {
+        val current = _uiState.value
+        val addState = current.addPlace
+        if (addState.submitting) return
+        val he = current.isHebrew
+
+        val validationErrors = PlaceInsertBuilder.validate(addState.draft)
+        if (validationErrors.isNotEmpty()) {
+            _uiState.update {
+                it.copy(
+                    addPlace = it.addPlace.copy(
+                        errorMessage = PlaceInsertBuilder.validationMessage(validationErrors.first(), he),
+                    )
+                )
+            }
+            return
+        }
+
+        val lat = addState.draft.latitude ?: return
+        val lng = addState.draft.longitude ?: return
+
+        viewModelScope.launch {
+            if (!ignoreDuplicates) {
+                _uiState.update {
+                    it.copy(
+                        addPlace = it.addPlace.copy(
+                            submitting = true,
+                            submittingStep = if (he) "בודק מקומות קרובים..." else "Checking nearby...",
+                            errorMessage = null,
+                            duplicateCandidates = emptyList(),
+                        )
+                    )
+                }
+                val nearby = runCatching {
+                    api.nearbyPlaces(
+                        lat = lat,
+                        lng = lng,
+                        radiusMeters = 100,
+                        category = addState.draft.category,
+                    )
+                }.getOrDefault(emptyList())
+
+                if (nearby.isNotEmpty()) {
+                    _uiState.update {
+                        it.copy(
+                            addPlace = it.addPlace.copy(
+                                submitting = false,
+                                submittingStep = null,
+                                duplicateCandidates = nearby,
+                            )
+                        )
+                    }
+                    return@launch
+                }
+            } else {
+                _uiState.update {
+                    it.copy(
+                        addPlace = it.addPlace.copy(
+                            duplicateCandidates = emptyList(),
+                            errorMessage = null,
+                        )
+                    )
+                }
+            }
+
+            try {
+                val uploadedPhotoUrls = if (FlavorUi.allowsPhotoUpload && addState.photoUris.isNotEmpty()) {
+                    _uiState.update {
+                        it.copy(
+                            addPlace = it.addPlace.copy(
+                                submitting = true,
+                                submittingStep = if (he) "מעלה תמונות..." else "Uploading photos...",
+                            )
+                        )
+                    }
+                    FlavorUi.uploadPlacePhotos(app, addState.photoUris, authManager)
+                } else {
+                    emptyList()
+                }
+
+                _uiState.update {
+                    it.copy(
+                        addPlace = it.addPlace.copy(
+                            submitting = true,
+                            submittingStep = if (he) "שולח..." else "Submitting...",
+                        )
+                    )
+                }
+
+                authManager.withValidSession { session ->
+                    val payload = PlaceInsertBuilder.buildJson(
+                        draft = addState.draft,
+                        userId = session.userId,
+                        photoUrls = uploadedPhotoUrls,
+                        allowWebsite = FlavorUi.allowsWebsiteField,
+                        allowPhotos = FlavorUi.allowsPhotoUpload,
+                    )
+                    api.submitPlace(payload, session.accessToken)
+                }
+
+                _uiState.update {
+                    it.copy(
+                        addPlace = it.addPlace.copy(
+                            submitting = false,
+                            submittingStep = null,
+                            errorMessage = null,
+                            submittedSuccessfully = true,
+                        )
+                    )
+                }
+            } catch (e: AuthApiException) {
+                _uiState.update {
+                    it.copy(
+                        addPlace = it.addPlace.copy(
+                            submitting = false,
+                            submittingStep = null,
+                            errorMessage = AuthErrorMapper.userMessage(e, he),
+                        )
+                    )
+                }
+            } catch (_: Exception) {
+                _uiState.update {
+                    it.copy(
+                        addPlace = it.addPlace.copy(
+                            submitting = false,
+                            submittingStep = null,
+                            errorMessage = if (he) {
+                                "לא ניתן היה לשלוח את המקום. בדקו חיבור ונסו שוב."
+                            } else {
+                                "Could not submit place. Check your connection and try again."
+                            },
+                        )
+                    )
+                }
+            }
+        }
+    }
+
+    private fun ensureHechshersLoaded() {
+        if (_uiState.value.hechshers.isNotEmpty()) return
+        viewModelScope.launch {
+            val map = repository.getHechshers()
+            if (map.isNotEmpty()) {
+                _uiState.update { it.copy(hechshers = map) }
+            }
+        }
     }
 }

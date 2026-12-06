@@ -21,6 +21,8 @@ import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AccountBalance
+import androidx.compose.material.icons.filled.AccountCircle
+import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.FavoriteBorder
 import androidx.compose.material.icons.filled.Hotel
@@ -39,6 +41,7 @@ import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilterChip
+import androidx.compose.material3.FloatingActionButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -70,6 +73,9 @@ import dev.yidy.mikva.data.model.MikvahForFilter
 import dev.yidy.mikva.data.model.Place
 import dev.yidy.mikva.data.model.Town
 import dev.yidy.mikva.data.model.PlaceCategory
+import dev.yidy.mikva.data.submit.GeocodeResult
+import dev.yidy.mikva.data.submit.PlaceSubmissionDraft
+import dev.yidy.mikva.data.submit.SubmittedPlace
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -91,6 +97,27 @@ fun MikvaAppRoot(
     onToggleFavorite: (Place) -> Unit,
     onPlanShabbatAt: (Place) -> Unit = {},
     onClearShabbatTarget: () -> Unit = {},
+    onOpenAccount: () -> Unit = {},
+    onCloseAccount: () -> Unit = {},
+    onChangeAuthMode: (AuthMode) -> Unit = {},
+    onSignIn: (String, String) -> Unit = { _, _ -> },
+    onSignUp: (String, String) -> Unit = { _, _ -> },
+    onResetPassword: (String) -> Unit = {},
+    onSignOut: () -> Unit = {},
+    onRefreshMyPlaces: () -> Unit = {},
+    onOpenApprovedPlace: (SubmittedPlace) -> Unit = {},
+    onOpenAddPlace: () -> Unit = {},
+    onOpenAddPlaceFromAccount: () -> Unit = {},
+    onCloseAddPlace: () -> Unit = {},
+    onAddPlaceDraftChange: (PlaceSubmissionDraft) -> Unit = {},
+    onAddPlaceAddressChange: (String) -> Unit = {},
+    onAddPlaceSelectGeocode: (GeocodeResult) -> Unit = {},
+    onAddPlaceUseMyLocation: () -> Unit = {},
+    onAddPlacePickMapPin: (Double, Double) -> Unit = { _, _ -> },
+    onAddPlacePhotoUrisChange: (List<String>) -> Unit = {},
+    onAddPlaceSubmit: () -> Unit = {},
+    onAddPlaceDismissDuplicates: () -> Unit = {},
+    onAddPlaceConfirmDuplicates: () -> Unit = {},
 ) {
     val layoutDirection = if (state.isHebrew) LayoutDirection.Rtl else LayoutDirection.Ltr
     CompositionLocalProvider(LocalLayoutDirection provides layoutDirection) {
@@ -106,6 +133,50 @@ fun MikvaAppRoot(
                 onBack = onClosePlace,
                 onToggleFavorite = onToggleFavorite,
                 onPlanShabbat = if (FlavorUi.hasShabbatTab) onPlanShabbatAt else null,
+            )
+            return@CompositionLocalProvider
+        }
+
+        if (state.showAddPlaceScreen) {
+            AddPlaceScreen(
+                uiState = state.addPlace,
+                hechshers = state.hechshers,
+                isHebrew = state.isHebrew,
+                onBack = onCloseAddPlace,
+                onDraftChange = onAddPlaceDraftChange,
+                onAddressInputChange = onAddPlaceAddressChange,
+                onSelectGeocodeResult = onAddPlaceSelectGeocode,
+                onUseMyLocation = onAddPlaceUseMyLocation,
+                onPickMapPin = onAddPlacePickMapPin,
+                onPhotoUrisChange = onAddPlacePhotoUrisChange,
+                onSubmit = onAddPlaceSubmit,
+                onDismissDuplicates = onAddPlaceDismissDuplicates,
+                onConfirmSubmitDespiteDuplicates = onAddPlaceConfirmDuplicates,
+            )
+            return@CompositionLocalProvider
+        }
+
+        if (state.showAccountScreen) {
+            AccountScreen(
+                session = state.authSession,
+                authMode = state.authMode,
+                authBusy = state.authBusy,
+                authError = state.authError,
+                authNotice = state.authNotice,
+                continueToAddPlace = state.continueToAddPlaceAfterSignIn,
+                myPlaces = state.myPlaces,
+                myPlacesLoading = state.myPlacesLoading,
+                myPlacesError = state.myPlacesError,
+                isHebrew = state.isHebrew,
+                onBack = onCloseAccount,
+                onChangeAuthMode = onChangeAuthMode,
+                onSignIn = onSignIn,
+                onSignUp = onSignUp,
+                onResetPassword = onResetPassword,
+                onSignOut = onSignOut,
+                onAddPlace = onOpenAddPlaceFromAccount,
+                onRefreshMyPlaces = onRefreshMyPlaces,
+                onOpenApprovedPlace = onOpenApprovedPlace,
             )
             return@CompositionLocalProvider
         }
@@ -147,6 +218,17 @@ fun MikvaAppRoot(
                                 )
                             }
                         }
+                        IconButton(onClick = onOpenAccount) {
+                            Icon(
+                                imageVector = Icons.Filled.AccountCircle,
+                                contentDescription = if (he) "חשבון" else "Account",
+                                tint = if (state.authSession != null) {
+                                    MaterialTheme.colorScheme.primary
+                                } else {
+                                    MaterialTheme.colorScheme.onSurface
+                                },
+                            )
+                        }
                         TextButton(onClick = onToggleLanguage) {
                             Text(
                                 text = if (he) "EN" else "עב",
@@ -155,6 +237,16 @@ fun MikvaAppRoot(
                         }
                     }
                 )
+            },
+            floatingActionButton = {
+                if (state.activeTab == MainTab.NEARBY) {
+                    FloatingActionButton(onClick = onOpenAddPlace) {
+                        Icon(
+                            imageVector = Icons.Filled.Add,
+                            contentDescription = if (he) "הוספת מקום" else "Add a place",
+                        )
+                    }
+                }
             },
             bottomBar = {
                 NavigationBar {
@@ -234,6 +326,7 @@ fun MikvaAppRoot(
                         onRequestLocationPermission = onRequestLocationPermission,
                         onOpenPlace = onOpenPlace,
                         onToggleFavorite = onToggleFavorite,
+                        onAddPlace = onOpenAddPlace,
                     )
                     MainTab.SHABBAT -> FlavorUi.ShabbatTabContent(
                         state = state,
@@ -420,7 +513,7 @@ private fun NearbyTabContent(
                 FlavorUi.PrefetchListPhotos(state.filteredNearbyPlaces)
                 LazyColumn(
                     modifier = Modifier.fillMaxSize(),
-                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
+                    contentPadding = PaddingValues(start = 12.dp, end = 12.dp, top = 8.dp, bottom = 88.dp),
                     verticalArrangement = Arrangement.spacedBy(8.dp),
                 ) {
                     items(state.filteredNearbyPlaces, key = { it.id }) { place ->
