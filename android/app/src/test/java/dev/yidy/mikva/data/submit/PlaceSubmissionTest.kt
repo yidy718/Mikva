@@ -1,11 +1,15 @@
 package dev.yidy.mikva.data.submit
 
 import dev.yidy.mikva.data.auth.UnauthorizedException
+import dev.yidy.mikva.data.hours.DayHoursDraft
+import dev.yidy.mikva.data.hours.Weekday
+import dev.yidy.mikva.data.hours.WeeklyHoursDraft
 import dev.yidy.mikva.data.model.PlaceCategory
 import dev.yidy.mikva.data.network.SupabaseApi
 import kotlinx.coroutines.test.runTest
 import kotlinx.serialization.json.JsonNull
 import kotlinx.serialization.json.jsonArray
+import kotlinx.serialization.json.jsonObject
 import kotlinx.serialization.json.jsonPrimitive
 import okhttp3.Interceptor
 import okhttp3.MediaType.Companion.toMediaType
@@ -195,6 +199,41 @@ class PlaceSubmissionTest {
 
         val valid = fullyPopulatedDraft(PlaceCategory.SHUL)
         assertTrue(PlaceInsertBuilder.validate(valid).isEmpty())
+
+        // Hours included for non-kever kinds when set, and omitted for kever
+        val sampleHours = WeeklyHoursDraft()
+            .withDay(Weekday.SUNDAY, DayHoursDraft(open = "09:00", close = "17:00"))
+            .withDay(Weekday.SATURDAY, DayHoursDraft(closed = true))
+        val foodWithHours = PlaceInsertBuilder.buildJson(
+            draft = fullyPopulatedDraft(PlaceCategory.FOOD).copy(hours = sampleHours),
+            userId = "u1",
+            allowWebsite = true,
+            allowPhotos = true,
+        )
+        assertTrue(foodWithHours.containsKey("hours_of_operation"))
+        assertEquals(
+            "09:00",
+            foodWithHours["hours_of_operation"]!!.jsonObject["sunday"]!!.jsonObject["open"]!!.jsonPrimitive.content,
+        )
+
+        val keverWithHours = PlaceInsertBuilder.buildJson(
+            draft = fullyPopulatedDraft(PlaceCategory.KEVER).copy(hours = sampleHours),
+            userId = "u1",
+            allowWebsite = true,
+            allowPhotos = true,
+        )
+        assertFalse("Kever must never emit hours_of_operation", keverWithHours.containsKey("hours_of_operation"))
+
+        // Bad hours caught for non-kever, ignored for kever
+        val badHours = WeeklyHoursDraft().withDay(Weekday.MONDAY, DayHoursDraft(open = "09:00", close = ""))
+        assertTrue(PlaceValidationError.HOURS_INCOMPLETE in PlaceInsertBuilder.validate(valid.copy(hours = badHours)))
+        assertTrue(PlaceInsertBuilder.validate(fullyPopulatedDraft(PlaceCategory.KEVER).copy(hours = badHours)).isEmpty())
+
+        // Bad minyan row caught on shul
+        val badMinyan = MinyanDraft(prayer = "shacharis", days = emptySet(), fixedTime = "07:00")
+        assertTrue(
+            PlaceValidationError.MINYAN_INVALID in PlaceInsertBuilder.validate(valid.copy(minyanim = listOf(badMinyan)))
+        )
     }
 
     @Test

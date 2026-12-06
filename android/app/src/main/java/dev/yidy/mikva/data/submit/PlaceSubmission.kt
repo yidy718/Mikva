@@ -1,5 +1,7 @@
 package dev.yidy.mikva.data.submit
 
+import dev.yidy.mikva.data.hours.HoursValidationError
+import dev.yidy.mikva.data.hours.WeeklyHoursDraft
 import dev.yidy.mikva.data.model.Place
 import dev.yidy.mikva.data.model.PlaceCategory
 import kotlinx.serialization.SerialName
@@ -59,6 +61,10 @@ enum class PlaceValidationError {
     ADDRESS_REQUIRED,
     LOCATION_REQUIRED,
     MIKVAH_TYPE_REQUIRED,
+    HOURS_INCOMPLETE,
+    HOURS_INVALID_TIME,
+    MINYAN_INVALID,
+    MINYAN_TOO_MANY,
 }
 
 data class PlaceSubmissionDraft(
@@ -70,6 +76,8 @@ data class PlaceSubmissionDraft(
     val longitude: Double? = null,
     val phone: String = "",
     val website: String = "",
+    // Opening hours (all kinds except kever)
+    val hours: WeeklyHoursDraft = WeeklyHoursDraft(),
     // Mikvah
     val mikvahType: String = "separate_hours",
     val priceInfo: String = "",
@@ -81,6 +89,7 @@ data class PlaceSubmissionDraft(
     val hechsherOther: String = "",
     // Shul
     val nusach: String? = null,
+    val minyanim: List<MinyanDraft> = emptyList(),
     // Kever
     val keverType: String? = null,
     val yahrzeit: String = "",
@@ -146,6 +155,20 @@ object PlaceInsertBuilder {
         if (draft.category == PlaceCategory.MIKVAH && draft.mikvahType !in MIKVAH_TYPES) {
             errors.add(PlaceValidationError.MIKVAH_TYPE_REQUIRED)
         }
+        if (draft.category != PlaceCategory.KEVER) {
+            when (draft.hours.validate()) {
+                HoursValidationError.INCOMPLETE_DAY -> errors.add(PlaceValidationError.HOURS_INCOMPLETE)
+                HoursValidationError.INVALID_TIME_FORMAT -> errors.add(PlaceValidationError.HOURS_INVALID_TIME)
+                null -> Unit
+            }
+        }
+        if (draft.category == PlaceCategory.SHUL && draft.minyanim.isNotEmpty()) {
+            when (MinyanScheduleBuilder.validate(draft.minyanim)) {
+                MinyanScheduleError.TOO_MANY_ROWS -> errors.add(PlaceValidationError.MINYAN_TOO_MANY)
+                MinyanScheduleError.INVALID_ROWS -> errors.add(PlaceValidationError.MINYAN_INVALID)
+                MinyanScheduleError.NOTE_TOO_LONG, null -> Unit
+            }
+        }
         return errors
     }
 
@@ -158,6 +181,14 @@ object PlaceInsertBuilder {
             if (isHebrew) "נא לבחור מיקום (לפי GPS או מהרשימה)" else "Choose a location (GPS or from address suggestions)"
         PlaceValidationError.MIKVAH_TYPE_REQUIRED ->
             if (isHebrew) "נא לבחור סוג מקווה" else "Choose the mikvah type"
+        PlaceValidationError.HOURS_INCOMPLETE ->
+            if (isHebrew) "נא למלא גם שעת פתיחה וגם שעת סגירה לכל יום פתוח" else "Enter both open and close times for each open day"
+        PlaceValidationError.HOURS_INVALID_TIME ->
+            if (isHebrew) "נא להזין שעות פתיחה תקינות (HH:MM)" else "Enter valid opening hours (HH:MM)"
+        PlaceValidationError.MINYAN_INVALID ->
+            if (isHebrew) "נא לתקן את השורות המסומנות בזמני המניינים" else "Please fix the highlighted minyan rows"
+        PlaceValidationError.MINYAN_TOO_MANY ->
+            if (isHebrew) "ניתן להוסיף עד 60 שורות מניין" else "At most 60 minyan rows allowed"
     }
 
     /**
@@ -203,6 +234,9 @@ object PlaceInsertBuilder {
             }
             put("submitted_by", userId)
             put("status", "pending")
+            if (draft.category != PlaceCategory.KEVER && draft.hours.hasAnyHours()) {
+                put("hours_of_operation", draft.hours.toJsonObject())
+            }
 
             // Kind-specific fields matching `typeFields` in submit/page.tsx
             when (draft.category) {

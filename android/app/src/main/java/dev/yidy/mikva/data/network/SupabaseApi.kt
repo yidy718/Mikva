@@ -11,6 +11,8 @@ import dev.yidy.mikva.data.model.TownsResponse
 import dev.yidy.mikva.data.model.PlaceCategory
 import dev.yidy.mikva.data.submit.GeocodeResponse
 import dev.yidy.mikva.data.submit.GeocodeResult
+import dev.yidy.mikva.data.submit.MinyanDraft
+import dev.yidy.mikva.data.submit.MinyanScheduleBuilder
 import dev.yidy.mikva.data.submit.SubmittedPlace
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -290,6 +292,90 @@ class SupabaseApi(
                 json.decodeFromString(raw)
             }
         }
+
+    /**
+     * Replaces a pending shul's minyanim right after place creation via
+     * `POST /rest/v1/rpc/replace_minyanim` with `{ p_place, p_schedule }`.
+     * Throws [UnauthorizedException] on HTTP 401 so the auth manager can refresh once and retry.
+     */
+    suspend fun replaceMinyanim(
+        placeId: String,
+        drafts: List<MinyanDraft>,
+        accessToken: String,
+    ) = withContext(Dispatchers.IO) {
+        requireConfigured()
+        val url = "$baseUrl/rest/v1/rpc/replace_minyanim".toHttpUrl()
+        val body = MinyanScheduleBuilder.buildReplaceMinyanimBody(placeId, drafts)
+        val request = Request.Builder()
+            .url(url)
+            .header("apikey", anonKey)
+            .header("Authorization", "Bearer $accessToken")
+            .header("Accept", "application/json")
+            .post(body.toString().toRequestBody(JSON_MEDIA_TYPE))
+            .build()
+        httpClient.newCall(request).execute().use { response ->
+            val raw = response.body?.string().orEmpty()
+            if (response.code == 401) throw UnauthorizedException()
+            if (!response.isSuccessful) {
+                throw IOException("Replace minyanim failed: HTTP ${response.code}: ${raw.take(300)}")
+            }
+        }
+    }
+
+    /**
+     * Inserts a minyan schedule suggestion for an existing approved shul into `minyan_suggestions`.
+     * Throws [UnauthorizedException] on HTTP 401 so the auth manager can refresh once and retry.
+     */
+    suspend fun submitMinyanSuggestion(
+        body: JsonObject,
+        accessToken: String,
+    ) = withContext(Dispatchers.IO) {
+        requireConfigured()
+        val url = "$baseUrl/rest/v1/minyan_suggestions".toHttpUrl()
+        val request = Request.Builder()
+            .url(url)
+            .header("apikey", anonKey)
+            .header("Authorization", "Bearer $accessToken")
+            .header("Prefer", "return=minimal")
+            .header("Accept", "application/json")
+            .post(body.toString().toRequestBody(JSON_MEDIA_TYPE))
+            .build()
+        httpClient.newCall(request).execute().use { response ->
+            val raw = response.body?.string().orEmpty()
+            if (response.code == 401) throw UnauthorizedException()
+            if (!response.isSuccessful) {
+                throw IOException("Submit minyan suggestion failed: HTTP ${response.code}: ${raw.take(300)}")
+            }
+        }
+    }
+
+    /**
+     * Inserts an opening-hours suggestion into `corrections`.
+     * Uses `Prefer: return=minimal` because RLS restricts SELECT on `corrections` to admins.
+     * Throws [UnauthorizedException] on HTTP 401 so the auth manager can refresh once and retry.
+     */
+    suspend fun submitHoursCorrection(
+        body: JsonObject,
+        accessToken: String,
+    ) = withContext(Dispatchers.IO) {
+        requireConfigured()
+        val url = "$baseUrl/rest/v1/corrections".toHttpUrl()
+        val request = Request.Builder()
+            .url(url)
+            .header("apikey", anonKey)
+            .header("Authorization", "Bearer $accessToken")
+            .header("Prefer", "return=minimal")
+            .header("Accept", "application/json")
+            .post(body.toString().toRequestBody(JSON_MEDIA_TYPE))
+            .build()
+        httpClient.newCall(request).execute().use { response ->
+            val raw = response.body?.string().orEmpty()
+            if (response.code == 401) throw UnauthorizedException()
+            if (!response.isSuccessful) {
+                throw IOException("Submit hours correction failed: HTTP ${response.code}: ${raw.take(300)}")
+            }
+        }
+    }
 
     private fun requireConfigured() {
         if (!isConfigured) {
