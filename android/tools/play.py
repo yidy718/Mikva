@@ -2,22 +2,27 @@
 over raw CDP. Needs Brave on :9222 (`cdp dev`) with a Play Console tab open, signed in as the
 developer account. Needs python websocket-client.
 
-Usage (once Yidy creates the Mikva app in Play Console and replaces APP_ID below):
+Usage:
   python3 tools/play.py start
-  python3 tools/play.py upload app/build/outputs/bundle/kosherRelease/app-kosher-release.aab "1 (0.1.0)"
+  python3 tools/play.py upload $PWD/app/build/outputs/bundle/fullRelease/app-full-release.aab "2 (0.1.0)"
+  (kosher: prefix every step with PLAY_APP=kosher and upload .../kosherRelease/app-kosher-release.aab)
   python3 tools/play.py notes "<en-US>\nInitial internal test release.\n</en-US>"
   python3 tools/play.py next && python3 tools/play.py publish && python3 tools/play.py check
 
 Build first:
-  JAVA_HOME=~/Android/jdk-21 ANDROID_HOME=~/Android/Sdk ./gradlew -Pplay bundleKosherRelease
-  (the kosher flavor is the published dev.yidy.mikva; full = dev.yidy.mikva.full, not published).
+  JAVA_HOME=~/Android/jdk-21 ANDROID_HOME=~/Android/Sdk ./gradlew -Pplay bundleFullRelease bundleKosherRelease
 Bump versionCode + versionName in app/build.gradle.kts for every upload.
 """
 import json, sys, time, urllib.request, websocket
 
 DEVELOPER_ID = "8426550334088417348"
-# Play Console app: Mikva: Kosher Traveler (dev.yidy.mikva).
-APP_ID = "4975409339088786422"  # Mikva: Kosher Traveler (dev.yidy.mikva), created 2026-12-06
+# Two Play Console apps (created 2026-12-06). Pick with PLAY_APP=full (default) or PLAY_APP=kosher.
+APP_IDS = {
+    "full": "4975409339088786422",    # "Mikva: Kosher Traveler"  dev.yidy.mikva         (bundleFullRelease)
+    "kosher": "4976298425426518764",  # "Mikva Kosher"            dev.yidy.mikva.kosher  (bundleKosherRelease)
+}
+import os
+APP_ID = APP_IDS[os.environ.get("PLAY_APP", "full")]
 TRACK = f"https://play.google.com/console/u/1/developers/{DEVELOPER_ID}/app/{APP_ID}/tracks/internal-testing"
 
 if APP_ID == "REPLACE_WITH_MIKVA_APP_ID":

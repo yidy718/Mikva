@@ -34,7 +34,7 @@ android {
         applicationId = "dev.yidy.mikva"
         minSdk = 26
         targetSdk = 36
-        versionCode = 1
+        versionCode = 2
         versionName = "0.1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
@@ -63,17 +63,17 @@ android {
 
     flavorDimensions += "edition"
     productFlavors {
-        // "full" = dev/side builds only (website button). Not published.
+        // "full" = the regular app on Play: dev.yidy.mikva ("Mikva: Kosher Traveler").
         create("full") {
             dimension = "edition"
-            applicationIdSuffix = ".full"
-            versionNameSuffix = "-full"
             buildConfigField("boolean", "IS_KOSHER_FLAVOR", "false")
             buildConfigField("boolean", "ALLOW_WEBSITE_LINKS", "true")
         }
-        // "kosher" is THE published app (dev.yidy.mikva): one listing, safe for filtered phones.
+        // "kosher" = its own Play app, dev.yidy.mikva.kosher, for filtered phones: no browser, photos or web links.
         create("kosher") {
             dimension = "edition"
+            applicationIdSuffix = ".kosher"
+            versionNameSuffix = "-kosher"
             buildConfigField("boolean", "IS_KOSHER_FLAVOR", "true")
             buildConfigField("boolean", "ALLOW_WEBSITE_LINKS", "false")
         }

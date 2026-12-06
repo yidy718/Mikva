@@ -28,7 +28,7 @@ if [[ ! -f "$APK" ]]; then
 fi
 
 BADGING="$("$AAPT2" dump badging "$APK")"
-echo "$BADGING" | grep -q "name='dev.yidy.mikva'" || {
+echo "$BADGING" | grep -q "name='dev.yidy.mikva.kosher'" || {
   echo "FAIL: Unexpected package name in kosher APK"
   exit 1
 }
