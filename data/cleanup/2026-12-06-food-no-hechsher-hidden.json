@@ -1,0 +1,868 @@
+{
+ "done": "2026-12-06",
+ "what": "status approved -> rejected; undo: set status back to approved for these ids",
+ "decided_by": "Yidy: keep fully kosher groceries and Israel restaurants (Rabbanut likely); hide regular stores, butchers, bakeries and non-Israel restaurants with no known hechsher",
+ "places": [
+  {
+   "id": "09a5a83d-cc94-4f41-a074-83b3972615c9",
+   "name": "7/40",
+   "address": "25 Səməd Vurğun küçəsi, Baku",
+   "osm": "node/6793965239",
+   "why": "restaurant outside Israel with no known hechsher"
+  },
+  {
+   "id": "a02d3fd6-0476-40ad-a2a2-85d9cbce45ab",
+   "name": "Choose Your Cookies",
+   "address": "138 דיזנגוף, תל אביב",
+   "osm": "node/12592464190",
+   "why": "bakery with no known hechsher"
+  },
+  {
+   "id": "180ddc02-48db-4fec-a0f9-cc03c011712b",
+   "name": "Babi's Bagel Shop",
+   "address": "Zuerich (Kreis 2) / Enge, Switzerland",
+   "osm": "node/5115701836",
+   "why": "restaurant outside Israel with no known hechsher"
+  },
+  {
+   "id": "9928040f-9394-4b62-8f8d-b88a133e2524",
+   "name": "The Kosher Spot",
+   "address": "4214 Minnetonka Boulevard, Saint Louis Park, 55416",
+   "osm": "node/9368597908",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "524339c6-9ec8-4051-9095-5d52b5caaa80",
+   "name": "Island Kosher",
+   "address": "Victory Boulevard, New York, 10314, United States",
+   "osm": "node/13072901971",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "190cc6ed-49ce-4b16-b594-4c4a93b72a2c",
+   "name": "Kosher Savers",
+   "address": "Curzon Road, Salford, M7 2EB, United Kingdom",
+   "osm": "node/13725687473",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "0a49de47-f9f4-41a1-ad53-7c18306cd135",
+   "name": "Super Super",
+   "address": "14 א.ד.גורדון, Makhnes, Netanya",
+   "osm": "node/569652698",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "99ca226d-c18e-499e-bf6f-44f7426aafd7",
+   "name": "Grocery, Rehovot",
+   "address": "Ahad HaAm, Rehovot, 7625302, Israel",
+   "osm": "node/694703659",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "cf9d4180-359e-4c39-bb7d-7448a21e2c0f",
+   "name": "Le Chaim",
+   "address": "Prinz-Friedrich-Karl-Straße, Dortmund, 44135, Germany",
+   "osm": "node/880665038",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "8f7e8013-85d7-41f3-befb-89a672e98f94",
+   "name": "Samy Market",
+   "address": "46 דרך יבנה, Neve Yehuda, Rehovot",
+   "osm": "node/1836993129",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "261acb26-e496-4558-9d7e-6325f22f4c1b",
+   "name": "Green-Ville Garden",
+   "address": "373 Myrtle Avenue, 11205, Downtown Brooklyn",
+   "osm": "node/1907676017",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "2ee69362-15c5-4da3-9704-c92e0b70ffc3",
+   "name": "SoGood",
+   "address": "43 אילת, תל אביב-יפו",
+   "osm": "node/1995922015",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "56204f22-ef81-43eb-b802-ea210d1785d0",
+   "name": "Yellow",
+   "address": "35 אילת, תל אביב-יפו",
+   "osm": "node/2108063237",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "66555708-4cab-410c-bdf3-05803b6f6d6e",
+   "name": "Super Cacher Koskas",
+   "address": "Rue Fernand Widal, Paris, 75013, France",
+   "osm": "node/2191784772",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "2866fc07-0e44-4858-8d0d-9c70a4c8ec10",
+   "name": "Shufersal Express",
+   "address": "10 מרמורק, תל אביב-יפו",
+   "osm": "node/2249328555",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "4879e97f-5553-46b2-ad95-233ec0792ccf",
+   "name": "By the Way Bakery",
+   "address": "574 Warburton Avenue, Hastings on Hudson, 10706, US",
+   "osm": "node/2324985625",
+   "why": "bakery with no known hechsher"
+  },
+  {
+   "id": "852f4388-1dd0-4c6d-bd34-074abe0930b6",
+   "name": "Brooklyn Strickly Kosher Meat Market",
+   "address": "3604 Nostrand Avenue, Brooklyn, 11229",
+   "osm": "node/2562982445",
+   "why": "butcher with no known hechsher"
+  },
+  {
+   "id": "59b399a6-9ded-4c1b-8539-4029b02ff0d9",
+   "name": "Andre’s Hungarian Bakery",
+   "address": "100-28 Queens Boulevard, 11375, Rego Park",
+   "osm": "node/2569762800",
+   "why": "bakery with no known hechsher"
+  },
+  {
+   "id": "38b8c804-cbbf-492d-b1eb-a203770a4d59",
+   "name": "Chestnut",
+   "address": "700 Myrtle Avenue, 11205, Williamsburg",
+   "osm": "node/2605399145",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "69d67af8-1fed-4bff-85cc-4d1eecfde244",
+   "name": "2nd Floor Bar & Essen",
+   "address": "1442 1st Avenue, 10021, Roosevelt Island",
+   "osm": "node/2702802602",
+   "why": "restaurant outside Israel with no known hechsher"
+  },
+  {
+   "id": "4ac7a94e-02a8-4337-9d92-05b7279fe2a6",
+   "name": "Yellow",
+   "address": "HaTayasim, Tel Aviv, 6767589, Israel",
+   "osm": "node/2904146515",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "668eff49-4d7c-4923-bbca-fe3a939b8fbc",
+   "name": "R&M Glatt",
+   "address": "63-64 108th Street, Rego Park",
+   "osm": "node/3027315899",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "4e0a9010-6834-4564-bc0d-0cdc9b6ac9e5",
+   "name": "La Boucherie Gourmet",
+   "address": "Avenue Gallieni, Saint-Mandé, 94160, France",
+   "osm": "node/3140383559",
+   "why": "butcher with no known hechsher"
+  },
+  {
+   "id": "e8f07735-e627-4650-8f9d-148ec771e03e",
+   "name": "Eljon",
+   "address": "Октябрьская улица, Moscow, 103030, Russia",
+   "osm": "node/3629353839",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "59924168-01f6-4d73-9961-0e0157977e4d",
+   "name": "Lipa's",
+   "address": "5573 Avenue du Parc, Montréal, H2V 4H2",
+   "osm": "node/3649353853",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "523d0351-ba08-45a0-9869-bcf4c7f606c3",
+   "name": "The Tabun Bakery",
+   "address": "2 מקוה ישראל, תל אביב-יפו",
+   "osm": "node/3732734475",
+   "why": "bakery with no known hechsher"
+  },
+  {
+   "id": "a1f479b0-7b8c-422f-b8df-714820776795",
+   "name": "Boutique HaPita",
+   "address": "שדרות מנחם בגין, אשדוד",
+   "osm": "node/3895176209",
+   "why": "bakery with no known hechsher"
+  },
+  {
+   "id": "c714e888-3647-4a2a-a0e2-d0cb805cfd1e",
+   "name": "Roladin",
+   "address": "Alley ‎87594, Los Angeles, 91335, United States",
+   "osm": "node/4089377353",
+   "why": "restaurant outside Israel with no known hechsher"
+  },
+  {
+   "id": "adc5c752-32c0-4925-ab82-d9d4918d6bde",
+   "name": "Lehamim Bakery",
+   "address": "103 החשמונאים, תל אביב-יפו",
+   "osm": "node/4976386821",
+   "why": "bakery with no known hechsher"
+  },
+  {
+   "id": "82969fb8-2dec-4454-b0de-b5c1856424fa",
+   "name": "Pastrami Queen",
+   "address": "1125 Lexington Avenue, 10075, Manhattan",
+   "osm": "node/5123352621",
+   "why": "restaurant outside Israel with no known hechsher"
+  },
+  {
+   "id": "e9258ab8-02c7-4182-b78e-d2ebbb8337d0",
+   "name": "Super Cofix",
+   "address": "4 הנשיא, קרית שמונה, 1102632",
+   "osm": "node/5128943161",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "49597c6b-991b-432b-b122-8bf4a0be8e8c",
+   "name": "Afula gain",
+   "address": "Zvi center, Kiryat Shmona, 1103131, Israel",
+   "osm": "node/5137043338",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "c90b0116-0c7c-40a1-9cd2-270f75269782",
+   "name": "Grocery, Yigal Alon, Kiryat Shmona",
+   "address": "4 HaNasi, Kiryat Shmona, 1102632, Israel",
+   "osm": "node/5143607254",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "8cba9c5f-3cd9-41a4-bffc-ec4aa4f588dd",
+   "name": "Grocery, Arnona, Jerusalem",
+   "address": "Avraham Elitzur, Jerusalem, 9378322, Israel",
+   "osm": "node/5185965725",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "073f4133-c8b6-45e5-8d3e-e086ca8a3ec7",
+   "name": "SoGood",
+   "address": "Givat HaTahmoshet, Tel Aviv, 6701203, Israel",
+   "osm": "node/5242481958",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "156c984c-1032-462d-a4b6-9553c1cfe3bd",
+   "name": "New Market",
+   "address": "Weizmann, Tel Aviv, 6299802, Israel",
+   "osm": "node/5245475874",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "96a30486-9b5c-41c6-b385-5f5b4032e703",
+   "name": "Grocery, Hatzor HaGlilit",
+   "address": "HaBanim, Hatzor HaGlilit, 1200000, Israel",
+   "osm": "node/5302055847",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "4b37a935-4cf8-480c-a8a2-cc66f5e3725b",
+   "name": "Grocery, כרמיאל",
+   "address": "12 הפלמ\"ח, כרמיאל",
+   "osm": "node/5331561907",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "9d32a941-852c-4583-a902-62c37536bfda",
+   "name": "Park East Kosher Butchers & Fine Foods",
+   "address": "1733 1st Avenue, 10128, Manhattan",
+   "osm": "node/5799880862",
+   "why": "restaurant outside Israel with no known hechsher"
+  },
+  {
+   "id": "c8a84cff-2770-4595-930a-37f5940ba72d",
+   "name": "2nd Ave Deli",
+   "address": "1442 1st Avenue, 10021, Roosevelt Island",
+   "osm": "node/6278185444",
+   "why": "restaurant outside Israel with no known hechsher"
+  },
+  {
+   "id": "0b3fb474-1277-4b5a-a216-8f12f9913f3d",
+   "name": "Golden Pizza",
+   "address": "Rue des Laitières, Vincennes, 94300, France",
+   "osm": "node/6378238551",
+   "why": "restaurant outside Israel with no known hechsher"
+  },
+  {
+   "id": "ca842f94-4029-4abc-91ee-a54a6b4134de",
+   "name": "Arni's",
+   "address": "Avenue de Paris, Saint-Mandé, 94160, France",
+   "osm": "node/6414810204",
+   "why": "restaurant outside Israel with no known hechsher"
+  },
+  {
+   "id": "2e2128b9-ef74-4cec-a5cc-99edb47286aa",
+   "name": "Yochananof Ramat Hasharon",
+   "address": "דרך אדלשטיין, Ramat HaSharon, 4726529, Israel",
+   "osm": "node/6452175980",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "042e213b-e4f9-413a-a5e2-2a16287d42f3",
+   "name": "Melech Hapina",
+   "address": "Dizengoff, Tel Aviv, 6473702, Israel",
+   "osm": "node/6507149916",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "3839fd01-4d98-42cb-ad74-ed81fc62bf63",
+   "name": "Boucherie Henry",
+   "address": "12 Avenue Maréchal Joffre, Juan-les-Pins",
+   "osm": "node/6515253092",
+   "why": "butcher with no known hechsher"
+  },
+  {
+   "id": "e9dc4df4-02d2-409f-9b68-762a173b38af",
+   "name": "Olympia Pita",
+   "address": "126 MacDougal Street, New York, 10012",
+   "osm": "node/6791095179",
+   "why": "restaurant outside Israel with no known hechsher"
+  },
+  {
+   "id": "b351eebd-a1a8-4e02-8ad7-f1c308bf6a2e",
+   "name": "Kosher butcher, Yoqneam HaMoshava",
+   "address": "HaTaasiya, Yokneam Ilit, 2069208, Israel",
+   "osm": "node/7095837328",
+   "why": "butcher with no known hechsher"
+  },
+  {
+   "id": "cfd32c8e-77b4-47b9-8651-b06682f5e6d1",
+   "name": "Súper Kosher",
+   "address": "Blanco Encalada, Buenos Aires, C1428AAT, Argentina",
+   "osm": "node/7137271371",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "272b5d62-c247-49d8-882e-136a65531dbe",
+   "name": "Fleischmanns Supermarket",
+   "address": "1050 Main Street, Fleischmanns, 12430",
+   "osm": "node/8117360315",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "297eb919-af45-48d7-a965-c3f46d7e7a32",
+   "name": "HaMozi Lehem",
+   "address": "Merhavia, Tel Aviv, 6606110, Israel",
+   "osm": "node/8638191609",
+   "why": "bakery with no known hechsher"
+  },
+  {
+   "id": "958abea6-8933-4032-a02c-4ebdf96fc2a3",
+   "name": "Grocery, באר שבע",
+   "address": "187 שדרות יצחק רגר, באר שבע",
+   "osm": "node/8926172062",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "810d880e-7c55-4028-89df-2fadbb2e13b2",
+   "name": "Supercash",
+   "address": "14 Rue Barbès, 92300, Levallois-Perret",
+   "osm": "node/9152573617",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "93f2fc84-c478-4b24-9b58-ffb17b0d6bae",
+   "name": "Santa Monica Kosher Market",
+   "address": "Colby Avenue, Los Angeles, 90025, United States",
+   "osm": "node/9559516389",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "44af7ebd-f7c8-44b3-992e-fbde0e0341ce",
+   "name": "Myrtle Plaza Kosher Supermarket",
+   "address": "Myrtle Avenue, New York, 11237, United States",
+   "osm": "node/9588355984",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "361b1067-6c74-42b0-8c7a-619d0d6b412b",
+   "name": "Ocean Fruit",
+   "address": "1986 Ocean Avenue, 11230, Flatlands",
+   "osm": "node/9598860662",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "59b89e62-bfce-47ef-b8be-6cd9d6a4e55d",
+   "name": "Supermarket",
+   "address": "Shenkin, Tel Aviv, 6521124, Israel",
+   "osm": "node/9932172953",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "9649a543-8f95-45f5-9a91-c316633cdab7",
+   "name": "Refresh Supermarket",
+   "address": "52 Bakertown Road, Kiryas Joel, 10950",
+   "osm": "node/10010241991",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "b664a54d-cfd6-4d5a-a825-50cae1a0f448",
+   "name": "Alonit",
+   "address": "אלטשולר, Rehovot, 7627603, Israel",
+   "osm": "node/10538651109",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "85b1e2d1-0d68-4ad3-b8e7-321ae8c210d1",
+   "name": "City Market",
+   "address": "Herzl, Rehovot, 7628102, Israel",
+   "osm": "node/10548420285",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "7b1378a9-8bc0-487c-97b2-56b010ae230b",
+   "name": "Grocery, Ephraim, Rehovot",
+   "address": "Etzel, Rehovot, 7626803, Israel",
+   "osm": "node/10558803488",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "735d42cf-b9cd-47ca-8704-24492ce8053a",
+   "name": "Amir Ba'Ir",
+   "address": "Herzl, Rehovot, 7628102, Israel",
+   "osm": "node/10558989623",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "94c7eacd-ac49-4418-bc92-b159a68f1dd8",
+   "name": "Kaful",
+   "address": "2, Tel Aviv",
+   "osm": "node/10727399152",
+   "why": "restaurant outside Israel with no known hechsher"
+  },
+  {
+   "id": "871ae1d7-af78-47ee-9646-479ee1a3bdcf",
+   "name": "Super Zol",
+   "address": "Arlosoroff, Tel Aviv, 6299802, Israel",
+   "osm": "node/10765262752",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "76cf0473-adde-4cb1-9c22-11aed514d7dd",
+   "name": "Kosher bakery, Tel Aviv",
+   "address": "Jabotinsky, Tel Aviv, 6296802, Israel",
+   "osm": "node/11015411846",
+   "why": "bakery with no known hechsher"
+  },
+  {
+   "id": "81ce605f-c682-434f-9701-4713125672a0",
+   "name": "Grocery, מודיעין עילית",
+   "address": "5 עיון התלמוד, מודיעין עילית",
+   "osm": "node/11044206686",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "978c567d-4498-469c-85fa-bf6b7666dd8c",
+   "name": "Grocery, Matityahu",
+   "address": "ראשית חכמה, Mateh Binyamin Regional Council, 051, Palestinian Territories",
+   "osm": "node/11044230539",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "eff3f504-88bf-4214-add1-2cf69f140fa5",
+   "name": "HaMafia",
+   "address": "88 אלנבי, תל אביב-יפו",
+   "osm": "node/11091229843",
+   "why": "bakery with no known hechsher"
+  },
+  {
+   "id": "db9c4625-cb31-403f-8471-6a957ce61e50",
+   "name": "Gross Butcher",
+   "address": "6 Golders Green Road, London",
+   "osm": "node/11098012506",
+   "why": "butcher with no known hechsher"
+  },
+  {
+   "id": "348f28f5-cbeb-42f0-8935-b9e4eb7047b9",
+   "name": "Amors",
+   "address": "8 Golders Green Road, London, NW11 9NN",
+   "osm": "node/11098012508",
+   "why": "restaurant outside Israel with no known hechsher"
+  },
+  {
+   "id": "fd7b8009-b197-4273-b0b4-c6575945098d",
+   "name": "Beth Hamidrach Cacherout",
+   "address": "110 Rue de Montreuil, Sainte-Marguerite",
+   "osm": "node/11114721156",
+   "why": "restaurant outside Israel with no known hechsher"
+  },
+  {
+   "id": "cf435fae-fd56-409f-83f9-ebaab0154c2e",
+   "name": "Kosher bakery, Suk A-Dir, Tel Aviv",
+   "address": "Olei Zion, Tel Aviv, 6811156, Israel",
+   "osm": "node/11169611094",
+   "why": "bakery with no known hechsher"
+  },
+  {
+   "id": "5c72f475-52ab-48d9-a75e-2a73cbf7ed0e",
+   "name": "Shufersal Sheli",
+   "address": "14 ויצמן, תל אביב-יפו",
+   "osm": "node/11174881987",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "fe8d8bdc-bf6c-4973-8a33-75a20948b44f",
+   "name": "Carrefour",
+   "address": "Ibn Gabirol, Tel Aviv, 6473702, Israel",
+   "osm": "node/11238493213",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "729c737a-8145-4fde-9745-a33b2b12f314",
+   "name": "Country K Supermarket and Restaurant",
+   "address": "Main Street, Village of Tannersville, 12485, United States",
+   "osm": "node/11266904269",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "7da1eeaa-1b9f-4b5f-b376-741c70c825b6",
+   "name": "Ten+",
+   "address": "4, Mate Asher Regional Council, 2907551, Israel",
+   "osm": "node/11380803881",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "b382746b-048d-4d5c-a683-e80fde45f34f",
+   "name": "Bagel",
+   "address": "Bolshoy Spasoglinishchevskiy Lane, Moscow, 101000, Russia",
+   "osm": "node/11470173752",
+   "why": "restaurant outside Israel with no known hechsher"
+  },
+  {
+   "id": "3aab484b-8de0-4f30-9b08-96bdbedae103",
+   "name": "Zeit Fuer Brot",
+   "address": "37 מנחם בגין, תל אביב-יפו",
+   "osm": "node/11554686088",
+   "why": "bakery with no known hechsher"
+  },
+  {
+   "id": "4ce5122a-c21c-49c5-b4fe-608281b4e2e0",
+   "name": "Bravo",
+   "address": "378 5th Avenue, Times Square",
+   "osm": "node/11761868947",
+   "why": "restaurant outside Israel with no known hechsher"
+  },
+  {
+   "id": "f4329d2e-3994-4ff6-98de-7b46067db8a6",
+   "name": "McDonald's",
+   "address": "Agüero, Buenos Aires, C1193AAE, Argentina",
+   "osm": "node/11776420392",
+   "why": "restaurant outside Israel with no known hechsher"
+  },
+  {
+   "id": "be1b9615-d064-4d74-af2e-9e0d464798a0",
+   "name": "Shufersal Express",
+   "address": "27 מאיר יערי, תל אביב",
+   "osm": "node/11818013491",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "1cb3a7b1-3abf-4f78-a2c2-0c200d33f8c5",
+   "name": "Freddy's Market",
+   "address": "1502 Avenue M, Brooklyn, 11230",
+   "osm": "node/11890396856",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "5c4e0eb5-2d5c-4d92-9a7a-e6d0a0a43752",
+   "name": "Grocery, Rehovot",
+   "address": "66 דוד רמז, Rehovot",
+   "osm": "node/11911871747",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "92efc226-92d0-449d-8acc-d89c1b8804a1",
+   "name": "Super Yuda",
+   "address": "50 מטלון, Tel Aviv",
+   "osm": "node/12073954598",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "e2d95e89-d746-417b-94e5-ff9744415626",
+   "name": "Shefa Teamim",
+   "address": "60 המלך ג'ורג', תל אביב-יפו",
+   "osm": "node/12087602686",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "888f7a2e-1604-45e4-9c49-05b2a85e8413",
+   "name": "Super Maimon",
+   "address": "2 מטלון, תל אביב-יפו",
+   "osm": "node/12090743599",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "14e98748-29e2-44cc-810e-74aa936ee963",
+   "name": "The Aunts",
+   "address": "7 ויטל חיים, תל אביב-יפו",
+   "osm": "node/12104071470",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "88ce11c8-99d2-4cfd-bd71-d9ee77c77746",
+   "name": "Maadaney Gorme",
+   "address": "5 הנחושת, תל אביב-יפו",
+   "osm": "node/12115530557",
+   "why": "butcher with no known hechsher"
+  },
+  {
+   "id": "02c31ace-befe-41cd-a51a-b2fefdbed16b",
+   "name": "Sweet Box",
+   "address": "6 החלוצים, תל אביב-יפו",
+   "osm": "node/12122782172",
+   "why": "bakery with no known hechsher"
+  },
+  {
+   "id": "1a6c86ca-3be5-4ada-acc6-1e37e760704d",
+   "name": "Kosher Land",
+   "address": "12 Síp utca, Budapest, 1075, Hungary",
+   "osm": "node/12127906743",
+   "why": "restaurant outside Israel with no known hechsher"
+  },
+  {
+   "id": "d0e324fc-487c-4cfd-9b01-79cf0cdff172",
+   "name": "Lulu's",
+   "address": "11379 Palmetto Park Road, Boca Raton, 33428",
+   "osm": "node/12142157957",
+   "why": "restaurant outside Israel with no known hechsher"
+  },
+  {
+   "id": "baf146d9-e3bf-42d4-be42-b5873b2a0b84",
+   "name": "Shok Al Yarech",
+   "address": "65 לוינסקי, תל אביב-יפו",
+   "osm": "node/12151892932",
+   "why": "butcher with no known hechsher"
+  },
+  {
+   "id": "a6103c31-2fe9-49b5-aceb-f8edc36a8b9f",
+   "name": "Kosher butcher, תל אביב-יפו",
+   "address": "25 העלייה, תל אביב-יפו",
+   "osm": "node/12186484246",
+   "why": "butcher with no known hechsher"
+  },
+  {
+   "id": "58086228-7740-404d-8866-8d043b12da1f",
+   "name": "Super Cofix",
+   "address": "119 אלנבי, תל אביב-יפו",
+   "osm": "node/12187673556",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "d20e793a-46e5-484c-813c-ac9d2edbc4af",
+   "name": "Kosher bakery, Old North, Tel Aviv",
+   "address": "Dizengoff, Tel Aviv, 6433262, Israel",
+   "osm": "node/12190000423",
+   "why": "bakery with no known hechsher"
+  },
+  {
+   "id": "76ca78f1-cc73-4a77-bc6d-b1d8ecf41570",
+   "name": "Life Deli",
+   "address": "1 Bertha-Pappenheim-Platz, Frankfurt am Main, 60311",
+   "osm": "node/12229577101",
+   "why": "restaurant outside Israel with no known hechsher"
+  },
+  {
+   "id": "c797d9b1-3fe7-49c0-9340-b199065ee81b",
+   "name": "Nisim Tak",
+   "address": "13 המחוגה, תל אביב-יפו",
+   "osm": "node/12230196613",
+   "why": "butcher with no known hechsher"
+  },
+  {
+   "id": "48bb015c-0c99-4360-ba47-9c221bad36a1",
+   "name": "Kaff Kafé",
+   "address": "5320 16th Avenue, 11204, Borough Park",
+   "osm": "node/12449613777",
+   "why": "restaurant outside Israel with no known hechsher"
+  },
+  {
+   "id": "02754f48-87b3-4742-a3dc-3856a442f55c",
+   "name": "Grocery, Shoham",
+   "address": "30 הדקל, Shoham",
+   "osm": "node/12547329539",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "c4b54920-47ee-4697-8081-953b876edaad",
+   "name": "Épicerie Kadeles",
+   "address": "24 bis Avenue de l'Estérel, Juan-les-Pins",
+   "osm": "node/12683640446",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "e3f06fa2-bfa4-44aa-9f47-1ee3dac23b92",
+   "name": "Levontin Bakery & Coffee",
+   "address": "30 לבונטין, תל אביב-יפו",
+   "osm": "node/12802966687",
+   "why": "bakery with no known hechsher"
+  },
+  {
+   "id": "57c7be55-80a8-475b-9885-ce93215e87d8",
+   "name": "Rabin Supermarket",
+   "address": "35 מבצע אסף, כרמיאל",
+   "osm": "node/13064186880",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "95ddbd43-b0b5-4d73-8dbc-f6afbe7e38ed",
+   "name": "Grocery, Westcliff-on-Sea",
+   "address": "Cotswold Road, Southend-on-Sea, SS0 8AA, United Kingdom",
+   "osm": "node/13361357212",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "c70f3ca9-600b-4d0c-91d3-5e229f243a6d",
+   "name": "Shefa Deal",
+   "address": "Rotary, Rehovot, 7624416, Israel",
+   "osm": "node/13377840914",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "cc409675-622f-4cac-a7d9-6b48f2a99782",
+   "name": "Grocery, Beit Yisroel, Jerusalem",
+   "address": "Ha'Besht, Jerusalem, 9522901, Israel",
+   "osm": "node/13824657645",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "170a7dfa-2610-42c4-af79-b7c53f868530",
+   "name": "7SevenMarket",
+   "address": "Russell Berrie Promenade, Haifa, 3200003, Israel",
+   "osm": "node/13921128525",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "8cd4dc6c-cb7c-47ba-b3ef-d1996019b8c7",
+   "name": "Bake & Roll",
+   "address": "Calle 6 Norte, Playa del Carmen, 77720, Mexico",
+   "osm": "node/14111422952",
+   "why": "restaurant outside Israel with no known hechsher"
+  },
+  {
+   "id": "5ba17128-d294-4f0b-a1ba-92c32fa36719",
+   "name": "Rabin Grocery",
+   "address": "35 ההגנה, כרמיאל",
+   "osm": "node/14161349724",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "23fca551-51fc-4afd-9f6f-9ae837fa559c",
+   "name": "Panadería",
+   "address": "20 Avenida Norte, Playa del Carmen, 77720, Mexico",
+   "osm": "node/14165016533",
+   "why": "bakery with no known hechsher"
+  },
+  {
+   "id": "236e6bc3-1511-41ef-b515-b0aac2877cae",
+   "name": "Maxim",
+   "address": "שדרות וושינגטון, תל אביב-יפו",
+   "osm": "node/14169650722",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "00325d73-42a7-4ff3-a65a-1592e15bc0e1",
+   "name": "Olam Grillades du lac",
+   "address": "Esplanade des Abymes, Créteil, 94000, France",
+   "osm": "node/14334055723",
+   "why": "restaurant outside Israel with no known hechsher"
+  },
+  {
+   "id": "7ebefb56-77b3-4800-b557-5e2ead29eab5",
+   "name": "Moishe's Discount Supermarket",
+   "address": "325 Avenue M, 11230, Gravesend",
+   "osm": "way/249104272",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "b578e5b2-ce68-411c-802d-ec03025a7674",
+   "name": "GSA King Tomato Farm",
+   "address": "20th Avenue, New York, 11204, United States",
+   "osm": "way/249110437",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "4d4381fb-9fa9-4d36-ab78-c0c7b57c5d72",
+   "name": "Greenfresh Kosher Supermarket",
+   "address": "DeKalb Avenue, New York, 11221, United States",
+   "osm": "way/250343518",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "321b81a0-c5b0-47d8-b5f4-10b2c44583a8",
+   "name": "Alonit",
+   "address": "99, Galil Elyon Regional Council, 1222500, Israel",
+   "osm": "way/522809289",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "5814de46-fb1a-45cc-9969-81ac577f609f",
+   "name": "Yellow",
+   "address": "90, Emek HaYarden Regional Council, Israel",
+   "osm": "way/914464972",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "b4838875-199e-4b14-b141-8af1ec2246dd",
+   "name": "Grocery, יסודות",
+   "address": "6 עמוס, יסודות",
+   "osm": "way/1183352250",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "57e0c26b-8411-4d0d-a259-bd715f27da44",
+   "name": "Grocery, יסודות",
+   "address": "3, Nahal Sorek Regional Council, 7680400, Israel",
+   "osm": "way/1192121299",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "772157d3-81f0-4a57-9861-6072243d4c39",
+   "name": "Yellow",
+   "address": "Sderot Kakal, Karmiel, 2195106, Israel",
+   "osm": "way/1418751614",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "221a3cc7-5fd0-4556-996f-3461dc3cda5d",
+   "name": "Ashis",
+   "address": "Dob utca, Budapest, 1075, Hungary",
+   "osm": "node/11265571018",
+   "why": "restaurant outside Israel with no known hechsher"
+  },
+  {
+   "id": "43905808-b76a-4e3c-bb67-66e22af5abed",
+   "name": "Carrefour",
+   "address": "Weizmann, Tel Aviv, 6299802, Israel",
+   "osm": "node/6924582685",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "60aeab9e-dbcd-4044-836c-33b6540667af",
+   "name": "Pardes",
+   "address": "19 с9 улица Образцова, Moscow, 127018, Russia",
+   "osm": "node/3147292276",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "93a777df-2ba5-4611-9a76-0f4efccba6c7",
+   "name": "Andre Krief",
+   "address": "Rue Jules Guesde, Levallois-Perret, 92300, France",
+   "osm": "node/12944541901",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  },
+  {
+   "id": "d9ba06d7-04bf-456e-9a3a-10a1e049ee80",
+   "name": "Nipagesh BaSivuv",
+   "address": "Herzl, Tel Aviv, 6610201, Israel",
+   "osm": "node/12073767554",
+   "why": "regular store, only some kosher products (OSM diet:kosher=yes)"
+  }
+ ]
+}
