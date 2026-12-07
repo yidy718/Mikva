@@ -69,6 +69,9 @@ def near(lat, lng):
     for i in (-1, 0, 1):
         for j in (-1, 0, 1):
             for g in grid.get((a + i, b + j), ()): yield km(lat, lng, g['lat'], g['lng']), g
+BROOKLYN_ZIP_HOOD = {'11211': 'Williamsburg', '11249': 'Williamsburg', '11206': 'Williamsburg', '11205': 'Williamsburg',
+                     '11219': 'Borough Park', '11204': 'Borough Park', '11213': 'Crown Heights', '11225': 'Crown Heights',
+                     '11230': 'Midwood'}
 POSTAL_TOWN_COVERS = {('Monroe', 'Kiryas Joel')}   # (name in the address, village it also covers)
 NYC_BORO = {'047': 'Brooklyn', '081': 'Queens', '005': 'The Bronx', '085': 'Staten Island', '061': 'Manhattan'}
 boro = {}
@@ -108,6 +111,14 @@ for p in places:
         if not name:  # nearest borough point
             name = min(boro, key=lambda n: km(p['lat'], p['lng'], boro[n]['lat'], boro[n]['lng'])) if boro else None
         if name in boro: c = boro[name]
+    # the nearest neighborhood point can be the wrong side of a line people draw differently ("Fort Greene" for Lee Ave):
+    # in the frum parts of Brooklyn the zip code says it, if that neighborhood is near
+    z = re.search(r'\b(\d{5})(?:-\d{4})?\s*(?:,\s*(?:USA|United States))?\s*$', p.get('address') or '')
+    want = BROOKLYN_ZIP_HOOD.get(z.group(1)) if z and c and c['name'] == 'Brooklyn' else None
+    if want and (not h or h['name'] != want):
+        g = next((g for dist, g in sorted(near(p['lat'], p['lng']), key=lambda t: t[0])
+                  if g['code'] == 'PPLX' and g['name'] == want and dist <= 2.5), None)
+        if g: h = g
     if h and c and h['cc'] != c['cc']: h = None
     for g in (c, h):
         if g: used[g['id']] = g

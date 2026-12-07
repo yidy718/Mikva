@@ -21,7 +21,7 @@ CACHE = Path.home() / ".cache" / "mikva-certifiers" / "nys-register.html"
 # certifier as written in the register (lowercased, start of it) -> (name in our hechshers table, short name)
 CERTIFIERS = [
     (r"rabbi yechiel steinmetz", ("Rabbi Yechiel Steinmetz (Monsey)", "Rabbi Steinmetz")),
-    (r"central rabbinical congress|^crc$|^crc kosher$", ("Hisachdus HaRabonim (Central Rabbinical Congress)", "CRC")),
+    (r"central rabbinical congress|^crc\b|cong\. crc", ("Hisachdus HaRabonim (Central Rabbinical Congress)", "CRC")),
     (r"tarnopol|tarnipol", ("Tarnopol Kashrus", "Tarnopol")),
     (r"wagshal", ("New Square Beth Din of Kashrus (Rabbi Wagshal)", "New Square")),
     (r"binyamin gruber", ("Rabbi Binyamin Gruber (Monsey)", "Rabbi Gruber")),
@@ -48,14 +48,48 @@ CERTIFIERS = [
     (r"yetev lev d'satm", ("Vaad Hakashrus of Cong. Yetev Lev D'Satmar", "Yetev Lev D'Satmar")),
     (r"zenta", ("Zenta Kashrus (Rabbi B. Teitelbaum)", "Zenta")),
     (r"kof-k|kof - k", ("Kof-K", "Kof-K")),
-    (r"orthodox union", ("Orthodox Union", "OU")),
-    (r"^ok ", ("OK Kosher Certification", "OK")),
+    (r"orthodox union|^ou\b", ("Orthodox Union", "OU")),
+    (r"^ok\b", ("OK Kosher Certification", "OK")),
+    (r"kehil+ah? kashrus", ("Kehilah Kashrus (Flatbush Community Kashrus)", "Kehilah")),
+    (r"yechiel babad", ("Rabbi Yechiel Babad (Tartikover Rav)", "Rabbi Babad")),
+    (r"crown h[ei]+ghts|^chk\b", ("Crown Heights Kashrus (CHK)", "CHK")),
+    (r"gornish", ("Rabbi Yisroel Gornish", "Rabbi Gornish")),
+    (r"shmiel berger", ("Rabbi Shmiel Berger", "Rabbi Berger")),
+    (r"vaad hakashrus of flatbush|tzvi goldberg", ("Vaad Hakashrus of Flatbush (Rabbi Tzvi Goldberg)", "Flatbush Vaad")),
+    (r"usher eckstein", ("Rabbi Usher Eckstein", "Rabbi Eckstein")),
+    (r"israel (m\. )?steinberg", ("Rabbi Israel M. Steinberg", "Rabbi Steinberg")),
+    (r"volov|volova", ("Volove Kashrus (Rabbi N.E. Teitelbaum)", "Volove")),
+    (r"leibish teitelbaum", ("Rabbi Leibish Teitelbaum", "Rabbi L. Teitelbaum")),
+    (r"amrom roth|karlsburg", ("Beis Din of Karlsburg (Rabbi Amrom Roth)", "Karlsburg")),
+    (r"pupa|m\.m\. weiss", ("Pupa (Rabbi M.M. Weiss)", "Pupa")),
+    (r"benzion loeb", ("Rabbi Benzion Loeb", "Rabbi Loeb")),
+    (r"star[- ]?k", ("Star-K", "Star-K")),
+    (r"jersey shore orthodox", ("Jersey Shore Orthodox Rabbinate", "JSOR")),
+    (r"new square", ("New Square Beth Din of Kashrus (Rabbi Wagshal)", "New Square")),
+    (r"sephardic bet", ("Sephardic Bet Din", "Sephardic Bet Din")),
 ]
 # our food kinds (src/lib/place-categories.ts FOOD_KINDS): a fish store is a grocery, bagels a bakery and cafe
 KINDS = {"fish": ["grocery"], "bagels": ["bakery", "cafe"], "ice_cream": ["cafe"]}
 SELF = re.compile(r"self[- ]certif", re.I)
 
 AREAS = {
+    "brooklyn": {"city": "Brooklyn", "country": "United States", "area": [40.56, 40.74, -74.05, -73.83],
+                 "towns": {"brooklyn"}, "auto": True,
+                 "names": {   # where the registered name misleads; the rest are named by auto_name()
+                     "Brooklyn Coffee Brothers Inc.": None,               # a roaster in East New York, not a cafe
+                     "United Chocolate Corp dba US Chocolate Company": None,   # factory, Sunset Park
+                     "Coffee At M, Inc (Dunkin)": ("Dunkin' (Avenue M)", ["cafe"]),
+                     "Baku Palace Kosher Midwood Inc.": ("Baku Palace", ["restaurant"]),
+                     "Chocolatte Inc.": ("Chocolatte", ["cafe"]),
+                     "Chocolatte Avenue S LLC": ("Chocolatte (Ocean Parkway)", ["cafe"]),
+                     "Gobos Cafe of Borogh Park Inc": ("Gobos Cafe", ["cafe"]),
+                     "Satmar Meat Div. of Flabush": ("Satmar Meats (Flatbush)", ["butcher"]),
+                     "Satmar Meats Division of BP Inc.": ("Satmar Meats (Boro Park)", ["butcher"]),
+                     "Gottliebs kosher restaurant": ("Gottlieb's Restaurant", ["restaurant"]),
+                     "Kosher Class Inc./ Glatt A La Carte": ("Glatt A La Carte", ["grocery"]),
+                     "Moisha's Kosher Discount Supermarket INC": ("Moisha's Discount Supermarket", ["grocery"]),
+                     "Refresh Fruits & Deli": ("Refresh", ["grocery", "deli"]),
+                 }},
     "kiryas-joel": {
         "city": "Kiryas Joel", "country": "United States", "area": [41.25, 41.46, -74.36, -74.05],
         "towns": {"monroe", "kiryas joel", "palm tree", "chester", "blooming grove", "harriman"},  # not Woodbury: Long Island's
@@ -177,7 +211,39 @@ def register():
 
 def certifier(text):
     t = text.strip().lower()
-    return next((v for k, v in CERTIFIERS if re.search(k, t)), None)
+    hit = next((v for k, v in CERTIFIERS if re.search(k, t)), None)
+    if not hit and re.match(r"rabbi \S+ \S+", t):     # a rav named once or twice: his name as written
+        name = re.sub(r"\s+", " ", text.strip()).title()
+        hit = (name, name)
+    return hit
+
+
+# a Brooklyn shop registers as "Braun's Fish Store" or "Retro Grill Inc.": where the name says what it sells, use it
+# (company suffix dropped); "E & T 15th Avenue Corp." says nothing and is held back
+SUFFIX = re.compile(r"[,\s]*\b(inc|llc|l\.l\.c|corp|corporation|ltd|co)\b\.?\s*$", re.I)
+NOT_A_PLACE = re.compile(r"wholesal|distribut|paper|import|export|packing|provision|manufactur|\bgas\b|exxon|shell|mobil|"
+                         r"costco|bj's|walmart|target|stop & shop|shoprite|key food|associated|c-town|met food|foodtown|"
+                         r"food bazaar|food universe|bravo|western beef|dollar|cvs|duane|walgreens|7-eleven|pharmacy|"
+                         r"hospital|nursing|rehab|school|yeshiva|camp\b|hotel|\bhall\b|lounge|caterer|catering|truck", re.I)
+WORDS = [(r"fish", ["grocery"]), (r"bagel", ["bakery", "cafe"]), (r"\bbak(e|er|ers|ery|eries|eshop|eshoppe|ing)\b|bake shop|pastr|cake|patisser", ["bakery"]),
+         (r"pizz", ["pizza"]), (r"grill|restaurant|cuisine|burger|steak|sushi|falafel|shawarma|bistro", ["restaurant"]),
+         (r"caf[eé]|coffee|ice cream|yogurt|juice|smoothie|gelat", ["cafe"]), (r"\bdeli\b|appetiz", ["deli"]),
+         (r"take ?-?out", ["takeout"]), (r"butcher|meat", ["butcher"]),
+         (r"supermarket|grocer|market|food store|\bmart\b|produce|fruit|glatt|sweets|candy|chocolat|nosh|peklach",
+          ["grocery"])]
+
+
+def auto_name(reg_name):
+    """(name, food types) when the registered name says what the place is, else None."""
+    n = re.split(r"\b[dD]/?[bB]/?[aA]\b\.?:?", reg_name)[-1].strip(" ()-")   # "R F Food, Inc. dba Yossies Cafe"
+    while SUFFIX.search(n):
+        n = SUFFIX.sub("", n).strip()
+    types = list(dict.fromkeys(t for k, ts in WORDS if re.search(k, n, re.I) for t in ts))
+    if not types or len(n) < 3:
+        return None
+    if n.isupper() or n.islower():
+        n = re.sub(r"'S\b", "'s", n.title())
+    return n, types
 
 
 def main():
@@ -194,6 +260,8 @@ def main():
         if SELF.search(cert_text):
             skipped.append(f"{reg_name} ({street}): self-certified"); continue
         known = A["names"].get(reg_name, "?")
+        if known == "?" and A.get("auto"):
+            known = None if NOT_A_PLACE.search(reg_name) else (auto_name(reg_name) or "?")
         if known is None:
             skipped.append(f"{reg_name} ({street}): not a place to list (wholesale, manufacturer, gas station or home)"); continue
         h = certifier(cert_text)
