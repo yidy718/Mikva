@@ -1417,32 +1417,6 @@
    "notes": "Also filed as 'Evergreen Kosher Meat LLC', certified by 'Kosher Tarnopol'"
   },
   {
-   "name": "Evergreen Kosher (Grandview Ave)",
-   "address": "303 Grandview Ave, Monsey, NY 10952",
-   "phone": "Blank",
-   "website": null,
-   "lat": null,
-   "lon": null,
-   "food_types": [
-    "grocery",
-    "butcher"
-   ],
-   "meat_dairy": null,
-   "kosher_tags": [],
-   "hechsher": "Tarnopol Kashrus",
-   "mehadrin": null,
-   "confidence": "likely",
-   "evidence": [
-    {
-     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
-     "kind": "agency",
-     "date": "read 2026-12-06",
-     "says": "NY State kosher registration: 'Evergreen Kosher Meat LLC', certified by 'Kashrus Division of Cong. Kahal Tarnipol - Rabbi Naftali Babad'"
-    }
-   ],
-   "notes": null
-  },
-  {
    "name": "Express Kosher Food Inc.",
    "address": "329 Route 59, Monsey, NY 10952",
    "phone": "Blank",
@@ -1761,32 +1735,6 @@
    "notes": null
   },
   {
-   "name": "Evergreen Kosher (Suffern)",
-   "address": "250 US Route 59, Suffern, NY 10901",
-   "phone": "(845) 809-8416",
-   "website": null,
-   "lat": null,
-   "lon": null,
-   "food_types": [
-    "grocery",
-    "butcher"
-   ],
-   "meat_dairy": null,
-   "kosher_tags": [],
-   "hechsher": "Tarnopol Kashrus",
-   "mehadrin": null,
-   "confidence": "likely",
-   "evidence": [
-    {
-     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
-     "kind": "agency",
-     "date": "read 2026-12-06",
-     "says": "NY State kosher registration: 'Evergreen Kosher Meat LLC', certified by 'Kosher Tarnopol'"
-    }
-   ],
-   "notes": null
-  },
-  {
    "name": "Smash House",
    "address": "1621 Route 202 Suite 6, Pomona, NY 10970",
    "phone": "(845) 347-9449",
@@ -2070,6 +2018,8 @@
   "Costco Wholesale Corp (50 Overlook Blvd): not a place to list (wholesale, manufacturer, gas station or home)",
   "Shell Kosher Inc. (83 Route 59): not a place to list (wholesale, manufacturer, gas station or home)",
   "Tifaret Discount Inc. (100 Route 59): self-certified",
-  "Exxon on the Hill Inc. (165 Route 59): not a place to list (wholesale, manufacturer, gas station or home)"
+  "Evergreen Kosher Meat LLC (303 Grandview Ave): Evergreen's meat company; not an Evergreen store",
+  "Exxon on the Hill Inc. (165 Route 59): not a place to list (wholesale, manufacturer, gas station or home)",
+  "Evergreen Kosher Meat LLC (250 US Route 59): Evergreen's meat company; not an Evergreen store"
  ]
 }

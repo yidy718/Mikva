@@ -124,11 +124,12 @@ AREAS = {
     "monsey": {
         "city": "Monsey", "country": "United States", "area": [41.03, 41.20, -74.20, -73.93],
         "branches": {("Evergreen Kosher", "59"): "Evergreen Kosher (Route 59)",
-                     ("Evergreen Kosher", "303"): "Evergreen Kosher (Grandview Ave)",
-                     ("Evergreen Kosher", "250"): "Evergreen Kosher (Suffern)",
                      ("Evergreen Kosher Uptown", "1581"): "Evergreen Kosher Uptown (Pomona)",
                      ("Evergreen Kosher", "1581"): "Evergreen Kosher Uptown (Pomona)",
                      ("Simply Sushi", "59"): "Simply Sushi (Route 59)"},
+        # Evergreen's own site lists three stores (Route 59, Uptown, Lakewood): these filings are its meat company's
+        "not_here": {("Evergreen Kosher Meat LLC", "303"): "Evergreen's meat company; not an Evergreen store",
+                     ("Evergreen Kosher Meat LLC", "250"): "Evergreen's meat company; not an Evergreen store"},
         "towns": {"monsey", "spring valley", "airmont", "pomona", "suffern", "new city", "nanuet", "new square",
                   "wesley hills", "chestnut ridge", "viola", "hillcrest", "new hempstead"},
         # (register name, street start) -> (name people know, food types) ; None = not a place to list (wholesale,
@@ -259,6 +260,8 @@ def main():
         street = x["Street Address of Establishment"].strip()
         if SELF.search(cert_text):
             skipped.append(f"{reg_name} ({street}): self-certified"); continue
+        if (reg_name, street.split()[0]) in A.get("not_here", ()):
+            skipped.append(f"{reg_name} ({street}): {A['not_here'][(reg_name, street.split()[0])]}"); continue
         known = A["names"].get(reg_name, "?")
         if known == "?" and A.get("auto"):
             known = None if NOT_A_PLACE.search(reg_name) else (auto_name(reg_name) or "?")

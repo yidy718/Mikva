@@ -1,0 +1,620 @@
+{
+ "city": "Kosher supermarket chains (NY / NJ)",
+ "country": "United States",
+ "checked": "2026-12-07",
+ "area": [
+  39.8,
+  41.9,
+  -75.0,
+  -73.2
+ ],
+ "hechshers": [
+  {
+   "name": "Tarnopol Kashrus",
+   "short_name": "Tarnopol",
+   "website": null
+  },
+  {
+   "name": "New Square Beth Din of Kashrus (Rabbi Wagshal)",
+   "short_name": "New Square",
+   "website": null
+  }
+ ],
+ "places": [
+  {
+   "name": "Gourmet Glatt (Cedarhurst)",
+   "address": "137 Spruce St, Cedarhurst, NY 11516",
+   "phone": null,
+   "website": "https://gourmetglatt.com",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://gourmetglatt.com/locations",
+     "kind": "own_site",
+     "says": "The store's own site lists this branch: 137 Spruce St, Cedarhurst, NY 11516",
+     "date": "read 2026-12-07"
+    }
+   ],
+   "notes": "Kosher supermarket; the chain's site does not say which hechsher each department has"
+  },
+  {
+   "name": "Gourmet Glatt (Woodmere)",
+   "address": "1030 Railroad Ave, Woodmere, NY 11598",
+   "phone": "+1 516 295 6901",
+   "website": "https://gourmetglatt.com",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://gourmetglatt.com/locations",
+     "kind": "own_site",
+     "says": "The store's own site lists this branch: 1030 Railroad Ave, Woodmere, NY 11598",
+     "date": "read 2026-12-07"
+    }
+   ],
+   "notes": "Kosher supermarket; the chain's site does not say which hechsher each department has"
+  },
+  {
+   "name": "Gourmet Glatt Lakewood North",
+   "address": "1700 Madison Ave, Lakewood, NJ 08701",
+   "phone": "+1 732 961 1700",
+   "website": "https://gourmetglatt.com",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://gourmetglatt.com/locations",
+     "kind": "own_site",
+     "says": "The store's own site lists this branch: 1700 Madison Ave, Lakewood, NJ 08701",
+     "date": "read 2026-12-07"
+    }
+   ],
+   "notes": "Kosher supermarket; the chain's site does not say which hechsher each department has"
+  },
+  {
+   "name": "Gourmet Glatt Lakewood South",
+   "address": "1328 River Ave, Lakewood, NJ 08701",
+   "phone": "+1 732 961 1750",
+   "website": "https://gourmetglatt.com",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://gourmetglatt.com/locations",
+     "kind": "own_site",
+     "says": "The store's own site lists this branch: 1328 River Ave, Lakewood, NJ 08701",
+     "date": "read 2026-12-07"
+    }
+   ],
+   "notes": "Kosher supermarket; the chain's site does not say which hechsher each department has"
+  },
+  {
+   "name": "Gourmet Glatt (Jackson)",
+   "address": "2275 W County Line Rd, Jackson Township, NJ 08527",
+   "phone": "+1 732 961 1710",
+   "website": "https://gourmetglatt.com",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://gourmetglatt.com/locations",
+     "kind": "own_site",
+     "says": "The store's own site lists this branch: 2275 W County Line Rd, Jackson Township, NJ 08527",
+     "date": "read 2026-12-07"
+    }
+   ],
+   "notes": "Kosher supermarket; the chain's site does not say which hechsher each department has"
+  },
+  {
+   "name": "Gourmet Glatt (Kiamesha Lake)",
+   "address": "4685 NY-42, Kiamesha Lake, NY 12751",
+   "phone": "+1 845 609 3600",
+   "website": "https://gourmetglatt.com",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://gourmetglatt.com/locations",
+     "kind": "own_site",
+     "says": "The store's own site lists this branch: 4685 NY-42, Kiamesha Lake, NY 12751",
+     "date": "read 2026-12-07"
+    }
+   ],
+   "notes": "Kosher supermarket; the chain's site does not say which hechsher each department has"
+  },
+  {
+   "name": "Seasons Queens",
+   "address": "68-18 Main Street, Queens, NY 11367",
+   "phone": "+1 718 268 6469",
+   "website": "https://seasonskosher.com",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://seasonskosher.com/Queens/store-location",
+     "kind": "own_site",
+     "says": "The store's own site lists this branch: 68-18 Main Street, Queens, NY 11367",
+     "date": "read 2026-12-07"
+    }
+   ],
+   "notes": "Kosher supermarket; the chain's site does not say which hechsher each department has"
+  },
+  {
+   "name": "Seasons Lawrence",
+   "address": "330 Central Avenue, Lawrence, NY 11559",
+   "phone": "+1 516 295 3300",
+   "website": "https://seasonskosher.com",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://seasonskosher.com/Queens/store-location",
+     "kind": "own_site",
+     "says": "The store's own site lists this branch: 330 Central Avenue, Lawrence, NY 11559",
+     "date": "read 2026-12-07"
+    }
+   ],
+   "notes": "Kosher supermarket; the chain's site does not say which hechsher each department has"
+  },
+  {
+   "name": "Seasons Lakewood",
+   "address": "711 Cedar Bridge Avenue, Lakewood, NJ 08701",
+   "phone": "+1 732 813 7700",
+   "website": "https://seasonskosher.com",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://seasonskosher.com/Queens/store-location",
+     "kind": "own_site",
+     "says": "The store's own site lists this branch: 711 Cedar Bridge Avenue, Lakewood, NJ 08701",
+     "date": "read 2026-12-07"
+    }
+   ],
+   "notes": "Kosher supermarket; the chain's site does not say which hechsher each department has"
+  },
+  {
+   "name": "Seasons Scarsdale",
+   "address": "1104 Wilmot Road, Scarsdale, NY 10583",
+   "phone": "+1 914 472 2240",
+   "website": "https://seasonskosher.com",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://seasonskosher.com/Queens/store-location",
+     "kind": "own_site",
+     "says": "The store's own site lists this branch: 1104 Wilmot Road, Scarsdale, NY 10583",
+     "date": "read 2026-12-07"
+    }
+   ],
+   "notes": "Kosher supermarket; the chain's site does not say which hechsher each department has"
+  },
+  {
+   "name": "Seasons Toms River",
+   "address": "2088 Lakewood Rd, Toms River, NJ 08755",
+   "phone": "+1 732 605 4455",
+   "website": "https://seasonskosher.com",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://seasonskosher.com/Queens/store-location",
+     "kind": "own_site",
+     "says": "The store's own site lists this branch: 2088 Lakewood Rd, Toms River, NJ 08755",
+     "date": "read 2026-12-07"
+    }
+   ],
+   "notes": "Kosher supermarket; the chain's site does not say which hechsher each department has"
+  },
+  {
+   "name": "Bingo Wholesale (Brooklyn)",
+   "address": "1245 61st Street, Brooklyn, NY 11219",
+   "phone": null,
+   "website": "https://www.bingowholesale.com",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.bingowholesale.com/contact",
+     "kind": "own_site",
+     "says": "The store's own site lists this branch: 1245 61st Street, Brooklyn, NY 11219",
+     "date": "read 2026-12-07"
+    }
+   ],
+   "notes": "Kosher supermarket; the chain's site does not say which hechsher each department has"
+  },
+  {
+   "name": "Bingo Wholesale (Spring Valley)",
+   "address": "44 Spring Valley Market Pl, Spring Valley, NY 10977",
+   "phone": null,
+   "website": "https://www.bingowholesale.com",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.bingowholesale.com/contact",
+     "kind": "own_site",
+     "says": "The store's own site lists this branch: 44 Spring Valley Market Pl, Spring Valley, NY 10977",
+     "date": "read 2026-12-07"
+    }
+   ],
+   "notes": "Kosher supermarket; the chain's site does not say which hechsher each department has"
+  },
+  {
+   "name": "Bingo Wholesale (Lakewood)",
+   "address": "1900 Shorrock St, Lakewood, NJ 08701",
+   "phone": null,
+   "website": "https://www.bingowholesale.com",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.bingowholesale.com/contact",
+     "kind": "own_site",
+     "says": "The store's own site lists this branch: 1900 Shorrock St, Lakewood, NJ 08701",
+     "date": "read 2026-12-07"
+    }
+   ],
+   "notes": "Kosher supermarket; the chain's site does not say which hechsher each department has"
+  },
+  {
+   "name": "Bingo",
+   "address": "603 Burnside Ave, Inwood, NY 11096",
+   "phone": null,
+   "website": "https://www.bingowholesale.com",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.bingowholesale.com/contact",
+     "kind": "own_site",
+     "says": "The store's own site lists this branch: 603 Burnside Ave, Inwood, NY 11096",
+     "date": "read 2026-12-07"
+    }
+   ],
+   "notes": "Bingo Wholesale's Inwood store"
+  },
+  {
+   "name": "Evergreen Kosher (Route 59)",
+   "address": "59 NY-59, Monsey, NY 10952",
+   "phone": "+1 845 352 4400",
+   "website": "https://www.evergreenkosher.com",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.evergreenkosher.com/",
+     "kind": "own_site",
+     "says": "The store's own site lists this branch: 59 NY-59, Monsey, NY 10952",
+     "date": "read 2026-12-07"
+    }
+   ],
+   "notes": "Kosher supermarket; the chain's site does not say which hechsher each department has"
+  },
+  {
+   "name": "Evergreen Kosher Uptown (Pomona)",
+   "address": "1581 Route 202, Pomona, NY 10970",
+   "phone": null,
+   "website": "https://www.evergreenkosher.com",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "New Square Beth Din of Kashrus (Rabbi Wagshal)",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.evergreenkosher.com/",
+     "kind": "own_site",
+     "says": "The store's own site lists this branch: 1581 US-202, Pomona, NY 10970",
+     "date": "read 2026-12-07"
+    },
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "says": "NY State kosher registration: Evergreen Kosher - Uptown, certified by Rabbi Chaim Meyer Wagshal",
+     "date": "read 2026-12-07"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Evergreen Kosher (Lakewood)",
+   "address": "945 River Ave, Lakewood, NJ 08701",
+   "phone": null,
+   "website": "https://www.evergreenkosher.com",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.evergreenkosher.com/",
+     "kind": "own_site",
+     "says": "The store's own site lists this branch: 945 River Ave, Lakewood, NJ 08701",
+     "date": "read 2026-12-07"
+    }
+   ],
+   "notes": "Kosher supermarket; the chain's site does not say which hechsher each department has"
+  },
+  {
+   "name": "Moisha's Discount Supermarket",
+   "address": "315 Ave M, Brooklyn, NY 11230",
+   "phone": "+1 718 336 7563",
+   "website": "https://moishas.com",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://moishas.com/",
+     "kind": "own_site",
+     "says": "The store's own site lists this branch: 315 Ave M, Brooklyn, NY 11230",
+     "date": "read 2026-12-07"
+    }
+   ],
+   "notes": "Kosher supermarket; the chain's site does not say which hechsher each department has"
+  },
+  {
+   "name": "Moisha's (Howell)",
+   "address": "4861 US-9, Howell, NJ 07731",
+   "phone": null,
+   "website": "https://moishas.com",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://moishas.com/",
+     "kind": "own_site",
+     "says": "The store's own site lists this branch: 4861 US-9, Howell, NJ 07731",
+     "date": "read 2026-12-07"
+    }
+   ],
+   "notes": "Kosher supermarket; the chain's site does not say which hechsher each department has"
+  },
+  {
+   "name": "Breadberry",
+   "address": "1689 60th St, Brooklyn, NY 11204",
+   "phone": "+1 718 259 6666",
+   "website": "https://breadberry.com",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Tarnopol Kashrus",
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://breadberry.com/Brooklyn/store-location",
+     "kind": "own_site",
+     "says": "The store's own site lists this branch: 1689 60th St, Brooklyn, NY 11204",
+     "date": "read 2026-12-07"
+    },
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "says": "NY State kosher registration: Breadberry Inc., 1683 60th Street, certified by Kahal Tarnipol",
+     "date": "read 2026-12-07"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Rockland Kosher",
+   "address": "27 Orchard St, Monsey, NY 10952",
+   "phone": null,
+   "website": "https://rocklandkosher.com",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://rocklandkosher.com/Monsey/store-location",
+     "kind": "own_site",
+     "says": "The store's own site lists this branch: 27 Orchard St, Monsey, NY 10952",
+     "date": "read 2026-12-07"
+    }
+   ],
+   "notes": "Kosher supermarket; the chain's site does not say which hechsher each department has"
+  },
+  {
+   "name": "Aron's Kissena Farms",
+   "address": "72-15 Kissena Blvd, Queens, NY 11367",
+   "phone": "+1 718 380 7300",
+   "website": "https://www.aronskissenafarms.com",
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "url": "https://www.aronskissenafarms.com/retailer/information",
+     "kind": "own_site",
+     "says": "The store's own site lists this branch: 72-15 Kissena Blvd, Queens, NY 11367",
+     "date": "read 2026-12-07"
+    }
+   ],
+   "notes": "Kosher supermarket; the chain's site does not say which hechsher each department has"
+  }
+ ],
+ "not_kosher_or_closed": [
+  {
+   "name": "Brach's",
+   "address": "11 Lawrence Lane, Lawrence, NY",
+   "reason": "Closed; the building is now KolSave and Gourmet Glatt",
+   "url": "https://www.liherald.com/fivetowns/stories/brachs-kosher-supermarket-closing-on-may-1,76397"
+  }
+ ]
+}
