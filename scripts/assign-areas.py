@@ -69,6 +69,7 @@ def near(lat, lng):
     for i in (-1, 0, 1):
         for j in (-1, 0, 1):
             for g in grid.get((a + i, b + j), ()): yield km(lat, lng, g['lat'], g['lng']), g
+POSTAL_TOWN_COVERS = {('Monroe', 'Kiryas Joel')}   # (name in the address, village it also covers)
 NYC_BORO = {'047': 'Brooklyn', '081': 'Queens', '005': 'The Bronx', '085': 'Staten Island', '061': 'Manhattan'}
 boro = {}
 for cellv in grid.values():
@@ -94,7 +95,9 @@ for p in places:
              and (g['name'].lower() in segs or (heb_names.get(g['id']) or '') in segs) and (not c or g['cc'] == c['cc'])]
     if named:
         g = max(named, key=lambda g: g['pop'])
-        if not c or g['id'] != c['id']: c = g
+        # a post-office town that also serves a village of its own: "Monroe, NY 10950" mail goes to Kiryas Joel too
+        if c and (g['name'], c['name']) in POSTAL_TOWN_COVERS: named = []
+        elif not c or g['id'] != c['id']: c = g
     # a small "town" inside a big city (Qiryat HaYovel in Jerusalem): use the big city
     if c and c['pop'] < 30000:
         for dist, g in near(p['lat'], p['lng']):

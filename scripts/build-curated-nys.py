@@ -21,13 +21,13 @@ CACHE = Path.home() / ".cache" / "mikva-certifiers" / "nys-register.html"
 # certifier as written in the register (lowercased, start of it) -> (name in our hechshers table, short name)
 CERTIFIERS = [
     (r"rabbi yechiel steinmetz", ("Rabbi Yechiel Steinmetz (Monsey)", "Rabbi Steinmetz")),
-    (r"central rabbinical congress|^crc$", ("Hisachdus HaRabonim (Central Rabbinical Congress)", "CRC")),
+    (r"central rabbinical congress|^crc$|^crc kosher$", ("Hisachdus HaRabonim (Central Rabbinical Congress)", "CRC")),
     (r"tarnopol|tarnipol", ("Tarnopol Kashrus", "Tarnopol")),
     (r"wagshal", ("New Square Beth Din of Kashrus (Rabbi Wagshal)", "New Square")),
     (r"binyamin gruber", ("Rabbi Binyamin Gruber (Monsey)", "Rabbi Gruber")),
     (r"machon l'kashrus|mechon l'hoyroa", ("Machon L'Kashrus (Monsey)", "Machon L'Kashrus")),
     (r"tartikov", ("Tartikov Beth Din", "Tartikov")),
-    (r"kj kosher|kiryas joel", ("KJ Kosher (Vaad Hakashrus of Kiryas Joel)", "KJ Kosher")),
+    (r"kj kosher|kiryas joel|kiryes joel", ("KJ Kosher (Vaad Hakashrus of Kiryas Joel)", "KJ Kosher")),
     (r"nitra|weissmand", ("Nitra (Cong. Chemed, Rabbi M.M. Weissmandl)", "Nitra")),
     (r"rabbi aaron teitelbaum", ("Rabbi Aaron Teitelbaum (Nirbater Rav)", "Nirbater Rav")),
     (r"moses rosner", ("Rabbi Moses Rosner", "Rabbi Rosner")),
@@ -44,6 +44,10 @@ CERTIFIERS = [
     (r"bernhard rosenberg", ("Rabbi Dr. Bernhard Rosenberg", "Rabbi Rosenberg")),
     (r"mehlman", ("Rabbi Aaron D. Mehlman", "Rabbi Mehlman")),
     (r"lankry", ("Rabbi Aron Lankry", "Rabbi Lankry")),
+    (r"bnai yoel|bnei yoel", ("Bnei Yoel (Cong. Bnai Yoel)", "Bnei Yoel")),
+    (r"yetev lev d'satm", ("Vaad Hakashrus of Cong. Yetev Lev D'Satmar", "Yetev Lev D'Satmar")),
+    (r"zenta", ("Zenta Kashrus (Rabbi B. Teitelbaum)", "Zenta")),
+    (r"kof-k|kof - k", ("Kof-K", "Kof-K")),
     (r"orthodox union", ("Orthodox Union", "OU")),
     (r"^ok ", ("OK Kosher Certification", "OK")),
 ]
@@ -52,6 +56,37 @@ KINDS = {"fish": ["grocery"], "bagels": ["bakery", "cafe"], "ice_cream": ["cafe"
 SELF = re.compile(r"self[- ]certif", re.I)
 
 AREAS = {
+    "kiryas-joel": {
+        "city": "Kiryas Joel", "country": "United States", "area": [41.25, 41.46, -74.36, -74.05],
+        "towns": {"monroe", "kiryas joel", "palm tree", "chester", "blooming grove", "harriman"},  # not Woodbury: Long Island's
+        "names": {
+            "Kiryas Joel Meat Market Inc.": ("Kiryas Joel Meat Market", ["butcher"]),
+            "Kiryas Yoel Bakery": ("Kiryas Yoel Bakery", ["bakery"]),
+            "Kiryas Yoel Dairy Inc.": ("Kiryas Yoel Dairy", ["grocery"]),
+            "KJ Deli": ("KJ Deli", ["deli"]),
+            "KJ Grand Food Market Inc.": ("KJ Grand Food Market", ["grocery"]),
+            "KJ Meats of Monsey": ("KJ Meats", ["butcher"]),
+            "6th Avenue Gourmet Inc.": ("6th Avenue Gourmet", ["takeout"]),
+            "KJ Munch A Brunch": ("KJ Munch A Brunch", ["cafe", "takeout"]),
+            "KJ Vendors Inc.": None, "Aishes Chayil D' Kiryas Joel Mother Reli": None, "Hatzlocho Gas Inc.": None,
+            "BJ's Wholesale Club #148": None,
+            "Kosher on the Go Inc.": ("Kosher on the Go", ["takeout"]),
+            "KY Fish": ("KY Fish", ["fish"]),
+            "Madanim Fish Inc.": ("Madanim Fish", ["fish"]),
+            "Beets Supermarket Inc.": ("Beets Supermarket", ["grocery"]),
+            "Mazel Fish Inc.": ("Mazel Fish", ["fish"]),
+            "The Tortilla Villa (dba Nummies Bakery)": ("Nummies Bakery", ["bakery"]),
+            "Eatalyn Dairy Inc.": ("Eatalyn", ["restaurant"]),
+            "Feder Supermarket Inc.": ("Feder Supermarket", ["grocery"]),
+            "Hatzlacha Meat Market Inc.": ("Hatzlacha Meat Market", ["butcher"]),
+            "Hungarian Bakery Inc.": ("Hungarian Bakery", ["bakery"]),
+            "Satmar Meats": ("Satmar Meats", ["butcher"]),
+            "R F FOOD, INC. dba Yossies Cafe": ("Yossie's Cafe", ["cafe"]),
+            "Gesheft Supermarket": ("Gesheft Supermarket", ["grocery"]),
+            "Malchos Fish Inc.": ("Malchos Fish", ["fish"]),
+            "M&L Food Store (DBA Landaus Lupermarket)": ("Landau's Supermarket", ["grocery"]),
+        },
+    },
     "monsey": {
         "city": "Monsey", "country": "United States", "area": [41.03, 41.20, -74.20, -73.93],
         "branches": {("Evergreen Kosher", "59"): "Evergreen Kosher (Route 59)",
@@ -171,8 +206,7 @@ def main():
         name = A.get("branches", {}).get((name, street.split()[0]), name)   # chain branches named by where they are
         said = f"NY State kosher registration: '{reg_name}', certified by '{cert_text}'"
         # one store filed twice (the store, and its meat department under another hechsher): one place, both noted
-        twin = next((p for p in places if p["name"].split()[0] == name.split()[0]
-                     and p["address"].split()[0] == street.split()[0] and p["address"][:12].lower() == addr[:12].lower()), None)
+        twin = next((p for p in places if p["name"] == name and p["address"][:12].lower() == addr[:12].lower()), None)
         if twin:
             twin["evidence"].append({"url": URL, "kind": "agency", "date": f"read {today}", "says": said})
             twin["notes"] = "; ".join(filter(None, [twin["notes"], f"Also filed as '{reg_name}', certified by '{cert_text}'"]))

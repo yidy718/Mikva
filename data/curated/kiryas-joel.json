@@ -1,0 +1,787 @@
+{
+ "city": "Kiryas Joel",
+ "country": "United States",
+ "checked": "2026-12-06",
+ "area": [
+  41.25,
+  41.46,
+  -74.36,
+  -74.05
+ ],
+ "hechshers": [
+  {
+   "name": "Bnei Yoel (Cong. Bnai Yoel)",
+   "short_name": "Bnei Yoel",
+   "website": null
+  },
+  {
+   "name": "Hisachdus HaRabonim (Central Rabbinical Congress)",
+   "short_name": "CRC",
+   "website": null
+  },
+  {
+   "name": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "short_name": "KJ Kosher",
+   "website": null
+  },
+  {
+   "name": "OK Kosher Certification",
+   "short_name": "OK",
+   "website": null
+  },
+  {
+   "name": "Vaad Hakashrus of Cong. Yetev Lev D'Satmar",
+   "short_name": "Yetev Lev D'Satmar",
+   "website": null
+  },
+  {
+   "name": "Zenta Kashrus (Rabbi B. Teitelbaum)",
+   "short_name": "Zenta",
+   "website": null
+  }
+ ],
+ "places": [
+  {
+   "name": "Kiryas Joel Meat Market",
+   "address": "51 Forest Road Ste. 214, Monroe, NY 10950",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "butcher"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Kiryas Joel Meat Market Inc.', certified by 'KJ Kosher/ Vaad Hakashrus of Kiryas Joel'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Kiryas Yoel Bakery",
+   "address": "51 Forest Road, Monroe, NY 10950",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Kiryas Yoel Bakery', certified by 'KJ Kosher/ Vaad Hakashrus of Kiryas Joel'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Kiryas Yoel Dairy",
+   "address": "51 Forest Road, Monroe, NY 10950",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Kiryas Yoel Dairy Inc.', certified by 'KJ Kosher/ Vaad Hakashrus of Kiryas Joel'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "KJ Deli",
+   "address": "51 Forest Road, Monroe, NY 10950",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "deli"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'KJ Deli', certified by 'KJ Kosher/ Vaad Hakashrus of Kiryas Joel'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "KJ Grand Food Market",
+   "address": "51 Forest Road, Monroe, NY 10950",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'KJ Grand Food Market Inc.', certified by 'KJ Kosher/ Vaad Hakashrus of Kiryas Joel'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "KJ Meats",
+   "address": "51 Forest Road, Monroe, NY 10950",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "butcher"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'KJ Meats of Monsey', certified by 'KJ Kosher/ Vaad Hakashrus of Kiryas Joel'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "6th Avenue Gourmet",
+   "address": "51 Forest Road #116, Monroe, NY 10950",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "takeout"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: '6th Avenue Gourmet Inc.', certified by 'KJ Kosher/ Vaad Hakashrus of Kiryas Joel'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "KJ Munch A Brunch",
+   "address": "11 Ruzhin Rd., Monroe, NY 10950",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe",
+    "takeout"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'KJ Munch A Brunch', certified by 'KJ Kosher/ Vaad Hakashrus of Kiryas Joel'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Aishes Chayil D' Kiryas Joel Mother Relief Center Inc.",
+   "address": "7 Chevron Road, Monroe, NY 10950",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Aishes Chayil D' Kiryas Joel Mother Relief Center Inc.', certified by 'KJ Kosher/ Vaad Hakashrus of Kiryas Joel'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "Kosher on the Go",
+   "address": "112 Spring Street, Monroe, NY 10950",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "takeout"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Zenta Kashrus (Rabbi B. Teitelbaum)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Kosher on the Go Inc.', certified by 'Zenta Kashrus Corp. - Rabbi B. Teitelbaum'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "KY Fish",
+   "address": "53 Forest Road #101, Monroe, NY 10950",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'KY Fish', certified by 'KJ Kosher/ Vaad Hakashrus of Kiryas Joel'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Madanim Fish",
+   "address": "51 Forest Road, Monroe, NY 10950",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Madanim Fish Inc.', certified by 'KJ Kosher/ Vaad Hakashrus of Kiryas Joel'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Marbia L Sova",
+   "address": "51 Forest Rd., Monroe, NY 10950",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Marbia L Sova', certified by 'KJ Kosher/ Vaad Hakashrus of Kiryas Joel'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "Beets Supermarket",
+   "address": "3 Satmar Drive, Monroe, NY 10950",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Beets Supermarket Inc.', certified by 'KJ Kosher/ Vaad Hakashrus of Kiryas Joel'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Mazel Fish",
+   "address": "51 Forest Road, Monroe, NY 10950",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Mazel Fish Inc.', certified by 'KJ Kosher/ Vaad Hakashrus of Kiryas Joel'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Chocolate Decor Inc.",
+   "address": "6 Quickway Rd, Monroe, NY 10950",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Chocolate Decor Inc.', certified by 'KJ Kosher/ Vaad Hakashrus of Kiryas Joel'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "CSB Food Inc.",
+   "address": "2 Rimenov Ct., Monroe, NY 10950",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'CSB Food Inc.', certified by 'KJ Kosher/ Vaad Hakashrus of Kiryas Joel'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "Shlomies Inc.",
+   "address": "19 Prag Blvd, Monroe, NY 10950",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Shlomies Inc.', certified by 'KJ Kosher/ Vaad Hakashrus of Kiryas Joel'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "Nummies Bakery",
+   "address": "32 Leone Lane, Chester, NY 10918",
+   "phone": "(860) 884-9466",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "OK Kosher Certification",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'The Tortilla Villa (dba Nummies Bakery)', certified by 'OK Kosher Certification'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Eatalyn",
+   "address": "48 Bakertown Rd., Monroe, NY 10950",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Eatalyn Dairy Inc.', certified by 'KJ Kosher/ Vaad Hakashrus of Kiryas Joel'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Falk Bros Inc.",
+   "address": "131 Acres Road, Monroe, NY 10950",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Falk Bros Inc.', certified by 'KJ Kosher/ Vaad Hakashrus of Kiryas Joel'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "Feder Supermarket",
+   "address": "12 Hayes Court, Monroe, NY 10950",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Feder Supermarket Inc.', certified by 'KJ Kosher/ Vaad Hakashrus of Kiryas Joel'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Hatzlacha Meat Market",
+   "address": "2 Garfield Road, Monroe, NY 10950",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "butcher"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Bnei Yoel (Cong. Bnai Yoel)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Hatzlacha Meat Market Inc.', certified by 'Cong. Bnai Yoel'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Hungarian Bakery",
+   "address": "17 Garfeild Road, Monroe, NY 10950",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Hungarian Bakery Inc.', certified by 'KJ Kosher/ Vaad Hakashrus of Kiryas Joel'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Satmar Meats",
+   "address": "68 Forest Road, Monroe, NY 10950",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "butcher"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Vaad Hakashrus of Cong. Yetev Lev D'Satmar",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Satmar Meats', certified by 'Vaad Hakashrus of Cong. Yetev Lev D'Satmar'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Yossie's Cafe",
+   "address": "131 Acres Rd. #111, Monroe, NY 10950",
+   "phone": "(845) 783-0901",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'R F FOOD, INC. dba Yossies Cafe', certified by 'KJ Kosher division - Vaad Hakashrus of Kiryas Joel'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Gesheft Supermarket",
+   "address": "33 Dinev Rd, Monroe, NY 10950",
+   "phone": "(845) 244-9666",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Gesheft Supermarket', certified by 'Vaad Hakashrus of Kiryes Joel'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Malchos Fish",
+   "address": "214 Elm St. Unit C, Monroe, NY 10950",
+   "phone": "(845) 402-0089",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Hisachdus HaRabonim (Central Rabbinical Congress)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Malchos Fish Inc.', certified by 'CRC Kosher'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "DooGoo",
+   "address": "2874 NY 94, Blooming Grove, NY 10950",
+   "phone": "(845) 783-0019",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'DooGoo', certified by 'KJ Kosher'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "Landau's Supermarket",
+   "address": "51 Forest Rd, Monroe, NY 10950",
+   "phone": "(845) 783-8553",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'M&L Food Store (DBA Landaus Lupermarket)', certified by 'KJ Kosher'"
+    }
+   ],
+   "notes": null
+  }
+ ],
+ "left_out": [
+  "KJ Vendors Inc. (28 Van Buren Drive): not a place to list (wholesale, manufacturer, gas station or home)",
+  "Hatzlocho Gas Inc. (425 State Route 208): not a place to list (wholesale, manufacturer, gas station or home)",
+  "BJ's Wholesale Club #148 (232 Larkin Drive): not a place to list (wholesale, manufacturer, gas station or home)"
+ ]
+}
