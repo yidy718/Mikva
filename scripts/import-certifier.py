@@ -15,6 +15,7 @@ What it does (decided 2026-12-03):
 
 Adding an agency: write a fetch_<agency>() that returns a list of dicts like fetch_mk() does, and add it to AGENCIES.
 """
+import collections
 import csv, html, io, json, math, re, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 from difflib import SequenceMatcher
@@ -1359,6 +1360,63 @@ def fetch_jsor(cache):
     return out
 
 
+QV_SITE = "https://queensvaad.org"
+# their establishment types -> our food kinds; Meat / Dairy / Pareve are the kitchen's kashrus, not a kind of place
+QV_KINDS = {"bakery": "bakery", "butcher": "butcher", "cafe": "cafe", "catering": "caterer", "confectionary": "grocery",
+            "fish": "grocery", "grocery": "grocery", "ice-cream": "cafe", "icecream": "cafe", "bar": "cafe", "japanese": "restaurant", "juice-bar": "cafe",
+            "pizza": "pizza", "supermarket": "grocery", "sushi": "restaurant", "take-out": "takeout"}
+QV_NOT_FOOD = {"assisted-living", "nursing-homes", "misc"}
+
+
+def fetch_qv(cache):
+    """One page with a card per place: name, pin, types, area, address (in a Google Maps link) and Cholov / Pas Yisroel."""
+    f = cache / "list.html"
+    if REFETCH or not f.exists():
+        f.write_bytes(http(f"{QV_SITE}/kashrus/certified-establishments/"))
+    raw = f.read_text(errors="replace")
+    out, seen = [], set()
+    for card in re.split(r'(?=<div class="np-map-card")', raw)[1:]:
+        a = dict(re.findall(r'data-([a-z-]+)="([^"]*)"', card[:1200]))
+        if a.get("status") != "publish" or a["permalink"] in seen:
+            continue                                   # each card is on the page twice (map and list)
+        seen.add(a["permalink"])
+        name = html.unescape(a["title"]).strip()
+        types = [t for t in a.get("type", "").split(",") if t]
+        kinds = list(dict.fromkeys(QV_KINDS[t] for t in types if t in QV_KINDS))
+        if re.search(r"\brestaurant\b", name, re.I) and "restaurant" not in kinds:
+            kinds.insert(0, "restaurant")
+        if not kinds and set(types) & {"meat", "dairy", "pareve"}:
+            kinds = ["restaurant"]
+        if "grocery" in kinds:
+            kinds = [k for k in kinds if k != "restaurant"]
+        m = re.search(r'google\.com/maps\?q=([^"&]+)', card)
+        address = urllib.parse.unquote_plus(html.unescape(m.group(1))).removesuffix(", USA") if m else ""
+        ktype = ", ".join(t.title() for t in types if t in ("meat", "dairy", "pareve"))
+        why = ("assisted living / nursing home / misc" if set(types) & QV_NOT_FOOD else
+               "a department inside another store" if re.search(r"\(located in ", name, re.I) else
+               "unclear evidence: event hall" if "events" in types and (not kinds or re.search(
+                   r"palace|\bhall\b|events|center|palazzo", name, re.I)) else
+               "unclear evidence: no food category" if not kinds else
+               "unclear evidence: caterer" if kinds == ["caterer"] else "")
+        extra = a.get("additional", "").split(",")
+        out.append({
+            "agency_id": a["permalink"].rstrip("/").rsplit("/", 1)[-1], "url": a["permalink"], "name": name,
+            "address": address, "phone": "", "website": None,
+            "lat": float(a["lat"]) if a.get("lat") else None, "lon": float(a["lng"]) if a.get("lng") else None,
+            "business_type": (why + ": " if why else "") + ", ".join(types),
+            "kashrus_type": ktype, "food_types": kinds or ["restaurant"], "certificate": None, "kosher_section": False,
+            "kosher_tags": [t for t, k in (("cholov_yisroel", "cholov-yisroel"), ("pas_yisroel", "pas-yisroel"),
+                                           ("yoshon", "yoshon")) if k in extra],
+            "details": {"types": types, "area": a.get("area"), "also": [x for x in extra if x] or None},
+        })
+    names = collections.Counter(x["name"] for x in out)          # branches: "Meat Maven (Roslyn)", "Meat Maven (Great Neck)"
+    for x in out:
+        if names[x["name"]] > 1 and x["address"].count(",") >= 2:
+            x["name"] += f" ({x['address'].split(',')[1].strip()})"
+    print(f"  qv: {len(out)} listed places", flush=True)
+    return out
+
+
 def fetch_curated(city):
     """data/curated/<city>.json: places checked by hand / by a research agent, each with evidence URLs and a confidence."""
     d = json.loads((CURATED_DIR / f"{city}.json").read_text())
@@ -1442,13 +1500,15 @@ AGENCIES = {
     "jsor": {"fetch": fetch_jsor, "label": "JSOR (Jersey Shore Orthodox Rabbinate)",
              "hechsher_name": "Jersey Shore Orthodox Rabbinate", "area": (40.0, 40.9, -74.4, -73.7),
              "geocode_hint": "Monmouth County, New Jersey, USA"},   # the Shore + its Brooklyn / Manhattan places
+    "qv": {"fetch": fetch_qv, "label": "Vaad Harabonim of Queens", "hechsher_name": "Vaad Harabonim of Queens",
+           "area": (40.55, 41.00, -74.15, -73.05), "geocode_hint": "Queens, New York, USA"},  # + Great Neck, W. Hempstead
     "km": {"fetch": fetch_km, "label": "Kosher Miami", "hechsher_name": "Kosher Miami (Vaad HaKashrus of Miami-Dade)",
            "area": (24.4, 31.1, -87.7, -79.8), "geocode_hint": "Florida, USA"},
 }
 
 # ---------- mapping ----------
 # by business type: not a place a traveler walks into to eat or shop
-SKIP = re.compile(r"^unclear evidence|^university|^skipped heading|^factory / wholesale|hospital|nursing|rehab|\bhomes?\b|shul|synagogue|party planner|reception hall|hotel|venue|school|camp|residence|manufacturer|passover|cafeteria", re.I)
+SKIP = re.compile(r"^unclear evidence|^university|^skipped heading|^factory / wholesale|hospital|nursing|rehab|\bhomes?\b|shul|synagogue|party planner|reception hall|hotel|venue|school|camp|residence|manufacturer|passover|cafeteria|department inside", re.I)
 KINDS = [  # first hit wins for the main kind; all hits are kept
     (r"pizz", "pizza"), (r"restaurant|resto|bistro|grill|sushi bar|steakhouse|dining|cuisine", "restaurant"),
     (r"take ?-?out|takeaway|ready.?made|sushi|fast.?food|chicken|shawarma|burger|salad", "takeout"),
