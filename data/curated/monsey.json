@@ -1,0 +1,2075 @@
+{
+ "city": "Monsey",
+ "country": "United States",
+ "checked": "2026-12-06",
+ "area": [
+  41.03,
+  41.2,
+  -74.2,
+  -73.93
+ ],
+ "hechshers": [
+  {
+   "name": "Hisachdus HaRabonim (Central Rabbinical Congress)",
+   "short_name": "CRC",
+   "website": null
+  },
+  {
+   "name": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "short_name": "KJ Kosher",
+   "website": null
+  },
+  {
+   "name": "Machon L'Kashrus (Monsey)",
+   "short_name": "Machon L'Kashrus",
+   "website": null
+  },
+  {
+   "name": "Mishmeres Hakashrus",
+   "short_name": "Mishmeres Hakashrus",
+   "website": null
+  },
+  {
+   "name": "Mishmeres Hatorah",
+   "short_name": "Mishmeres Hatorah",
+   "website": null
+  },
+  {
+   "name": "National Kosher Supervision (NKS)",
+   "short_name": "NKS",
+   "website": null
+  },
+  {
+   "name": "New Square Beth Din of Kashrus (Rabbi Wagshal)",
+   "short_name": "New Square",
+   "website": null
+  },
+  {
+   "name": "Nitra (Cong. Chemed, Rabbi M.M. Weissmandl)",
+   "short_name": "Nitra",
+   "website": null
+  },
+  {
+   "name": "OK Kosher Certification",
+   "short_name": "OK",
+   "website": null
+  },
+  {
+   "name": "Orthodox Union",
+   "short_name": "OU",
+   "website": null
+  },
+  {
+   "name": "Rabbi Aaron D. Mehlman",
+   "short_name": "Rabbi Mehlman",
+   "website": null
+  },
+  {
+   "name": "Rabbi Aaron Teitelbaum (Nirbater Rav)",
+   "short_name": "Nirbater Rav",
+   "website": null
+  },
+  {
+   "name": "Rabbi Aron Lankry",
+   "short_name": "Rabbi Lankry",
+   "website": null
+  },
+  {
+   "name": "Rabbi Asher May",
+   "short_name": "Rabbi May",
+   "website": null
+  },
+  {
+   "name": "Rabbi B. Polatsek",
+   "short_name": "Rabbi Polatsek",
+   "website": null
+  },
+  {
+   "name": "Rabbi Binyamin Gruber (Monsey)",
+   "short_name": "Rabbi Gruber",
+   "website": null
+  },
+  {
+   "name": "Rabbi Cheskel Gold",
+   "short_name": "Rabbi Gold",
+   "website": null
+  },
+  {
+   "name": "Rabbi Dr. Bernhard Rosenberg",
+   "short_name": "Rabbi Rosenberg",
+   "website": null
+  },
+  {
+   "name": "Rabbi Moses Rosner",
+   "short_name": "Rabbi Rosner",
+   "website": null
+  },
+  {
+   "name": "Rabbi Shimon Katz",
+   "short_name": "Rabbi Katz",
+   "website": null
+  },
+  {
+   "name": "Rabbi Wettenstein",
+   "short_name": "Rabbi Wettenstein",
+   "website": null
+  },
+  {
+   "name": "Rabbi Yechiel Steinmetz (Monsey)",
+   "short_name": "Rabbi Steinmetz",
+   "website": null
+  },
+  {
+   "name": "Rabbi Yisrael Steinberg",
+   "short_name": "Rabbi Steinberg",
+   "website": null
+  },
+  {
+   "name": "Tarnopol Kashrus",
+   "short_name": "Tarnopol",
+   "website": null
+  },
+  {
+   "name": "Tartikov Beth Din",
+   "short_name": "Tartikov",
+   "website": null
+  },
+  {
+   "name": "Vaad Hakashrus of Khal Toras Chaim Viznitz",
+   "short_name": "Toras Chaim Viznitz",
+   "website": null
+  }
+ ],
+ "places": [
+  {
+   "name": "Kapao III Inc.",
+   "address": "1621 Route 202, Pomona, NY 10970",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Yechiel Steinmetz (Monsey)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Kapao III Inc.', certified by 'Rabbi Yechiel Steinmetz'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "Upscale Fish",
+   "address": "126 Maple Avenue, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Upscale Fish Inc.', certified by 'KJ Kosher/ Vaad Hakashrus of Kiryas Joel'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Taam Eden Bakery (West Street)",
+   "address": "80 West Street, Spring Valley, NY 10977",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Hisachdus HaRabonim (Central Rabbinical Congress)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'West Kosher Bakery - Taam Eden', certified by 'Central Rabbinical Congress'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "KL Gourmet LLC",
+   "address": "308 Saddle River Rd, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Yechiel Steinmetz (Monsey)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'KL Gourmet LLC', certified by 'Rabbi Yechiel Steinmetz'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "Westly Foods LLC",
+   "address": "481 Route 306, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Yechiel Steinmetz (Monsey)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Westly Foods LLC', certified by 'Rabbi Yechiel Steinmetz'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "Kohn's Fresh Fish",
+   "address": "25 Main Street, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Cheskel Gold",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Kohn's Fresh Fish', certified by 'Rabbi Cheskel Gold'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Kosher Fish",
+   "address": "62 Reagan Rd Unit 4A, Spring Valley, NY 10977",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Binyamin Gruber (Monsey)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Kosher Fish', certified by 'Rabbi Binyamin Gruber'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "AI Malka Brothers Inc.",
+   "address": "59 Route 59, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Yechiel Steinmetz (Monsey)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'AI Malka Brothers Inc.', certified by 'Rabbi Yechiel Steinmetz'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "All Fresh Produce",
+   "address": "19 Route 59, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Nitra (Cong. Chemed, Rabbi M.M. Weissmandl)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'All Fresh Produce Inc.', certified by 'Cong. Chemed of Nitra - Rabbi M.M. Weissmandel'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Yummy Pizza",
+   "address": "54 Route 59, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "pizza"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Yechiel Steinmetz (Monsey)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Yummy Pizza', certified by 'Rabbi Yechiel Steinmetz'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "La Sova Inc",
+   "address": "35 Jefferson Avenue, Spring Valley, NY 10977",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "New Square Beth Din of Kashrus (Rabbi Wagshal)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'La Sova Inc', certified by 'Rabbi Wagshal - NSK'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "Lapina World Inc.",
+   "address": "414 Route 59, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Tartikov Beth Din",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Lapina World Inc.', certified by 'Tartikov Beth Din - Rabbi Shumel Teitelbaum'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "Le Chocolat",
+   "address": "41 Main Street, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Asher May",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Le Chocolat LTD - Monsey', certified by 'Rabbi Asher May'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Atrium Bagels & Cafe",
+   "address": "401 Route 59, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery",
+    "cafe"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Yechiel Steinmetz (Monsey)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Atrium Bagels & Cafe', certified by 'Rabbi Yechiel Steinmetz'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Lesova Corp",
+   "address": "126 Maple Avenue, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Moses Rosner",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Lesova Corp', certified by 'Rabbi Moses Rosner'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "Madanim Supermarket",
+   "address": "18 Washington Ave, Spring Valley, NY 10977",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "New Square Beth Din of Kashrus (Rabbi Wagshal)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Madanim Supermarket Inc', certified by 'Rabbi Wagshal - NSK'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Mandarin Chinese",
+   "address": "106 Route 59, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Tarnopol Kashrus",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Mandarin Chinese LLC', certified by 'Kashrus Division of Cong. Kahal Tarnipol - Rabbi Naftali Babad'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Manns Cave LLC",
+   "address": "1621 Route 202, Pomona, NY 10977",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Yechiel Steinmetz (Monsey)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Manns Cave LLC', certified by 'Rabbi Yechiel Steinmetz'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "Ben's One Stop Kosher",
+   "address": "368 New Hempstead Road, New City, NY 10956",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Yisrael Steinberg",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Ben's One Stop Kosher LTD', certified by 'Rabbi Yisrael Steinberg'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Mazel Food LLC",
+   "address": "481 Route 306, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Yechiel Steinmetz (Monsey)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Mazel Food LLC', certified by 'Rabbi Yechiel Steinmetz'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "Mechel's Take Out & Deli",
+   "address": "421 RT 59, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "takeout"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Machon L'Kashrus (Monsey)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Mechel's Take Out & Deli LLC', certified by 'Cong, Machon L'Kashrus'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Bites Cafe",
+   "address": "1 Perlman Drive, Spring Valley, NY 10977",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Yechiel Steinmetz (Monsey)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Bites Cafe Inc.', certified by 'Rabbi Yechiel Steinmetz'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Mendicino Anthony",
+   "address": "14 College Road, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Aron Lankry",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Mendicino Anthony', certified by 'Rabbi Aron Lankry'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "Monsey Glatt Kosher",
+   "address": "190 Route 59, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "butcher"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Binyamin Gruber (Monsey)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Monsey Glatt Kosher', certified by 'Rabbi Binyamin Gruber'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Monsey Take Out",
+   "address": "46 Main Street, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "takeout"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Machon L'Kashrus (Monsey)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Monsey Take Out of RC Inc.', certified by 'Cong, Machon L'Kashrus'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Nehorai Corp.",
+   "address": "59 Route 59, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Moses Rosner",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Nehorai Corp.', certified by 'Rabbi Moses Rosner'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "New Square Fish Market",
+   "address": "14 Adams Lane, Spring Valley, NY 10977",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "New Square Beth Din of Kashrus (Rabbi Wagshal)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'New Square Fish Market Inc', certified by 'Rabbi Wagshal - NSK'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Carousel Cakes",
+   "address": "5 Seeger Drive, Nanuet, NY 10954",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "National Kosher Supervision (NKS)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Carousel Cakes', certified by 'National Kosher Supervision'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Nussy's Cuisine",
+   "address": "41 Main Street, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "takeout"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Aaron Teitelbaum (Nirbater Rav)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Nussy's Cuisine Inc.', certified by 'Rabbi Aaron Teitelbaum'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Ocean Fresh Fish Market",
+   "address": "230 Route 59, Spring Valley, NY 10977",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "KJ Kosher (Vaad Hakashrus of Kiryas Joel)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Ocean Fresh Fish Market', certified by 'KJ Kosher/ Vaad Hakashrus of Kiryas Joel'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Chai Pizza",
+   "address": "94 Rt. 59, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "pizza"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Hisachdus HaRabonim (Central Rabbinical Congress)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Chai Pizza LLC', certified by 'Central Rabbinical Congress'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Oh Nuts",
+   "address": "69 RT 59, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "OK Kosher Certification",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Oh Nuts Inc.', certified by 'OK Kosher'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Oneg Butcher Shop",
+   "address": "45 Jefferson Ave, Spring Valley, NY 10977",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "butcher"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "New Square Beth Din of Kashrus (Rabbi Wagshal)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Oneg Butcher Shop Inc.', certified by 'Rabbi Chaim Meyer Wagshal'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Pineapple Supermarket",
+   "address": "20 Mezritch, Spring Valley, NY 10977",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "New Square Beth Din of Kashrus (Rabbi Wagshal)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Pineapple Supermarket LLC', certified by 'Rabbi Wagshal - NSK'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Pita Concept Corp",
+   "address": "408 Route 59, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Pita Concept Corp', certified by 'Rabbi Horowitz'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "Cobea Inc.",
+   "address": "368 New Hempstead Road, New City, NY 10956",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Yechiel Steinmetz (Monsey)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Cobea Inc.', certified by 'Rabbi Yechiel Steinmetz'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "Pop450 LLC",
+   "address": "296 Route 59, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Orthodox Union",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Pop450 LLC', certified by 'Orthodox Union'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "Primavera",
+   "address": "97 Route 59, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Hisachdus HaRabonim (Central Rabbinical Congress)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Primavera Kosher LLC', certified by 'Central Rabbinical Congress'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Continental Glatt Kosher Meat",
+   "address": "80 West Street, Spring Valley, NY 10977",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "butcher"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Shimon Katz",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Continental Glatt Kosher Meat', certified by 'Rabbi Shimon Katz'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Rella Cafe",
+   "address": "400 Rella Blvd, Suffern, NY ",
+   "phone": "() 1-0901",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Yechiel Steinmetz (Monsey)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Rella Cafe 400 LLC', certified by 'Rabbi Yechiel Steinmetz'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "D & F Kosher Fish",
+   "address": "39 N. Myrtle Avenue, Spring Valley, NY 10977",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Vaad Hakashrus of Khal Toras Chaim Viznitz",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'D & F Kosher Fish Inc.', certified by 'Vaad Hakashrus of Khal Toras Chaim Vitznitz'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Rise Wellness LLC",
+   "address": "455 Route 306, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Tarnopol Kashrus",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Rise Wellness LLC', certified by 'Kashrus Division of Cong. Kahal Tarnipol - Rabbi Naftali Babad'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "Rockland Kosher",
+   "address": "27 Orchard Street, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi B. Polatsek",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Rockland Kosher Inc.', certified by 'Rabbi B. Polatsek'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Delicious Monsey Inc.",
+   "address": "8 Remsen Ave, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Yechiel Steinmetz (Monsey)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Delicious Monsey Inc.', certified by 'Rabbi Yechiel Steinmetz'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "Royal Barbecue",
+   "address": "106 Route 59, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Machon L'Kashrus (Monsey)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Royal Barbecue Inc.', certified by 'Cong, Machon L'Kashrus'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Slice N Spice",
+   "address": "306 Saddle River Road, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "pizza"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Yechiel Steinmetz (Monsey)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Slice N Spice Inc.', certified by 'Rabbi Yechiel Steinmetz'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "SYT Food LLC",
+   "address": "43 Route 59, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Yechiel Steinmetz (Monsey)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'SYT Food LLC', certified by 'Rabbi Yechiel Steinmetz'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "Taam Eden Bakery",
+   "address": "31B Jefferson Avenue, Spring Valley, NY 10977",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "New Square Beth Din of Kashrus (Rabbi Wagshal)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Tam Eden Bakery Inc', certified by 'Rabbi Wagshal - NSK'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Aventura Buffet",
+   "address": "253 Route 59, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Yechiel Steinmetz (Monsey)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'The Aventura Buffet LLC', certified by 'Rabbi Yechiel Steinmetz'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Peklach 4 You",
+   "address": "17 Main Street, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Yechiel Steinmetz (Monsey)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'The Peklach 4 You Inc.', certified by 'Rabbi Yechiel Steinmetz'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Eli's Bagel Shop",
+   "address": "58 N. Myrtle Ave, Spring Valley, NY 10977",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery",
+    "cafe"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Machon L'Kashrus (Monsey)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Eli's Bagel Shop Inc.', certified by 'Cong, Machon L'Kashrus'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Evergreen Kosher Uptown (Pomona)",
+   "address": "1581 Route 202, Pomona, NY 10970",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery",
+    "butcher"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "New Square Beth Din of Kashrus (Rabbi Wagshal)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Evergreen Kosher - Uptown', certified by 'Rabbi Chaim Meyer Wagshal'"
+    },
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Evergreen Kosher Meat LLC', certified by 'Kosher Tarnopol'"
+    }
+   ],
+   "notes": "Also filed as 'Evergreen Kosher Meat LLC', certified by 'Kosher Tarnopol'"
+  },
+  {
+   "name": "Evergreen Kosher (Grandview Ave)",
+   "address": "303 Grandview Ave, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery",
+    "butcher"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Tarnopol Kashrus",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Evergreen Kosher Meat LLC', certified by 'Kashrus Division of Cong. Kahal Tarnipol - Rabbi Naftali Babad'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Express Kosher Food Inc.",
+   "address": "329 Route 59, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Tartikov Beth Din",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Express Kosher Food Inc.', certified by 'Tartikov Beth Din - Rabbi Shumel Teitelbaum'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "F-3 Restaurant Group LLC",
+   "address": "455 Route 306, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Orthodox Union",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'F-3 Restaurant Group LLC', certified by 'Orthodox Union'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "Famous Fish",
+   "address": "84 Route 59, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Wettenstein",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Famous Fish of Monsey', certified by 'Rabbi Wettenstein'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Fireside Holdings LLC",
+   "address": "59 Rt. 59, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Binyamin Gruber (Monsey)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Fireside Holdings LLC', certified by 'Rabbi Binyamin Gruber'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "Glatt 59 LLC",
+   "address": "250 Route 59, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Yechiel Steinmetz (Monsey)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Glatt 59 LLC', certified by 'Rabbi Yechiel Steinmetz'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "Glatt KYO",
+   "address": "419 Route 59, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Yechiel Steinmetz (Monsey)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Glatt KYO Japannese Restaurant', certified by 'Rabbi Yechiel Steinmetz'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Glauber's Bakery",
+   "address": "126 Maple Avenue, Spring Valley, NY 10977",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Binyamin Gruber (Monsey)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Glauber's Bakery Inc.', certified by 'Rabbi Binyamin Gruber'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Hatzlacha Supermarket",
+   "address": "80 West Street, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Binyamin Gruber (Monsey)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Hatzlacha Supermarket', certified by 'Rabbi Binyamin Gruber'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Hatzlocha Bakery",
+   "address": "80 West Street, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Hisachdus HaRabonim (Central Rabbinical Congress)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Hatzlocha Bakery Corp.', certified by 'Central Rabbinical Congress'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Icy Summit Treats",
+   "address": "421 Route 59, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Orthodox Union",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Icy Summit Treats Inc.', certified by 'Orthodox Union'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Rugelech",
+   "address": "80 West Street, Spring Valley, NY 10977",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Hisachdus HaRabonim (Central Rabbinical Congress)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Rugelech', certified by 'Central Rabbinical Congress'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Sanders Bakery",
+   "address": "106 Route 59, Monsey, NY 10952",
+   "phone": "Blank",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Hisachdus HaRabonim (Central Rabbinical Congress)",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Sanders Bakery of Monsey', certified by 'Central Rabbinical Congress'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Evergreen Kosher (Route 59)",
+   "address": "59 Rt 59, Monsey, NY 10952",
+   "phone": "(845) 809-8416",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery",
+    "butcher"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Tarnopol Kashrus",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Evergreen Kosher Meat LLC', certified by 'Kosher Tarnopol'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Evergreen Kosher (Suffern)",
+   "address": "250 US Route 59, Suffern, NY 10901",
+   "phone": "(845) 809-8416",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "grocery",
+    "butcher"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Tarnopol Kashrus",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Evergreen Kosher Meat LLC', certified by 'Kosher Tarnopol'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Smash House",
+   "address": "1621 Route 202 Suite 6, Pomona, NY 10970",
+   "phone": "(845) 347-9449",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Mishmeres Hakashrus",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Smash house monsey', certified by 'Mishmeres hakashrus'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Monsey Newday LLC",
+   "address": "320 saddle river road, Airmont, NY 10952",
+   "phone": "(845) 414-3000",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Tarnopol Kashrus",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Monsey Newday LLC', certified by 'tarnopol'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "New City Kosher Deli",
+   "address": "282 South Main St, New City, NY 10956",
+   "phone": "(845) 639-4943",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Dr. Bernhard Rosenberg",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'New City Kosher Deli', certified by 'Rabbi Dr. Bernhard Rosenberg'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Hive",
+   "address": "250 NY-59, Airmont, NY 10901",
+   "phone": "(845) 357-9500",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Tarnopol Kashrus",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Hive Kosher LLC', certified by 'Congregation Kahal Tarnopol'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "16 Handles New City",
+   "address": "170 S Main Street, New City, NY 10956",
+   "phone": "(845) 634-1616",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "cafe"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Rabbi Aaron D. Mehlman",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: '16 Handles New City', certified by 'Rabbi Aaron D. Mehlman'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Bagel D'Lox",
+   "address": "421 Rt 59, Monsey, NY 10952",
+   "phone": "(845) 356-4700",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "bakery",
+    "cafe"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Mishmeres Hatorah",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'BSD Food DBA Bagel D'Lox', certified by 'Mishmeres Hatorah'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Wesley Kosher, Inc",
+   "address": "455 Rt 306, Monsey, NY 10952",
+   "phone": "(845) 364-7217",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": null,
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Wesley Kosher, Inc', certified by 'Herbert Seeman'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "The Diner",
+   "address": "1669 US-202, Pomona, NY 10970",
+   "phone": "(845) 860-7173",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Tarnopol Kashrus",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'The Diner', certified by 'Kashrus Division of Cong. Kahal Tarnipol - Rabbi Naftali Babad'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Manche Pani",
+   "address": "255 NY 59, Airmont, NY 10901",
+   "phone": "(845) 533-4174",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": null,
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Hisachdus HaRabonim (Central Rabbinical Congress)",
+   "mehadrin": null,
+   "confidence": "unclear",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Manche Pani', certified by 'CRC'"
+    }
+   ],
+   "notes": "Registered under its company name; what the business is called is not known yet"
+  },
+  {
+   "name": "Simply Sushi Pomona",
+   "address": "1581 Route 202, Pomona, NY 10970",
+   "phone": "(877) 337-8744",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Tarnopol Kashrus",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Simply Sushi - Pomona', certified by 'Tarnopol'"
+    }
+   ],
+   "notes": null
+  },
+  {
+   "name": "Simply Sushi (Route 59)",
+   "address": "59 Route 59, Monsey, NY 10952",
+   "phone": "(877) 337-8744",
+   "website": null,
+   "lat": null,
+   "lon": null,
+   "food_types": [
+    "restaurant"
+   ],
+   "meat_dairy": null,
+   "kosher_tags": [],
+   "hechsher": "Tarnopol Kashrus",
+   "mehadrin": null,
+   "confidence": "likely",
+   "evidence": [
+    {
+     "url": "https://apps.agriculture.ny.gov/FS/kosher-establishment-registrations.html",
+     "kind": "agency",
+     "date": "read 2026-12-06",
+     "says": "NY State kosher registration: 'Simply Sushi - Monsey', certified by 'Tarnopol'"
+    }
+   ],
+   "notes": null
+  }
+ ],
+ "left_out": [
+  "Yanay Dips Inc. (178 Route 59): not a place to list (wholesale, manufacturer, gas station or home)",
+  "Kosher Gifts Com Inc. (27 Orchard Street #203): not a place to list (wholesale, manufacturer, gas station or home)",
+  "All State Distributors USA Inc. (59 Route 59): not a place to list (wholesale, manufacturer, gas station or home)",
+  "Alpine Pastry Shoppe (59 Route 111): not a place to list (wholesale, manufacturer, gas station or home)",
+  "M&S Kollel Candy Store Inc. (44 Jefferson Avenue): self-certified",
+  "YMC Sweets LLC (3 Alpine Ct): not a place to list (wholesale, manufacturer, gas station or home)",
+  "Marav USA LLC (44 Spring Valley Market Place): not a place to list (wholesale, manufacturer, gas station or home)",
+  "NS Supermarket Inc. (55 Jefferson): self-certified",
+  "Primavera Kosher LLC (Meat) (97 Route 59): not a place to list (wholesale, manufacturer, gas station or home)",
+  "Costco Wholesale Corp (50 Overlook Blvd): not a place to list (wholesale, manufacturer, gas station or home)",
+  "Shell Kosher Inc. (83 Route 59): not a place to list (wholesale, manufacturer, gas station or home)",
+  "Tifaret Discount Inc. (100 Route 59): self-certified",
+  "Exxon on the Hill Inc. (165 Route 59): not a place to list (wholesale, manufacturer, gas station or home)"
+ ]
+}
