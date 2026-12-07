@@ -123,7 +123,7 @@
   },
   {
    "name": "Gourmet Glatt (Jackson)",
-   "address": "2275 W County Line Rd, Jackson Township, NJ 08527",
+   "address": "2275 W County Line Rd, Jackson, NJ 08527",
    "phone": "+1 732 961 1710",
    "website": "https://gourmetglatt.com",
    "lat": null,
@@ -140,7 +140,7 @@
     {
      "url": "https://gourmetglatt.com/locations",
      "kind": "own_site",
-     "says": "The store's own site lists this branch: 2275 W County Line Rd, Jackson Township, NJ 08527",
+     "says": "The store's own site lists this branch: 2275 W County Line Rd, Jackson, NJ 08527",
      "date": "read 2026-12-07"
     }
    ],
